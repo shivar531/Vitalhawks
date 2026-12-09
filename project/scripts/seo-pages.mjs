@@ -21,7 +21,7 @@ export const pages = [
   // --- core ----------------------------------------------------------------
   {
     path: '/',
-    title: 'Verified B2B Contact Data | VitalHawks',
+    title: 'Custom B2B Lead Lists, Hand-Verified | VitalHawks',
     description:
       'Verified decision-maker contact data — direct mobile numbers and work emails at 95% accuracy, delivered within 48 hours.',
     priority: '1.0',
@@ -29,9 +29,9 @@ export const pages = [
   },
   {
     path: '/Pricing',
-    title: 'Pricing | Verified B2B Contact Data from Rs 22 per Contact',
+    title: 'Pricing | $1.25 per Verified B2B Lead, No Seat Fees | VitalHawks',
     description:
-      'Transparent per-contact pricing for verified decision-maker data. Direct mobiles and work emails, 95% accuracy, 48-hour delivery. No seat fees.',
+      '$1.25 per hand-verified B2B lead on the 3,000-lead plan, priced in USD. Work emails and direct mobiles, 95% accuracy at delivery, no seats or credits. Try 10 free leads first.',
     priority: '0.9',
     changefreq: 'monthly',
   },
