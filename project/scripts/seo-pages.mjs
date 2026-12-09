@@ -239,7 +239,7 @@ export const pages = [
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',
-    title: 'Apollo.io Alternative | VitalHawks',
+    title: 'Apollo.io Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'Apollo limits mobile reveals and leaves the cleanup to you. VitalHawks delivers hand-verified direct mobiles and work emails at 95% accuracy, in 48 hours.',
     priority: '0.9',
@@ -247,7 +247,7 @@ export const pages = [
   },
   {
     path: '/lusha-alternative',
-    title: 'Lusha Alternative | Verified Mobile Numbers',
+    title: 'Lusha Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Lusha alternative — verified direct mobile numbers and work emails of decision-makers, no seat fees, delivered within 48 hours.',
     priority: '0.9',
@@ -255,7 +255,7 @@ export const pages = [
   },
   {
     path: '/zoominfo-alternative',
-    title: 'ZoomInfo Alternative | VitalHawks',
+    title: 'ZoomInfo Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'ZoomInfo starts around $15,000 a year on an annual contract. VitalHawks delivers verified decision-maker contacts at $1.25 per lead, no contract, 95% accuracy.',
     priority: '0.9',
@@ -263,7 +263,7 @@ export const pages = [
   },
   {
     path: '/rocketreach-alternative',
-    title: 'RocketReach Alternative | VitalHawks',
+    title: 'RocketReach Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A RocketReach alternative for B2B sales teams — human-verified direct mobiles and work emails, 95% accuracy, delivered as a ready-to-use list in 48 hours.',
     priority: '0.9',
@@ -271,7 +271,7 @@ export const pages = [
   },
   {
     path: '/signalhire-alternative',
-    title: 'SignalHire Alternative | VitalHawks',
+    title: 'SignalHire Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you SignalHire alternative — verified decision-maker mobile numbers and work emails at 95% accuracy, delivered in 48 hours with no credit system.',
     priority: '0.9',
@@ -281,7 +281,7 @@ export const pages = [
   // --- competitor comparison pages (batch 2) -------------------------------
   {
     path: '/cognism-alternative',
-    title: 'Cognism Alternative | VitalHawks',
+    title: 'Cognism Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Cognism alternative for B2B sales teams — hand-verified direct mobiles and work emails at 95% accuracy, delivered next morning. No seats, no credits.',
     priority: '0.9',
@@ -289,7 +289,7 @@ export const pages = [
   },
   {
     path: '/seamless-ai-alternative',
-    title: 'Seamless.AI Alternative | VitalHawks',
+    title: 'Seamless.AI Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Seamless.AI alternative for B2B sales teams — hand-verified direct mobiles and work emails, no credits to burn, delivered next morning at 95% accuracy.',
     priority: '0.9',
@@ -297,7 +297,7 @@ export const pages = [
   },
   {
     path: '/uplead-alternative',
-    title: 'UpLead Alternative | VitalHawks',
+    title: 'UpLead Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you UpLead alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list at 95% accuracy, next morning.',
     priority: '0.9',
@@ -305,7 +305,7 @@ export const pages = [
   },
   {
     path: '/kaspr-alternative',
-    title: 'Kaspr Alternative | VitalHawks',
+    title: 'Kaspr Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Kaspr alternative for B2B sales teams — a full hand-verified list of decision-maker mobiles and emails, no per-profile LinkedIn reveals or credits.',
     priority: '0.9',
@@ -313,7 +313,7 @@ export const pages = [
   },
   {
     path: '/ampliz-alternative',
-    title: 'Ampliz Alternative | VitalHawks',
+    title: 'Ampliz Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Ampliz alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered to your brief at 95% accuracy, no platform to run.',
     priority: '0.9',
@@ -349,7 +349,7 @@ export const pages = [
   // --- competitor comparison pages (batch 3) -------------------------------
   {
     path: '/clearbit-alternative',
-    title: 'Clearbit Alternative | VitalHawks',
+    title: 'Clearbit Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Clearbit alternative for B2B sales teams — hand-verified direct mobiles and work emails of net-new decision-makers, not just enrichment. 95% accuracy, next morning.',
     priority: '0.9',
@@ -357,7 +357,7 @@ export const pages = [
   },
   {
     path: '/hunter-alternative',
-    title: 'Hunter.io Alternative | VitalHawks',
+    title: 'Hunter.io Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Hunter.io alternative for B2B sales teams — hand-verified work emails and direct mobile numbers of the right decision-makers, not just email guesses. 95% accuracy, next morning.',
     priority: '0.9',
@@ -365,7 +365,7 @@ export const pages = [
   },
   {
     path: '/snov-io-alternative',
-    title: 'Snov.io Alternative | VitalHawks',
+    title: 'Snov.io Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Snov.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits to manage. 95% accuracy, next morning.',
     priority: '0.9',
@@ -373,7 +373,7 @@ export const pages = [
   },
   {
     path: '/adapt-io-alternative',
-    title: 'Adapt.io Alternative | VitalHawks',
+    title: 'Adapt.io Alternative | Hand-Verified Leads at $1.25 Each',
     description:
       'A done-for-you Adapt.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits or extensions to run. 95% accuracy, next morning.',
     priority: '0.9',

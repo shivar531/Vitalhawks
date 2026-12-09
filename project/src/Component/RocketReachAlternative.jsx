@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "RocketReach",
   path: "/rocketreach-alternative",
-  title: "RocketReach Alternative | VitalHawks",
+  title: "RocketReach Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to RocketReach for B2B sales teams — hand-verified direct mobiles and work emails, no lookup allowances, delivered next morning.",
   heroSub:

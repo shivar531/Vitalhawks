@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Apollo.io",
   path: "/apollo-alternative",
-  title: "Apollo.io Alternative | VitalHawks",
+  title: "Apollo.io Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Apollo.io for B2B sales teams — hand-verified direct mobiles and work emails, no credits, no subscription, delivered next morning.",
   heroSub:

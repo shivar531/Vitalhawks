@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Ampliz",
   path: "/ampliz-alternative",
-  title: "Ampliz Alternative | VitalHawks",
+  title: "Ampliz Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Ampliz for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no self-serve platform to run.",
   heroSub:

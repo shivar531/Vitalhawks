@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "SignalHire",
   path: "/signalhire-alternative",
-  title: "SignalHire Alternative | VitalHawks",
+  title: "SignalHire Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to SignalHire for B2B sales teams — hand-verified direct mobiles and work emails, no credits, no fair-usage caps, delivered next morning.",
   heroSub:

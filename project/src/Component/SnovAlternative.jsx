@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Snov.io",
   path: "/snov-io-alternative",
-  title: "Snov.io Alternative | VitalHawks",
+  title: "Snov.io Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Snov.io for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits to manage. 95% accuracy, delivered next morning.",
   heroSub:

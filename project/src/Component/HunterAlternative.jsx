@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Hunter",
   path: "/hunter-alternative",
-  title: "Hunter.io Alternative | VitalHawks",
+  title: "Hunter.io Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Hunter.io for B2B sales teams — hand-verified work emails and direct mobile numbers of the right decision-makers, not just email guesses from a domain. 95% accuracy, next morning.",
   heroSub:

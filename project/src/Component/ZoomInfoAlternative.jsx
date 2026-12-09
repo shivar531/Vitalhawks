@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "ZoomInfo",
   path: "/zoominfo-alternative",
-  title: "ZoomInfo Alternative | VitalHawks",
+  title: "ZoomInfo Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to ZoomInfo for B2B sales teams — hand-verified contacts, no annual contract, no seats, pay per verified contact.",
   heroSub:
