@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Apollo.io",
   path: "/apollo-alternative",
-  title: "Apollo.io Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Apollo.io Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Apollo.io for B2B sales teams — hand-verified direct mobiles and work emails, no credits, no subscription, delivered next morning.",
+    "A done-for-you Apollo.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Apollo is a strong all-in-one platform. But if you need direct mobile numbers that connect — without your SDRs burning credits and cleaning exports — a done-for-you list may fit better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using filters and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Per-user subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See Apollo.io's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Apollo.io's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant export, then your team cleans it", us: "Brief by 5 PM, list by 11 AM next day" },
     { label: "Best suited to", them: "Email-led outbound at global scale, run in-house", us: "Verified lists with direct mobiles, done for you" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",

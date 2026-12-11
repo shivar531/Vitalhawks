@@ -61,6 +61,7 @@ const seoSections = [
       { name: "Hunter.io alternative", path: "/hunter-alternative" },
       { name: "Snov.io alternative", path: "/snov-io-alternative" },
       { name: "Adapt.io alternative", path: "/adapt-io-alternative" },
+      { name: "Clay alternative", path: "/clay-alternative" },
     ],
   },
 ];

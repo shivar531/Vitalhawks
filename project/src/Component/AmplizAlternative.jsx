@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Ampliz",
   path: "/ampliz-alternative",
-  title: "Ampliz Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Ampliz Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Ampliz for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no self-serve platform to run.",
+    "A done-for-you Ampliz alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Ampliz offers a self-serve database with real APAC strength. But if you'd rather receive a hand-verified list built to your brief than filter a platform yourself, a done-for-you service fits better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using platform filters", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription / credit-based plans", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Sample / trial on request", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See Ampliz's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Ampliz's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Database-scale verification", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant filtering, then your team refines it", us: "Brief by 5 PM, list by 11 AM next day" },
     { label: "How you get it", them: "Access a platform you operate", us: "A ready list delivered to your inbox" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",

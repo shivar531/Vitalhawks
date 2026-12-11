@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Snov.io",
   path: "/snov-io-alternative",
-  title: "Snov.io Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Snov.io Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Snov.io for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits to manage. 95% accuracy, delivered next morning.",
+    "A done-for-you Snov.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Snov.io bundles email finding and cold-email automation in one affordable platform. But if you'd rather be handed a verified list with direct mobile numbers than run searches and sequences yourself, a done-for-you list may fit better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using search and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no credits" },
     { label: "What you get per contact", them: "Work email (mobile coverage limited)", us: "Verified work email + direct mobile number" },
-    { label: "Accuracy guarantee", them: "See Snov.io's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Snov.io's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Automated email verification", us: "Checked by a person before every delivery" },
     { label: "Direct mobiles", them: "Global database; direct mobiles thinner", us: "Direct mobile on every contact, hand-verified" },
     { label: "Best suited to", them: "Self-run email sequencing on a budget", us: "Verified lists with direct mobiles, done for you" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",

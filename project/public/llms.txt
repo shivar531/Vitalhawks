@@ -1,6 +1,6 @@
 # VitalHawks
 
-> VitalHawks builds custom B2B prospect lists for sales, SDR and marketing teams. Every contact is researched and verified by a person before delivery: work email, direct mobile number and LinkedIn profile, built to the buyer's exact ICP (industry, job titles, company size, location). Accuracy is 95% at delivery. Pricing is $1.25 per verified lead on the 3,000-lead plan, in USD, with no seats, credits or annual contract. Buyers can test 10 free verified leads for their own segment before paying.
+> VitalHawks is a mobile-number focused B2B data company. It builds custom prospect lists around the direct mobile numbers of decision-makers, for sales, SDR and marketing teams. Every contact is researched and verified by a person before delivery: direct mobile number, work email and LinkedIn profile, built to the buyer's exact ICP (industry, job titles, company size, location). Accuracy is 95% at delivery. On paid plans, wrong mobile numbers are replaced free, and US mobile numbers are checked against the National Do Not Call Registry. Pricing is $1.25 per verified lead on the 3,000-lead plan, in USD, with no seats, credits or annual contract. Buyers can test 10 free verified leads for their own segment before paying.
 
 Who it is for: B2B sales and marketing teams in the US, UK, UAE and India that want a finished, verified list instead of a self-serve database tool such as Apollo, ZoomInfo, Lusha or Cognism.
 

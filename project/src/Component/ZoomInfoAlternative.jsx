@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "ZoomInfo",
   path: "/zoominfo-alternative",
-  title: "ZoomInfo Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "ZoomInfo Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to ZoomInfo for B2B sales teams — hand-verified contacts, no annual contract, no seats, pay per verified contact.",
+    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "ZoomInfo is the enterprise standard, with the budget and contract to match. If you mainly need accurate contacts — not intent graphs and org charts — an annual enterprise contract may be more platform than you need.",
   fairPlay:
@@ -19,7 +19,7 @@ const data = {
     { label: "Pricing model", them: "Annual contract with seats and minimums", us: "Per verified contact - no contract, no seats" },
     { label: "Commitment", them: "Typically annual or multi-year agreements", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
-    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Turnaround", them: "Instant export from the platform", us: "Brief by 5 PM, list by 11 AM next day" },
     { label: "Best suited to", them: "Large enterprise GTM teams needing the full stack", us: "Teams who mainly need accurate contacts" },
   ],
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "How accurate is your data?",
-      a: "95% accuracy guaranteed, verified by hand before delivery. If more than 5% is wrong, we replace those contacts free.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",

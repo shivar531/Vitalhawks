@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Kaspr",
   path: "/kaspr-alternative",
-  title: "Kaspr Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Kaspr Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Kaspr for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no per-profile reveals or credits.",
+    "A done-for-you Kaspr alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Kaspr is handy for revealing contacts one profile at a time on LinkedIn. But if you need a whole verified list of decision-makers without doing the manual work yourself, a done-for-you service fits better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "You, one LinkedIn profile at a time", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Freemium with credit-based reveals", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See Kaspr's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Kaspr's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Reveal-time from aggregated sources", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant per profile, list built manually by you", us: "Brief by 5 PM, list by 11 AM next day" },
     { label: "Best suited to", them: "Hands-on, one-by-one LinkedIn prospecting", us: "Whole lists, done for you, at volume" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
