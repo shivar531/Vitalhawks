@@ -1,8 +1,16 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
+  {
+    q: "How much does a CEO contact list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. Tell us the founders or CEOs you want to reach and we build 10 verified leads to that exact brief for free. Check them with your own email verifier and on LinkedIn, then decide.",
+  },
   {
     q: "Which leadership roles can you reach?",
     a: "CEOs, founders and co-founders, managing directors and promoters, business and country heads, directors, and partners. We build to the seniority and company profile you name.",
@@ -21,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -29,15 +37,32 @@ const faqs = [
   },
 ];
 
-export default function CEODatabase() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+const related = [
+  { to: "/coo-database", label: "COO database" },
+  { to: "/cfo-database", label: "CFO database" },
+  { to: "/sales-head-database", label: "Sales head database" },
+  { to: "/hr-director-database", label: "HR director database" },
+  { to: "/done-for-you-lead-lists", label: "Done-for-you lead lists" },
+  { to: "/zoominfo-alternative", label: "ZoomInfo alternative" },
+  { to: "/Pricing", label: "Pricing" },
+];
+
+export default function CEODatabase() {
   useSeo({
-    title: "CEO Database | Founder & MD Contacts | VitalHawks",
+    title: "CEO Database | Direct Mobiles of Founders & CEOs at $1.25",
     description:
-      "Verified CEO contact lists — direct mobile numbers and work emails of CEOs, founders and managing directors at the companies you target. 95% accuracy, fast delivery.",
+      "Direct mobile numbers of CEOs and founders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.",
     path: "/ceo-database",
-    faqs,
   });
 
 
@@ -52,7 +77,7 @@ export default function CEODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CEO database,
+          CEO database for US, UK & UAE,
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
             built to your ICP.
@@ -63,12 +88,27 @@ export default function CEODatabase() {
           Direct mobile numbers and verified work emails of CEOs, founders, and managing directors — filtered by industry, company size, and geography. Verified by hand, in your inbox by the next morning.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
+          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            VitalHawks builds custom lists of CEOs, founders and managing
+            directors, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan,
+            and you can get 10 verified leads built to your brief for free first.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link
+            to="/Pricing"
+            className="px-6 py-3 rounded-lg border border-white/20 text-sm font-medium text-gray-200 hover:bg-white/5 transition"
+          >
+            See pricing
           </Link>
         </div>
       </section>
@@ -178,7 +218,7 @@ export default function CEODatabase() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -206,26 +246,45 @@ export default function CEODatabase() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
+            ))}
+          </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </div>
+      </section>
+
+      {/* Related lists */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
+            Related lists
+          </h2>
+          <div className="flex flex-wrap gap-3">
+            {related.map((r) => (
+              <Link
+                key={r.to}
+                to={r.to}
+                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+              >
+                {r.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -240,16 +299,16 @@ export default function CEODatabase() {
               Need founders and CEOs in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target and get 10 free verified leads before you pay
+              anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

@@ -1,8 +1,16 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
+  {
+    q: "How much does a sales head contact list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no credits and no annual contract: you pay per verified lead and keep the file.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. Send us your ICP and we build 10 verified sales-leader leads to it for free. Run them through your own email verifier, check a few on LinkedIn, and decide for yourself.",
+  },
   {
     q: "Which sales roles can you reach?",
     a: "Sales heads, VPs of Sales, CROs, national and regional sales managers, sales and business-development directors, and founders who own the sales number. You define the seniority; we build to it.",
@@ -21,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -29,15 +37,33 @@ const faqs = [
   },
 ];
 
-export default function SalesHeadDatabase() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+const related = [
+  { to: "/saas-companies-database", label: "SaaS company database" },
+  { to: "/ceo-database", label: "CEO & founder contacts" },
+  { to: "/cmo-database", label: "CMO & marketing head contacts" },
+  { to: "/it-company-database", label: "IT company database" },
+  { to: "/done-for-you-lead-lists", label: "Done-for-you lead lists" },
+  { to: "/apollo-alternative", label: "Apollo alternative" },
+  { to: "/Pricing", label: "Pricing" },
+];
+
+export default function SalesHeadDatabase() {
+  // FAQPage schema is rendered inline below (not via useSeo) so it is in the prerendered HTML.
   useSeo({
-    title: "Sales Head Database | VP Sales & CRO Contacts | VitalHawks",
+    title: "Sales Head Database | Direct Mobiles of VPs of Sales & CROs at $1.25",
     description:
-      "Verified sales head, VP Sales and CRO contacts — direct mobile numbers and work emails at 95% accuracy, delivered next morning.",
+      "Direct mobile numbers of sales heads, VPs of Sales and CROs in the US, UK and UAE, hand-verified with work emails. US mobiles DNC-checked. $1.25 a lead, 10 free.",
     path: "/sales-head-database",
-    faqs,
   });
 
   return (
@@ -51,7 +77,7 @@ export default function SalesHeadDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Sales head database,
+          Sales head database for US, UK & UAE teams,
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
             built to your ICP.
@@ -62,12 +88,22 @@ export default function SalesHeadDatabase() {
           Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Verified by hand, in your inbox by the next morning.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/10 p-5 text-left">
+          <p className="text-xs tracking-[0.2em] text-purple-300 uppercase mb-2">Short answer</p>
+          <p className="text-gray-200 text-sm sm:text-base leading-relaxed">
+            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery, at $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Get 10 free verified leads built to your ICP first and judge them yourself.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link to="/Pricing" className="text-sm text-purple-300 hover:text-white underline underline-offset-4">
+            See pricing
           </Link>
         </div>
       </section>
@@ -160,7 +196,7 @@ export default function SalesHeadDatabase() {
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy — or replaced free</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">5 PM → 11 AM</p>
@@ -179,23 +215,39 @@ export default function SalesHeadDatabase() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div key={f.q} className="rounded-xl border border-white/10 bg-white/5">
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+            {faqs.map((f) => (
+              <details key={f.q} className="group rounded-xl border border-white/10 bg-white/5">
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
-                  </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
-                )}
-              </div>
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+              </details>
             ))}
           </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </div>
+      </section>
+
+      {/* Related lists */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-6">Related lists</h2>
+          <ul className="flex flex-wrap gap-3">
+            {related.map((r) => (
+              <li key={r.to}>
+                <Link
+                  to={r.to}
+                  className="inline-block px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+                >
+                  {r.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -208,15 +260,15 @@ export default function SalesHeadDatabase() {
               Need sales leaders in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend a rupee.
+              Tell us your target — get 10 free verified leads before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

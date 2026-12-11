@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -17,15 +17,19 @@ const faqs = [
   },
   {
     q: "What if some of the contacts are wrong?",
-    a: "Every contact is hand-verified before it reaches you, and we guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — you never pay for a dead number.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Which roles and industries do you cover?",
-    a: "Any decision-maker role across any industry, nationwide — founders, CXOs, and functional heads in SaaS, financial services, manufacturing, healthcare, real estate, logistics and more. You name the roles, industries and geography; we build to it.",
+    a: "Any decision-maker role across any industry — founders, CXOs, and functional heads in SaaS, financial services, manufacturing, healthcare, real estate, logistics and more, for teams selling into the US, UK and UAE. You name the roles, industries and geography; we build to it.",
   },
   {
     q: "How is it priced?",
-    a: "You pay per verified contact — no seat fees, no annual platform licence, no minimum credits to burn. You only pay for the finished contacts you actually receive. See our Pricing page for details.",
+    a: "$1.25 per verified lead on the 3,000-lead plan. No seat fees, no annual platform licence, no credits to burn — you pay for the finished contacts you receive. See our Pricing page for details.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. We build 10 verified leads to your exact criteria for free. Run the emails through your own verifier, check the people against your CRM, and decide for yourself before you pay anything.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -33,19 +37,31 @@ const faqs = [
   },
 ];
 
-export default function DoneForYouLists() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+export default function DoneForYouLists() {
   useSeo({
-    title: "Done-for-You B2B Lead Lists | VitalHawks",
+    title: "Done-for-You B2B Lead Lists | Verified Direct Mobiles at $1.25",
     description:
-      "Stop your reps building lists. VitalHawks delivers done-for-you verified prospect lists — direct mobiles and work emails, 95% accuracy, next morning.",
+      "Done-for-you B2B lead lists built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.",
     path: "/done-for-you-lead-lists",
-    faqs,
+    // FAQPage schema is rendered inline below so it is in the prerendered HTML
   });
 
   return (
     <div className="relative bg-[#050507] text-white overflow-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero */}
@@ -68,12 +84,29 @@ export default function DoneForYouLists() {
           team stops building lists and starts dialing.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-white/10 bg-white/5 px-5 py-4 text-left">
+          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">
+            Short answer
+          </p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            A done-for-you lead list is a finished prospect file that a person
+            builds and verifies for you, instead of your reps searching a data tool. VitalHawks builds each list around the direct mobile numbers of the decision-makers you name, for teams selling into the US, UK and UAE, checks every mobile number and work email by hand (95% accuracy at delivery) and charges $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. You can test 10 verified leads built to your
+            brief for free before paying anything.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link
+            to="/Pricing"
+            className="px-6 py-3 rounded-lg border border-white/20 text-white text-sm font-medium hover:bg-white/5 transition"
+          >
+            See pricing
           </Link>
         </div>
       </section>
@@ -155,9 +188,10 @@ export default function DoneForYouLists() {
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Direct mobile numbers on every contact</li>
+                <li>→ US mobiles checked against the Do Not Call list</li>
                 <li>→ Verified work emails, not guessed patterns</li>
                 <li>→ Deduped and formatted for your CRM</li>
-                <li>→ 95% accurate — or the misses replaced free</li>
+                <li>→ 95% accurate at delivery — wrong mobile numbers replaced free</li>
               </ul>
               <p className="text-gray-500 text-sm leading-relaxed mt-4">
                 A finished list your reps can import and start dialing the same
@@ -199,7 +233,7 @@ export default function DoneForYouLists() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -225,26 +259,22 @@ export default function DoneForYouLists() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition-transform">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                {/* Answer is always in the HTML (visible to Google and AI crawlers) */}
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
             ))}
           </div>
         </div>
@@ -259,16 +289,16 @@ export default function DoneForYouLists() {
               Ready to take list-building off your team's plate?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend a
-              rupee.
+              Tell us your target and get 10 verified leads built to it for
+              free — before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

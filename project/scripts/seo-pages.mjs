@@ -105,9 +105,9 @@ export const pages = [
   // --- industry pages ------------------------------------------------------
   {
     path: '/financial-services',
-    title: 'Financial Services Contact Database | VitalHawks',
+    title: 'Financial Services Contact Database | Verified Direct Mobiles at $1.25',
     description:
-      'Verified contacts of decision-makers at banks, lenders, fintechs and financial services firms. Direct mobiles and work emails, 95% accuracy, 48-hour delivery.',
+      'Direct mobile numbers of CFOs, founders and finance leaders at lenders, fintechs and insurers in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -137,17 +137,17 @@ export const pages = [
   },
   {
     path: '/healthcare-database',
-    title: 'Healthcare Database | Hospital Decision-Maker Contacts',
+    title: 'Healthcare Contact Database | Verified Direct Mobiles at $1.25',
     description:
-      'Verified contacts of hospital administrators, procurement heads and clinical decision-makers. Direct mobile numbers and work emails, 48-hour delivery.',
+      'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free leads.',
     priority: '0.9',
     changefreq: 'monthly',
   },
   {
     path: '/it-company-database',
-    title: 'IT Company Database | Verified Tech Decision-Makers',
+    title: 'IT Services Company Database | Direct Mobiles of Decision-Makers at $1.25',
     description:
-      'Verified contacts at IT services firms, SaaS companies and technology providers. Direct mobiles and work emails of decision-makers, delivered in 48 hours.',
+      'Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. Hand-verified, $1.25 per lead. Get 10 free leads.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -163,9 +163,9 @@ export const pages = [
   // --- service / value pages -----------------------------------------------
   {
     path: '/done-for-you-lead-lists',
-    title: 'Done-for-You B2B Lead Lists | VitalHawks',
+    title: 'Done-for-You B2B Lead Lists | Verified Direct Mobiles at $1.25',
     description:
-      'Stop your reps building lists. VitalHawks delivers done-for-you verified prospect lists — direct mobile numbers and work emails at 95% accuracy, next morning. No seats, no credits.',
+      'Done-for-you B2B lead lists built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -181,9 +181,9 @@ export const pages = [
   },
   {
     path: '/ceo-database',
-    title: 'CEO Database | Verified Founder & CEO Contacts',
+    title: 'CEO Database | Direct Mobiles of Founders & CEOs at $1.25',
     description:
-      'Verified founder, co-founder and CEO contacts — direct mobiles and work emails. Over 50,000 founder contacts delivered in the last 12 months.',
+      'Direct mobile numbers of CEOs and founders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.',
     priority: '1.0',
     changefreq: 'monthly',
   },
@@ -221,9 +221,9 @@ export const pages = [
   },
   {
     path: '/sales-head-database',
-    title: 'Sales Head Database | VP Sales & CRO Contacts',
+    title: 'Sales Head Database | Direct Mobiles of VPs of Sales & CROs at $1.25',
     description:
-      'Verified sales head, VP Sales and CRO contacts — direct mobile numbers and work emails at 95% accuracy, delivered next morning.',
+      'Direct mobile numbers of sales heads, VPs of Sales and CROs in the US, UK and UAE, hand-verified with work emails. US mobiles DNC-checked. $1.25 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -323,9 +323,9 @@ export const pages = [
   // --- industry pages (batch 2) --------------------------------------------
   {
     path: '/saas-companies-database',
-    title: 'SaaS Company Database | Verified Decision-Maker Contacts',
+    title: 'SaaS Company Database | Verified Direct Mobiles at $1.25',
     description:
-      'Verified contacts of decision-makers at SaaS and software companies — direct mobiles and work emails of founders, sales, marketing and growth leaders. 95% accuracy, 48-hour delivery.',
+      'Direct mobile numbers of SaaS founders, sales and marketing leaders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free. $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
