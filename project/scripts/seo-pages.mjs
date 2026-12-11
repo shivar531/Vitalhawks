@@ -37,9 +37,9 @@ export const pages = [
   },
   {
     path: '/SampleList',
-    title: 'Free Sample List | Verified B2B Contacts — VitalHawks',
+    title: 'Get 10 Free Leads with Verified Direct Mobiles | VitalHawks',
     description:
-      'Request a free sample of verified decision-maker contacts before you buy. See the accuracy of our direct mobile numbers and work emails for yourself.',
+      'Tell us who you sell to and get 10 decision-makers with hand-verified direct mobile numbers and work emails, free. US mobiles DNC-checked. Full lists $1.25 per lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
