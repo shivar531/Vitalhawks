@@ -1,8 +1,16 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
+  {
+    q: "How much does a SaaS contact list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no subscription and no credits to manage: you pay for the list built to your criteria and you keep the file.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. We build 10 verified leads to your exact SaaS criteria for free. Run them through your own email verifier, check a few on LinkedIn, and decide for yourself before you pay anything.",
+  },
   {
     q: "Which SaaS roles can you reach?",
     a: "Founders and co-founders, CEOs, VPs and Heads of Sales, VPs and Heads of Marketing, Heads of Growth and Demand Gen, CTOs and VP Engineering, product and RevOps leaders. SaaS buying rarely sits with one person — you tell us the seniority and function, and we build to it.",
@@ -21,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -30,18 +38,29 @@ const faqs = [
 ];
 
 export default function SaaSDatabase() {
-  const [open, setOpen] = useState(null);
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
 
   useSeo({
-    title: "SaaS Company Database | Verified Decision-Maker Contacts | VitalHawks",
+    title: "SaaS Company Database | Verified Direct Mobiles at $1.25",
     description:
-      "Verified contact lists of decision-makers at SaaS and software companies — direct mobile numbers and work emails of founders, sales, marketing and growth leaders. 95% accuracy, next-morning delivery.",
+      "Direct mobile numbers of SaaS founders, sales and marketing leaders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free. $1.25 a lead.",
     path: "/saas-companies-database",
-    faqs,
   });
 
   return (
     <div className="relative bg-[#050507] text-white overflow-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero */}
@@ -62,12 +81,23 @@ export default function SaaSDatabase() {
           Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Verified by hand, in your inbox by the next morning.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-purple-400/30 bg-purple-500/5 p-5">
+          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">Short answer</p>
+          <p className="text-gray-300 leading-relaxed">
+            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on
+            the 3,000-lead plan, and you can get 10 verified leads to your criteria free before you pay anything.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link to="/Pricing" className="text-sm text-purple-300 underline underline-offset-4">
+            See pricing
           </Link>
         </div>
       </section>
@@ -160,7 +190,7 @@ export default function SaaSDatabase() {
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy — or replaced free</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">5 PM → 11 AM</p>
@@ -179,23 +209,31 @@ export default function SaaSDatabase() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div key={f.q} className="rounded-xl border border-white/10 bg-white/5">
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+            {faqs.map((f) => (
+              <details key={f.q} className="group rounded-xl border border-white/10 bg-white/5">
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
-                  </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
-                )}
-              </div>
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+              </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Related lists */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-6">Related lists</h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+            <li><Link to="/sales-head-database" className="text-purple-300 hover:underline">Sales head contact database</Link></li>
+            <li><Link to="/it-company-database" className="text-purple-300 hover:underline">IT company database</Link></li>
+            <li><Link to="/cio-database" className="text-purple-300 hover:underline">CIO contact database</Link></li>
+            <li><Link to="/cybersecurity-companies-database" className="text-purple-300 hover:underline">Cybersecurity company database</Link></li>
+            <li><Link to="/apollo-alternative" className="text-purple-300 hover:underline">Apollo alternative</Link></li>
+            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: $1.25 per verified lead</Link></li>
+          </ul>
         </div>
       </section>
 
@@ -208,15 +246,15 @@ export default function SaaSDatabase() {
               Selling into SaaS?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend a rupee.
+              Tell us your target — get 10 free verified leads before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

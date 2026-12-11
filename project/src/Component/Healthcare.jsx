@@ -1,8 +1,16 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
+  {
+    q: "How much does a healthcare contact list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. You pay per verified contact and keep the file — no seats, credits or annual contract.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. We build 10 verified leads to your exact healthcare criteria for free. Run them through your own email verifier and check them on LinkedIn before you spend anything.",
+  },
   {
     q: "Which healthcare roles can you reach?",
     a: "Hospital directors and medical superintendents, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or promoters. We build to the roles you name — including administrators who rarely sit in generic databases.",
@@ -21,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -30,15 +38,22 @@ const faqs = [
 ];
 
 export default function Healthcare() {
-  const [open, setOpen] = useState(null);
-
   useSeo({
-    title: "Healthcare Contact Database | VitalHawks",
+    title: "Healthcare Contact Database | Verified Direct Mobiles at $1.25",
     description:
-      "Verified healthcare contacts — direct mobiles and work emails of hospital directors, CIOs and procurement heads. 95% accuracy, next-morning delivery.",
+      "Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free leads.",
     path: "/healthcare-database",
-    faqs,
   });
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
 
 
   return (
@@ -66,12 +81,31 @@ export default function Healthcare() {
           in your inbox by the next morning.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/5 px-5 py-4 text-left">
+          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">
+            Short answer
+          </p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            VitalHawks builds custom healthcare contact lists for sales teams
+            selling into the US, UK and UAE: hospital directors, healthcare
+            CIOs, procurement and administration heads, chosen to your exact
+            criteria. Each lead comes with the person's direct mobile number and work email, checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is $1.25 per verified lead on the 3,000-lead
+            plan, and you can test 10 free verified leads first.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link
+            to="/Pricing"
+            className="px-6 py-3 rounded-lg border border-white/15 text-gray-200 text-sm font-medium hover:border-purple-400 transition"
+          >
+            See pricing
           </Link>
         </div>
       </section>
@@ -192,7 +226,7 @@ export default function Healthcare() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -220,28 +254,42 @@ export default function Healthcare() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
             ))}
           </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </div>
+      </section>
+
+      {/* Related */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <h2 className="text-2xl font-semibold mb-6">Related lists</h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <li><Link to="/pharmaceutical-database" className="text-purple-300 hover:underline">Pharmaceutical company database</Link></li>
+            <li><Link to="/cio-database" className="text-purple-300 hover:underline">CIO and IT head contacts</Link></li>
+            <li><Link to="/procurement-head-database" className="text-purple-300 hover:underline">Procurement head contacts</Link></li>
+            <li><Link to="/done-for-you-lead-lists" className="text-purple-300 hover:underline">Done-for-you lead lists</Link></li>
+            <li><Link to="/zoominfo-alternative" className="text-purple-300 hover:underline">ZoomInfo alternative</Link></li>
+            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: $1.25 per verified lead</Link></li>
+          </ul>
         </div>
       </section>
 
@@ -254,16 +302,16 @@ export default function Healthcare() {
               Need hospital and diagnostics decision-makers in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target and get 10 free verified leads before you
+              pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

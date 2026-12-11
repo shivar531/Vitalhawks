@@ -1,19 +1,31 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "Which IT roles can you reach?",
-    a: "CTOs, CIOs, VPs of Engineering, IT heads, heads of product and delivery, information security and infrastructure leaders, procurement and vendor management heads, and founders. We build to the roles you name and the seniority you need.",
+    q: "What is in an IT services company list from VitalHawks?",
+    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in the US, UK and UAE. Every contact is built to your criteria and checked by hand before delivery, with 95% accuracy at delivery.",
   },
   {
-    q: "Which technology sub-sectors do you cover?",
-    a: "IT services and consulting, SaaS and product companies, enterprise IT and system integrators, cybersecurity firms, cloud and infrastructure providers, and technology staffing — from the big names to the mid-sized firms most tools overlook.",
+    q: "Which IT roles can you reach?",
+    a: "Founders and managing directors, CTOs and heads of delivery, IT heads, practice and service-line heads, heads of alliances and partnerships, and procurement and vendor management heads. We build to the roles and seniority you need. For CIOs inside non-tech companies see our CIO database; for SaaS and cybersecurity companies see those pages.",
+  },
+  {
+    q: "Which kinds of IT companies do you cover?",
+    a: "IT services and consulting firms, managed service providers (MSPs), system integrators and value-added resellers, cloud and infrastructure services firms, and technology staffing companies - from the big names to the mid-sized firms most tools overlook.",
+  },
+  {
+    q: "How much does an IT company list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no subscription and no credits - you pay once and keep the file.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. We build 10 verified leads to your exact criteria for free. Call a few of the mobile numbers, run the emails through your own verifier and judge for yourself before you pay anything.",
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact — which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
+    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
   },
   {
     q: "How fast can we get a list?",
@@ -21,7 +33,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -29,15 +41,32 @@ const faqs = [
   },
 ];
 
-export default function ITCompanies() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+const related = [
+  { to: "/saas-companies-database", label: "SaaS company database" },
+  { to: "/cybersecurity-companies-database", label: "Cybersecurity company database" },
+  { to: "/cio-database", label: "CIO database" },
+  { to: "/sales-head-database", label: "Sales head database" },
+  { to: "/done-for-you-lead-lists", label: "Done-for-you lead lists" },
+  { to: "/apollo-alternative", label: "Apollo alternative" },
+  { to: "/Pricing", label: "Pricing" },
+];
+
+export default function ITCompanies() {
   useSeo({
-    title: "IT Company Database | CTO & CIO Contacts | VitalHawks",
+    title: "IT Services Company Database | Direct Mobiles of Decision-Makers at $1.25",
     description:
-      "Verified IT and SaaS contacts — direct mobiles and work emails of CTOs, CIOs and engineering leaders at technology companies. 95% accuracy.",
+      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. Hand-verified, $1.25 per lead. Get 10 free leads.",
     path: "/it-company-database",
-    faqs,
   });
 
 
@@ -52,26 +81,38 @@ export default function ITCompanies() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          IT company
+          IT services company database
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            database, built to your ICP.
+            for US, UK & UAE sales teams.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of CTOs, CIOs, IT
-          heads, and engineering leaders at IT services, SaaS, and enterprise
-          technology companies. Verified by hand, in your inbox by the next
-          morning.
-        </p>
+        <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-purple-500/30 bg-white/5 p-5 sm:p-6 text-left">
+          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">
+            Short answer
+          </p>
+          <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
+            VitalHawks builds custom lists of decision-makers at IT services
+            firms, MSPs, system integrators and IT consultancies in the US, UK
+            and UAE, led by their direct mobile numbers with verified work
+            emails alongside. Every contact is checked by hand, with 95% accuracy at delivery, at $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
+            judge them yourself.
+          </p>
+        </div>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link
+            to="/Pricing"
+            className="px-6 py-3 rounded-lg border border-white/20 text-gray-200 text-sm font-medium hover:bg-white/5 transition"
+          >
+            See pricing
           </Link>
         </div>
       </section>
@@ -134,12 +175,11 @@ export default function ITCompanies() {
                 Decision-maker roles
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ CTOs and VPs of Engineering</li>
-                <li>→ CIOs and IT heads</li>
-                <li>→ Heads of Product and Delivery</li>
-                <li>→ Information security and infrastructure heads</li>
-                <li>→ Procurement and vendor management heads</li>
                 <li>→ Founders and managing directors</li>
+                <li>→ CTOs and heads of delivery</li>
+                <li>→ IT heads and practice / service-line heads</li>
+                <li>→ Heads of alliances and partnerships</li>
+                <li>→ Procurement and vendor management heads</li>
               </ul>
             </div>
 
@@ -148,13 +188,18 @@ export default function ITCompanies() {
                 Sub-sectors we know
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ IT services and consulting</li>
-                <li>→ SaaS and product companies</li>
-                <li>→ Enterprise IT and system integrators</li>
-                <li>→ Cybersecurity firms</li>
-                <li>→ Cloud, data and infrastructure providers</li>
-                <li>→ Staffing and technology recruitment</li>
+                <li>→ IT services and consulting firms</li>
+                <li>→ Managed service providers (MSPs)</li>
+                <li>→ System integrators and value-added resellers</li>
+                <li>→ Cloud and infrastructure services firms</li>
+                <li>→ Technology staffing companies</li>
               </ul>
+              <p className="mt-4 text-gray-500 text-xs leading-relaxed">
+                Selling to SaaS or security companies? See the{" "}
+                <Link to="/saas-companies-database" className="text-purple-300 underline">SaaS company database</Link>{" "}
+                and{" "}
+                <Link to="/cybersecurity-companies-database" className="text-purple-300 underline">cybersecurity company database</Link>.
+              </p>
             </div>
           </div>
         </div>
@@ -188,7 +233,7 @@ export default function ITCompanies() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -216,26 +261,43 @@ export default function ITCompanies() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
+            ))}
+          </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </div>
+      </section>
+
+      {/* Related lists */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <h2 className="text-2xl font-semibold mb-6">Related lists</h2>
+          <div className="flex flex-wrap gap-3">
+            {related.map((r) => (
+              <Link
+                key={r.to}
+                to={r.to}
+                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:border-purple-400/50 transition"
+              >
+                {r.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -247,19 +309,19 @@ export default function ITCompanies() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need CTOs and IT heads in your pipeline?
+              Need IT services decision-makers in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target and get 10 free verified leads, mobiles
+              included, before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>
