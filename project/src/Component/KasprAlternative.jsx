@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Kaspr",
   path: "/kaspr-alternative",
-  title: "Kaspr Alternative | VitalHawks",
+  title: "Kaspr Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Kaspr for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no per-profile reveals or credits.",
   heroSub:

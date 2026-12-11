@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Lusha",
   path: "/lusha-alternative",
-  title: "Lusha Alternative | VitalHawks",
+  title: "Lusha Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Lusha for B2B sales teams — hand-verified direct mobiles and work emails, no credit maths, no extension, delivered next morning.",
   heroSub:

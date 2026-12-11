@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Clearbit",
   path: "/clearbit-alternative",
-  title: "Clearbit Alternative | VitalHawks",
+  title: "Clearbit Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Clearbit for B2B sales teams — hand-verified direct mobiles and work emails of net-new decision-makers, not just enrichment. 95% accuracy, delivered next morning.",
   heroSub:

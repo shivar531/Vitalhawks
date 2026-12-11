@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Seamless.AI",
   path: "/seamless-ai-alternative",
-  title: "Seamless.AI Alternative | VitalHawks",
+  title: "Seamless.AI Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Seamless.AI for B2B sales teams — hand-verified direct mobiles and work emails, no credits to burn, delivered next morning.",
   heroSub:

@@ -25,14 +25,52 @@ const ALL_ALTERNATIVES = [
   { name: "Ampliz", path: "/ampliz-alternative" },
 ];
 
+// Added to every comparison page so buyers (and AI answers) always get
+// price and the free-sample offer in plain words.
+const SHARED_FAQS = [
+  {
+    q: "How much does VitalHawks cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan, priced in USD. There are no seats, credits or subscription, and you only pay for the list you ask for.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. Send us the segment you would normally build (job titles, industry, company size, location) and we will send 10 verified leads free, so you can check them against what you get today.",
+  },
+];
+
 export default function AlternativeLayout({ data }) {
   const [open, setOpen] = useState(null);
 
+  const faqs = [
+    ...data.faqs,
+    ...SHARED_FAQS.filter((s) => !data.faqs.some((f) => f.q === s.q)),
+  ];
+
+  const table = [
+    ...data.table,
+    {
+      label: "Price",
+      them: data.themPrice || `Subscription - see ${data.competitor}'s pricing page for current plans`,
+      us: "$1.25 per verified lead (3,000-lead plan, USD)",
+    },
+  ];
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
+  // FAQ schema is rendered inline below (so it is in the prerendered HTML
+  // that non-JavaScript crawlers read), not injected by useSeo.
   useSeo({
     title: data.title,
     description: data.description,
     path: data.path,
-    faqs: data.faqs,
   });
 
   return (
@@ -63,6 +101,19 @@ export default function AlternativeLayout({ data }) {
           >
             Get a free sample list
           </Link>
+        </div>
+      </section>
+
+      {/* Short answer - first thing search engines and AI answers read */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
+            The short answer
+          </h2>
+          <p className="text-gray-300 text-lg leading-relaxed">
+            {data.shortAnswer ||
+              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact by hand, and you get a finished list with work emails and direct mobiles. It costs $1.25 per verified lead on the 3,000-lead plan, with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
+          </p>
         </div>
       </section>
 
@@ -153,7 +204,7 @@ export default function AlternativeLayout({ data }) {
                 </tr>
               </thead>
               <tbody>
-                {data.table.map((row, i) => (
+                {table.map((row, i) => (
                   <tr
                     key={row.label}
                     className={
@@ -306,25 +357,32 @@ export default function AlternativeLayout({ data }) {
             Common questions
           </h2>
           <div className="space-y-4">
-            {data.faqs.map((f, i) => (
+            {faqs.map((f, i) => (
               <div key={f.q} className="rounded-xl border border-white/10 bg-white/5">
                 <button
                   onClick={() => setOpen(open === i ? null : i)}
+                  aria-expanded={open === i}
                   className="w-full flex items-center justify-between text-left px-5 py-4"
                 >
-                  <span className="font-medium">{f.q}</span>
+                  <h3 className="font-medium text-base">{f.q}</h3>
                   <span className="text-purple-400 text-xl shrink-0 ml-4">
                     {open === i ? "−" : "+"}
                   </span>
                 </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
+                {/* Answer stays in the HTML (only visually collapsed) so
+                    crawlers that don't run JavaScript can still read it. */}
+                <p
+                  className={`px-5 pb-5 text-gray-400 text-sm leading-relaxed ${open === i ? "" : "hidden"}`}
+                >
+                  {f.a}
+                </p>
               </div>
             ))}
           </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
         </div>
       </section>
 

@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "UpLead",
   path: "/uplead-alternative",
-  title: "UpLead Alternative | VitalHawks",
+  title: "UpLead Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to UpLead for B2B sales teams — hand-verified direct mobiles and work emails, no credits, delivered next morning.",
   heroSub:

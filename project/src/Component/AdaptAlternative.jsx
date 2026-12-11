@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Adapt.io",
   path: "/adapt-io-alternative",
-  title: "Adapt.io Alternative | VitalHawks",
+  title: "Adapt.io Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Adapt.io for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits or extensions to run. 95% accuracy, next morning.",
   heroSub:

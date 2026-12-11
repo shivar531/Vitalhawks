@@ -4,7 +4,7 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Cognism",
   path: "/cognism-alternative",
-  title: "Cognism Alternative | VitalHawks",
+  title: "Cognism Alternative | Hand-Verified Leads at $1.25 Each",
   description:
     "A done-for-you alternative to Cognism for B2B sales teams — hand-verified direct mobiles and work emails, no annual seats, no credits, delivered next morning.",
   heroSub:
