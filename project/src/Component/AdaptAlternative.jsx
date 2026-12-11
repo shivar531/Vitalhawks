@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Adapt.io",
   path: "/adapt-io-alternative",
-  title: "Adapt.io Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Adapt.io Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Adapt.io for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits or extensions to run. 95% accuracy, next morning.",
+    "A done-for-you Adapt.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Adapt.io gives you a large B2B database and a prospecting extension. But if you'd rather brief someone and be handed a hand-verified list than search, filter and export it yourself, a done-for-you list may fit better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using filters and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no credits" },
     { label: "What you get per contact", them: "Email and phone from the database", us: "Hand-verified work email + direct mobile" },
-    { label: "Accuracy guarantee", them: "See Adapt.io's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Adapt.io's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
     { label: "Coverage of hard-to-find roles", them: "Whatever the database happens to hold", us: "We research niche roles and smaller regional firms by hand" },
     { label: "Best suited to", them: "Self-serve list-building from a database", us: "Done-for-you lists with verified mobiles" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",

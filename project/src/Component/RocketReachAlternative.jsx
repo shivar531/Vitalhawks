@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "RocketReach",
   path: "/rocketreach-alternative",
-  title: "RocketReach Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "RocketReach Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to RocketReach for B2B sales teams — hand-verified direct mobiles and work emails, no lookup allowances, delivered next morning.",
+    "A done-for-you RocketReach alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "RocketReach is a solid lookup tool with famously transparent pricing. But its strength is breadth of profiles — and if your targets are decision-makers who need a mobile number that rings, that's a different job.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using search and lookups", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Published self-serve tiers with lookup allowances; phone access on higher plans", us: "Per verified contact - no allowances, no seats" },
     { label: "Pricing transparency", them: "Published openly - no sales call needed", us: "Flat per-contact rate, quoted upfront" },
-    { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant per lookup", us: "Brief by 5 PM, list by 11 AM next day" },
     { label: "Best suited to", them: "Broad profile lookups, self-serve", us: "Verified lists with direct mobiles, done for you" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "Can you deliver at volume?",

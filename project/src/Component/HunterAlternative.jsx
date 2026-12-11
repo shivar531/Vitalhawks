@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Hunter",
   path: "/hunter-alternative",
-  title: "Hunter.io Alternative | Hand-Verified Leads at $1.25 Each",
+  title: "Hunter Alternative | Verified Direct Mobiles at $1.25 a Lead",
   description:
-    "A done-for-you alternative to Hunter.io for B2B sales teams — hand-verified work emails and direct mobile numbers of the right decision-makers, not just email guesses from a domain. 95% accuracy, next morning.",
+    "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Hunter is a fast, clean way to find email patterns from a domain. But if you need the right named decision-makers — with direct mobile numbers, not just a best-guess email — a done-for-you list may fit better.",
   fairPlay:
@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "You, domain by domain", us: "Our research team, from your brief" },
     { label: "What you get per contact", them: "A work email (pattern-based)", us: "Verified work email + direct mobile number" },
     { label: "Finding the right person", them: "You still decide who to target", us: "We identify the right decision-makers for you" },
-    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "95% guaranteed - wrong contacts replaced free" },
+    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Automated email verification", us: "Checked by a person before every delivery" },
     { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, hand-verified" },
     { label: "Best suited to", them: "Self-serve email finding at known companies", us: "Multi-channel lists with mobiles, done for you" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy. If more than 5% of your list is wrong, we replace those contacts free — no questions asked.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
