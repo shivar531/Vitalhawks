@@ -236,6 +236,63 @@ export const pages = [
     changefreq: 'monthly',
   },
 
+  // --- answer pages (buyer questions) --------------------------------------
+  {
+    path: '/buy-b2b-lead-list',
+    title: "Buy a Custom B2B Lead List | Verified Direct Mobiles at $1.25 a Lead",
+    description:
+      "Buy a B2B lead list built around hand-verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-data-uae',
+    title: "UAE B2B Lead Lists | Verified Direct Mobiles at $1.25 a Lead",
+    description:
+      "Custom UAE B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, emirate and job title. $1.25 a lead, 10 free leads.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-data-uk',
+    title: "UK B2B Lead Lists | Verified Direct Mobiles at $1.25 a Lead",
+    description:
+      "Custom UK B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, region and job title. $1.25 a lead, 10 free leads.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-lead-list-pricing',
+    title: "B2B Lead List Pricing: What a Verified Direct Mobile Costs | VitalHawks",
+    description:
+      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: $1.25 per lead with a hand-verified direct mobile and work email. 10 free.",
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/custom-lead-list-vs-database',
+    title: "Custom Lead List vs B2B Database: Which Fits? | VitalHawks",
+    description:
+      "Database subscription or a custom list built around verified direct mobile numbers? Pricing, seats, who checks the numbers and what you own. Custom lists at $1.25 a lead.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/sales-navigator-email-list',
+    title: "Sales Navigator Leads With Direct Mobiles & Emails | $1.25 a Lead",
+    description:
+      "Sales Navigator shows no mobile numbers or work emails and has no export. Send us the same filters and get hand-verified direct mobiles and emails at $1.25 a lead. 10 free.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/verified-email-accuracy',
+    title: "What 95% Verified Accuracy Means for Mobile Numbers and Emails | VitalHawks",
+    description:
+      "What 'verified' and '95% accuracy' mean for direct mobile numbers and work emails, why contacts go stale, what bounce rate to expect, and a 5-step test for any list.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',
