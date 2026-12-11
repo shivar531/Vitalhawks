@@ -23,6 +23,7 @@ const ALL_ALTERNATIVES = [
   { name: "Kaspr", path: "/kaspr-alternative" },
   { name: "Adapt.io", path: "/adapt-io-alternative" },
   { name: "Ampliz", path: "/ampliz-alternative" },
+  { name: "Clay", path: "/clay-alternative" },
 ];
 
 // Added to every comparison page so buyers (and AI answers) always get

@@ -379,4 +379,12 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/clay-alternative',
+    title: 'Clay Alternative | Verified Direct Mobiles at $1.25 a Lead',
+    description:
+      'Used Clay only to build a prospect list? VitalHawks builds it for you around hand-verified direct mobile numbers, with work emails. Wrong mobiles replaced free. $1.25 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
 ]

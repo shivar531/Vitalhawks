@@ -49,6 +49,7 @@ const ClearbitAlternative = lazy(() => import('./Component/ClearbitAlternative.j
 const HunterAlternative = lazy(() => import('./Component/HunterAlternative.jsx'));
 const SnovAlternative = lazy(() => import('./Component/SnovAlternative.jsx'));
 const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
+const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -104,6 +105,7 @@ export function AppShell() {
             <Route path="/hunter-alternative" element={<HunterAlternative />} />
             <Route path="/snov-io-alternative" element={<SnovAlternative />} />
             <Route path="/adapt-io-alternative" element={<AdaptAlternative />} />
+            <Route path="/clay-alternative" element={<ClayAlternative />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
