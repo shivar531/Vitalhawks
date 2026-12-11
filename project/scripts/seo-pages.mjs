@@ -301,6 +301,14 @@ export const pages = [
     priority: '0.8',
     changefreq: 'monthly',
   },
+  {
+    path: '/b2b-mobile-number-list',
+    title: "Buy a B2B Mobile Number List | Hand-Verified Direct Mobiles at $1.25",
+    description:
+      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',
