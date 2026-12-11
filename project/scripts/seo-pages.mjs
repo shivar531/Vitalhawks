@@ -129,9 +129,9 @@ export const pages = [
   },
   {
     path: '/manufacturing-database',
-    title: 'Manufacturing Company Database | Verified Contacts',
+    title: 'Manufacturing Database | Direct Mobiles of Plant Heads at $1.25',
     description:
-      'Reach plant heads, operations leaders and procurement decision-makers at manufacturers. Verified direct mobiles and work emails, delivered within 48 hours.',
+      'Direct mobile numbers of plant, operations and quality heads at US, UK and UAE manufacturers, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
