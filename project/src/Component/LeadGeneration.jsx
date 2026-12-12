@@ -17,20 +17,21 @@ const ourPart = [
   "Qualify need, timing and who makes the decision",
   "Book the meeting on your AE's calendar",
   "Hand over a short brief: who they are, why they said yes and what they care about",
+  "Join the demo to introduce the prospect and make sure they show up",
 ];
 
 const yourPart = ["Run the demo", "Move the deal forward and close it"];
 
 const steps = [
-  { title: "A short call", text: "We learn your offer, your best customers and what a good demo looks like for your AEs." },
+  { title: "Getting started", text: "We learn your offer, your best customers and what a good demo looks like for your AEs." },
   { title: "We start as your SDRs", text: "Once we agree on the accounts and the message, we start reaching out." },
-  { title: "Demos on your AE's calendar", text: "Every meeting comes with a handover brief, and we keep you updated along the way." },
+  { title: "Demos on your AE's calendar", text: "Every meeting comes with a handover brief, and we join the demo to introduce the prospect to your AE." },
 ];
 
 const faqs = [
   {
     q: "What does VitalHawks do in lead generation?",
-    a: "We work as your SDR team. We start conversations, qualify them and book meetings for your AEs, with a handover brief for each one. Your AE runs the demo and closes.",
+    a: "We work as your SDR team. We start conversations, qualify them and book meetings for your AEs, with a handover brief for each one. We join the demo to introduce the prospect, and your AE runs the demo and closes.",
   },
   {
     q: "Why not just hire SDRs?",
@@ -38,11 +39,11 @@ const faqs = [
   },
   {
     q: "Do you join the demo?",
-    a: "No. Once the meeting is booked and handed over, the call belongs to your AE. That keeps the line clear between our work and yours.",
+    a: "Yes. Someone from VitalHawks joins the demo to introduce the prospect to your AE and make sure they show up. From there, your AE runs the demo and closes.",
   },
   {
     q: "How is it priced?",
-    a: "It depends on your market and goals, so we share pricing after a short call.",
+    a: "It depends on your market and your goals, so we work it out with you before we start.",
   },
 ];
 
@@ -80,8 +81,8 @@ export default function LeadGeneration() {
         </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
           We work as your SDR team. We do everything that comes before the demo: picking the right accounts, starting the
-          conversation, qualifying the interest and booking the meeting. Your AE takes it from there, runs the demo and
-          closes.
+          conversation, qualifying the interest, booking the meeting and making sure the prospect shows up. Your AE runs
+          the demo and closes.
         </p>
         <div className="mt-8">
           <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
@@ -166,8 +167,7 @@ export default function LeadGeneration() {
           </div>
           <div className="mt-10 text-center">
             <p className="text-gray-300 mb-5">
-              Would it be a bad idea to spend 15 minutes finding out what your AEs could do with a calendar full of
-              demos?
+              Would it be a bad idea to find out what your AEs could do with a calendar full of demos?
             </p>
             <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
               Book a call
