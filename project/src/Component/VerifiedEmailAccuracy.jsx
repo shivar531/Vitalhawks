@@ -21,6 +21,9 @@ const DESCRIPTION =
 const APOLLO_URL =
   "https://www.apollo.io/insights/whats-a-reasonable-benchmark-for-email-bounce-rates-when-using-a-paid-data-provider";
 const LUSHA_URL = "https://www.lusha.com/blog/b2b-data-decay/";
+const APOLLO_PHONE_URL =
+  "https://www.apollo.io/insights/purchasing-leads-with-phone-numbers-contact-data-for-outbound";
+const SKIPCALL_URL = "https://skipcall.io/en/blog/cold-call-connect-rate-benchmarks";
 
 const faqs = [
   {
@@ -50,6 +53,10 @@ const faqs = [
   {
     q: "Why do verified emails go bad after delivery?",
     a: "Because people move. Lusha's own measurement, updated in December 2026, found that roughly 12% of US VP and C-suite sales leaders in its database changed company within 12 months. Any list, from any provider, starts going stale the day it is delivered, so send to it soon and re-check older lists before reusing them.",
+  },
+  {
+    q: "What connect rate should I expect from a list of mobile numbers?",
+    a: "There is no single right number, because it depends on who you call, when, and how many times. As a third-party yardstick, Apollo (September 2026, citing SkipCall) puts connect rates on generic B2B databases at 8-12%. VitalHawks does not publish or promise a connect rate. Dial 10-20 numbers from the free sample, count how many times the right person answers, and compare that with the same test on any other provider.",
   },
   {
     q: "How do I test the 10 free leads?",
@@ -274,6 +281,71 @@ export default function VerifiedEmailAccuracy() {
             ). That is why we state accuracy at delivery. Send to a new list
             soon after you get it, and re-check an older list before you use it
             again.
+          </p>
+        </div>
+      </section>
+
+      {/* Mobile connect test */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
+            How to test mobile numbers before you buy
+          </h2>
+          <p className="text-gray-300 leading-relaxed max-w-3xl">
+            Email accuracy shows up in bounce reports. Mobile accuracy only
+            shows up when someone dials. So measure it the way your reps will
+            feel it: how often does the right person pick up?
+          </p>
+          <ol className="mt-6 space-y-3 text-gray-300 leading-relaxed max-w-3xl list-decimal pl-5">
+            <li>
+              Dial 10-20 numbers from the sample over a day or two, at normal
+              calling hours for the contact&apos;s time zone.
+            </li>
+            <li>
+              Sort every call into one of four outcomes: right person answered,
+              voicemail of the right person, switchboard or gatekeeper, wrong
+              person or dead number.
+            </li>
+            <li>
+              Your connect rate is right-person answers divided by numbers
+              dialed. Wrong or dead numbers are the real accuracy problem; a
+              voicemail with the right name is still a good number.
+            </li>
+            <li>
+              Work out cost per connected conversation: what you paid for the
+              list divided by right-person conversations. A cheaper list that
+              mostly reaches switchboards can cost more per conversation.
+            </li>
+          </ol>
+          <p className="text-gray-400 mt-6 leading-relaxed max-w-3xl">
+            For a third-party yardstick, Apollo puts connect rates on generic
+            B2B databases at 8-12% (
+            <a
+              href={APOLLO_PHONE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-purple-300 underline"
+            >
+              Apollo, September 2026
+            </a>
+            , citing{" "}
+            <a
+              href={SKIPCALL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-purple-300 underline"
+            >
+              SkipCall
+            </a>
+            ). We don&apos;t publish a connect-rate promise. Run the test on our
+            10 free leads and on any other provider&apos;s sample, and let the
+            numbers decide. If a mobile on your list turns out to be wrong, we
+            replace it free. For the difference between direct dials, mobiles
+            and switchboards, see{" "}
+            <Link to="/direct-dial-vs-mobile" className="text-purple-300 underline">
+              direct dial vs mobile number
+            </Link>
+            .
           </p>
         </div>
       </section>
