@@ -62,6 +62,11 @@ const HunterAlternative = lazy(() => import('./Component/HunterAlternative.jsx')
 const SnovAlternative = lazy(() => import('./Component/SnovAlternative.jsx'));
 const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
 const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
+const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
+const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspectList.jsx'));
+const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
+const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
+const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -130,6 +135,11 @@ export function AppShell() {
             <Route path="/snov-io-alternative" element={<SnovAlternative />} />
             <Route path="/adapt-io-alternative" element={<AdaptAlternative />} />
             <Route path="/clay-alternative" element={<ClayAlternative />} />
+            <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
+            <Route path="/how-to-build-a-prospect-list" element={<HowToBuildProspectList />} />
+            <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />
+            <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
+            <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
