@@ -136,6 +136,27 @@ export default function Clients() {
         </div>
       </section>
 
+      {/* Testimonial */}
+      <section className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <motion.figure
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeIn}
+          className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-10 text-center"
+        >
+          <blockquote className="text-lg sm:text-xl text-gray-200 leading-relaxed">
+            <span className="text-purple-400 text-3xl leading-none mr-1">&ldquo;</span>
+            Moving prospect research off our SDR team is one of the best things
+            we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they
+            book 104.
+          </blockquote>
+          <figcaption className="mt-6 text-sm text-gray-400">
+            Sales Head, IT company
+          </figcaption>
+        </motion.figure>
+      </section>
+
       {/* Stats */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
