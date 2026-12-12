@@ -17,7 +17,7 @@ const sections = [
   },
   {
     title: "4. Legal basis and compliance",
-    body: `For individuals in India, we process personal data in accordance with the Digital Personal Data Protection Act, 2023, relying on consent and legitimate uses as applicable. For individuals in other jurisdictions, including the European Union, we align our practices with the GDPR, relying on legitimate interest for business-to-business contact data, balanced against the rights and interests of the individuals concerned. For individuals in California, we honor rights under the CCPA, including the right to know, delete and opt out. US mobile numbers are scrubbed against the National Do Not Call Registry.`,
+    body: `For individuals in India, we process personal data in accordance with the Digital Personal Data Protection Act, 2023, relying on consent and legitimate uses as applicable. For individuals in other jurisdictions, including the European Union, we align our practices with the GDPR, relying on legitimate interest for business-to-business contact data, balanced against the rights and interests of the individuals concerned. For individuals in the United Kingdom, we align our practices with the UK GDPR and the Privacy and Electronic Communications Regulations (PECR), and UK mobile numbers are checked against the Telephone Preference Service (TPS) and the Corporate Telephone Preference Service (CTPS) before delivery. For individuals in the United Arab Emirates, we align our practices with the UAE Personal Data Protection Law (Federal Decree-Law No. 45 of 2021), and UAE numbers are checked before delivery. For individuals in California, we honor rights under the CCPA, including the right to know, delete and opt out. US mobile numbers are scrubbed against the National Do Not Call Registry.`,
   },
   {
     title: "5. Your rights",
@@ -37,7 +37,7 @@ const sections = [
   },
   {
     title: "9. Changes to this policy",
-    body: `We may update this policy as our services or the law evolve. The latest version will always be available on this page. This policy is effective as of 13 July 2026.`,
+    body: `We may update this policy as our services or the law evolve. The latest version will always be available on this page. This policy was last updated on 12 December 2026.`,
   },
 ];
 
@@ -45,7 +45,7 @@ export default function Privacy() {
   useSeo({
     title: "Privacy Policy | VitalHawks",
     description:
-      "How VitalHawks collects, uses and protects personal data — aligned with CCPA, GDPR and India's DPDP Act 2023. Access, correction and deletion rights explained.",
+      "How VitalHawks handles personal data under GDPR, UK GDPR and PECR, CCPA, the UAE PDPL and India's DPDP Act, including US DNC and UK TPS/CTPS checks.",
     path: "/Privacy",
   });
 

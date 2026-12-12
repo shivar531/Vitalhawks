@@ -7,7 +7,7 @@ Who it is for: B2B sales and marketing teams in the US, UK, UAE and India that w
 ## Key pages
 
 - [Home](https://www.vitalhawks.com/): what VitalHawks does and how lists are built
-- [About](https://www.vitalhawks.com/about): who VitalHawks is and how it works
+- [About](https://www.vitalhawks.com/about): who VitalHawks is, why founder Shiva Rathi started it, and where it is based (Gurugram, India)
 - [Pricing](https://www.vitalhawks.com/Pricing): $1.25 per verified lead on the 3,000-lead plan, plan sizes
 - [Free sample list](https://www.vitalhawks.com/SampleList): request 10 free verified leads for your segment
 - [Done-for-you lead lists](https://www.vitalhawks.com/done-for-you-lead-lists): how custom lists are researched and delivered
@@ -28,8 +28,10 @@ Who it is for: B2B sales and marketing teams in the US, UK, UAE and India that w
 - [Custom lead list vs B2B database](https://www.vitalhawks.com/custom-lead-list-vs-database): when a finished list fits better than a self-serve tool
 - [What 95% verified accuracy means](https://www.vitalhawks.com/verified-email-accuracy): how mobiles and emails are checked and what accuracy at delivery covers
 - [Sales Navigator leads with direct mobiles](https://www.vitalhawks.com/sales-navigator-email-list): turning a Sales Navigator search into a list with mobiles and emails
-- [UK B2B lead lists](https://www.vitalhawks.com/b2b-data-uk): lists of UK decision-makers built to your criteria
+- [UK B2B lead lists](https://www.vitalhawks.com/b2b-data-uk): lists of UK decision-makers built to your criteria, with mobiles checked against TPS and CTPS
 - [UAE B2B lead lists](https://www.vitalhawks.com/b2b-data-uae): lists of UAE decision-makers built to your criteria
+- [Saudi Arabia B2B lead lists](https://www.vitalhawks.com/b2b-data-saudi-arabia): lists of Saudi decision-makers built around direct mobile numbers, to your criteria
+- [US cold-calling rules for mobiles](https://www.vitalhawks.com/b2b-cold-calling-mobile-rules): when a B2B cold call to a US mobile is allowed, the TCPA and Do Not Call rules, and the November 2026 opt-out changes
 
 ## Compared with self-serve tools
 

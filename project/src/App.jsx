@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
 
 import Navbar from './Component/navbar.jsx';
 import Footer from './Component/Footer.jsx';
@@ -9,7 +9,6 @@ import ScrollToTop from './utils/ScrollToTop.jsx';
 const Home = lazy(() => import('./Component/Home'));
 const Industries = lazy(() => import('./Component/Industries.jsx'));
 const Contact = lazy(() => import('./Component/Contact.jsx'));
-const Client = lazy(() => import('./Component/Client.jsx'));
 const Pricing = lazy(() => import('./Component/Pricing.jsx'));
 const Plan = lazy(() => import('./Component/Plan.jsx'));
 const Popupform = lazy(() => import('./Component/Popupform.jsx'));
@@ -68,6 +67,8 @@ const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
 const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
 const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
+const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
+const ColdCallingMobileRules = lazy(() => import('./Component/ColdCallingMobileRules.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -83,7 +84,7 @@ export function AppShell() {
             <Route path="/" element={<Home />} />
             <Route path="/Industries" element={<Industries />} />
             <Route path="/Contact" element={<Contact />} />
-            <Route path="/Client" element={<Client />} />
+            <Route path="/Client" element={<Navigate to="/testimonials" replace />} />
             <Route path="/Pricing" element={<Pricing />} />
             <Route path="/creative-services" element={<CreativeServices />} />
             <Route path="/lead-generation" element={<LeadGeneration />} />
@@ -142,6 +143,8 @@ export function AppShell() {
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
             <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />
             <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
+            <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />
+            <Route path="/b2b-cold-calling-mobile-rules" element={<ColdCallingMobileRules />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

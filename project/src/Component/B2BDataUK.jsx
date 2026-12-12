@@ -14,7 +14,15 @@ const faqs = [
   },
   {
     q: "What happens if a mobile number is wrong?",
-    a: "On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "On paid plans, any direct mobile number that turns out to be wrong is replaced free.",
+  },
+  {
+    q: "Are your UK mobile numbers checked against TPS and CTPS?",
+    a: "Yes. UK mobile numbers are checked against the Telephone Preference Service (TPS) and the Corporate Telephone Preference Service (CTPS) before delivery. Both registers change over time, so screen again before you call if you use the list later.",
+  },
+  {
+    q: "Can I cold call UK mobile numbers?",
+    a: "Live sales calls in the UK fall under PECR. You should not make a live marketing call to a number registered on TPS (individuals, sole traders and some partnerships) or CTPS (companies) unless that person has told you they are happy to get your calls, and the ICO expects you to check numbers against both registers before you call, even on a bought list. A screen more than 28 days old can miss new registrations. Automated or recorded marketing calls need prior consent. This is general information, not legal advice.",
   },
   {
     q: "Where can I buy a verified B2B contact list for the UK?",
@@ -64,9 +72,9 @@ const rows = [
 
 export default function B2BDataUK() {
   useSeo({
-    title: "UK B2B Lead Lists | Verified Direct Mobiles at $1.25 a Lead",
+    title: "UK B2B Lead Lists, TPS/CTPS-Checked Mobiles | VitalHawks",
     description:
-      "Custom UK B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, region and job title. $1.25 a lead, 10 free leads.",
+      "Custom UK B2B lists built around hand-verified direct mobile numbers of decision-makers, checked against TPS and CTPS, with work emails. $1.25 a lead, 10 free leads.",
     path: "/b2b-data-uk",
   });
 
@@ -96,7 +104,7 @@ export default function B2BDataUK() {
           </p>
           <p className="text-gray-200 text-lg leading-relaxed">
             VitalHawks builds B2B prospect lists for teams selling into the UK.
-            You tell us the industry, company size, region and job titles; we build the list from scratch around each decision-maker's direct mobile number and verify every mobile and work email by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans. It costs $1.25 per verified lead on
+            You tell us the industry, company size, region and job titles; we build the list from scratch around each decision-maker's direct mobile number and verify every mobile and work email by hand, with 95% accuracy at delivery. UK mobiles are checked against TPS and CTPS before delivery, and wrong mobile numbers are replaced free on paid plans. It costs $1.25 per verified lead on
             the 3,000-lead plan, with no seats or annual contract, and you can
             test 10 free verified leads first.
           </p>
@@ -121,6 +129,11 @@ export default function B2BDataUK() {
           <h2 className="text-3xl font-semibold mb-4">
             When a custom UK list makes more sense than a database
           </h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            How many of the UK numbers your team dialled last month reached the
+            person you wanted? If the honest answer is &quot;not many&quot;, it
+            is probably not your reps. It is the list.
+          </p>
           <p className="text-gray-400 leading-relaxed mb-4">
             UK data platforms are built for teams that prospect every day across
             many markets and can justify seats on an annual contract. If you are
@@ -203,6 +216,49 @@ export default function B2BDataUK() {
         </div>
       </section>
 
+      {/* UK calling rules */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl font-semibold mb-6">
+            Can I cold call UK mobile numbers?
+          </h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            Are you worried that one call to the wrong number could cost more
+            than the whole list? In the UK, live sales calls fall under the
+            Privacy and Electronic Communications Regulations (PECR). You should
+            not make a live marketing call to a number registered on the
+            Telephone Preference Service (TPS), which covers individuals, sole
+            traders and some partnerships, or on the Corporate Telephone
+            Preference Service (CTPS), which covers companies, unless that
+            person has told you they are happy to get your calls.
+          </p>
+          <p className="text-gray-400 leading-relaxed mb-4">
+            The ICO expects you to check numbers against both registers before
+            you call, even on a list you bought. A new registration can take up
+            to 28 days to become active, so a screen older than that can miss
+            it. Automated or recorded marketing calls need the person's prior
+            consent.
+          </p>
+          <p className="text-gray-400 leading-relaxed mb-4">
+            Every UK mobile number on a VitalHawks list is checked against TPS
+            and CTPS before delivery. If you call from the list weeks later,
+            screen it again first, because both registers change.
+          </p>
+          <p className="text-gray-500 text-sm">
+            General information, not legal advice. See the{" "}
+            <a
+              href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-live-calls/how-do-we-comply-with-the-rules-on-live-marketing-calls/"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              className="underline"
+            >
+              ICO's guidance on live marketing calls
+            </a>{" "}
+            for the full rules.
+          </p>
+        </div>
+      </section>
+
       {/* Before you buy */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -215,6 +271,7 @@ export default function B2BDataUK() {
             <li>→ Ask for a sample built to your own criteria, not a ready-made demo file.</li>
             <li>→ Run the sample through your own email verifier before paying.</li>
             <li>→ Check a few people on LinkedIn: are they still in that role, at that company, in the UK?</li>
+            <li>→ Ask whether the mobile numbers were screened against TPS and CTPS, and when.</li>
             <li>→ Check your own legal basis for contacting UK business prospects before you send.</li>
             <li>→ Confirm you own the file, with no seat or renewal attached.</li>
           </ul>
@@ -251,7 +308,7 @@ export default function B2BDataUK() {
         <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-xl">
             <h2 className="text-2xl md:text-3xl font-light text-gray-200">
-              Test it on your own UK market
+              Would it be a bad idea to test it on your own UK market first?
             </h2>
             <p className="mt-2 text-gray-400">
               Tell us who you sell to in the UK. We'll build 10 verified leads

@@ -11,8 +11,7 @@ const mainLinks = [
   { name: "Get 10 free leads", path: "/SampleList" },
   { name: "Industries", path: "/Industries" },
   { name: "Lead generation", path: "/lead-generation" },
-  { name: "Clients", path: "/Client" },
-  { name: "Testimonials", path: "/testimonials" },
+  { name: "Clients & testimonials", path: "/testimonials" },
   { name: "Contact", path: "/Contact" },
   { name: "Privacy Policy", path: "/Privacy" },
 ];
@@ -59,6 +58,8 @@ const seoSections = [
       { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
       { name: "UK B2B lead lists", path: "/b2b-data-uk" },
       { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
+      { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
+      { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
       { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },

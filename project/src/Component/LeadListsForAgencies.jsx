@@ -2,11 +2,17 @@ import React from "react";
 import GuidePage from "./GuidePage";
 
 // Route: /lead-lists-for-agencies
-// Query targets: "lead lists for agencies", "B2B data for lead generation agency",
-// "cold email agency data provider", "done for you lead list for agencies".
-// No white-label or agency volume terms are claimed (not confirmed).
+// Query targets: "lead lists for agencies", "white label lead lists",
+// "B2B data for lead generation agency", "cold email agency data provider".
+// White-label delivery confirmed by Shiva on 12 Dec 2026.
+// Copy follows Shiva's NEPQ / Chris Voss style: problem-first questions,
+// labels, no-oriented questions, no hype.
 
 const faqs = [
+  {
+    q: "Do you offer white-label lead lists for agencies?",
+    a: "Yes. Ask for white-label delivery and each file comes without VitalHawks branding, so you can hand it to your client under your agency's name.",
+  },
   {
     q: "Can an agency buy a separate list for each client?",
     a: "Yes. Send the target for each client (roles, industry, company size and country) and you get a separate file for each one, each built around direct mobile numbers with verified work emails alongside.",
@@ -38,10 +44,17 @@ export default function LeadListsForAgencies() {
     <GuidePage
       path="/lead-lists-for-agencies"
       eyebrow="For agencies"
-      h1="Lead lists for agencies,"
+      h1="White-label lead lists for agencies,"
       h1Accent="built per client, paid per lead"
-      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in the US, UK and UAE, at $1.25 per lead on the 3,000-lead plan. Test it on one client first with 10 free leads."
+      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in the US, UK and UAE, at $1.25 per lead on the 3,000-lead plan. Ask for white-label delivery and the file carries no VitalHawks branding. Test it on one client first with 10 free leads."
       sections={[
+        {
+          h2: "Does this sound like your agency?",
+          paras: [
+            "A new client signs. The campaign has to go live next week. Someone on your team spends three days pulling contacts out of a shared database, then another day checking them, and the first send still bounces more than you would like. Has that happened more than once?",
+            "It seems like the list is the part of the retainer nobody gets paid for. Your client judges you on meetings booked, not on how many hours went into the data. What would it change if every client's list arrived built to their target, checked by a person, and ready to load?",
+          ],
+        },
         {
           h2: "Why per-client lists beat shared seats",
           list: [
@@ -52,11 +65,17 @@ export default function LeadListsForAgencies() {
           ],
         },
         {
+          h2: "Can the list go to your client under your name?",
+          paras: [
+            "Yes. Ask for white-label delivery and each file comes without VitalHawks branding. Your client sees your agency's work, and the relationship stays yours.",
+          ],
+        },
+        {
           h2: "How it works with an agency",
           steps: [
             { title: "Send the client's target.", text: "Roles, industry, company size and country. One brief per client." },
             { title: "We build and check the list.", text: "Each decision-maker comes with a direct mobile number and a work email, checked by hand." },
-            { title: "You get one file per client.", text: "Excel or CSV, ready to load into your outreach tool or CRM." },
+            { title: "You get one file per client.", text: "Excel or CSV, white-label if you ask, ready to load into your outreach tool or CRM." },
             { title: "Flag any wrong mobiles.", text: "On paid plans they are replaced free." },
           ],
         },
@@ -69,6 +88,7 @@ export default function LeadListsForAgencies() {
               ["Who checks the data", "Your team", "Usually nobody", "Checked by hand before delivery"],
               ["How you pay", "Per seat or credit", "Per file", "Per lead"],
               ["Mobile numbers", "Often limited by credits", "Rarely checked", "Built around direct mobiles"],
+              ["White-label delivery", "No", "Rarely", "Yes, on request"],
               ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
             ],
           },
@@ -83,8 +103,8 @@ export default function LeadListsForAgencies() {
         },
       ]}
       faqs={faqs}
-      ctaHeading="Test it on one client first."
-      ctaText="Pick one client's target. We build 10 verified leads to it for free, each with a direct mobile number and a work email. Check them before you launch."
+      ctaHeading="Would it be a bad idea to test it on one client first?"
+      ctaText="Pick one client's target. We build 10 verified leads to it for free, each with a direct mobile number and a work email. Check them before you launch, and decide from there."
       related={[
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },

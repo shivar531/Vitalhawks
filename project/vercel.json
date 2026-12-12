@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/Client",
+      "destination": "/testimonials",
+      "permanent": true
+    },
+    {
+      "source": "/client",
+      "destination": "/testimonials",
+      "permanent": true
+    },
+    {
       "source": "/Plan",
       "destination": "/Pricing#plans",
       "permanent": true
