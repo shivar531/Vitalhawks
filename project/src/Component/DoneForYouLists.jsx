@@ -80,7 +80,7 @@ export default function DoneForYouLists() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Done-for-you prospect lists — direct mobile numbers and verified work
+          How many hours did your reps spend building lists last week instead of calling? Done-for-you prospect lists — direct mobile numbers and verified work
           emails, built to your ICP and in your inbox by the next morning. Your
           team stops building lists and starts dialing.
         </p>
@@ -287,7 +287,7 @@ export default function DoneForYouLists() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Ready to take list-building off your team's plate?
+              Would it be a bad idea to hand us one list and see what your team does with the time?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
               Tell us your target and get 10 verified leads built to it for

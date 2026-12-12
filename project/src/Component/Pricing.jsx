@@ -104,13 +104,13 @@ export default function Pricing() {
 
   <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight mb-6">
 
-    Simple pricing.
+    What does a lead that
 
     <br />
 
     <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
 
-      Serious results.
+      actually connects cost?
 
     </span>
 
@@ -120,11 +120,15 @@ export default function Pricing() {
 
   <p className="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-6 lg:mb-10">
 
-    $1.25 per verified lead on the 3,000-lead plan, with a direct mobile number
+    Have you worked out what your last data tool really cost per number
 
-    and work email included. No subscriptions, no surprises. Test 10 free
+    that reached the right person? Here it is $1.25 per verified lead on the
 
-    verified leads before you pay anything.
+    3,000-lead plan, with a direct mobile number and work email included. No
+
+    subscriptions, no surprises. Test 10 free verified leads before you pay
+
+    anything.
 
   </p>
 
@@ -521,10 +525,10 @@ export default function Pricing() {
 
       <div>
         <h3 className="text-xl font-light mb-2">
-          Still have questions?
+          Not sure which plan fits?
         </h3>
         <p className="text-gray-400 text-sm">
-          Book a call and we’ll help you.
+          Would you be against a 15-minute call? Tell us who you sell to and we'll say honestly which plan makes sense, or whether we're the wrong fit.
         </p>
       </div>
 

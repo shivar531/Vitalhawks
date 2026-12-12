@@ -149,7 +149,7 @@ export default function SampleList() {
 
         {/* ANSWER-FIRST PARAGRAPH */}
         <p className="text-gray-300 text-lg leading-relaxed mb-6">
-          Tell us who you sell to and we will build 10 real decision-makers that
+          Not sure a list from us would work for your market? Tell us who you sell to and we will build 10 real decision-makers that
           match, each with a hand-verified direct mobile number and work email.
           It costs nothing and there is no contract. Call a few of the numbers
           yourself, then decide if a full list is worth it.
