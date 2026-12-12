@@ -20,7 +20,7 @@ const data = {
     { label: "Commitment", them: "Terms agreed with ZoomInfo's sales team", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
     { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Turnaround", them: "Instant export from the platform", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant export from the platform", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Large enterprise GTM teams needing the full stack", us: "Teams who mainly need accurate contacts" },
   ],
   tableNote:
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "How fast is delivery?",
-      a: "Brief us by 5 PM and your list arrives by the next morning — with sustained delivery of 500–600 verified contacts a day when you need volume.",
+      a: "Send us your brief and your list arrives within 48 hours — with sustained delivery of 500–600 verified contacts a day when you need volume.",
     },
   ],
 };

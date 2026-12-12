@@ -354,6 +354,7 @@ export default function B2BMobileNumberList() {
         <ul className="space-y-3 text-gray-300">
           <li>• The decision-maker's direct mobile number, checked by hand</li>
           <li>• Their verified work email alongside</li>
+          <li>• Their name, job title and company</li>
           <li>• Built to your industry, company size, country and job titles, for the US, UK or UAE</li>
           <li>• 95% accuracy at delivery; wrong mobiles replaced free on paid plans</li>
           <li>• $1.25 per verified lead on the 3,000-lead plan; no seats, no annual contract, you keep the file</li>

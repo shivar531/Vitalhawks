@@ -20,7 +20,7 @@ const data = {
     { label: "Primary workflow", them: "Chrome extension on professional profiles", us: "You send a brief; we send a file" },
     { label: "Accuracy guarantee", them: "See Lusha's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per lookup", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Fast, low-volume lookups on profiles", us: "Bulk lists including contacts with no profile" },
   ],
   tableNote:
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "Can you handle large volumes?",
-      a: "Yes. We've delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading insurance marketplace.",
+      a: "Yes. We've delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace.",
     },
   ],
 };

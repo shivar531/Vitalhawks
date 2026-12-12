@@ -20,7 +20,7 @@ const data = {
     { label: "Pricing transparency", them: "Published openly - no sales call needed", us: "Flat per-contact rate, quoted upfront" },
     { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per lookup", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Broad profile lookups, self-serve", us: "Verified lists with direct mobiles, done for you" },
   ],
   tableNote:
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "Can you deliver at volume?",
-      a: "Yes — 500–600 hand-verified contacts a day, sustained. We ran exactly that for three consecutive weeks for a leading insurance marketplace.",
+      a: "Yes — 500–600 hand-verified contacts a day, sustained. We ran exactly that for three consecutive weeks for a leading marketplace.",
     },
   ],
 };

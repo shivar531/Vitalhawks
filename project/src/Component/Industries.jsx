@@ -68,7 +68,7 @@ export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
     description:
-      "See how VitalHawks builds verified B2B contact lists — hand-researched, human-verified direct mobiles and work emails, delivered in 24-48 hours.",
+      "See how VitalHawks builds verified B2B contact lists — hand-researched, human-verified direct mobiles and work emails, delivered within 48 hours.",
     path: "/Industries",
   });
 
@@ -300,7 +300,7 @@ export default function HowItWorks() {
 
       <p className="text-gray-400 text-sm leading-relaxed mb-4">
 
-        You receive a clean, verified list within 24–48 hours — direct mobile
+        You receive a clean, verified list within 48 hours — direct mobile
 
         numbers and work emails, ready to plug into your CRM or outreach tool.
 
@@ -308,7 +308,7 @@ export default function HowItWorks() {
 
       <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
 
-        Delivered in 24–48h
+        Delivered within 48h
 
       </span>
 
@@ -514,7 +514,7 @@ export default function HowItWorks() {
 
                 <p className="text-xs text-gray-500 mt-5">
 
-                  Delivered in 24–48 hours • 100% human-verified
+                  Delivered within 48 hours • 100% human-verified
 
                 </p>
 
@@ -695,7 +695,7 @@ export default function HowItWorks() {
 
             <h3 className="text-lg font-semibold mb-2">
 
-              Ready in 24–48 hours
+              Ready within 48 hours
 
             </h3>
 
@@ -705,7 +705,7 @@ export default function HowItWorks() {
 
               We deliver complete lists — mobile numbers, emails, LinkedIn —
 
-              within 24–48 hours as standard.
+              within 48 hours as standard.
 
             </p>
 
@@ -719,7 +719,7 @@ export default function HowItWorks() {
 
               <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
 
-                ● 24–48h standard delivery
+                ● 48h standard delivery
 
               </span>
 

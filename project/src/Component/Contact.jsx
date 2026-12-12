@@ -8,7 +8,7 @@ export default function ContactPage() {
   useSeo({
     title: "Contact VitalHawks | Get a Verified Sample List",
     description:
-      "Tell us who you need to reach and get a verified B2B contact list in 24-48 hours. Email info@vitalhawks.com or book a call.",
+      "Tell us who you need to reach and get a verified B2B contact list within 48 hours. Email info@vitalhawks.com or book a call.",
     path: "/Contact",
   });
 
@@ -196,7 +196,7 @@ export default function ContactPage() {
             <div className="grid grid-cols-3 gap-4">
               {[
                 { value: "<4h", label: "Avg response" },
-                { value: "24–48h", label: "Delivery time" },
+                { value: "48h", label: "Delivery time" },
                 { value: "95%", label: "Accuracy" },
               ].map((item, i) => (
                 <div
@@ -436,7 +436,7 @@ export default function ContactPage() {
               </p>
 
               <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
-                24–48 hours
+                Within 48 hours
               </span>
             </div>
 

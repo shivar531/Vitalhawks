@@ -20,7 +20,7 @@ const data = {
     { label: "Seats", them: "Unlimited users on paid plans", us: "Not applicable - you're buying a list, not logins" },
     { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Verified at the point of reveal", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per reveal", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant per reveal", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Recruiters and teams sourcing profile-by-profile", us: "Bulk lists including contacts with no profile" },
   ],
   tableNote:
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "Can you handle sustained volume?",
-      a: "Yes. We delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading insurance marketplace.",
+      a: "Yes. We delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace.",
     },
   ],
 };
