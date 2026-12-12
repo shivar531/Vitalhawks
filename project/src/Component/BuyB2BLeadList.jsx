@@ -79,7 +79,8 @@ export default function BuyB2BLeadList() {
     description:
       "Buy a B2B lead list built around hand-verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
     path: "/buy-b2b-lead-list",
-    faqs,
+    // FAQPage schema is rendered inline below; passing faqs here too would
+    // add a second FAQPage block, which Google reports as a duplicate.
   });
 
   return (
