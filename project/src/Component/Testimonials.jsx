@@ -9,6 +9,14 @@ import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
 import jiffy from "./photos/jiffy.png";
+import logoJio from "./photos/jiologo.png";
+import logoMoneyview from "./photos/moneyviewlogo.png";
+import logoGallabox from "./photos/gallaboxlogo.png";
+import logoCordiso from "./photos/cordisologo.png";
+import logoPre6 from "./photos/pre6logo.png";
+import logoVirtuBox from "./photos/virtuboxlogo.png";
+import logoCloudCache from "./photos/cloudcachelogo.png";
+import logoProkraya from "./photos/prokrayalogo.png";
 
 const clientLogos = [
   { name: "Anton Paar", img: anton },
@@ -17,15 +25,15 @@ const clientLogos = [
   { name: "Dronacharya College", img: logoDronacharya },
   { name: "Return of Idea", img: returnofidea },
   { name: "Jify", img: jiffy },
-  { name: "Jio" },
+  { name: "Jio", img: logoJio },
   { name: "Redington", img: logoRedington },
-  { name: "Moneyview" },
-  { name: "Gallabox" },
-  { name: "Cordiso" },
-  { name: "Pre6" },
-  { name: "VirtuBox" },
-  { name: "CloudCache Consulting" },
-  { name: "Prokraya" },
+  { name: "Moneyview", img: logoMoneyview },
+  { name: "Gallabox", img: logoGallabox },
+  { name: "Cordiso", img: logoCordiso },
+  { name: "Pre6", img: logoPre6 },
+  { name: "VirtuBox", img: logoVirtuBox },
+  { name: "CloudCache Consulting", img: logoCloudCache },
+  { name: "Prokraya", img: logoProkraya },
 ];
 
 const testimonials = [

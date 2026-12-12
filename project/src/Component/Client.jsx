@@ -10,6 +10,14 @@ import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
 import jiffy from "./photos/jiffy.png";
+import logoJio from "./photos/jiologo.png";
+import logoMoneyview from "./photos/moneyviewlogo.png";
+import logoGallabox from "./photos/gallaboxlogo.png";
+import logoCordiso from "./photos/cordisologo.png";
+import logoPre6 from "./photos/pre6logo.png";
+import logoVirtuBox from "./photos/virtuboxlogo.png";
+import logoCloudCache from "./photos/cloudcachelogo.png";
+import logoProkraya from "./photos/prokrayalogo.png";
 
 export default function Clients() {
   useSeo({
@@ -28,19 +36,19 @@ export default function Clients() {
     }),
   };
 
-  // Clients without an official logo file show their name only.
+  // Every client shows its own logo; a name shows only if a logo is missing.
   const clients = [
-    { name: "Jio" },
+    { name: "Jio", logo: logoJio },
     { name: "Hindustan Times", logo: logoHindustan },
     { name: "Anton Paar", logo: anton },
     { name: "Redington", logo: logoRedington },
-    { name: "Moneyview" },
-    { name: "Gallabox" },
-    { name: "Cordiso" },
-    { name: "Pre6" },
-    { name: "VirtuBox" },
-    { name: "CloudCache Consulting" },
-    { name: "Prokraya" },
+    { name: "Moneyview", logo: logoMoneyview },
+    { name: "Gallabox", logo: logoGallabox },
+    { name: "Cordiso", logo: logoCordiso },
+    { name: "Pre6", logo: logoPre6 },
+    { name: "VirtuBox", logo: logoVirtuBox },
+    { name: "CloudCache Consulting", logo: logoCloudCache },
+    { name: "Prokraya", logo: logoProkraya },
     { name: "Finfinity", logo: logoFinfinity },
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },
