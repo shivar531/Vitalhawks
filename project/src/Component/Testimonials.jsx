@@ -4,20 +4,36 @@ import useSeo from "../utils/useSeo";
 
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoPolicy from "./photos/policylogo.png";
+import logoRedington from "./photos/redingtonlogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
 import jiffy from "./photos/jiffy.png";
+import logoJio from "./photos/jiologo.png";
+import logoMoneyview from "./photos/moneyviewlogo.png";
+import logoGallabox from "./photos/gallaboxlogo.png";
+import logoCordiso from "./photos/cordisologo.png";
+import logoPre6 from "./photos/pre6logo.png";
+import logoVirtuBox from "./photos/virtuboxlogo.png";
+import logoCloudCache from "./photos/cloudcachelogo.png";
+import logoProkraya from "./photos/prokrayalogo.png";
 
 const clientLogos = [
   { name: "Anton Paar", img: anton },
   { name: "Hindustan Times", img: logoHindustan },
-  { name: "Policy Bazaar", img: logoPolicy },
   { name: "Finfinity", img: logoFinfinity },
   { name: "Dronacharya College", img: logoDronacharya },
   { name: "Return of Idea", img: returnofidea },
-  { name: "Jiffy", img: jiffy },
+  { name: "Jify", img: jiffy },
+  { name: "Jio", img: logoJio },
+  { name: "Redington", img: logoRedington },
+  { name: "Moneyview", img: logoMoneyview },
+  { name: "Gallabox", img: logoGallabox },
+  { name: "Cordiso", img: logoCordiso },
+  { name: "Pre6", img: logoPre6 },
+  { name: "VirtuBox", img: logoVirtuBox },
+  { name: "CloudCache Consulting", img: logoCloudCache },
+  { name: "Prokraya", img: logoProkraya },
 ];
 
 const testimonials = [
@@ -200,12 +216,18 @@ export default function Testimonials() {
                 key={c.name}
                 className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white/95 border border-white/10 opacity-80 hover:opacity-100 transition duration-300"
               >
-                <img
-                  src={c.img}
-                  alt={c.name}
-                  loading="lazy"
-                  className="max-h-10 max-w-full w-auto object-contain"
-                />
+                {c.img ? (
+                  <img
+                    src={c.img}
+                    alt={c.name}
+                    loading="lazy"
+                    className="max-h-10 max-w-full w-auto object-contain"
+                  />
+                ) : (
+                  <span className="text-base sm:text-lg font-semibold text-gray-800 text-center leading-tight">
+                    {c.name}
+                  </span>
+                )}
               </div>
             ))}
           </div>

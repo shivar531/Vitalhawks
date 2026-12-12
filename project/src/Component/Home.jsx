@@ -50,19 +50,20 @@ export default function Hero() {
           {/* Heading */}
 
           <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight">
-            Stop chasing leads.
+            How much of your team's week
             <br />
             <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-              Start closing deals.
+              goes into finding who to call?
             </span>
           </h1>
 
           {/* Description */}
 
           <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-            We give your sales, SDR, and marketing teams their time back — with
-            verified lists of direct mobile numbers and emails delivered in 48
-            hours, so every hour of their day goes toward revenue, not research.
+            It sounds like your reps are good at selling and are stuck doing
+            research instead. We build verified lists of direct mobile numbers
+            and emails around the exact people you sell to, and deliver them in
+            48 hours, so those hours go back into real conversations.
           </p>
 
           {/* Buttons */}
@@ -71,7 +72,11 @@ export default function Hero() {
             <div className="p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
               {/* BUTTON */}
 
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">See if we're a fit</a>
+
+              <p className="mt-4 text-sm text-gray-500">
+                If we're not the right fit, we'll tell you.
+              </p>
 
               {/* MODAL */}
 
@@ -186,13 +191,14 @@ export default function Hero() {
                 className="group flex flex-col justify-center p-6 rounded-2xl bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 hover:border-purple-500/50 transition duration-300"
               >
                 <p className="text-2xl font-light text-white mb-2">
-                  Next could be yours.
+                  Who do you need to reach?
                 </p>
                 <p className="text-sm text-gray-300 mb-5">
-                  Tell us who you need to reach.
+                  Tell us the role and the market, and we'll tell you honestly
+                  whether we can find them.
                 </p>
                 <span className="inline-flex items-center gap-2 text-sm text-purple-300">
-                  Book a call
+                  Talk it through
                   <span className="group-hover:translate-x-1 transition">
                     →
                   </span>
@@ -213,8 +219,8 @@ export default function Hero() {
             </p>
 
             <h3 className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10">
-              B2B teams across these sectors trust VitalHawks to fill their
-              pipeline with the right people.
+              If you sell into one of these sectors, you've probably felt how
+              hard it is to reach the person who actually signs.
             </h3>
 
             {/* Logos Grid */}
@@ -250,7 +256,8 @@ export default function Hero() {
                 </h2>
 
                 <p className="text-gray-400 max-w-xl">
-                  Real results from real revenue teams who got their time back.
+                  What happened when their reps stopped researching and started
+                  talking to the right people.
                 </p>
               </div>
 
@@ -334,7 +341,7 @@ export default function Hero() {
 
               {/* CTA */}
               <div className="mt-4 flex justify-center">
-                <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-300 hover:bg-purple-500/20 transition">These results could be yours — book a call</a>
+                <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-300 hover:bg-purple-500/20 transition">Would it be a bad idea to see if this could work for you?</a>
 
                 <Popupform isOpen={open} onClose={() => setOpen(false)} />
               </div>
@@ -357,8 +364,8 @@ export default function Hero() {
             </h2>
 
             <p className="text-gray-400 max-w-xl">
-              See exactly how we've moved the needle for revenue teams like
-              yours.
+              Both teams had a good offer and the wrong people on their list.
+              Does that sound familiar?
             </p>
           </div>
 
@@ -406,7 +413,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">Get similar results — book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">In a similar spot? Let's talk</a>
             </div>
 
             {/* Card 2 */}
@@ -448,7 +455,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">Start your success story — book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">Is this where your team is stuck?</a>
             </div>
           </div>
         </div>
@@ -465,18 +472,19 @@ export default function Hero() {
 
             <div className="relative z-10 max-w-xl">
               <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-                Ready to talk to the right people?
+                What would change if your reps only called the right people?
               </h2>
 
               <p className="mt-2 text-gray-400 text-base leading-relaxed">
-                Two questions, one call. Your list is ready before you hang up.
+                Book a call. You tell us who you sell to and what's getting
+                in the way, and we'll tell you honestly whether we can help.
               </p>
             </div>
 
             {/* RIGHT */}
 
             <div className="relative z-10 mt-4 flex justify-center">
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Would it hurt to find out?</a>
             </div>
           </div>
 

@@ -36,6 +36,14 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/lead-generation',
+    title: 'B2B Lead Generation: Meetings Booked With Your Sales Team | VitalHawks',
+    description:
+      'VitalHawks starts conversations with the right companies, checks there is a real need and books meetings with your sales team, then joins to introduce them so they show up. Works across industries.',
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/creative-services',
     title: 'CRM & ABM Creatives | Infographic Images for Campaigns | VitalHawks',
     description:
@@ -129,9 +137,9 @@ export const pages = [
   },
   {
     path: '/manufacturing-database',
-    title: 'Manufacturing Company Database | Verified Contacts',
+    title: 'Manufacturing Database | Direct Mobiles of Plant Heads at $1.25',
     description:
-      'Reach plant heads, operations leaders and procurement decision-makers at manufacturers. Verified direct mobiles and work emails, delivered within 48 hours.',
+      'Direct mobile numbers of plant, operations and quality heads at US, UK and UAE manufacturers, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -299,6 +307,14 @@ export const pages = [
     description:
       "What 'verified' and '95% accuracy' mean for direct mobile numbers and work emails, why contacts go stale, what bounce rate to expect, and a 5-step test for any list.",
     priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-mobile-number-list',
+    title: "Buy a B2B Mobile Number List | Hand-Verified Direct Mobiles at $1.25",
+    description:
+      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+    priority: '0.9',
     changefreq: 'monthly',
   },
   // --- competitor comparison pages -----------------------------------------
