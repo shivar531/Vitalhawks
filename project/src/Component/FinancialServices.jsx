@@ -232,7 +232,7 @@ export default function FinancialServices() {
                 Your team starts closing
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                A clean, verified list in 24–48 hours — ready to plug into your
+                A clean, verified list within 48 hours — ready to plug into your
                 CRM or outreach tool the same day.
               </p>
             </div>

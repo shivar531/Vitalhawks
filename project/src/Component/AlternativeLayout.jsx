@@ -212,7 +212,7 @@ export default function AlternativeLayout({ data }) {
                 <li>→ You pay per verified contact, not per subscription</li>
                 <li>→ Direct mobile numbers first, work emails alongside</li>
                 <li>→ Wrong mobile numbers replaced free; US mobiles checked against the Do Not Call list</li>
-                <li>→ Brief by 5 PM, list in your inbox by the next morning</li>
+                <li>→ Brief us once, list in your inbox within 48 hours</li>
               </ul>
             </div>
           </div>
@@ -387,7 +387,7 @@ export default function AlternativeLayout({ data }) {
             500–600 verified contacts a day. Every day. For three weeks.
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
-            A leading insurance marketplace needed verified contacts
+            A leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
             clean data. We delivered 500–600 hand-verified contacts every
             working day for three consecutive weeks — no drop in accuracy from
@@ -404,7 +404,7 @@ export default function AlternativeLayout({ data }) {
               <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">5 PM → 11 AM</p>
+              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
               <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

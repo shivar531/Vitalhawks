@@ -61,7 +61,7 @@ const data = {
     },
     {
       q: "How fast is delivery?",
-      a: "Brief us by 5 PM and your list is in your inbox by the next morning. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
     },
   ],
 };

@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "What does each contact include?",
-    a: "The decision-maker's direct mobile number and a verified work email, with name, job title, company and LinkedIn profile, checked by hand before delivery.",
+    a: "The decision-maker's direct mobile number and a verified work email, with their name, job title and company, checked by hand before delivery.",
   },
   {
     q: "Which countries can I target?",

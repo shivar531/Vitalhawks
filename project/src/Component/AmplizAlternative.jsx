@@ -20,7 +20,7 @@ const data = {
     { label: "Free tier", them: "Sample / trial on request", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See Ampliz's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Database-scale verification", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant filtering, then your team refines it", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant filtering, then your team refines it", us: "List in your inbox within 48 hours" },
     { label: "How you get it", them: "Access a platform you operate", us: "A ready list delivered to your inbox" },
   ],
   tableNote:
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "How fast is delivery?",
-      a: "Brief us by 5 PM and your list is in your inbox by the next morning. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
     },
   ],
 };

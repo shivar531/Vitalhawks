@@ -69,7 +69,7 @@ const checks = [
   "Ask for a sample built to your criteria, not a generic demo file.",
   "Run the sample emails through your own verifier before you pay.",
   "Spot-check 5 names on LinkedIn: is it the right person, still in that role?",
-  "Check you get one row per person with name, title, company, direct mobile, work email and location, ready for your CRM.",
+  "Check you get one row per person with name, title, company, direct mobile and work email, ready for your CRM.",
   "Be wary of very cheap bulk lists. A burned sending domain costs far more than the list saved.",
 ];
 

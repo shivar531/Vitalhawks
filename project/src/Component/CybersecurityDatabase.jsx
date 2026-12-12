@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Brief us by 5 PM and your custom-built, verified list is in your inbox by the next morning — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
   },
   {
     q: "How accurate is the data?",
@@ -44,7 +44,7 @@ export default function CybersecurityDatabase() {
   useSeo({
     title: "Cybersecurity Company Database | Verified CISO & Security Contacts | VitalHawks",
     description:
-      "Verified contact lists across the cybersecurity space — direct mobile numbers and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 95% accuracy, next-morning delivery.",
+      "Verified contact lists across the cybersecurity space — direct mobile numbers and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 95% accuracy, 48-hour delivery.",
     path: "/cybersecurity-companies-database",
   });
 
@@ -67,7 +67,7 @@ export default function CybersecurityDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by hand, in your inbox by the next morning.
+          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by hand, in your inbox within 48 hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -185,7 +185,7 @@ export default function CybersecurityDatabase() {
               <p className="text-xs text-gray-500 mt-1">accuracy — or replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">5 PM → 11 AM</p>
+              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
               <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

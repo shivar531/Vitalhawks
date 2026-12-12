@@ -20,7 +20,7 @@ const data = {
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See Seamless.AI's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Verification", them: "Algorithmic, verified at search time", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant results, then your team cleans them", us: "Brief by 5 PM, list by 11 AM next day" },
+    { label: "Turnaround", them: "Instant results, then your team cleans them", us: "List in your inbox within 48 hours" },
     { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, hand-verified" },
   ],
   tableNote:
@@ -56,7 +56,7 @@ const data = {
     },
     {
       q: "How fast is delivery?",
-      a: "Brief us by 5 PM and your list is in your inbox by the next morning. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
     },
   ],
 };

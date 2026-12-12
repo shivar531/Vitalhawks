@@ -103,7 +103,7 @@ export default function PricingSection() {
                 </li>
                 <li className="flex items-center gap-2">
                   <FiCheck className="text-green-400" />
-                  Delivered in 24–48 hours
+                  Delivered within 48 hours
                 </li>
 
                 <li className="flex items-center gap-2 text-green-400">

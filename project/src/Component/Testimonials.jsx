@@ -241,10 +241,10 @@ export default function Testimonials() {
 
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                5 PM → 11 AM
+                48 hours
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Brief us by evening, start calling the next morning. 500–600
+                Send your brief today, and start calling within 48 hours. 500–600
                 verified contacts a day when you need volume.
               </p>
             </div>

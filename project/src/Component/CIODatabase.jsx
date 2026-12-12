@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Brief us by 5 PM and your custom-built, verified list is in your inbox by the next morning — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
   },
   {
     q: "How accurate is the data?",
@@ -68,7 +68,7 @@ export default function CIODatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of your emails to CIOs got a reply last quarter? Direct mobile numbers and verified work emails of CIOs, IT heads, and technology decision-makers — across enterprises, manufacturers, hospitals, and financial institutions. Verified by hand, in your inbox by the next morning.
+          How many of your emails to CIOs got a reply last quarter? Direct mobile numbers and verified work emails of CIOs, IT heads, and technology decision-makers — across enterprises, manufacturers, hospitals, and financial institutions. Verified by hand, in your inbox within 48 hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -205,7 +205,7 @@ export default function CIODatabase() {
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                5 PM → 11 AM
+                48 hours
               </p>
               <p className="text-xs text-gray-500 mt-1">
                 brief to delivery

@@ -248,7 +248,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'CMO Database, Direct Mobiles of CMOs | VitalHawks',
     description:
-      'Verified CMO and marketing head contacts — direct mobile numbers and work emails at 95% accuracy, delivered next morning.',
+      'Verified CMO and marketing head contacts — direct mobile numbers and work emails at 95% accuracy, delivered within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -266,7 +266,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'COO Database, Direct Mobiles of COOs | VitalHawks',
     description:
-      'Verified COO and operations head contacts — direct mobile numbers and work emails at 95% accuracy, delivered next morning.',
+      'Verified COO and operations head contacts — direct mobile numbers and work emails at 95% accuracy, delivered within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -469,7 +469,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Cognism Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Cognism alternative for B2B sales teams — hand-verified direct mobiles and work emails at 95% accuracy, delivered next morning. No seats, no credits.',
+      'A done-for-you Cognism alternative for B2B sales teams — hand-verified direct mobiles and work emails at 95% accuracy, delivered within 48 hours. No seats, no credits.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -478,7 +478,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Seamless.AI Alternative: Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Seamless.AI alternative for B2B sales teams — hand-verified direct mobiles and work emails, no credits to burn, delivered next morning at 95% accuracy.',
+      'A done-for-you Seamless.AI alternative for B2B sales teams — hand-verified direct mobiles and work emails, no credits to burn, delivered within 48 hours at 95% accuracy.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -487,7 +487,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'UpLead Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you UpLead alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list at 95% accuracy, next morning.',
+      'A done-for-you UpLead alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list at 95% accuracy, within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -554,7 +554,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Clearbit Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Clearbit alternative for B2B sales teams — hand-verified direct mobiles and work emails of net-new decision-makers, not just enrichment. 95% accuracy, next morning.',
+      'A done-for-you Clearbit alternative for B2B sales teams — hand-verified direct mobiles and work emails of net-new decision-makers, not just enrichment. 95% accuracy, delivered within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -563,7 +563,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Hunter.io Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Hunter.io alternative for B2B sales teams — hand-verified work emails and direct mobile numbers of the right decision-makers, not just email guesses. 95% accuracy, next morning.',
+      'A done-for-you Hunter.io alternative for B2B sales teams — hand-verified work emails and direct mobile numbers of the right decision-makers, not just email guesses. 95% accuracy, delivered within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -572,7 +572,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Snov.io Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Snov.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits to manage. 95% accuracy, next morning.',
+      'A done-for-you Snov.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits to manage. 95% accuracy, within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -581,7 +581,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Adapt.io Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'A done-for-you Adapt.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits or extensions to run. 95% accuracy, next morning.',
+      'A done-for-you Adapt.io alternative for B2B sales teams — hand-verified direct mobiles and work emails delivered as a finished list, no credits or extensions to run. 95% accuracy, within 48 hours.',
     priority: '0.9',
     changefreq: 'monthly',
   },

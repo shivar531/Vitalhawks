@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Brief us by 5 PM and your custom-built, verified list is in your inbox by the next morning — typically 500–600 verified contacts per day of delivery, and sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, and sustained across multi-week projects when you need volume.",
   },
   {
     q: "What if some of the contacts are wrong?",
@@ -81,7 +81,7 @@ export default function DoneForYouLists() {
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many hours did your reps spend building lists last week instead of calling? Done-for-you prospect lists — direct mobile numbers and verified work
-          emails, built to your ICP and in your inbox by the next morning. Your
+          emails, built to your ICP and in your inbox within 48 hours. Your
           team stops building lists and starts dialing.
         </p>
 
@@ -178,14 +178,14 @@ export default function DoneForYouLists() {
                 <li>→ How many contacts, and how often</li>
               </ul>
               <p className="text-gray-500 text-sm leading-relaxed mt-4">
-                One line by 5 PM is enough. No platform to learn, no credits to
+                One line is enough. No platform to learn, no credits to
                 budget.
               </p>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
               <h3 className="font-semibold mb-4 text-purple-300">
-                What lands next morning
+                What lands within 48 hours
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Direct mobile numbers on every contact</li>
@@ -227,7 +227,7 @@ export default function DoneForYouLists() {
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                Next morning
+                48 hours
               </p>
               <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
             </div>

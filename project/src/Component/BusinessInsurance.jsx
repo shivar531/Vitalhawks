@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Brief us by 5 PM and your custom-built, verified list is in your inbox by the next morning — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects if you need volume.",
+    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects if you need volume.",
   },
   {
     q: "How accurate is the data?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Can you handle sustained, high-volume delivery?",
-    a: "Yes. We have delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading insurance marketplace, with no drop in accuracy from the first batch to the last.",
+    a: "Yes. We have delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace, with no drop in accuracy from the first batch to the last.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -71,7 +71,7 @@ export default function BusinessInsurance() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many of the insurance contacts you bought last year still reach the person who buys? Direct mobile numbers and verified work emails of decision-makers at
           insurers, brokers, agencies, and InsurTech firms. Built to your ICP,
-          verified by hand, in your inbox by the next morning.
+          verified by hand, in your inbox within 48 hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -108,7 +108,7 @@ export default function BusinessInsurance() {
             500–600 verified contacts a day. Every day. For three weeks.
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
-            A leading insurance marketplace needed verified contacts
+            A leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
             clean data. We delivered 500–600 hand-verified contacts every
             working day for three consecutive weeks — direct mobile numbers and
@@ -213,10 +213,10 @@ export default function BusinessInsurance() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                5 PM → 11 AM
+                48 hours
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Brief us by evening, start calling the next morning. No waiting
+                Send your brief today, and start calling within 48 hours. No waiting
                 a week for a list.
               </p>
             </div>
