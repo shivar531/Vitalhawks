@@ -270,6 +270,15 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/ciso-database',
+    lastmod: '2026-12-12',
+    title: 'CISO Contact List with Direct Mobiles | VitalHawks',
+    description:
+      'CISO, CSO and Head of Security contacts in the US, UK and UAE, built around direct mobile numbers with verified work emails. $1.25 a lead, 10 free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
 
   // --- answer pages (buyer questions) --------------------------------------
   {

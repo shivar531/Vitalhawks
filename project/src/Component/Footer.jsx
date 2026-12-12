@@ -41,6 +41,7 @@ const seoSections = [
       { name: "CIOs & CTOs", path: "/cio-database" },
       { name: "CMO & marketing heads", path: "/cmo-database" },
       { name: "COO & operations heads", path: "/coo-database" },
+      { name: "CISOs & security heads", path: "/ciso-database" },
       { name: "Sales heads", path: "/sales-head-database" },
       { name: "HR directors", path: "/hr-director-database" },
       { name: "Procurement heads", path: "/procurement-head-database" },
