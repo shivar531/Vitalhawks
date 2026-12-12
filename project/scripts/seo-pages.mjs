@@ -420,9 +420,9 @@ export const pages = [
   },
   {
     path: '/logistics-database',
-    title: 'Logistics & Supply Chain Database | Verified Contacts',
+    title: 'Logistics Database | Direct Mobiles of Ops & Supply Chain Heads',
     description:
-      'Verified contacts of founders, operations and supply chain leaders at logistics, 3PL, freight and warehousing companies. Direct mobiles and work emails, 95% accuracy, 48-hour delivery.',
+      'Direct mobile numbers of operations, supply chain and warehouse heads at US, UK and UAE logistics, 3PL and freight firms, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
