@@ -51,6 +51,7 @@ const seoSections = [
     heading: "Guides for buyers",
     links: [
       { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+      { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
       { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
       { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },

@@ -353,6 +353,15 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/direct-dial-vs-mobile',
+    lastmod: '2026-12-12',
+    title: "Direct Dial vs Mobile Number: Which Reaches Buyers? | VitalHawks",
+    description:
+      "A direct mobile reaches the person, a direct dial reaches their desk, a switchboard reaches reception. What each means in a B2B list, how to check yours, and 10 free leads to test.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',

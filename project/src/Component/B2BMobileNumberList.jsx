@@ -186,7 +186,11 @@ export default function B2BMobileNumberList() {
         </h2>
         <p className="text-gray-400 mb-8 max-w-3xl">
           Most lists call every number a "phone number". For cold calling, the
-          type of number decides who picks up.
+          type of number decides who picks up. More detail in{" "}
+          <Link to="/direct-dial-vs-mobile" className="text-purple-300 underline">
+            direct dial vs mobile number
+          </Link>
+          .
         </p>
         <div className="overflow-x-auto rounded-2xl border border-white/10">
           <table className="w-full text-left text-sm">

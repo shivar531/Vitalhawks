@@ -47,6 +47,7 @@ const CustomListVsDatabase = lazy(() => import('./Component/CustomListVsDatabase
 const SalesNavigatorEmailList = lazy(() => import('./Component/SalesNavigatorEmailList.jsx'));
 const VerifiedEmailAccuracy = lazy(() => import('./Component/VerifiedEmailAccuracy.jsx'));
 const B2BMobileNumberList = lazy(() => import('./Component/B2BMobileNumberList.jsx'));
+const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
 const ApolloAlternative = lazy(() => import('./Component/ApolloAlternative.jsx'));
 const LushaAlternative = lazy(() => import('./Component/LushaAlternative.jsx'));
 const ZoomInfoAlternative = lazy(() => import('./Component/ZoomInfoAlternative.jsx'));
@@ -115,6 +116,7 @@ export function AppShell() {
             <Route path="/sales-navigator-email-list" element={<SalesNavigatorEmailList />} />
             <Route path="/verified-email-accuracy" element={<VerifiedEmailAccuracy />} />
             <Route path="/b2b-mobile-number-list" element={<B2BMobileNumberList />} />
+            <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
             <Route path="/apollo-alternative" element={<ApolloAlternative />} />
             <Route path="/lusha-alternative" element={<LushaAlternative />} />
             <Route path="/zoominfo-alternative" element={<ZoomInfoAlternative />} />
