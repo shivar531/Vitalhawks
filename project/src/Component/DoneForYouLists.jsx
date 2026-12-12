@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
@@ -303,6 +304,14 @@ export default function DoneForYouLists() {
           </div>
         </div>
       </section>
+      <RelatedGuides
+        links={[
+          { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+          { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+          { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+        ]}
+      />
     </div>
   );
 }
