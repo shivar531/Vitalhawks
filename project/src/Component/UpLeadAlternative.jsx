@@ -26,6 +26,18 @@ const data = {
   tableNote:
     "UpLead details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
   asOf: "July 2026",
+  themPrice: "From $74 a month billed yearly for 170 credits; 1 credit = 1 contact",
+  pricing: {
+    sourceUrl: "https://www.uplead.com/pricing/",
+    checked: "12 December 2026",
+    points: [
+      "UpLead has Essentials, Plus and Professional plans, plus a 7-day free trial with 5 credits.",
+      "Essentials is $99 a month, or $74 a month billed yearly, with 170 credits a month. Plus is $199 a month, or $149 billed yearly, with 400 credits a month. Professional is custom.",
+      "One credit unlocks one contact, including its email and phone. Extra credits cost $0.60 on Essentials and $0.50 on Plus.",
+    ],
+    perContact:
+      "Our working: billed yearly, that is about $0.44 per contact on Essentials and $0.37 on Plus, as long as you use every credit. Your team still picks the contacts and checks them.",
+  },
   faqs: [
     {
       q: "Is VitalHawks a replacement for UpLead?",

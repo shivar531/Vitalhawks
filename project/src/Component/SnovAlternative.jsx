@@ -26,7 +26,23 @@ const data = {
   tableNote:
     "Snov.io details reflect the vendor's publicly published plans and widely reported product behaviour. Snov.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "August 2026",
+  themPrice: "From $29.25 a month billed yearly; phone numbers charged separately in tokens",
+  pricing: {
+    sourceUrl: "https://snov.io/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Snov.io's Starter plan is $39 a month ($29.25 billed yearly) with 1,000 credits, and Pro S is $99 a month ($74.25 billed yearly) with 5,000 credits. Larger plans go up to Ultra at $738 a month.",
+      "Phone numbers are not paid for with credits. They use enrichment tokens, starting at 10 tokens per phone number.",
+      "Its FAQ prices tokens at $0.02 each and says you are only charged when data is found.",
+    ],
+    perContact:
+      "Our working: 10 tokens is about $0.20 per phone number found, on top of the plan. Snov.io does not say whether the number is a mobile, or check that it reaches the right person.",
+  },
   faqs: [
+    {
+      q: "Does Snov.io include phone numbers?",
+      a: "Snov.io charges for phone numbers separately from its credits, using enrichment tokens, starting at 10 tokens a number on its pricing page when we checked on 12 December 2026. With VitalHawks the direct mobile number is part of every lead, checked by hand, at $1.25 a lead on the 3,000-lead plan.",
+    },
     {
       q: "Is VitalHawks a replacement for Snov.io?",
       a: "Partly. Snov.io is software you operate to find emails and run campaigns; we deliver finished, verified lists. Many teams keep a tool like Snov.io for sequencing and use us for verified contact data — with direct mobiles — that it doesn't cover well.",

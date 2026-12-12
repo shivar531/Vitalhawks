@@ -16,8 +16,8 @@ const data = {
   table: [
     { label: "What you buy", them: "Enterprise GTM platform - data, intent, org charts, integrations", us: "A finished, verified contact list" },
     { label: "Who builds the list", them: "Your team, inside the platform", us: "Our research team, from your brief" },
-    { label: "Pricing model", them: "Annual contract with seats and minimums", us: "Per verified contact - no contract, no seats" },
-    { label: "Commitment", them: "Typically annual or multi-year agreements", us: "Order a list when you need one" },
+    { label: "Pricing model", them: "Quote from sales, based on licences, features and credit usage", us: "Per verified contact - no contract, no seats" },
+    { label: "Commitment", them: "Terms agreed with ZoomInfo's sales team", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
     { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
     { label: "Turnaround", them: "Instant export from the platform", us: "Brief by 5 PM, list by 11 AM next day" },
@@ -26,10 +26,22 @@ const data = {
   tableNote:
     "ZoomInfo details reflect the vendor's publicly described platform and widely reported commercial model. ZoomInfo pricing is quoted directly by their sales team - contact them for current terms.",
   asOf: "July 2026",
+  themPrice: "Not published; quoted by sales based on licences, features and credits",
+  pricing: {
+    sourceUrl: "https://www.zoominfo.com/pricing",
+    checked: "12 December 2026",
+    points: [
+      "ZoomInfo does not publish prices. Buyers get a quote from its sales team.",
+      "Its pricing page says pricing is based on features and functionality, the number of licences, and credit usage.",
+      "It also says the cost of credits depends on the depth of information a customer needs, and that payment frequency is agreed with sales.",
+    ],
+    perContact:
+      "Because the price is a quote, ask for the cost per usable contact, not only the platform fee, and compare it with a per-lead price.",
+  },
   faqs: [
     {
       q: "Is VitalHawks cheaper than ZoomInfo?",
-      a: "We're a different model, so the comparison isn't like-for-like. ZoomInfo is an annual platform contract with seats and minimums. We charge per verified contact with no subscription — you spend only on the lists you actually order.",
+      a: "We're a different model, so the comparison isn't like-for-like. ZoomInfo prices by quote, based on licences, features and credit usage. We charge per verified contact with no subscription — you spend only on the lists you actually order.",
     },
     {
       q: "What do I give up by not using ZoomInfo?",

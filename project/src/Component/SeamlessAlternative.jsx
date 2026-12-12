@@ -26,6 +26,17 @@ const data = {
   tableNote:
     "Seamless.AI details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
   asOf: "July 2026",
+  themPrice: "Not published on its pricing page; free trial, then Seamless Pro",
+  pricing: {
+    sourceUrl: "https://seamless.ai/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Seamless.AI's pricing page offers a free trial and an upgrade to Seamless Pro.",
+      "It does not list prices, or how credits are charged for emails and phone numbers.",
+    ],
+    perContact:
+      "Ask for the price per contact with a mobile number in writing, and compare it with $1.25 per checked lead.",
+  },
   faqs: [
     {
       q: "Is VitalHawks a replacement for Seamless.AI?",

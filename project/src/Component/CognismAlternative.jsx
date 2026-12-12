@@ -26,6 +26,18 @@ const data = {
   tableNote:
     "Cognism details reflect the vendor's publicly reported product and positioning. Pricing is quote-based - check their site or your rep for current terms, as plans change.",
   asOf: "July 2026",
+  themPrice: "Not published; quote based on product, team and usage",
+  pricing: {
+    sourceUrl: "https://www.cognism.com/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Cognism does not publish prices. Its page says pricing is tailored to the product you need, your team setup and how you use the platform.",
+      "Sales Prospecting comes in Standard and Pro packages; both list 5 seats included.",
+      "1 credit equals 1 revealed contact. Each seat includes credits, more can be bought, and viewing a contact you already revealed is free.",
+    ],
+    perContact:
+      "Because the price is a quote, divide the total by the contacts your team actually reveals and uses, then compare per contact.",
+  },
   faqs: [
     {
       q: "Is VitalHawks a replacement for Cognism?",
