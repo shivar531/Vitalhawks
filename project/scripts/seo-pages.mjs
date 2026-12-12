@@ -137,9 +137,9 @@ export const pages = [
   },
   {
     path: '/pharmaceutical-database',
-    title: 'Pharmaceutical Company Database | VitalHawks',
+    title: 'Pharma Database | Direct Mobiles of R&D, QA & Plant Heads',
     description:
-      'Verified decision-maker contacts at pharmaceutical manufacturers, formulators and distributors. Direct mobiles and work emails at 95% accuracy.',
+      'Direct mobile numbers of R&D, QA/QC, regulatory and plant heads at US, UK and UAE pharma companies, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
