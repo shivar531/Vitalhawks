@@ -53,20 +53,20 @@ const faqSchema = {
 };
 
 const rows = [
-  ["How you get the list", "Search and export it yourself", "Built for you to your criteria"],
-  ["Pricing model", "Seats or credits, often annual", "$1.25 per verified lead (3,000-lead plan)"],
-  ["Direct mobile numbers", "Extra credits per phone reveal, patchy UAE coverage", "On every lead, checked by hand"],
-  ["Who checks the data", "Automated checks", "Every direct mobile and work email checked by hand"],
-  ["UAE focus", "UAE is one region inside a global database", "Built only for the UAE market you name"],
-  ["Test before paying", "Limited trial credits", "10 free verified leads to your criteria"],
-  ["What you keep", "Access ends when the subscription ends", "The file is yours"],
+  ["How you get the list", "Search and export it yourself", "Download a file someone built earlier", "Built for you to your criteria"],
+  ["Pricing model", "Seats or credits, often annual", "One price for the whole file", "$1.25 per verified lead (3,000-lead plan)"],
+  ["Direct mobile numbers", "Extra credits per phone reveal, patchy UAE coverage", "Varies, and how they were checked is often not stated", "On every lead, checked by hand"],
+  ["Who checks the data", "Automated checks", "The seller's own checks, often with no date", "Every direct mobile and work email checked by hand"],
+  ["UAE focus", "UAE is one region inside a global database", "All of the UAE, filtered after you buy", "Built only for the UAE market you name"],
+  ["Test before paying", "Limited trial credits", "Usually a demo file, not your criteria", "10 free verified leads to your criteria"],
+  ["What you keep", "Access ends when the subscription ends", "The same file other buyers get", "The file is yours"],
 ];
 
 export default function B2BDataUAE() {
   useSeo({
-    title: "UAE B2B Lead Lists | Verified Direct Mobiles at $1.25 a Lead",
+    title: "Dubai & Abu Dhabi B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
-      "Custom UAE B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, emirate and job title. $1.25 a lead, 10 free leads.",
+      "B2B lists for Dubai, Abu Dhabi and the wider UAE, built around hand-verified direct mobile numbers of decision-makers, with work emails. $1.25 a lead, 10 free leads.",
     path: "/b2b-data-uae",
   });
 
@@ -84,9 +84,9 @@ export default function B2BDataUAE() {
           UAE B2B data
         </p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight text-center">
-          Custom B2B lead lists for the{" "}
+          Custom B2B lead lists for{" "}
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            UAE
+            Dubai, Abu Dhabi and the wider UAE
           </span>
         </h1>
 
@@ -120,6 +120,11 @@ export default function B2BDataUAE() {
           <h2 className="text-3xl font-semibold mb-4">
             Why UAE prospect data is harder to get right
           </h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            Have you filtered a database for Dubai or Abu Dhabi decision-makers
+            and got back a short list, half of it the same companies listed
+            twice? It sounds like the data wasn't built with the UAE in mind.
+          </p>
           <p className="text-gray-400 leading-relaxed mb-4">
             Most large B2B databases are built around the US and Europe. The UAE
             is usually one small region inside them, so filters return fewer
@@ -129,6 +134,22 @@ export default function B2BDataUAE() {
           <p className="text-gray-400 leading-relaxed">
             Teams also move often in the UAE, so a mobile number or email that was right last year may be wrong now. That is why we build each list fresh for your
             brief and check every direct mobile number and work email by hand before you get it.
+          </p>
+          <h3 className="text-xl font-semibold mt-8 mb-3 text-purple-300">
+            Why free-zone and SME contacts are hard to find
+          </h3>
+          <p className="text-gray-400 leading-relaxed mb-4">
+            Many UAE companies are registered in one of the free zones, and
+            many are small, owner-led firms. Big global databases tend to list
+            the large groups well and these firms thinly, so the people you
+            most want to reach, the owner or the general manager, are often
+            the ones missing.
+          </p>
+          <p className="text-gray-400 leading-relaxed">
+            A custom list starts from your brief instead: the emirate, the
+            free zone if it matters, the company size and the titles. Then a
+            person looks for each decision-maker and checks the direct mobile
+            and work email before the list reaches you.
           </p>
         </div>
       </section>
@@ -167,7 +188,7 @@ export default function B2BDataUAE() {
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-6">
-            Database subscription vs a custom UAE list
+            Database, bulk UAE list or a custom list?
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm text-left border border-white/10">
@@ -175,14 +196,16 @@ export default function B2BDataUAE() {
                 <tr>
                   <th className="p-3"> </th>
                   <th className="p-3">Typical database subscription</th>
+                  <th className="p-3">Ready-made bulk UAE list</th>
                   <th className="p-3 text-purple-300">VitalHawks custom list</th>
                 </tr>
               </thead>
               <tbody>
-                {rows.map(([label, db, vh]) => (
+                {rows.map(([label, db, bulk, vh]) => (
                   <tr key={label} className="border-t border-white/10">
                     <th className="p-3 font-medium text-gray-200">{label}</th>
                     <td className="p-3 text-gray-400">{db}</td>
+                    <td className="p-3 text-gray-400">{bulk}</td>
                     <td className="p-3 text-gray-200">{vh}</td>
                   </tr>
                 ))}
@@ -241,11 +264,12 @@ export default function B2BDataUAE() {
         <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-xl">
             <h2 className="text-2xl md:text-3xl font-light text-gray-200">
-              Test it on your own UAE market
+              Would it be a bad idea to test it on your own UAE market first?
             </h2>
             <p className="mt-2 text-gray-400">
-              Tell us who you sell to in the UAE. We'll build 10 verified leads
-              for free, so you can judge the data before you pay anything.
+              Tell us who you sell to in Dubai, Abu Dhabi or anywhere in the
+              UAE. We'll build 10 verified leads for free, so you can call them
+              and judge the data before you pay anything.
             </p>
           </div>
           <Link

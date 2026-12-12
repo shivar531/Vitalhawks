@@ -293,9 +293,9 @@ export const pages = [
   {
     path: '/b2b-data-uae',
     lastmod: '2026-12-12',
-    title: "UAE B2B Lead Lists, Direct Mobiles $1.25 | VitalHawks",
+    title: "Dubai & Abu Dhabi B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
-      "Custom UAE B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, emirate and job title. $1.25 a lead, 10 free leads.",
+      "B2B lists for Dubai, Abu Dhabi and the wider UAE, built around hand-verified direct mobile numbers of decision-makers, with work emails. $1.25 a lead, 10 free leads.",
     priority: '0.8',
     changefreq: 'monthly',
   },
@@ -315,6 +315,15 @@ export const pages = [
     description:
       "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: $1.25 per lead with a hand-verified direct mobile and work email. 10 free.",
     priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/mobile-number-providers-compared',
+    lastmod: '2026-12-12',
+    title: "Mobile Number Data Providers Compared | VitalHawks",
+    description:
+      "Where to buy direct mobile numbers: how Apollo, Cognism, Lusha, Kaspr, UpLead and RocketReach charge for phones vs a hand-verified list at $1.25 a lead.",
+    priority: '0.7',
     changefreq: 'monthly',
   },
   {
