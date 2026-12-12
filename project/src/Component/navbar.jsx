@@ -4,10 +4,11 @@ import { NavLink, useLocation } from "react-router-dom";
 // import logo from "./photos/finalewhite.png";
 import logo from "./photos/finalewhite_1.png";
 
-// "Services" opens a choice between the two services. Route strings must
+// "Services" opens a choice between the services. Route strings must
 // match seo-pages.mjs and App.jsx exactly.
 const services = [
   { name: "Database", note: "Verified decision-maker contact data", path: "/" },
+  { name: "Lead generation", note: "Done-for-you lead lists, ready to dial", path: "/done-for-you-lead-lists" },
   { name: "CRM & ABM creatives", note: "Campaign images for email, WhatsApp & ABM", path: "/creative-services" },
 ];
 
