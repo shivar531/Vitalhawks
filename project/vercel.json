@@ -73,6 +73,11 @@
       "permanent": true
     },
     {
+      "source": "/creative-services",
+      "destination": "/#crm-abm-creatives",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "destination": "https://www.vitalhawks.com/",
       "permanent": true

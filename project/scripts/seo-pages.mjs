@@ -36,14 +36,6 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
-    path: '/creative-services',
-    title: 'CRM & ABM Creatives | Infographic Images for Campaigns | VitalHawks',
-    description:
-      'VitalHawks designs CRM and ABM creatives: on-brand infographic images for email, WhatsApp and account-based marketing campaigns, in monthly batches or bulk.',
-    priority: '0.6',
-    changefreq: 'monthly',
-  },
-  {
     path: '/SampleList',
     title: 'Get 10 Free Leads with Verified Direct Mobiles | VitalHawks',
     description:

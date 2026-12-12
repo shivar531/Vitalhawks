@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
+import CreativeServicesSection from "./CreativeServices";
 import { FiPhoneOff, FiLock, FiGlobe, FiShield, FiFileText } from "react-icons/fi";
 
 const delivered = [
@@ -453,6 +454,9 @@ export default function Hero() {
           </div>
         </div>
       </section>
+
+      {/* CRM & ABM CREATIVES (formerly its own page at /creative-services) */}
+      <CreativeServicesSection />
 
       <section className="bg-[#050507] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
         <div className="max-w-7xl mx-auto">
