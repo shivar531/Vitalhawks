@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 // Client logos
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoPolicy from "./photos/policylogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
@@ -31,7 +30,6 @@ export default function Clients() {
   const clients = [
     { name: "Anton Paar", logo: anton },
     { name: "Hindustan Times", logo: logoHindustan },
-    { name: "Policy Bazaar", logo: logoPolicy },
     { name: "Finfinity", logo: logoFinfinity },
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },

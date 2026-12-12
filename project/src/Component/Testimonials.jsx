@@ -4,7 +4,6 @@ import useSeo from "../utils/useSeo";
 
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoPolicy from "./photos/policylogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
@@ -13,7 +12,6 @@ import jiffy from "./photos/jiffy.png";
 const clientLogos = [
   { name: "Anton Paar", img: anton },
   { name: "Hindustan Times", img: logoHindustan },
-  { name: "Policy Bazaar", img: logoPolicy },
   { name: "Finfinity", img: logoFinfinity },
   { name: "Dronacharya College", img: logoDronacharya },
   { name: "Return of Idea", img: returnofidea },
