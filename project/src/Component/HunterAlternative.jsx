@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Hunter is a fast, clean way to find email patterns from a domain. But if you need the right named decision-makers — with direct mobile numbers, not just a best-guess email — a done-for-you list may fit better.",
+    "How often does a best-guess email from a domain reach the person who actually decides? Hunter is a fast, clean way to find email patterns. If you need named decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
     "Hunter.io does one thing very well: given a company domain, it finds and verifies likely email addresses, and it does so quickly with a generous free tier and a simple interface. For a lightweight, self-serve way to find and check work emails at known companies, it's an excellent tool.",
   stayIf:

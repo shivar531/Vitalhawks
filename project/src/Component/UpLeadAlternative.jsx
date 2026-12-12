@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you UpLead alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "UpLead is a clean, self-serve tool with real-time email verification. But if you'd rather get a finished verified list than run a subscription, a done-for-you service can fit better.",
+    "Are you paying for a subscription when what you need is one good list? UpLead is a clean, self-serve tool with real-time email verification. If you'd rather get a finished verified list, a done-for-you service may fit better.",
   fairPlay:
     "UpLead is a well-regarded self-serve prospecting tool, known for real-time email verification, transparent pricing and a straightforward interface. For US-focused teams that want to build their own lists with clean, verified emails, it's a solid, no-nonsense choice.",
   stayIf:

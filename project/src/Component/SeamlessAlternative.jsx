@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Seamless.AI alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Seamless.AI gives you real-time, self-serve search with a free tier. But if you don't want your team burning credits cleaning results, a finished verified list may fit better.",
+    "How much of your team's week goes into cleaning Seamless.AI results before anyone dials? Seamless gives you real-time, self-serve search with a free tier. If you'd rather skip the cleanup, a finished verified list may fit better.",
   fairPlay:
     "Seamless.AI is a popular, self-serve sales tool built around real-time contact search and a large database, with a free tier that lets teams start quickly. For US-focused teams that want to prospect on their own and don't mind verifying results, it's a capable, low-friction option.",
   stayIf:

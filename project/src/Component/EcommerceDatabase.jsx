@@ -112,7 +112,7 @@ export default function EcommerceDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of founders, heads of
+          Are you reaching the person who runs the store, or the support inbox? Direct mobile numbers and verified work emails of founders, heads of
           ecommerce, growth and operations at online stores and D2C brands,
           filtered by category, store platform, size and country. Checked by
           hand, not pulled from a bulk file.
@@ -156,8 +156,7 @@ export default function EcommerceDatabase() {
             Who to reach at an online brand
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            The right person changes with the size of the brand. Pick the
-            buyer first, then build the list around them.
+            It sounds like the right person changes with the size of the brand. Pick the buyer first, then build the list around them.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -325,10 +324,10 @@ export default function EcommerceDatabase() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Want ecommerce founders in your pipeline?
+              Would it be a bad idea to see 10 ecommerce founders from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us the brands you sell to and get 10 free verified leads before you pay anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

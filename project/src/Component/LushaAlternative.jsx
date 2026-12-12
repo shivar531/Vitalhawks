@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Lusha alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Lusha's extension is excellent for quick lookups one profile at a time. But when you need a few thousand verified contacts — with mobile numbers — credit-based lookups stop being the efficient path.",
+    "What happens to your credit balance when you need a few thousand mobile numbers instead of a handful? Lusha's extension is excellent for quick lookups one profile at a time. At list scale, credit-based lookups stop being the efficient path.",
   fairPlay:
     "Lusha is the simplest contact-lookup experience in the category. Its Chrome extension is fast, the interface is clean, and for a rep enriching profiles one at a time on LinkedIn it's genuinely hard to beat. For small teams doing focused, low-volume prospecting, it does its job well.",
   stayIf:

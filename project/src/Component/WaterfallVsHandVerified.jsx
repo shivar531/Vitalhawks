@@ -43,6 +43,13 @@ export default function WaterfallVsHandVerified() {
       shortAnswer="Waterfall enrichment asks several data providers in a row until one returns a phone number or email, so it fills in more of your rows. Hand verification has a person check that each decision-maker, mobile number and email is right. One is built for coverage, the other for correctness, so test a sample of either by calling and emailing it before you scale."
       sections={[
         {
+          h2: "Does this sound familiar?",
+          paras: [
+            "You ran a waterfall tool, the fill rate looked great, and then the first round of calls hit wrong people and dead numbers. Was the problem how many rows got filled, or whether anyone checked them?",
+            "It sounds like coverage and accuracy got treated as the same thing. They aren't, and the difference shows up on the first call.",
+          ],
+        },
+        {
           h2: "How waterfall enrichment works",
           steps: [
             { title: "You send a list of people or companies.", text: "Usually names and company domains from your CRM or a search." },
@@ -83,6 +90,7 @@ export default function WaterfallVsHandVerified() {
         },
       ]}
       faqs={faqs}
+      ctaHeading="Would it be a bad idea to test both on the same 10 people?"
       related={[
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

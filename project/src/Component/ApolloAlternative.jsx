@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Apollo.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Apollo is a strong all-in-one platform. But if you need direct mobile numbers that connect — without your SDRs burning credits and cleaning exports — a done-for-you list may fit better.",
+    "How many of the mobile numbers your SDRs pulled from Apollo last month actually reached the right person? Apollo is a strong all-in-one platform. If you need direct mobiles that connect, without burning credits and cleaning exports, a done-for-you list may fit better.",
   fairPlay:
     "Apollo.io is one of the most popular sales platforms in the world, and deservedly so. It combines a very large contact database with sequencing and a dialer in a single subscription, publishes transparent self-serve pricing, and offers a free tier so teams can test before committing. For a team that wants database plus outreach on one bill, it's a sensible default.",
   stayIf:

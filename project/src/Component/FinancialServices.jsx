@@ -79,7 +79,7 @@ export default function FinancialServices() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of CFOs, founders, and
+          How much of your finance pipeline is stuck because you can't get past the front desk? Direct mobile numbers and verified work emails of CFOs, founders, and
           finance leaders — at lenders, fintechs, asset managers, insurers, and advisory
           firms. Verified by hand, delivered in 48 hours.
         </p>
@@ -117,8 +117,7 @@ export default function FinancialServices() {
             Why selling into finance is hard
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            Financial decision-makers are the most gatekept buyers in B2B — and
-            the databases that claim to cover them age fastest.
+            It seems like financial decision-makers are the most gatekept buyers in B2B, and the databases that claim to cover them age fastest.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -303,11 +302,10 @@ export default function FinancialServices() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need CFOs and founders in your pipeline?
+              Would it be a bad idea to see 10 finance leaders from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target and get 10 verified leads free before you pay
-              anything. $1.25 per lead after that.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything. $1.25 per lead after that.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

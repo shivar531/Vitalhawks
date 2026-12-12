@@ -68,7 +68,7 @@ export default function CFODatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of CFOs, finance directors, and finance heads across the companies you target — filtered by industry, company size, and geography. Verified by hand, in your inbox by the next morning.
+          How many CFOs did your team actually get on the phone last month? Direct mobile numbers and verified work emails of CFOs, finance directors, and finance heads across the companies you target — filtered by industry, company size, and geography. Verified by hand, in your inbox by the next morning.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -102,7 +102,7 @@ export default function CFODatabase() {
             Why CFOs are the hardest contacts to get
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            CFOs are the most gatekept people in any company — and the most valuable to reach directly.
+            It seems like every CFO you want sits behind an EA, a filter and a switchboard. Most lists hand you the switchboard.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -258,11 +258,10 @@ export default function CFODatabase() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need CFOs in your pipeline?
+              Would it be a bad idea to see 10 CFOs from your own target list first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you pay
-              anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

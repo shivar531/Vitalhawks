@@ -54,6 +54,13 @@ export default function ContactListsByRole() {
       shortAnswer="Pick the job titles that sign off on what you sell, and VitalHawks builds a list of those decision-makers at companies that match your target, each with a direct mobile number and a verified work email, checked by hand. Below are the roles buyers ask for most; any other title can be built to order."
       sections={[
         {
+          h2: "Does this sound familiar?",
+          paras: [
+            "Your list says \"Head of Finance\", but the person who picks up runs accounts payable. Or the title is right and the person left a year ago. How many calls a week does your team lose to the wrong title?",
+            "It seems like the problem is rarely the number of contacts. It is whether each row is the person who actually makes the call. Start with the role, then build the list around it.",
+          ],
+        },
+        {
           h2: "Pick a role",
           paras: [
             "Each page explains who is in that list, which industries buyers usually pair it with, and what each contact includes.",
@@ -83,6 +90,7 @@ export default function ContactListsByRole() {
         },
       ]}
       faqs={faqs}
+      ctaHeading="Would it be a bad idea to see 10 leads for the role you sell to first?"
       related={[
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
         { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },

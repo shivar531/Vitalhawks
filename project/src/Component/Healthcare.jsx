@@ -75,7 +75,7 @@ export default function Healthcare() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of hospital
+          How many hospital calls last week ended at the front desk? Direct mobile numbers and verified work emails of hospital
           directors, CIOs, procurement and administration heads across
           hospitals, diagnostics chains, and clinic networks. Verified by hand,
           in your inbox by the next morning.
@@ -117,9 +117,7 @@ export default function Healthcare() {
             Why healthcare decision-makers are hard to reach
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            Healthcare buying runs through administrators and technology heads
-            who sit behind layers of front-desk numbers — and rarely appear in
-            off-the-shelf databases.
+            It seems like healthcare buying runs through administrators and technology heads who sit behind layers of front-desk numbers, and rarely appear in off-the-shelf databases.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -299,11 +297,10 @@ export default function Healthcare() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need hospital and diagnostics decision-makers in your pipeline?
+              Would it be a bad idea to see 10 hospital and diagnostics decision-makers first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target and get 10 free verified leads before you
-              pay anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

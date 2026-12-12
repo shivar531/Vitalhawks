@@ -47,6 +47,13 @@ export default function HowToBuildProspectList() {
       shortAnswer="Define exactly who you sell to, list the companies that match, find the decision-maker at each one, get their direct mobile number and work email, and verify both before anyone calls or sends. Most lists fail at the last step: unchecked data burns your reps' time and your email domain."
       sections={[
         {
+          h2: "Does this sound familiar?",
+          paras: [
+            "Your best rep spends Monday building a list, Tuesday cleaning it, and starts calling on Wednesday. By Friday, half the numbers turned out to be switchboards. How much selling time did that list cost?",
+            "It seems like list-building is the work nobody budgets for. Here is how to do it well yourself, and how to tell when it is worth handing off.",
+          ],
+        },
+        {
           h2: "Step by step",
           steps: [
             { title: "Write your ideal customer profile.", text: "Industry, company size, country, and the job titles that sign off on what you sell. The narrower it is, the better the list." },
@@ -102,7 +109,7 @@ export default function HowToBuildProspectList() {
         },
       ]}
       faqs={faqs}
-      ctaHeading="Rather skip the building? Test 10 leads first."
+      ctaHeading="Would it be a bad idea to skip the building and test 10 leads first?"
       related={[
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

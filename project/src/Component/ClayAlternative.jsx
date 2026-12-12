@@ -10,7 +10,7 @@ const data = {
   description:
     "Used Clay only to build a prospect list? VitalHawks builds it for you around hand-verified direct mobile numbers, with work emails. Wrong mobiles replaced free. $1.25 a lead.",
   heroSub:
-    "Clay is a powerful workspace for enriching and automating data. But if all you wanted from it was one clean list with direct mobile numbers that connect, you may not need to build tables, run waterfalls and manage credits at all.",
+    "Did you sign up for Clay to build tables, or to get one clean list? Clay is a powerful workspace for enriching and automating data. If all you wanted was a list with direct mobile numbers that connect, you may not need waterfalls and credits at all.",
   shortAnswer:
     "If you use Clay mainly to build and verify a prospect list, VitalHawks is a done-for-you alternative: you send the same criteria you would put in a Clay table (job titles, industry, company size, country), our team builds the list around each decision-maker's direct mobile number, checks every mobile and work email by hand, and you get a finished file with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan, with no tables, actions or data credits to manage, and you can test 10 free verified leads from your own segment first. If you need custom enrichment, AI research or CRM automation, Clay is still the better tool.",
   fairPlay:

@@ -78,7 +78,7 @@ export default function SaaSDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Verified by hand, in your inbox by the next morning.
+          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Verified by hand, in your inbox by the next morning.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-purple-400/30 bg-purple-500/5 p-5">
@@ -109,7 +109,7 @@ export default function SaaSDatabase() {
             Why SaaS decision-makers are hard to pin down
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            SaaS orgs are flat, fast, and full of stakeholders — the person who signs isn't always the person who evaluates.
+            It sounds like SaaS teams are flat, fast and full of stakeholders, and the person who signs is not always the person who evaluates.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -243,10 +243,10 @@ export default function SaaSDatabase() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Selling into SaaS?
+              Would it be a bad idea to see 10 SaaS decision-makers from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get 10 free verified leads before you pay anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

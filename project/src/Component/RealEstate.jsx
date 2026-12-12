@@ -68,7 +68,7 @@ export default function RealEstate() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of builders,
+          How much of your last real estate list was brokers and portals instead of builders? Direct mobile numbers and verified work emails of builders,
           developers, project heads, and procurement leaders — real developers
           and EPC contractors, not brokers and portals. Verified by hand, in
           your inbox by the next morning.
@@ -105,8 +105,7 @@ export default function RealEstate() {
             Why real estate lists are usually useless
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            Search for real estate contacts and you drown in brokers, portals,
-            and consultants. The people who actually build get buried.
+            It seems like every real estate search drowns you in brokers, portals and consultants, while the people who actually build get buried.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -268,11 +267,10 @@ export default function RealEstate() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need builders and project heads in your pipeline?
+              Would it be a bad idea to see 10 builders and project heads from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you pay
-              anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

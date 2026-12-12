@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you RocketReach alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "RocketReach is a solid lookup tool with famously transparent pricing. But its strength is breadth of profiles — and if your targets are decision-makers who need a mobile number that rings, that's a different job.",
+    "Is a big profile count helping if the number doesn't ring through to the decision-maker? RocketReach is a solid lookup tool with transparent pricing and broad coverage. Reaching decision-makers on a mobile that connects is a different job.",
   fairPlay:
     "RocketReach has one of the largest profile databases in the category and the most transparent, self-serve pricing in the market — no sales calls, no quotes, published tiers you can read before you buy. For individuals and small teams doing profile lookups, that clarity is a real advantage.",
   stayIf:
