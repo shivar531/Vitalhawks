@@ -7,7 +7,7 @@ export default function ContactPage() {
   useSeo({
     title: "Contact VitalHawks | Get a Verified Sample List",
     description:
-      "Tell us who you need to reach and get a verified B2B contact list in 24-48 hours. Email info@vitalhawks.com or book a 15-minute call.",
+      "Tell us who you need to reach and get a verified B2B contact list in 24-48 hours. Email info@vitalhawks.com or book a call.",
     path: "/Contact",
   });
 
@@ -160,7 +160,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-xs text-purple-300">BOOK A CALL</p>
-                  <p className="text-gray-100">Pick a time — 15-min video call</p>
+                  <p className="text-gray-100">Pick a time that suits you</p>
                 </div>
               </div>
               <span className="text-purple-300">→</span>
@@ -471,7 +471,7 @@ export default function ContactPage() {
               </h3>
               <p className="text-gray-400 mb-8">
                 We respond within a few hours — usually the same day. For urgent
-                requests, book a quick call and we’ll pick it up right away.
+                requests, book a call and we’ll pick it up right away.
               </p>
 
               <h3 className="text-gray-200 font-medium mb-2">
@@ -490,8 +490,8 @@ export default function ContactPage() {
                 Can I just ask a question before committing?
               </h3>
               <p className="text-gray-400 mb-8">
-                Absolutely. Use the form, email, or a quick call — no obligation,
-                just a quick conversation.
+                Absolutely. Use the form, email, or book a call. There is no
+                obligation.
               </p>
 
               <h3 className="text-gray-200 font-medium mb-2">
@@ -516,9 +516,9 @@ export default function ContactPage() {
               </h3>
 
               <p className="text-gray-400 leading-relaxed">
-                Book a 15-minute call. Tell us who you need to reach and we’ll
-                take it from there. No forms, no friction — just a quick chat
-                and a verified list on its way.
+                Book a call. Tell us who you need to reach and we’ll take it
+                from there. No forms, no friction, and a verified list on its
+                way.
               </p>
             </div>
 
@@ -530,7 +530,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
               >
                 <button className="px-10 py-4 rounded-xl bg-purple-500 text-white text-lg font-medium hover:scale-[1.03] transition">
-                  Book a 15-min call
+                  Book a call
                 </button>
               </a>
             </div>

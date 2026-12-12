@@ -75,7 +75,7 @@ export default function Hero() {
               <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">See if we're a fit</a>
 
               <p className="mt-4 text-sm text-gray-500">
-                A 15-minute call. If we're not the right fit, we'll tell you.
+                If we're not the right fit, we'll tell you.
               </p>
 
               {/* MODAL */}
@@ -476,7 +476,7 @@ export default function Hero() {
               </h2>
 
               <p className="mt-2 text-gray-400 text-base leading-relaxed">
-                One short call. You tell us who you sell to and what's getting
+                Book a call. You tell us who you sell to and what's getting
                 in the way, and we'll tell you honestly whether we can help.
               </p>
             </div>
