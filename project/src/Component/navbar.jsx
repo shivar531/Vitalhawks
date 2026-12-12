@@ -15,10 +15,11 @@ const services = [
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const [mobileServicesOpen, setMobileServicesOpen] = useState(true);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const servicesRef = useRef(null);
   const { pathname } = useLocation();
   const links = [
+    { name: "Clients", path: "/Client" },
     { name: "Industry", path: "/Industries" },
     { name: "Pricing", path: "/Pricing" },
     { name: "Contact", path: "/Contact" },

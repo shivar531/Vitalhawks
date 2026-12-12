@@ -136,6 +136,50 @@ export default function Clients() {
         </div>
       </section>
 
+      {/* Testimonials */}
+      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {[
+            {
+              quote:
+                "Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.",
+              by: "Sales Head, IT company",
+            },
+            {
+              quote:
+                "We needed founder, co-founder and CFO contacts, and we loved the accuracy of VitalHawks' data. Around 94% of the contacts were accurate, which is pretty solid.",
+              by: "Marketing Head",
+            },
+            {
+              quote:
+                "Paying for two separate subscriptions, one for emails and another for mobile numbers, was a pain. With VitalHawks we get both in one place, and my team and I can breathe easier.",
+              by: "Founder, small real estate company",
+            },
+            {
+              quote:
+                "In all the noise around AI, a decent service like VitalHawks stands out when we need the most accurate data on a very specific target.",
+              by: "Tech founder",
+            },
+          ].map((t, i) => (
+            <motion.figure
+              key={t.by}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeIn}
+              custom={i}
+              className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 flex flex-col justify-between"
+            >
+              <blockquote className="text-lg text-gray-200 leading-relaxed">
+                <span className="text-purple-400 text-3xl leading-none mr-1">&ldquo;</span>
+                {t.quote}
+              </blockquote>
+              <figcaption className="mt-6 text-sm text-gray-400">{t.by}</figcaption>
+            </motion.figure>
+          ))}
+        </div>
+      </section>
+
       {/* Stats */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
