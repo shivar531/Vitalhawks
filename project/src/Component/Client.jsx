@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 // Client logos
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
+import logoPolicy from "./photos/policylogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
@@ -27,13 +28,24 @@ export default function Clients() {
     }),
   };
 
+  // Clients without an official logo file show their name only.
   const clients = [
-    { name: "Anton Paar", logo: anton },
+    { name: "Jio" },
     { name: "Hindustan Times", logo: logoHindustan },
+    { name: "Policy Bazaar", logo: logoPolicy },
+    { name: "Anton Paar", logo: anton },
+    { name: "Redington" },
+    { name: "Moneyview" },
+    { name: "Gallabox" },
+    { name: "Cordiso" },
+    { name: "Pre6" },
+    { name: "VirtuBox" },
+    { name: "CloudCache Consulting" },
+    { name: "Prokraya" },
     { name: "Finfinity", logo: logoFinfinity },
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },
-    { name: "Jiffy", logo: jiffy },
+    { name: "Jify", logo: jiffy },
   ];
 
   return (
@@ -73,9 +85,9 @@ export default function Clients() {
           custom={3}
           className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed"
         >
-          From scientific instruments to media, finance, and education —
-          revenue teams across industries build their pipeline on VitalHawks
-          data.
+          From telecom and media to finance, real estate, SaaS, scientific
+          instruments and education, revenue teams across industries build
+          their pipeline on VitalHawks data.
         </motion.p>
       </section>
 
@@ -94,16 +106,24 @@ export default function Clients() {
               opacity-90 hover:opacity-100 hover:border-purple-400/40 transition duration-300"
             >
               <div className="h-16 flex items-center justify-center">
-                <img
-                  src={client.logo}
-                  alt={client.name}
-                  loading="lazy"
-                  className="max-h-12 max-w-[140px] w-auto object-contain"
-                />
+                {client.logo ? (
+                  <img
+                    src={client.logo}
+                    alt={client.name}
+                    loading="lazy"
+                    className="max-h-12 max-w-[140px] w-auto object-contain"
+                  />
+                ) : (
+                  <span className="text-xl sm:text-2xl font-semibold text-gray-800 tracking-tight">
+                    {client.name}
+                  </span>
+                )}
               </div>
-              <p className="mt-3 text-sm font-medium text-gray-700">
-                {client.name}
-              </p>
+              {client.logo && (
+                <p className="mt-3 text-sm font-medium text-gray-700">
+                  {client.name}
+                </p>
+              )}
             </motion.div>
           ))}
         </div>

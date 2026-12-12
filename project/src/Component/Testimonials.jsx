@@ -4,6 +4,7 @@ import useSeo from "../utils/useSeo";
 
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
+import logoPolicy from "./photos/policylogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
@@ -12,10 +13,20 @@ import jiffy from "./photos/jiffy.png";
 const clientLogos = [
   { name: "Anton Paar", img: anton },
   { name: "Hindustan Times", img: logoHindustan },
+  { name: "Policy Bazaar", img: logoPolicy },
   { name: "Finfinity", img: logoFinfinity },
   { name: "Dronacharya College", img: logoDronacharya },
   { name: "Return of Idea", img: returnofidea },
-  { name: "Jiffy", img: jiffy },
+  { name: "Jify", img: jiffy },
+  { name: "Jio" },
+  { name: "Redington" },
+  { name: "Moneyview" },
+  { name: "Gallabox" },
+  { name: "Cordiso" },
+  { name: "Pre6" },
+  { name: "VirtuBox" },
+  { name: "CloudCache Consulting" },
+  { name: "Prokraya" },
 ];
 
 const testimonials = [
@@ -198,12 +209,18 @@ export default function Testimonials() {
                 key={c.name}
                 className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white/95 border border-white/10 opacity-80 hover:opacity-100 transition duration-300"
               >
-                <img
-                  src={c.img}
-                  alt={c.name}
-                  loading="lazy"
-                  className="max-h-10 max-w-full w-auto object-contain"
-                />
+                {c.img ? (
+                  <img
+                    src={c.img}
+                    alt={c.name}
+                    loading="lazy"
+                    className="max-h-10 max-w-full w-auto object-contain"
+                  />
+                ) : (
+                  <span className="text-base sm:text-lg font-semibold text-gray-800 text-center leading-tight">
+                    {c.name}
+                  </span>
+                )}
               </div>
             ))}
           </div>
