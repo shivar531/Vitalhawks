@@ -36,6 +36,14 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/lead-generation',
+    title: 'B2B Lead Generation for High-Ticket Sellers | VitalHawks',
+    description:
+      'Done-for-you lead generation for companies selling high-ticket B2B products and services, minimum deal value ₹1 crore. We find, qualify and book meetings with your buyers.',
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/creative-services',
     title: 'CRM & ABM Creatives | Infographic Images for Campaigns | VitalHawks',
     description:
