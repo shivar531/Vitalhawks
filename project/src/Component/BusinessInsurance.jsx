@@ -1,6 +1,7 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
@@ -29,15 +30,22 @@ const faqs = [
   },
 ];
 
-export default function BusinessInsurance() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+export default function BusinessInsurance() {
   useSeo({
     title: "B2B Contact Data for Insurance Companies | VitalHawks",
     description:
       "Verified contact lists for insurance sales teams — direct mobiles and work emails of decision-makers at insurers, brokers and InsurTech. 95% accuracy.",
     path: "/insurance-contact-data",
-    faqs,
   });
 
 
@@ -56,7 +64,7 @@ export default function BusinessInsurance() {
           B2B contact data for
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            insurance sales teams.
+            insurance sales teams in the US, UK & UAE.
           </span>
         </h1>
 
@@ -66,12 +74,26 @@ export default function BusinessInsurance() {
           verified by hand, in your inbox by the next morning.
         </p>
 
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
+          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            VitalHawks builds custom lists of insurance decision-makers (heads of sales, distribution, partnerships, underwriting and claims, and founders) at insurers, brokers, insurtechs and MGAs, led by their direct
+            mobile numbers with work emails alongside, for sales teams selling
+            into the US, UK and UAE. Every mobile number and work email is
+            checked by hand, with 95% accuracy at delivery. Wrong mobile
+            numbers are replaced free on paid plans, and US mobiles are checked
+            against the National Do Not Call Registry. It costs $1.25 per
+            verified lead on the 3,000-lead plan, and you can get 10 verified
+            leads built to your brief for free first.
+          </p>
+        </div>
+
         <div className="mt-10 flex items-center justify-center">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
           </Link>
         </div>
       </section>
@@ -219,28 +241,27 @@ export default function BusinessInsurance() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
             ))}
           </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
         </div>
       </section>
 
@@ -253,20 +274,30 @@ export default function BusinessInsurance() {
               Need insurance decision-makers in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target — get a free verified sample before you pay
+              anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>
       </section>
+      <RelatedGuides
+        heading="Related lists"
+        links={[
+          { name: "Financial services contacts", path: "/financial-services" },
+          { name: "CFO database", path: "/cfo-database" },
+          { name: "CEO database", path: "/ceo-database" },
+          { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
+          { name: "Pricing", path: "/Pricing" },
+        ]}
+      />
     </div>
   );
 }
