@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Clearbit alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Clearbit is excellent at enriching records you already have and revealing site visitors. But if you need net-new decision-makers with direct mobile numbers — not just enrichment of an existing list — a done-for-you list may fit better.",
+    "Do you need to enrich the records you already have, or find new decision-makers you don't have yet? Clearbit is excellent at the first. If you need net-new decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
     "Clearbit — now part of HubSpot as Breeze Intelligence — is one of the best data-enrichment and activation tools available. It enriches records with firmographic data, reveals anonymous website visitors, and powers real-time lead scoring and routing directly inside your CRM and marketing stack. If your priority is making the data you already collect richer and more actionable, it's a genuinely strong product.",
   stayIf:

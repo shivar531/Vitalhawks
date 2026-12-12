@@ -47,6 +47,13 @@ export default function DirectDialVsMobile() {
       shortAnswer="A switchboard number reaches the company, a direct dial reaches a person's desk, and a direct mobile number reaches the person, wherever they are working. If you sell by phone to named decision-makers, the direct mobile is usually the number that gets you a conversation, so check which type a list really contains before you pay for it."
       sections={[
         {
+          h2: "Does this sound familiar?",
+          paras: [
+            "Your reps dial a list of \"direct\" numbers and spend the morning talking to receptionists. By lunch they have left eight voicemails and spoken to one decision-maker. Is that a calling problem, or a number problem?",
+            "It sounds like the list was sold by number count, not by number type. The type of number decides who answers.",
+          ],
+        },
+        {
           h2: "The three kinds of business phone number",
           table: {
             head: ["", "Switchboard / HQ", "Direct dial", "Direct mobile"],
@@ -93,6 +100,7 @@ export default function DirectDialVsMobile() {
         },
       ]}
       faqs={faqs}
+      ctaHeading="Would it be a bad idea to call 10 direct mobiles before you decide?"
       related={[
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },

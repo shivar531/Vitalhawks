@@ -67,7 +67,7 @@ export default function CybersecurityDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by hand, in your inbox by the next morning.
+          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by hand, in your inbox by the next morning.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -101,7 +101,7 @@ export default function CybersecurityDatabase() {
             Why security leaders are the hardest buyers to reach
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            The people who spend their careers spotting suspicious outreach are, unsurprisingly, hard to cold-email.
+            It seems like the people who spend their careers flagging suspicious outreach are, unsurprisingly, the hardest to cold-email.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -231,10 +231,10 @@ export default function CybersecurityDatabase() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need security decision-makers in your pipeline?
+              Would it be a bad idea to see 10 security decision-makers from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you pay anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

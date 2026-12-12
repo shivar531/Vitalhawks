@@ -120,7 +120,7 @@ export default function GuidePage({
   offerLine,
   sections = [],
   faqs = [],
-  ctaHeading = "Test 10 leads before you decide.",
+  ctaHeading = "Would it be a bad idea to test 10 leads before you decide?",
   ctaText = "Tell us who you sell to. We build 10 verified leads to that brief for free, each with a direct mobile number and a work email. Check them yourself, then decide.",
   related = [],
 }) {

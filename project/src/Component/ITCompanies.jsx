@@ -88,6 +88,11 @@ export default function ITCompanies() {
           </span>
         </h1>
 
+        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+          How many CTOs and delivery heads did your team actually reach last
+          month, and how many emails went unread?
+        </p>
+
         <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-purple-500/30 bg-white/5 p-5 sm:p-6 text-left">
           <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">
             Short answer
@@ -124,8 +129,7 @@ export default function ITCompanies() {
             Why tech decision-makers are hard to reach
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            Technology leaders are the most marketed-to people in B2B. Reaching
-            them takes a real number, not another email into a full inbox.
+            It sounds like technology leaders are the most marketed-to people in B2B. Reaching them takes a real number, not another email into a full inbox.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -309,11 +313,10 @@ export default function ITCompanies() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need IT services decision-makers in your pipeline?
+              Would it be a bad idea to see 10 IT services decision-makers from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target and get 10 free verified leads, mobiles
-              included, before you pay anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

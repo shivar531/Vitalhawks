@@ -131,9 +131,9 @@ export default function AlternativeLayout({ data }) {
           </h2>
           <p className="text-gray-400 leading-relaxed mb-4">{data.fairPlay}</p>
           <p className="text-gray-500 text-sm leading-relaxed">
-            We're not here to tell you it's a bad product. It isn't. The
+            It isn't a bad product, and you may be right to keep it. The real
             question is whether a self-serve database is the right shape for
-            what you're trying to do.
+            what you're trying to do right now.
           </p>
         </div>
       </section>
@@ -305,8 +305,9 @@ export default function AlternativeLayout({ data }) {
             Why a database isn't enough
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            Databases are built for breadth. Reaching the right decision-maker
-            takes more than that.
+            It seems like your team already has a database and still can't
+            reach the person who decides. Databases are built for breadth.
+            Reaching the right decision-maker takes more than that.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -480,11 +481,12 @@ export default function AlternativeLayout({ data }) {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Try us before you renew.
+              Would it be a bad idea to compare before you renew?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us the exact list you'd build in {data.competitor} — we'll
-              send a free verified sample so you can compare it yourself.
+              Tell us the exact list you'd build in {data.competitor}. We'll
+              send 10 free verified leads to that brief, so you can compare
+              both yourself and decide.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "ZoomInfo is the enterprise standard, with the budget and contract to match. If you mainly need accurate contacts — not intent graphs and org charts — an annual enterprise contract may be more platform than you need.",
+    "Are you paying for intent data and org charts when what your team really uses is the phone numbers? ZoomInfo is the enterprise standard, with the contract to match. If you mainly need accurate contacts, an annual enterprise contract may be more platform than you need.",
   fairPlay:
     "ZoomInfo is the most comprehensive B2B intelligence platform available. Org charts, intent signals, technographics, conversation intelligence and deep CRM integrations — for large enterprise sales orgs running complex, high-ticket cycles, nothing else offers that breadth in one place. If you need all of it, it earns its price.",
   stayIf:

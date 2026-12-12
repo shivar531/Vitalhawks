@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Adapt.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Adapt.io gives you a large B2B database and a prospecting extension. But if you'd rather brief someone and be handed a hand-verified list than search, filter and export it yourself, a done-for-you list may fit better.",
+    "Is your team spending more time searching and exporting in Adapt.io than calling? Adapt gives you a large B2B database and a prospecting extension. If you'd rather brief someone once and be handed a hand-verified list, a done-for-you list may fit better.",
   fairPlay:
     "Adapt.io is a solid B2B contact and company database with a handy browser extension for building lists while you prospect on LinkedIn, backed by firmographic filters and a large record count. For a team that wants a self-serve database and enjoys building its own lists, it's a reasonable choice — and it's well known in the region.",
   stayIf:

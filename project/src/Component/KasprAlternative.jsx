@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Kaspr alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Kaspr is handy for revealing contacts one profile at a time on LinkedIn. But if you need a whole verified list of decision-makers without doing the manual work yourself, a done-for-you service fits better.",
+    "How many hours a week does your team spend revealing contacts one LinkedIn profile at a time? Kaspr is handy for that. If you need a whole verified list of decision-makers without the manual work, a done-for-you service may fit better.",
   fairPlay:
     "Kaspr is a well-liked LinkedIn prospecting tool, offering a browser extension that reveals phone numbers and emails as you browse, plus a freemium plan to start for free. For individual reps and small teams doing hands-on, one-by-one prospecting on LinkedIn, it's a quick and convenient option.",
   stayIf:

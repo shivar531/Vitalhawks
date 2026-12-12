@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you SignalHire alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "SignalHire is quick and recruiter-friendly, with unlimited seats and no per-user fees. But it's built for finding people one at a time — not for handing your sales team a finished, verified list.",
+    "Are your reps finding people one at a time when they need a whole list? SignalHire is quick and recruiter-friendly, with unlimited seats. It isn't built to hand your sales team a finished, verified list, and that is what we do.",
   fairPlay:
     "SignalHire is fast and genuinely well-built for what it does. The extension returns work and personal emails plus mobile numbers in a click, seats are unlimited so whole teams can share a credit pool, and it verifies contacts at the point of reveal. For recruiters and small teams doing profile-by-profile sourcing, it's a practical tool.",
   stayIf:

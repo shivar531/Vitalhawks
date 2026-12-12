@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Cognism alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Cognism is a serious, compliance-first platform with strong phone-verified data. But if you'd rather receive a finished, verified list than run a subscription your team operates, a done-for-you service can fit better.",
+    "Is your team running a data subscription when what you really want is a finished list? Cognism is a serious, compliance-first platform with strong phone-verified data. If you'd rather receive a verified list than operate a tool, a done-for-you service may fit better.",
   fairPlay:
     "Cognism is one of the most respected sales-intelligence platforms in the market. It is known for phone-verified mobile numbers, a strong GDPR and compliance posture, and solid coverage across the US and Europe. For an enterprise that wants a compliant self-serve platform it runs in-house, Cognism is an excellent choice.",
   stayIf:

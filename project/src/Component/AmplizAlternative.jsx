@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Ampliz alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Ampliz offers a self-serve database with real APAC strength. But if you'd rather receive a hand-verified list built to your brief than filter a platform yourself, a done-for-you service fits better.",
+    "Are your reps filtering a platform when they could be calling? Ampliz offers a self-serve database with real APAC strength. If you'd rather receive a hand-verified list built to your brief, a done-for-you service may fit better.",
   fairPlay:
     "Ampliz is a capable B2B data provider with genuine strength in APAC, including specialised intelligence in areas like healthcare. For teams that want a self-serve database platform to search and filter on their own, it's a credible option with good regional coverage.",
   stayIf:

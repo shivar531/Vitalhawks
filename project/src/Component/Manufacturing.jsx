@@ -85,7 +85,7 @@ export default function Manufacturing() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of plant heads,
+          How many plant heads on your current list can you actually reach on the phone? Direct mobile numbers and verified work emails of plant heads,
           operations directors, and quality and engineering leaders at
           industrial manufacturers. Verified by hand, in your inbox by the next
           morning.
@@ -129,9 +129,7 @@ export default function Manufacturing() {
             Why manufacturing is hard to reach
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            The people who decide in manufacturing are the hardest to find in
-            any database — and the easiest to reach once you have the right
-            number.
+            It sounds like the people who decide in manufacturing are the hardest to find in any database, and the easiest to reach once you have the right number.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -325,11 +323,10 @@ export default function Manufacturing() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Need plant heads and R&amp;D leaders in your pipeline?
+              Would it be a bad idea to see 10 plant heads from your own target list first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target and get 10 free verified leads before you pay
-              anything.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

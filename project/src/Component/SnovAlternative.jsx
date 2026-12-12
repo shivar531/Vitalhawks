@@ -8,7 +8,7 @@ const data = {
   description:
     "A done-for-you Snov.io alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Snov.io bundles email finding and cold-email automation in one affordable platform. But if you'd rather be handed a verified list with direct mobile numbers than run searches and sequences yourself, a done-for-you list may fit better.",
+    "Would you rather run searches and sequences yourself, or start with a list that is already checked? Snov.io bundles email finding and cold-email automation in one affordable platform. If you want direct mobile numbers verified by a person, a done-for-you list may fit better.",
   fairPlay:
     "Snov.io is a capable all-in-one for email-led outbound — an email finder, a verifier, drip-campaign automation and a light CRM, all at an accessible price point with a credit-based model. For a small team that wants to find emails and run sequences from a single, affordable tool, it's a sensible pick.",
   stayIf:
