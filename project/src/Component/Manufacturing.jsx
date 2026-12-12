@@ -1,19 +1,27 @@
-import React, { useState } from "react";
+import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
   {
+    q: "How much does a manufacturing contact list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. Tell us the manufacturers and roles you want to reach and we build 10 verified leads to that exact brief for free. Dial the mobiles, check the emails with your own verifier and on LinkedIn, then decide.",
+  },
+  {
     q: "Which manufacturing roles can you reach?",
-    a: "R&D heads, quality heads and QA/QC managers, plant and production heads, procurement and purchase heads, operations directors, and founders or managing directors. We build to the roles you name — including technical decision-makers who rarely sit in generic databases.",
+    a: "Plant heads and production heads, operations directors, quality heads and QA/QC managers, R&D and engineering heads, maintenance and EHS heads, and founders or managing directors. We build to the roles you name, including technical decision-makers who rarely sit in generic databases.",
   },
   {
     q: "Which manufacturing sub-sectors do you cover?",
-    a: "Pharmaceuticals, chemicals, plastics and polymers, textiles, FMCG and food processing, electrical equipment, and industrial machinery — including mid-sized and non-metro manufacturers that global databases cover thinly or miss entirely.",
+    a: "Industrial machinery and equipment, electrical and electronics, automotive components, metals and fabrication, plastics and polymers, chemicals, packaging, textiles, and FMCG and food processing, including mid-sized manufacturers outside the big industrial hubs. For drug makers see our pharmaceutical database; for buying teams see our procurement head database.",
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. In manufacturing especially, plant and R&D leaders are reachable on mobile, not through a switchboard or a generic info@ inbox.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Plant and operations leaders spend their day on the shop floor, so they are reachable on mobile, not through a factory switchboard or a generic info@ inbox.",
   },
   {
     q: "How fast can we get a list?",
@@ -21,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "We guarantee 95% accuracy at delivery. Every contact is researched and checked by hand, not exported from a stale database. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -29,15 +37,32 @@ const faqs = [
   },
 ];
 
-export default function Manufacturing() {
-  const [open, setOpen] = useState(null);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
+const related = [
+  { to: "/pharmaceutical-database", label: "Pharmaceutical database" },
+  { to: "/procurement-head-database", label: "Procurement head database" },
+  { to: "/logistics-database", label: "Logistics database" },
+  { to: "/coo-database", label: "COO database" },
+  { to: "/ceo-database", label: "CEO database" },
+  { to: "/b2b-lead-list-pricing", label: "B2B lead list pricing" },
+  { to: "/Pricing", label: "Pricing" },
+];
+
+export default function Manufacturing() {
   useSeo({
-    title: "B2B Manufacturing Database | VitalHawks",
+    title: "Manufacturing Database | Direct Mobiles of Plant Heads at $1.25",
     description:
-      "Verified manufacturing contacts — direct mobiles and work emails of R&D, quality and plant heads across pharma, chemicals, plastics and textiles.",
+      "Direct mobile numbers of plant, operations and quality heads at US, UK and UAE manufacturers, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
     path: "/manufacturing-database",
-    faqs,
   });
 
 
@@ -52,25 +77,47 @@ export default function Manufacturing() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          B2B manufacturing
+          Manufacturing database for US, UK & UAE,
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            database, built to your ICP.
+            built to your ICP.
           </span>
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Direct mobile numbers and verified work emails of R&amp;D heads,
-          quality heads, and plant leaders across pharma, chemicals, plastics,
-          and textiles. Verified by hand, in your inbox by the next morning.
+          Direct mobile numbers and verified work emails of plant heads,
+          operations directors, and quality and engineering leaders at
+          industrial manufacturers. Verified by hand, in your inbox by the next
+          morning.
         </p>
 
-        <div className="mt-10 flex items-center justify-center">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
+          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
+          <p className="text-gray-300 text-sm leading-relaxed">
+            VitalHawks builds custom lists of manufacturing decision-makers
+            (plant, operations, quality and engineering heads, and owners), led
+            by their direct mobile numbers, for sales teams selling into the US,
+            UK and UAE. Every mobile number and work email is checked by hand,
+            with 95% accuracy at delivery. Wrong mobile numbers are replaced
+            free on paid plans, and US mobiles are checked against the National
+            Do Not Call Registry. It costs $1.25 per verified lead on the
+            3,000-lead plan, and you can get 10 verified leads built to your
+            brief for free first.
+          </p>
+        </div>
+
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a sample list
+            Get 10 free verified leads
+          </Link>
+          <Link
+            to="/Pricing"
+            className="px-6 py-3 rounded-lg border border-white/20 text-sm font-medium text-gray-200 hover:bg-white/5 transition"
+          >
+            See pricing
           </Link>
         </div>
       </section>
@@ -93,7 +140,7 @@ export default function Manufacturing() {
                 Technical leaders aren't online
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                R&amp;D and quality heads spend their day in a plant, not on a
+                Plant and quality heads spend their day on the shop floor, not on a
                 profile page. Databases built by scraping the internet simply
                 don't have them.
               </p>
@@ -135,11 +182,11 @@ export default function Manufacturing() {
                 Decision-maker roles
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ R&amp;D heads and product development leaders</li>
-                <li>→ Quality heads, QA and QC managers</li>
                 <li>→ Plant heads and production heads</li>
-                <li>→ Procurement and purchase heads</li>
-                <li>→ Operations directors</li>
+                <li>→ Operations directors and VPs of manufacturing</li>
+                <li>→ Quality heads, QA and QC managers</li>
+                <li>→ R&amp;D, engineering and product development heads</li>
+                <li>→ Maintenance and EHS heads</li>
                 <li>→ Founders and managing directors</li>
               </ul>
             </div>
@@ -149,13 +196,24 @@ export default function Manufacturing() {
                 Sub-sectors we know
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Pharmaceuticals and formulations</li>
+                <li>→ Industrial machinery and equipment</li>
+                <li>→ Electrical equipment and electronics</li>
+                <li>→ Automotive components, metals and fabrication</li>
+                <li>→ Plastics, polymers and packaging</li>
                 <li>→ Chemicals and specialty chemicals</li>
-                <li>→ Plastics and polymers</li>
-                <li>→ Textiles and apparel manufacturing</li>
-                <li>→ FMCG and food processing</li>
-                <li>→ Electrical equipment and industrial machinery</li>
+                <li>→ Textiles, FMCG and food processing</li>
               </ul>
+              <p className="mt-4 text-gray-500 text-xs leading-relaxed">
+                Selling to drug makers? See the{" "}
+                <Link to="/pharmaceutical-database" className="text-purple-300 underline">
+                  pharmaceutical database
+                </Link>
+                . Selling to buying teams? See the{" "}
+                <Link to="/procurement-head-database" className="text-purple-300 underline">
+                  procurement head database
+                </Link>
+                .
+              </p>
             </div>
           </div>
         </div>
@@ -189,7 +247,7 @@ export default function Manufacturing() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -217,26 +275,45 @@ export default function Manufacturing() {
             Common questions
           </h2>
           <div className="space-y-4">
-            {faqs.map((f, i) => (
-              <div
+            {faqs.map((f) => (
+              <details
                 key={f.q}
-                className="rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-white/10 bg-white/5"
               >
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="w-full flex items-center justify-between text-left px-5 py-4"
-                >
+                <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4">
-                    {open === i ? "−" : "+"}
+                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                    +
                   </span>
-                </button>
-                {open === i && (
-                  <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
-                    {f.a}
-                  </p>
-                )}
-              </div>
+                </summary>
+                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                  {f.a}
+                </p>
+              </details>
+            ))}
+          </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        </div>
+      </section>
+
+      {/* Related lists */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
+            Related lists
+          </h2>
+          <div className="flex flex-wrap gap-3">
+            {related.map((r) => (
+              <Link
+                key={r.to}
+                to={r.to}
+                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+              >
+                {r.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -251,16 +328,16 @@ export default function Manufacturing() {
               Need plant heads and R&amp;D leaders in your pipeline?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target and get 10 free verified leads before you pay
+              anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>
