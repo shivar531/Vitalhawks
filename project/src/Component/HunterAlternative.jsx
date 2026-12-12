@@ -26,6 +26,18 @@ const data = {
   tableNote:
     "Hunter.io details reflect the vendor's publicly published plans and widely reported product behaviour. Hunter publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "August 2026",
+  themPrice: "From $34 a month billed yearly; email only, no phone numbers listed",
+  pricing: {
+    sourceUrl: "https://hunter.io/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Hunter has Free, Starter, Growth, Scale and Enterprise plans.",
+      "Starter is $49 a month ($34 billed yearly) with 2,000 credits, Growth is $149 ($104 yearly) with 10,000, and Scale is $299 ($209 yearly) with 25,000.",
+      "Hunter's pricing page covers finding and verifying email addresses. It does not mention phone numbers.",
+    ],
+    perContact:
+      "So Hunter is an email tool. If you want to call decision-makers, you need the mobile numbers from somewhere else.",
+  },
   faqs: [
     {
       q: "Is VitalHawks a replacement for Hunter?",

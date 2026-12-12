@@ -26,6 +26,18 @@ const data = {
   tableNote:
     "Kaspr details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
   asOf: "July 2026",
+  themPrice: "Starter $49 to $65 and Business $79 to $99 per user a month, depending on billing",
+  pricing: {
+    sourceUrl: "https://www.kaspr.io/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Kaspr has Free, Starter, Business, Enterprise and Organization plans, priced per user.",
+      "In US dollars, Starter is shown at $49 or $65 and Business at $79 or $99 per user a month, depending on billing. Enterprise and Organization are custom.",
+      "Phone credits are capped per user: 5 a month on Free, 100 on Starter and 200 on Business. Enterprise lists unlimited phone credits.",
+    ],
+    perContact:
+      "So a Starter user can reveal up to 100 phone numbers a month. A list of 3,000 decision-makers with mobiles would take many user-months of credits, plus the time to find each person on LinkedIn.",
+  },
   faqs: [
     {
       q: "Is VitalHawks a replacement for Kaspr?",

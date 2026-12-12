@@ -138,6 +138,43 @@ export default function AlternativeLayout({ data }) {
         </div>
       </section>
 
+      {/* How the competitor charges (checked on its own pricing page) */}
+      {data.pricing && (
+        <section className="relative z-10 border-t border-white/10">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
+              How {data.competitor} pricing works
+            </h2>
+            <ul className="text-gray-400 leading-relaxed space-y-3 mb-6">
+              {data.pricing.points.map((pt) => (
+                <li key={pt}>→ {pt}</li>
+              ))}
+            </ul>
+            {data.pricing.perContact && (
+              <p className="text-gray-300 leading-relaxed mb-4">{data.pricing.perContact}</p>
+            )}
+            <p className="text-gray-300 leading-relaxed mb-4">
+              With VitalHawks there are no seats or credits: $1.25 per lead on
+              the 3,000-lead plan, with the direct mobile number and work email
+              included and checked by hand.
+            </p>
+            <p className="text-xs text-gray-500 leading-relaxed">
+              Checked on {data.competitor}'s own{" "}
+              <a
+                href={data.pricing.sourceUrl}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                className="underline"
+              >
+                pricing page
+              </a>{" "}
+              on {data.pricing.checked}. Plans and prices change, so check
+              their page for current figures.
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* The difference */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">

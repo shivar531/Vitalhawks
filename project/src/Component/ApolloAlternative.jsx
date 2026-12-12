@@ -26,7 +26,24 @@ const data = {
   tableNote:
     "Apollo.io details reflect the vendor's publicly published plans and widely reported product behaviour. Apollo.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "July 2026",
+  themPrice: "Per-user plans with pooled credits; prices not listed on its pricing page",
+  pricing: {
+    sourceUrl: "https://www.apollo.io/pricing",
+    checked: "12 December 2026",
+    points: [
+      "Apollo sells per-user plans: Free, Basic, Professional and Custom. Its pricing page does not list per-user prices.",
+      "Credits are Apollo's currency. Depending on the plan, they pay for emails, phone numbers and other features.",
+      "Credits are pooled across the team, granted at the start of each billing cycle, and do not roll over.",
+      "The pricing page does not say how many credits a mobile number costs; it points users to the credit settings in their account.",
+    ],
+    perContact:
+      "So the real cost of a mobile number depends on your plan and how your team spends its credit pool. Work it out from your own account before comparing.",
+  },
   faqs: [
+    {
+      q: "How accurate is Apollo's data compared with yours?",
+      a: "Accuracy varies by market and by record, and any database goes stale as people change jobs. The fair test is to pull the same segment from Apollo and ask us for 10 free verified leads, then run both through the same email verifier and call the mobile numbers yourself.",
+    },
     {
       q: "Is VitalHawks a replacement for Apollo?",
       a: "Not exactly — Apollo is software you operate; VitalHawks is a service that delivers finished lists. Many teams keep a tool like Apollo for sequencing and use us for hand-verified lists with direct mobiles. Others replace it entirely if data was the only reason they subscribed.",

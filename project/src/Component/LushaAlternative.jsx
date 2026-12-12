@@ -26,6 +26,18 @@ const data = {
   tableNote:
     "Lusha details reflect the vendor's publicly published plans and widely reported product behaviour, including its documented credit model where phone reveals cost more credits than emails. Verify current plans on Lusha's website.",
   asOf: "July 2026",
+  themPrice: "From $37.45 per user a month billed yearly; a phone reveal costs 5 credits",
+  pricing: {
+    sourceUrl: "https://www.lusha.com/pricing/",
+    checked: "12 December 2026",
+    points: [
+      "Lusha has Free, Starter, Pro, Premium and Scale plans, priced per user.",
+      "Billed yearly, Starter is $37.45 a month with 400 credits, Pro is $52.45 a month with 600 credits, and Premium is $299.95 a month with 3,400 credits. Billed monthly they are $49.90, $69.90 and $399.90. Scale is custom.",
+      "An email reveal costs 1 credit and a phone number reveal costs 5 credits.",
+    ],
+    perContact:
+      "Our working: on Pro billed yearly, 600 credits cover up to 120 phone reveals a month, about $0.44 per phone reveal if every credit goes on phones. That is before anyone checks whether the number reaches the right person.",
+  },
   faqs: [
     {
       q: "Why would I switch from Lusha for bulk lists?",
