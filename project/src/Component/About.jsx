@@ -6,9 +6,9 @@ import useSeo from "../utils/useSeo";
 
 export default function About() {
   useSeo({
-    title: "About VitalHawks | Hand-Verified B2B Mobile Number Lists",
+    title: "About VitalHawks | Founded by Shiva Rathi, Gurugram",
     description:
-      "VitalHawks builds custom B2B prospect lists around hand-verified direct mobile numbers and work emails of decision-makers, for sales teams in the US, UK and UAE.",
+      "Why Shiva Rathi started VitalHawks in Gurugram: hand-verified direct mobile numbers and work emails of decision-makers for sales teams in the US, UK and UAE.",
     path: "/about",
   });
 
@@ -63,10 +63,12 @@ export default function About() {
             variants={fadeIn}
             className="text-base sm:text-xl md:text-2xl max-w-3xl mx-auto opacity-90"
           >
-            VitalHawks builds custom B2B prospect lists around hand-verified
-            direct mobile numbers of decision-makers, with work emails alongside,
-            for sales teams in the US, UK and UAE. You can test 10 free verified
-            leads for your own segment before you pay anything.
+            How much of your sales team's week goes into finding people to
+            call, instead of calling them? VitalHawks builds custom B2B
+            prospect lists around hand-verified direct mobile numbers of
+            decision-makers, with work emails alongside, for sales teams in the
+            US, UK and UAE. You can test 10 free verified leads for your own
+            segment before you pay anything.
           </motion.p>
         </div>
       </section>
@@ -80,7 +82,7 @@ export default function About() {
           variants={fadeIn}
           className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8 text-[#0e2338]"
         >
-          Our Story & Vision
+          Why I started VitalHawks
         </motion.h2>
         <motion.p
           initial="hidden"
@@ -89,18 +91,22 @@ export default function About() {
           variants={fadeIn}
           className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto"
         >
-          At VitalHawks, we noticed a common challenge in every sales-driven
-          business: your sales team spends hours searching for the right contacts
-          instead of closing deals. Researching leads, verifying emails, and
-          preparing prospects might seem like part of sales, but in reality, it’s a
-          time-consuming task that often distracts your team from high-impact
-          revenue activities.
+          I started VitalHawks after years around B2B contact data, watching
+          good sales teams dial numbers that went nowhere and send to emails
+          marked &quot;verified&quot; that still bounced. Their reps and domains
+          paid the price, not the data vendor. That is why every mobile number
+          and email on our lists is checked by a person before it reaches you.
           <br />
           <br />
-          That’s why we created VitalHawks. Our vision is to empower businesses
-          with the most accurate B2B data and provide backend research support, so
-          your sales and marketing teams can focus on what truly matters: connecting
-          with potential customers, building relationships, and driving revenue.
+          If your reps spend their mornings researching prospects instead of
+          talking to them, that time is gone for good. Our job is to take the
+          research off their desk, so the hours go into conversations.
+          <br />
+          <br />
+          <span className="text-base text-gray-600">
+            Shiva Rathi, founder. VitalHawks is based in Gurugram, Haryana,
+            India.
+          </span>
         </motion.p>
       </section>
 
@@ -113,7 +119,7 @@ export default function About() {
           variants={fadeIn}
           className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 lg:mb-14 text-[#0e2338]"
         >
-          Why We Exist
+          What you can expect from us
         </motion.h2>
         <div className="grid gap-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 md:grid-cols-2 lg:grid-cols-4 max-w-7xl mx-auto">
           {reasons.map((reason, i) => (
@@ -145,7 +151,7 @@ export default function About() {
           variants={fadeIn}
           className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#0e2338] mb-6"
         >
-          Our Promise
+          What we won't do
         </motion.h2>
         <motion.p
           initial="hidden"
@@ -154,9 +160,10 @@ export default function About() {
           variants={fadeIn}
           className="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed"
         >
-          We are more than a data provider. We are a partner in your growth, helping
-          you save time, reach the right prospects, and maximize your revenue
-          potential.
+          We won't ask you to take our word for the data. Tell us who you want
+          to reach, check 10 free leads with your own phone, verifier and
+          LinkedIn, and decide for yourself whether the list is worth paying
+          for.
         </motion.p>
       </section>
 
@@ -174,7 +181,7 @@ export default function About() {
             variants={fadeIn}
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-8"
           >
-            Connect With Us
+            Would it be a bad idea to test it on your own market?
           </motion.h2>
           <motion.p
             initial="hidden"
@@ -183,8 +190,9 @@ export default function About() {
             variants={fadeIn}
             className="text-lg mb-6 lg:mb-10 max-w-2xl mx-auto opacity-90"
           >
-            Ready to build a stronger, smarter sales pipeline? Let’s make it happen
-            together.
+            Send us the roles, industry and country you sell into. We build 10
+            verified leads to that brief for free, and you judge them
+            yourself.
           </motion.p>
           <Link
             to="/SampleList"

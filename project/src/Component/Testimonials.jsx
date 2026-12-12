@@ -60,11 +60,35 @@ const testimonials = [
   },
 ];
 
+// Moved here from the old /Client page when it was merged into /testimonials.
+const shortQuotes = [
+  {
+    quote:
+      "Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.",
+    by: "Sales Head, IT company",
+  },
+  {
+    quote:
+      "We needed founder, co-founder and CFO contacts, and we loved the accuracy of VitalHawks' data. Around 94% of the contacts were accurate, which is pretty solid.",
+    by: "Marketing Head",
+  },
+  {
+    quote:
+      "Paying for two separate subscriptions, one for emails and another for mobile numbers, was a pain. With VitalHawks we get both in one place, and my team and I can breathe easier.",
+    by: "Founder, small real estate company",
+  },
+  {
+    quote:
+      "In all the noise around AI, a decent service like VitalHawks stands out when we need the most accurate data on a very specific target.",
+    by: "Tech founder",
+  },
+];
+
 export default function Testimonials() {
   useSeo({
-    title: "Client Testimonials | VitalHawks",
+    title: "Clients & Testimonials | VitalHawks",
     description:
-      "What B2B teams say about working with VitalHawks — verified contact data, understood briefs, and lists that land right the first time.",
+      "The B2B teams that use VitalHawks and what they say about the data: hand-verified direct mobiles and work emails, built to their exact target.",
     path: "/testimonials",
   });
 
@@ -75,20 +99,21 @@ export default function Testimonials() {
       {/* Hero */}
       <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
-          Testimonials
+          Clients &amp; testimonials
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          What our clients
+          Who we work with,
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            actually say.
+            and what they say.
           </span>
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Real words from real B2B teams — the ones who keep coming back,
-          project after project.
+          Have you bought a list before that looked great in the sample and
+          fell apart on the first day of calling? So had most of the teams
+          below, before they tried us.
         </p>
 
         <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
@@ -163,6 +188,24 @@ export default function Testimonials() {
         </div>
       </section>
 
+      {/* Short quotes (from the old Clients page) */}
+      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {shortQuotes.map((t) => (
+            <figure
+              key={t.by}
+              className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 flex flex-col justify-between"
+            >
+              <blockquote className="text-lg text-gray-200 leading-relaxed">
+                <span className="text-purple-400 text-3xl leading-none mr-1">&ldquo;</span>
+                {t.quote}
+              </blockquote>
+              <figcaption className="mt-6 text-sm text-gray-400">{t.by}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
       {/* Why they stay */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -171,8 +214,8 @@ export default function Testimonials() {
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
             Most contact data is a one-time purchase people regret. Our clients
-            return project after project — some have been with us for over a
-            year.
+            return project after project, and some have been with us for over a
+            year. Here is what they tell us keeps them coming back.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -222,8 +265,12 @@ export default function Testimonials() {
       {/* Logos */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-6">
-            TRUSTED BY
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
+            Teams that use VitalHawks
+          </h2>
+          <p className="text-gray-400 max-w-2xl mb-8">
+            Telecom, media, finance, real estate, SaaS, scientific instruments
+            and education: 7+ industries, with 95% accuracy at delivery.
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
@@ -257,8 +304,8 @@ export default function Testimonials() {
             Worked with us?
           </h2>
           <p className="text-gray-400 mb-6 max-w-xl mx-auto">
-            We'd genuinely value your feedback — it takes 60 seconds and helps
-            other teams decide.
+            Would you be against leaving a short review? It takes about a
+            minute and helps other teams decide.
           </p>
           <a
             href="https://g.page/r/CVNRP8ShhShwEBM/review"
@@ -277,11 +324,11 @@ export default function Testimonials() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Want a list that lands right the first time?
+              Would it be a bad idea to check 10 leads before you decide?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target and get 10 free verified leads before you
-              pay anything.
+              Tell us your target and get 10 free verified leads. Call them,
+              verify them, and judge the data for yourself.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

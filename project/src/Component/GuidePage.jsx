@@ -84,16 +84,26 @@ function Section({ s }) {
         )}
         {s.links && (
           <div className="mt-6 flex flex-wrap gap-3">
-            {s.links.map((l) => (
-              <Link
-                key={l.path}
-                to={l.path}
-                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
-              >
-                {l.name}
-                {l.note ? <span className="text-gray-500"> · {l.note}</span> : null}
-              </Link>
-            ))}
+            {s.links.map((l) => {
+              const cls =
+                "px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition";
+              const inner = (
+                <>
+                  {l.name}
+                  {l.note ? <span className="text-gray-500"> · {l.note}</span> : null}
+                </>
+              );
+              // Outside sources (e.g. a regulator's page) open in a new tab.
+              return /^https?:\/\//.test(l.path) ? (
+                <a key={l.path} href={l.path} target="_blank" rel="noopener noreferrer nofollow" className={cls}>
+                  {inner}
+                </a>
+              ) : (
+                <Link key={l.path} to={l.path} className={cls}>
+                  {inner}
+                </Link>
+              );
+            })}
           </div>
         )}
       </div>

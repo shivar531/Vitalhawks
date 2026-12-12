@@ -85,29 +85,20 @@ export const pages = [
   {
     path: '/about',
     lastmod: '2026-12-12',
-    title: 'About VitalHawks | Hand-Verified B2B Mobile Number Lists',
+    title: 'About VitalHawks | Founded by Shiva Rathi, Gurugram',
     description:
-      'VitalHawks builds custom B2B prospect lists around hand-verified direct mobile numbers and work emails of decision-makers, for sales teams in the US, UK and UAE. 95% accuracy at delivery.',
+      'Why Shiva Rathi started VitalHawks in Gurugram: hand-verified direct mobile numbers and work emails of decision-makers for sales teams in the US, UK and UAE.',
     priority: '0.6',
     changefreq: 'monthly',
   },
 
   // --- trust ---------------------------------------------------------------
   {
-    path: '/Client',
-    lastmod: '2026-12-12',
-    title: 'Our Clients | VitalHawks',
-    description:
-      'The sales and marketing teams that rely on VitalHawks for verified decision-maker contact data.',
-    priority: '0.6',
-    changefreq: 'monthly',
-  },
-  {
     path: '/testimonials',
     lastmod: '2026-12-12',
-    title: 'Client Testimonials | VitalHawks',
+    title: 'Clients & Testimonials | VitalHawks',
     description:
-      'What clients say about working with VitalHawks — data accuracy, turnaround time, and how our contact lists perform in real outbound campaigns.',
+      'The B2B teams that use VitalHawks and what they say about the data: hand-verified direct mobiles and work emails, built to their exact target.',
     priority: '0.6',
     changefreq: 'monthly',
   },
@@ -116,7 +107,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Privacy Policy | VitalHawks',
     description:
-      'How VitalHawks collects, processes and protects data, aligned with CCPA, GDPR and DPDP requirements.',
+      'How VitalHawks handles personal data under GDPR, UK GDPR and PECR, CCPA, the UAE PDPL and India\'s DPDP Act, including US DNC and UK TPS/CTPS checks.',
     priority: '0.3',
     changefreq: 'yearly',
   },
@@ -300,11 +291,29 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/b2b-data-saudi-arabia',
+    lastmod: '2026-12-12',
+    title: "Saudi Arabia B2B Lead Lists, Direct Mobiles | VitalHawks",
+    description:
+      "Custom B2B lists for Riyadh, Jeddah and the rest of Saudi Arabia, built around hand-verified direct mobile numbers of decision-makers, with work emails. $1.25 a lead, 10 free.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-cold-calling-mobile-rules',
+    lastmod: '2026-12-12',
+    title: "Can You Cold Call Cell Phones B2B? US Rules for 2026 | VitalHawks",
+    description:
+      "When a B2B cold call to a US mobile is allowed, what the TCPA and Do Not Call rules cover, and what changed on 25 November 2026. Plain words, not legal advice.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/b2b-data-uk',
     lastmod: '2026-12-12',
-    title: "UK B2B Lead Lists, Direct Mobiles $1.25 | VitalHawks",
+    title: "UK B2B Lead Lists, TPS/CTPS-Checked Mobiles | VitalHawks",
     description:
-      "Custom UK B2B lists built around hand-verified direct mobile numbers of decision-makers, with work emails, by industry, region and job title. $1.25 a lead, 10 free leads.",
+      "Custom UK B2B lists built around hand-verified direct mobile numbers of decision-makers, checked against TPS and CTPS, with work emails. $1.25 a lead, 10 free leads.",
     priority: '0.8',
     changefreq: 'monthly',
   },
@@ -365,9 +374,9 @@ export const pages = [
   {
     path: '/lead-lists-for-agencies',
     lastmod: '2026-12-12',
-    title: "Lead Lists for Agencies, Built per Client | VitalHawks",
+    title: "White-Label Lead Lists for Agencies, Built per Client | VitalHawks",
     description:
-      "Agencies running outbound get a separate list for each client, with direct mobiles and verified work emails. $1.25 per lead, no seats, 10 free leads to test.",
+      "A separate list for each client, with direct mobiles and verified work emails, white-label on request. $1.25 per lead, no seats, 10 free leads to test.",
     priority: '0.7',
     changefreq: 'monthly',
   },
