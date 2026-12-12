@@ -3,6 +3,7 @@
 
 import React, { useState } from "react";
 import useSeo from "../utils/useSeo";
+import serviceSchema from "../utils/serviceSchema";
 import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard } from "react-icons/fi";
 import Plan from "./Plan";
 import { Link } from "react-router-dom";
@@ -327,8 +328,8 @@ export default function Pricing() {
       {/* Two ways to start */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:p-5 sm:p-6 lg:p-8 lg:p-10">
 
-        <Link
-          to="/Plan"
+        <a
+          href="#plans"
           className="block rounded-2xl border border-white/10 bg-white/5 p-6 lg:p-8 hover:border-purple-500/40 transition"
         >
           <p className="text-xs tracking-[0.25em] text-purple-400 mb-3">
@@ -340,7 +341,7 @@ export default function Pricing() {
           <p className="text-gray-400 text-sm leading-relaxed">
             One-off lists, or ongoing monthly delivery of verified contacts.
           </p>
-        </Link>
+        </a>
 
         <Link
           to="/SampleList"
@@ -518,6 +519,10 @@ export default function Pricing() {
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+    />
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
     />
 
     {/* CTA */}

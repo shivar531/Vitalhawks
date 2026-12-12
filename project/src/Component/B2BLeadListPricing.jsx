@@ -1,5 +1,6 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
+import serviceSchema from "../utils/serviceSchema";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
 
@@ -112,6 +113,10 @@ export default function B2BLeadListPricing() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
