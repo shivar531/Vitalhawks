@@ -36,6 +36,14 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/lead-generation',
+    title: 'B2B Lead Generation: First Calls With Your Potential Customers | VitalHawks',
+    description:
+      'Getting the first call is the hardest part of B2B sales. VitalHawks helps you get that first call with your potential customer, and helps your team walk in ready.',
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/creative-services',
     title: 'CRM & ABM Creatives | Infographic Images for Campaigns | VitalHawks',
     description:

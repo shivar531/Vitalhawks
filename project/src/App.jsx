@@ -35,6 +35,7 @@ const CMODatabase = lazy(() => import('./Component/CMODatabase.jsx'));
 const SalesHeadDatabase = lazy(() => import('./Component/SalesHeadDatabase.jsx'));
 const COODatabase = lazy(() => import('./Component/COODatabase.jsx'));
 const CreativeServices = lazy(() => import('./Component/CreativeServices.jsx'));
+const LeadGeneration = lazy(() => import('./Component/LeadGeneration.jsx'));
 const DoneForYouLists = lazy(() => import('./Component/DoneForYouLists.jsx'));
 const BuyB2BLeadList = lazy(() => import('./Component/BuyB2BLeadList.jsx'));
 const B2BDataUAE = lazy(() => import('./Component/B2BDataUAE.jsx'));
@@ -76,6 +77,7 @@ export function AppShell() {
             <Route path="/Client" element={<Client />} />
             <Route path="/Pricing" element={<Pricing />} />
             <Route path="/creative-services" element={<CreativeServices />} />
+            <Route path="/lead-generation" element={<LeadGeneration />} />
             <Route path="/Plan" element={<Plan />} />
             <Route path="/Popupform" element={<Popupform />} />
             <Route path="/SampleList" element={<SampleList />} />
