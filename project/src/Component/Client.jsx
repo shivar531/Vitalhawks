@@ -138,7 +138,7 @@ export default function Clients() {
 
       {/* Testimonials */}
       <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {[
             {
               quote:
@@ -154,6 +154,11 @@ export default function Clients() {
               quote:
                 "Paying for two separate subscriptions, one for emails and another for mobile numbers, was a pain. With VitalHawks we get both in one place, and my team and I can breathe easier.",
               by: "Founder, small real estate company",
+            },
+            {
+              quote:
+                "In all the noise around AI, a decent service like VitalHawks stands out when we need the most accurate data on a very specific target.",
+              by: "Tech founder",
             },
           ].map((t, i) => (
             <motion.figure
