@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
@@ -240,6 +241,34 @@ export default function FinancialServices() {
         </div>
       </section>
 
+      {/* Roles */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
+            Roles you can target in financial services
+          </h2>
+          <p className="text-gray-400 max-w-2xl mb-8">
+            Pick the titles that sign off on what you sell. Each contact comes
+            with a direct mobile number and a verified work email.
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { role: "CFOs and finance heads", note: "Budget owners for finance software, audit and advisory services." },
+              { role: "Financial controllers", note: "Run reporting, close and accounts payable, and pick the tools for it." },
+              { role: "Heads of lending", note: "Own loan products, credit operations and lending platforms." },
+              { role: "Compliance and risk heads", note: "Buy KYC, AML, regulatory reporting and risk tools." },
+              { role: "Founders and CEOs", note: "Make the call at fintechs, smaller lenders and advisory firms." },
+              { role: "CIOs and CTOs", note: "Choose core banking, data and security vendors." },
+            ].map((r) => (
+              <li key={r.role} className="rounded-xl border border-white/10 bg-white/5 p-5">
+                <p className="font-medium text-gray-200">{r.role}</p>
+                <p className="mt-2 text-sm text-gray-400 leading-relaxed">{r.note}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -291,6 +320,17 @@ export default function FinancialServices() {
           </div>
         </div>
       </section>
+
+      <RelatedGuides
+        heading="Related lists"
+        links={[
+          { name: "CFO database", path: "/cfo-database" },
+          { name: "CEO database", path: "/ceo-database" },
+          { name: "Insurance contact data", path: "/insurance-contact-data" },
+          { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
+          { name: "Pricing", path: "/Pricing" },
+        ]}
+      />
     </div>
   );
 }

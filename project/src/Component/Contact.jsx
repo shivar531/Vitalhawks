@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import useSeo from "../utils/useSeo";
+import { Link } from "react-router-dom";
 import { FiMail, FiVideo } from "react-icons/fi";
 import emailjs from "@emailjs/browser";
 
@@ -145,6 +146,16 @@ export default function ContactPage() {
             <p className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10 max-w-md">
               Tell us who you need to reach. We'll build a verified list of
               direct mobile numbers and emails — delivered within 48 hours.
+            </p>
+
+            <p className="text-gray-300 text-base mb-6 lg:mb-10 max-w-md">
+              VitalHawks builds custom, hand-verified B2B lead lists for teams
+              selling into the US, UK and UAE, at $1.25 per lead on the
+              3,000-lead plan. Not ready to order? Start with{" "}
+              <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+                10 free verified leads
+              </Link>
+              .
             </p>
 
             {/* BOOK A CALL CARD */}

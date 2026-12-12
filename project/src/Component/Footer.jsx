@@ -10,6 +10,7 @@ const mainLinks = [
   { name: "Plans & packages", path: "/Pricing#plans" },
   { name: "Get 10 free leads", path: "/SampleList" },
   { name: "Industries", path: "/Industries" },
+  { name: "Lead generation", path: "/lead-generation" },
   { name: "Clients", path: "/Client" },
   { name: "Testimonials", path: "/testimonials" },
   { name: "Contact", path: "/Contact" },
