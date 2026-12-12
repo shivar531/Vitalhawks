@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 // Answer-first page for "buy custom B2B lead list".
 // FAQ answers are always in the HTML (details/summary) and FAQPage JSON-LD is
@@ -257,6 +258,15 @@ export default function BuyB2BLeadList() {
           </div>
         </div>
       </section>
+      <RelatedGuides
+        links={[
+          { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+          { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+          { name: "UK B2B lead lists", path: "/b2b-data-uk" },
+          { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
+        ]}
+      />
     </div>
   );
 }

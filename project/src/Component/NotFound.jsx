@@ -1,15 +1,30 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Home } from "lucide-react";
 
 const helpfulLinks = [
   { label: "Pricing", to: "/Pricing" },
   { label: "Industries", to: "/Industries" },
-  { label: "Free sample list", to: "/SampleList" },
+  { label: "Get 10 free verified leads", to: "/SampleList" },
   { label: "Contact us", to: "/Contact" },
 ];
 
 export default function NotFound() {
+  // Unknown URLs are served with the app shell, so tell search engines not to
+  // index them as copies of the home page.
+  useEffect(() => {
+    document.title = "Page not found | VitalHawks";
+    let robots = document.head.querySelector('meta[name="robots"]');
+    if (!robots) {
+      robots = document.createElement("meta");
+      robots.setAttribute("name", "robots");
+      document.head.appendChild(robots);
+    }
+    robots.setAttribute("content", "noindex, follow");
+    const canonical = document.head.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.parentNode.removeChild(canonical);
+  }, []);
+
   return (
     <section className="relative bg-[#050507] text-white overflow-hidden min-h-[80vh] flex items-center">
       {/* Background glow */}

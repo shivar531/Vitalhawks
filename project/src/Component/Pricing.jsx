@@ -7,6 +7,7 @@ import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, Fi
 import Plan from "./Plan";
 import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
+import RelatedGuides from "./RelatedGuides";
 export default function Pricing() {
   useSeo({
     title: "Pricing | Verified B2B Contact Data | VitalHawks",
@@ -212,7 +213,9 @@ export default function Pricing() {
 </section>
 
     {/* PLANS */}
-    <Plan />
+    <div id="plans">
+      <Plan />
+    </div>
 
     <section className="bg-[#050507] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14 text-white">
   <div className="max-w-7xl mx-auto">
@@ -520,6 +523,14 @@ export default function Pricing() {
   </div>
 </section>
 
+      <RelatedGuides
+        links={[
+          { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+          { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+          { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+        ]}
+      />
     </>
   );
 }

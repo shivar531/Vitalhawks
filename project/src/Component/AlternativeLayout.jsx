@@ -89,9 +89,10 @@ export default function AlternativeLayout({ data }) {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Looking for a<br />
+          {data.competitor} alternative
+          <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            {data.competitor} alternative?
+            with hand-verified direct mobiles
           </span>
         </h1>
 
@@ -236,6 +237,26 @@ export default function AlternativeLayout({ data }) {
 
           <p className="text-xs text-gray-600 mt-4 leading-relaxed">
             {data.tableNote}
+          </p>
+
+          <p className="text-sm text-gray-400 mt-6 leading-relaxed">
+            Related guides:{" "}
+            <Link to="/b2b-mobile-number-list" className="text-purple-300 underline">
+              buy a B2B mobile number list
+            </Link>
+            ,{" "}
+            <Link to="/done-for-you-lead-lists" className="text-purple-300 underline">
+              done-for-you lead lists
+            </Link>
+            ,{" "}
+            <Link to="/custom-lead-list-vs-database" className="text-purple-300 underline">
+              custom list vs B2B database
+            </Link>{" "}
+            and{" "}
+            <Link to="/b2b-lead-list-pricing" className="text-purple-300 underline">
+              B2B lead list pricing
+            </Link>
+            .
           </p>
         </div>
       </section>

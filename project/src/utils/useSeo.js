@@ -1,12 +1,17 @@
 import { useEffect } from "react";
+// seo-pages.mjs is the single source for every page title and description,
+// so the browser shows the same title Google sees in the prerendered HTML.
+import { pages } from "../../scripts/seo-pages.mjs";
+
+const PAGE_BY_PATH = Object.fromEntries(pages.map((p) => [p.path, p]));
 
 const SITE = "https://www.vitalhawks.com";
 
+const HOME = PAGE_BY_PATH["/"];
+
 const DEFAULTS = {
-  title:
-    "VitalHawks | Verified B2B Contact Data — Direct Mobiles & Work Emails",
-  description:
-    "VitalHawks delivers verified B2B decision-maker contact data — direct mobile numbers and work emails with 95% accuracy, delivered within 48 hours. Built for sales, SDR, and marketing teams.",
+  title: HOME.title,
+  description: HOME.description,
   url: SITE + "/",
   image: SITE + "/og-image.png",
 };
@@ -40,16 +45,22 @@ function setLink(rel, href) {
 /**
  * Sets page-specific SEO metadata: title, description, canonical,
  * Open Graph, Twitter cards, robots, and optional FAQ schema.
- * Restores site defaults when the page unmounts.
+ * Title and description come from seo-pages.mjs when the path is listed there.
  */
-export default function useSeo({ title, description, path, faqs }) {
+export default function useSeo({ title: fallbackTitle, description: fallbackDescription, path, faqs, noindex }) {
+  const cfg = PAGE_BY_PATH[path];
+  const title = cfg?.title || fallbackTitle;
+  const description = cfg?.description || fallbackDescription;
+  const robots = noindex || cfg?.noindex ? "noindex, follow" : "index, follow";
+
   useEffect(() => {
     const url = SITE + path;
 
     document.title = title;
     setMeta('meta[name="description"]', "content", description);
     setLink("canonical", url);
-    setMeta('meta[name="robots"]', "content", "index,follow");
+    setMeta('meta[name="robots"]', "content", robots);
+    setMeta('meta[property="og:site_name"]', "content", "VitalHawks");
 
     setMeta('meta[property="og:title"]', "content", title);
     setMeta('meta[property="og:description"]', "content", description);
@@ -78,27 +89,24 @@ export default function useSeo({ title, description, path, faqs }) {
       document.head.appendChild(script);
     }
 
+    // On unmount, set the tags of the page the visitor moved to (from
+    // seo-pages.mjs), so pages without their own useSeo still get the
+    // right title instead of the one from the page before.
     return () => {
-      document.title = DEFAULTS.title;
-      setMeta('meta[name="description"]', "content", DEFAULTS.description);
-      setLink("canonical", DEFAULTS.url);
-
-      setMeta('meta[property="og:title"]', "content", "VitalHawks | Verified B2B Contact Data");
-      setMeta(
-        'meta[property="og:description"]',
-        "content",
-        "Direct mobile numbers and verified work emails of decision-makers — 95% accuracy, delivered in 48 hours."
-      );
-      setMeta('meta[property="og:url"]', "content", DEFAULTS.url);
-
-      setMeta('meta[name="twitter:title"]', "content", "VitalHawks | Verified B2B Contact Data");
-      setMeta(
-        'meta[name="twitter:description"]',
-        "content",
-        "Direct mobile numbers and verified work emails of decision-makers — 95% accuracy, delivered in 48 hours."
-      );
-
+      const next = PAGE_BY_PATH[window.location.pathname];
+      const nextTitle = next?.title || DEFAULTS.title;
+      const nextDescription = next?.description || DEFAULTS.description;
+      const nextUrl = next ? SITE + next.path : DEFAULTS.url;
+      document.title = nextTitle;
+      setMeta('meta[name="description"]', "content", nextDescription);
+      setLink("canonical", nextUrl);
+      setMeta('meta[property="og:title"]', "content", nextTitle);
+      setMeta('meta[property="og:description"]', "content", nextDescription);
+      setMeta('meta[property="og:url"]', "content", nextUrl);
+      setMeta('meta[name="twitter:title"]', "content", nextTitle);
+      setMeta('meta[name="twitter:description"]', "content", nextDescription);
+      setMeta('meta[name="robots"]', "content", next?.noindex ? "noindex, follow" : "index, follow");
       if (script && script.parentNode) script.parentNode.removeChild(script);
     };
-  }, [title, description, path, faqs]);
+  }, [title, description, path, faqs, robots]);
 }

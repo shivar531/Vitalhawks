@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/Plan",
+      "destination": "/Pricing#plans",
+      "permanent": true
+    },
+    {
       "source": "/apollo-alternative-india",
       "destination": "/apollo-alternative",
       "permanent": true

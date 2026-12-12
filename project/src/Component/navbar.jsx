@@ -120,6 +120,12 @@ export default function Navbar() {
               <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full"></span>
             </NavLink>
           ))}
+          <NavLink
+            to="/SampleList"
+            className="ml-2 px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-xs tracking-[0.12em] uppercase hover:opacity-90 transition"
+          >
+            Get 10 free leads
+          </NavLink>
         </nav>
         {/* Mobile Icon */}
         <button
@@ -134,7 +140,7 @@ export default function Navbar() {
       {/* Mobile Menu */}
       <div
         className={`md:hidden overflow-hidden transition-all duration-300 ${
-          isOpen ? "max-h-[32rem] opacity-100 mt-3" : "max-h-0 opacity-0"
+          isOpen ? "max-h-[36rem] opacity-100 mt-3" : "max-h-0 opacity-0"
         }`}
       >
         <nav className="rounded-2xl bg-black/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)] p-3">
@@ -181,6 +187,13 @@ export default function Navbar() {
               {item.name}
             </NavLink>
           ))}
+          <NavLink
+            to="/SampleList"
+            onClick={() => setIsOpen(false)}
+            className="block mt-2 rounded-xl px-4 py-3 text-sm tracking-[0.12em] uppercase text-center text-white bg-gradient-to-r from-purple-500 to-indigo-500"
+          >
+            Get 10 free leads
+          </NavLink>
         </nav>
       </div>
     </header>

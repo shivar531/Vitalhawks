@@ -198,13 +198,13 @@ async function writePage(page, indexable) {
 // --- sitemap ---------------------------------------------------------------
 
 function writeSitemap(indexable) {
-  const today = new Date().toISOString().split('T')[0]
-
+  // lastmod only where seo-pages.mjs gives the date the page content really
+  // changed. A build date on every URL teaches Google to ignore lastmod.
   const urls = indexable
     .map((page) => {
+      const lastmod = page.lastmod ? `\n    <lastmod>${escapeHtml(page.lastmod)}</lastmod>` : ''
       return `  <url>
-    <loc>${escapeHtml(urlFor(page))}</loc>
-    <lastmod>${today}</lastmod>
+    <loc>${escapeHtml(urlFor(page))}</loc>${lastmod}
     <changefreq>${page.changefreq || 'monthly'}</changefreq>
     <priority>${page.priority || '0.8'}</priority>
   </url>`
