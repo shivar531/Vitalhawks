@@ -426,6 +426,14 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/ecommerce-database',
+    title: 'Ecommerce & D2C Brands Database | Direct Mobiles of Founders',
+    description:
+      'Direct mobile numbers of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
 
   // --- competitor comparison pages (batch 3) -------------------------------
   {
