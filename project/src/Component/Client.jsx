@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 // Client logos
 import logoFinfinity from "./photos/Finfinitylogo.png";
 import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoPolicy from "./photos/policylogo.png";
+import logoRedington from "./photos/redingtonlogo.png";
 import logoHindustan from "./photos/Hindustanlogo.png";
 import anton from "./photos/anton1.png";
 import returnofidea from "./photos/returnofidea.jpg";
@@ -32,9 +32,8 @@ export default function Clients() {
   const clients = [
     { name: "Jio" },
     { name: "Hindustan Times", logo: logoHindustan },
-    { name: "Policy Bazaar", logo: logoPolicy },
     { name: "Anton Paar", logo: anton },
-    { name: "Redington" },
+    { name: "Redington", logo: logoRedington },
     { name: "Moneyview" },
     { name: "Gallabox" },
     { name: "Cordiso" },
