@@ -311,6 +311,7 @@ export default function DoneForYouLists() {
           { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
           { name: "Lead generation & appointment setting", path: "/lead-generation" },
+          { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },
         ]}
       />
     </div>

@@ -318,6 +318,51 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/direct-dial-vs-mobile',
+    lastmod: '2026-12-12',
+    title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
+    description:
+      "What a direct dial, a direct mobile and a switchboard number each reach, which one gets you the decision-maker, and how to check a phone list before you buy.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/how-to-build-a-prospect-list',
+    lastmod: '2026-12-12',
+    title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
+    description:
+      "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-contact-lists-by-role',
+    lastmod: '2026-12-12',
+    title: "B2B Contact Lists by Job Title, with Mobiles | VitalHawks",
+    description:
+      "Contact lists of CEOs, CFOs, CIOs, CMOs, COOs, HR, procurement and sales heads, each with a direct mobile and work email. $1.25 a lead, 10 free to test.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/waterfall-enrichment-vs-hand-verified',
+    lastmod: '2026-12-12',
+    title: "Waterfall Enrichment vs Hand-Verified Data | VitalHawks",
+    description:
+      "Waterfall enrichment fills in more rows; hand verification checks each mobile and email is right. How they differ and how to test both before you buy.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/lead-lists-for-agencies',
+    lastmod: '2026-12-12',
+    title: "Lead Lists for Agencies, Built per Client | VitalHawks",
+    description:
+      "Agencies running outbound get a separate list for each client, with direct mobiles and verified work emails. $1.25 per lead, no seats, 10 free leads to test.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/custom-lead-list-vs-database',
     lastmod: '2026-12-12',
     title: "Custom Lead List vs B2B Database: Which Fits? | VitalHawks",
