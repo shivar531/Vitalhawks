@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 // Answer-first page for buyers of UK B2B prospect data.
 // FAQ answers are always in the HTML and FAQPage JSON-LD is rendered inline,
@@ -265,6 +266,14 @@ export default function B2BDataUK() {
           </Link>
         </div>
       </section>
+      <RelatedGuides
+        links={[
+          { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
+          { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+          { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+          { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+        ]}
+      />
     </div>
   );
 }

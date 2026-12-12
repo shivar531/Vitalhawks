@@ -1,8 +1,17 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { FaCheckCircle } from "react-icons/fa";
+import { Link } from "react-router-dom";
+import useSeo from "../utils/useSeo";
 
 export default function About() {
+  useSeo({
+    title: "About VitalHawks | Hand-Verified B2B Mobile Number Lists",
+    description:
+      "VitalHawks builds custom B2B prospect lists around hand-verified direct mobile numbers and work emails of decision-makers, for sales teams in the US, UK and UAE.",
+    path: "/about",
+  });
+
   const fadeIn = {
     hidden: { opacity: 0, y: 50 },
     visible: (i = 1) => ({
@@ -14,20 +23,20 @@ export default function About() {
 
   const reasons = [
     {
-      title: "Accuracy is Everything",
-      desc: "Verified emails and mobile numbers of real decision-makers.",
+      title: "Direct mobiles first",
+      desc: "Every list is built around the direct mobile numbers of decision-makers, with verified work emails alongside.",
     },
     {
-      title: "Time-Saving Support",
-      desc: "We handle the heavy research work, letting your team focus on sales.",
+      title: "Checked by a person",
+      desc: "Each contact is researched and verified by hand before delivery, with 95% accuracy at delivery.",
     },
     {
-      title: "Boost Sales Effectiveness",
-      desc: "Too many tasks reduce efficiency — we streamline operations for better results.",
+      title: "Simple pricing",
+      desc: "$1.25 per verified lead on the 3,000-lead plan, in USD. No seats, credits or annual contract.",
     },
     {
-      title: "Tailored for Your Business",
-      desc: "We adapt to your industry, target audience, and specific sales goals.",
+      title: "Built to your ICP",
+      desc: "Industry, job titles, company size and location set by you, for teams in the US, UK and UAE.",
     },
   ];
 
@@ -46,7 +55,7 @@ export default function About() {
             variants={fadeIn}
             className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 bg-gradient-to-r from-green-400 to-blue-400 text-transparent bg-clip-text"
           >
-            About Vital Hawks
+            About VitalHawks
           </motion.h1>
           <motion.p
             initial="hidden"
@@ -54,7 +63,10 @@ export default function About() {
             variants={fadeIn}
             className="text-base sm:text-xl md:text-2xl max-w-3xl mx-auto opacity-90"
           >
-            Empowering Businesses with Accurate B2B Data and Smart Sales Support
+            VitalHawks builds custom B2B prospect lists around hand-verified
+            direct mobile numbers of decision-makers, with work emails alongside,
+            for sales teams in the US, UK and UAE. You can test 10 free verified
+            leads for your own segment before you pay anything.
           </motion.p>
         </div>
       </section>
@@ -77,7 +89,7 @@ export default function About() {
           variants={fadeIn}
           className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto"
         >
-          At Vital Hawks, we noticed a common challenge in every sales-driven
+          At VitalHawks, we noticed a common challenge in every sales-driven
           business: your sales team spends hours searching for the right contacts
           instead of closing deals. Researching leads, verifying emails, and
           preparing prospects might seem like part of sales, but in reality, it’s a
@@ -85,7 +97,7 @@ export default function About() {
           revenue activities.
           <br />
           <br />
-          That’s why we created Vital Hawks. Our vision is to empower businesses
+          That’s why we created VitalHawks. Our vision is to empower businesses
           with the most accurate B2B data and provide backend research support, so
           your sales and marketing teams can focus on what truly matters: connecting
           with potential customers, building relationships, and driving revenue.
@@ -174,14 +186,12 @@ export default function About() {
             Ready to build a stronger, smarter sales pipeline? Let’s make it happen
             together.
           </motion.p>
-          <motion.a
-            href="/contact"
-            whileHover={{ scale: 1.08 }}
-            whileTap={{ scale: 0.95 }}
+          <Link
+            to="/SampleList"
             className="inline-block bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white font-semibold px-10 py-4 rounded-full shadow-2xl transition-all duration-300"
           >
-            Contact Us Now →
-          </motion.a>
+            Get 10 free verified leads →
+          </Link>
         </div>
       </section>
     </div>

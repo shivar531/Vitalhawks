@@ -4,10 +4,11 @@ import logo from "./photos/finalewhite_1.png";
 
 // Route strings must match seo-pages.mjs EXACTLY, including capitalisation.
 const mainLinks = [
-  { name: "Services", path: "/" },
+  { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
   { name: "Pricing", path: "/Pricing" },
-  { name: "Plans & packages", path: "/Plan" },
-  { name: "Free sample list", path: "/SampleList" },
+  { name: "Plans & packages", path: "/Pricing#plans" },
+  { name: "Get 10 free leads", path: "/SampleList" },
   { name: "Industries", path: "/Industries" },
   { name: "Clients", path: "/Client" },
   { name: "Testimonials", path: "/testimonials" },
@@ -29,6 +30,7 @@ const seoSections = [
       { name: "SaaS companies", path: "/saas-companies-database" },
       { name: "Cybersecurity", path: "/cybersecurity-companies-database" },
       { name: "Logistics & supply chain", path: "/logistics-database" },
+      { name: "Ecommerce & D2C brands", path: "/ecommerce-database" },
     ],
   },
   {
@@ -42,6 +44,20 @@ const seoSections = [
       { name: "Sales heads", path: "/sales-head-database" },
       { name: "HR directors", path: "/hr-director-database" },
       { name: "Procurement heads", path: "/procurement-head-database" },
+    ],
+  },
+  {
+    heading: "Guides for buyers",
+    links: [
+      { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+      { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+      { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+      { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+      { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
+      { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
+      { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
+      { name: "UK B2B lead lists", path: "/b2b-data-uk" },
+      { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
     ],
   },
   {
@@ -133,7 +149,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-8 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="mt-10 pt-8 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {seoSections.map((section) => (
             <div key={section.heading} className="text-center sm:text-left">
               <h2 className={headingClass}>{section.heading}</h2>

@@ -118,7 +118,7 @@ export default function PricingSection() {
               </ul>
 
               {/* CTA */}
-              <Link to={`/contact?plan=${plan.name}`}>
+              <Link to={`/Contact?plan=${encodeURIComponent(plan.name)}`}>
                 <button
                   className={`mt-8 w-full py-3 rounded-lg transition
                   ${

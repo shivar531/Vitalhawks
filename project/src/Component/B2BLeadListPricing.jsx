@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 // Answer-first pricing explainer for "how much does a B2B lead list cost" /
 // "B2B email list pricing". FAQ answers are always in the HTML and the
@@ -294,6 +295,14 @@ export default function B2BLeadListPricing() {
           Get 10 free verified leads
         </Link>
       </section>
+      <RelatedGuides
+        links={[
+          { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+          { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Pricing", path: "/Pricing" },
+          { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+        ]}
+      />
     </div>
   );
 }

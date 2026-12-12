@@ -7,20 +7,40 @@ Who it is for: B2B sales and marketing teams in the US, UK, UAE and India that w
 ## Key pages
 
 - [Home](https://www.vitalhawks.com/): what VitalHawks does and how lists are built
-- [Pricing](https://www.vitalhawks.com/Pricing): $1.25 per verified lead, plan sizes, add-ons
+- [About](https://www.vitalhawks.com/about): who VitalHawks is and how it works
+- [Pricing](https://www.vitalhawks.com/Pricing): $1.25 per verified lead on the 3,000-lead plan, plan sizes
 - [Free sample list](https://www.vitalhawks.com/SampleList): request 10 free verified leads for your segment
 - [Done-for-you lead lists](https://www.vitalhawks.com/done-for-you-lead-lists): how custom lists are researched and delivered
-- [Data by industry](https://www.vitalhawks.com/Industries): SaaS, IT, cybersecurity, financial services, insurance, manufacturing, pharma, healthcare, logistics, real estate
+- [Data by industry](https://www.vitalhawks.com/Industries): SaaS, IT, cybersecurity, financial services, insurance, manufacturing, pharma, healthcare, logistics, ecommerce, real estate
+
+## Guides for buyers
+
+- [Buy a B2B mobile number list](https://www.vitalhawks.com/b2b-mobile-number-list): what to check before buying direct mobile numbers of decision-makers
+- [Buy a custom B2B lead list](https://www.vitalhawks.com/buy-b2b-lead-list): how a list built to your ICP works and what each lead contains
+- [B2B lead list pricing](https://www.vitalhawks.com/b2b-lead-list-pricing): what a verified lead with a direct mobile costs and how pricing models compare
+- [Custom lead list vs B2B database](https://www.vitalhawks.com/custom-lead-list-vs-database): when a finished list fits better than a self-serve tool
+- [What 95% verified accuracy means](https://www.vitalhawks.com/verified-email-accuracy): how mobiles and emails are checked and what accuracy at delivery covers
+- [Sales Navigator leads with direct mobiles](https://www.vitalhawks.com/sales-navigator-email-list): turning a Sales Navigator search into a list with mobiles and emails
+- [UK B2B lead lists](https://www.vitalhawks.com/b2b-data-uk): lists of UK decision-makers built to your criteria
+- [UAE B2B lead lists](https://www.vitalhawks.com/b2b-data-uae): lists of UAE decision-makers built to your criteria
 
 ## Compared with self-serve tools
 
-- [Apollo alternative](https://www.vitalhawks.com/apollo-alternative)
-- [ZoomInfo alternative](https://www.vitalhawks.com/zoominfo-alternative)
-- [Lusha alternative](https://www.vitalhawks.com/lusha-alternative)
-- [Cognism alternative](https://www.vitalhawks.com/cognism-alternative)
-- [UpLead alternative](https://www.vitalhawks.com/uplead-alternative)
-- [Seamless.AI alternative](https://www.vitalhawks.com/seamless-ai-alternative)
-- [RocketReach alternative](https://www.vitalhawks.com/rocketreach-alternative)
+- [Apollo.io alternative](https://www.vitalhawks.com/apollo-alternative): finished, hand-verified list instead of Apollo credits
+- [ZoomInfo alternative](https://www.vitalhawks.com/zoominfo-alternative): pay per verified lead instead of an annual platform contract
+- [Lusha alternative](https://www.vitalhawks.com/lusha-alternative): verified direct mobiles without phone-credit limits
+- [Cognism alternative](https://www.vitalhawks.com/cognism-alternative): hand-verified mobiles for US, UK and UAE teams
+- [UpLead alternative](https://www.vitalhawks.com/uplead-alternative): custom list built to your ICP instead of self-serve search
+- [Seamless.AI alternative](https://www.vitalhawks.com/seamless-ai-alternative): checked by a person instead of an automated finder
+- [RocketReach alternative](https://www.vitalhawks.com/rocketreach-alternative): direct mobiles included on every lead
+- [SignalHire alternative](https://www.vitalhawks.com/signalhire-alternative): sales-focused lists instead of a recruiter credit pool
+- [Kaspr alternative](https://www.vitalhawks.com/kaspr-alternative): no LinkedIn extension or phone credits needed
+- [Ampliz alternative](https://www.vitalhawks.com/ampliz-alternative): lists built for US, UK and UAE buyers
+- [Clearbit alternative](https://www.vitalhawks.com/clearbit-alternative): a finished prospect list with direct mobiles, built to your ICP
+- [Hunter.io alternative](https://www.vitalhawks.com/hunter-alternative): direct mobiles plus work emails, not emails alone
+- [Snov.io alternative](https://www.vitalhawks.com/snov-io-alternative): direct mobiles plus work emails, not emails alone
+- [Adapt.io alternative](https://www.vitalhawks.com/adapt-io-alternative): finished list instead of extension-based list building
+- [Clay alternative](https://www.vitalhawks.com/clay-alternative): done-for-you list instead of building enrichment workflows
 
 ## Contact
 

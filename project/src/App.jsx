@@ -15,6 +15,7 @@ const Plan = lazy(() => import('./Component/Plan.jsx'));
 const Popupform = lazy(() => import('./Component/Popupform.jsx'));
 const SampleList = lazy(() => import('./Component/SampleList.jsx'));
 const Privacy = lazy(() => import('./Component/Privacy.jsx'));
+const About = lazy(() => import('./Component/About.jsx'));
 const Testimonials = lazy(() => import('./Component/Testimonials.jsx'));
 const FinancialServices = lazy(() => import('./Component/FinancialServices.jsx'));
 const BusinessInsurance = lazy(() => import('./Component/BusinessInsurance.jsx'));
@@ -26,6 +27,7 @@ const RealEstate = lazy(() => import('./Component/RealEstate.jsx'));
 const SaaSDatabase = lazy(() => import('./Component/SaaSDatabase.jsx'));
 const CybersecurityDatabase = lazy(() => import('./Component/CybersecurityDatabase.jsx'));
 const LogisticsDatabase = lazy(() => import('./Component/LogisticsDatabase.jsx'));
+const EcommerceDatabase = lazy(() => import('./Component/EcommerceDatabase.jsx'));
 const CFODatabase = lazy(() => import('./Component/CFODatabase.jsx'));
 const CIODatabase = lazy(() => import('./Component/CIODatabase.jsx'));
 const CEODatabase = lazy(() => import('./Component/CEODatabase.jsx'));
@@ -44,6 +46,7 @@ const B2BLeadListPricing = lazy(() => import('./Component/B2BLeadListPricing.jsx
 const CustomListVsDatabase = lazy(() => import('./Component/CustomListVsDatabase.jsx'));
 const SalesNavigatorEmailList = lazy(() => import('./Component/SalesNavigatorEmailList.jsx'));
 const VerifiedEmailAccuracy = lazy(() => import('./Component/VerifiedEmailAccuracy.jsx'));
+const B2BMobileNumberList = lazy(() => import('./Component/B2BMobileNumberList.jsx'));
 const ApolloAlternative = lazy(() => import('./Component/ApolloAlternative.jsx'));
 const LushaAlternative = lazy(() => import('./Component/LushaAlternative.jsx'));
 const ZoomInfoAlternative = lazy(() => import('./Component/ZoomInfoAlternative.jsx'));
@@ -82,6 +85,7 @@ export function AppShell() {
             <Route path="/Popupform" element={<Popupform />} />
             <Route path="/SampleList" element={<SampleList />} />
             <Route path="/Privacy" element={<Privacy />} />
+            <Route path="/about" element={<About />} />
             <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/financial-services" element={<FinancialServices />} />
             <Route path="/insurance-contact-data" element={<BusinessInsurance />} />
@@ -93,6 +97,7 @@ export function AppShell() {
             <Route path="/saas-companies-database" element={<SaaSDatabase />} />
             <Route path="/cybersecurity-companies-database" element={<CybersecurityDatabase />} />
             <Route path="/logistics-database" element={<LogisticsDatabase />} />
+            <Route path="/ecommerce-database" element={<EcommerceDatabase />} />
             <Route path="/cfo-database" element={<CFODatabase />} />
             <Route path="/cio-database" element={<CIODatabase />} />
             <Route path="/ceo-database" element={<CEODatabase />} />
@@ -109,6 +114,7 @@ export function AppShell() {
             <Route path="/custom-lead-list-vs-database" element={<CustomListVsDatabase />} />
             <Route path="/sales-navigator-email-list" element={<SalesNavigatorEmailList />} />
             <Route path="/verified-email-accuracy" element={<VerifiedEmailAccuracy />} />
+            <Route path="/b2b-mobile-number-list" element={<B2BMobileNumberList />} />
             <Route path="/apollo-alternative" element={<ApolloAlternative />} />
             <Route path="/lusha-alternative" element={<LushaAlternative />} />
             <Route path="/zoominfo-alternative" element={<ZoomInfoAlternative />} />
