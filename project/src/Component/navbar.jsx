@@ -20,6 +20,7 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const links = [
     { name: "Industry", path: "/Industries" },
+    { name: "Clients", path: "/Client" },
     { name: "Pricing", path: "/Pricing" },
     { name: "Contact", path: "/Contact" },
   ];
