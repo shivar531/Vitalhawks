@@ -8,7 +8,7 @@ import logo from "./photos/finalewhite_1.png";
 // match seo-pages.mjs and App.jsx exactly.
 const services = [
   { name: "Database", note: "Verified decision-maker contact data", path: "/" },
-  { name: "Lead generation", note: "We book meetings with your buyers", path: "/lead-generation" },
+  { name: "Lead generation", note: "Help getting the first call with your buyers", path: "/lead-generation" },
   { name: "CRM & ABM creatives", note: "Campaign images for email, WhatsApp & ABM", path: "/creative-services" },
 ];
 
