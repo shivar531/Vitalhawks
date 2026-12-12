@@ -1,22 +1,59 @@
-import React, { useEffect, useState } from "react";
-import { FaBars, FaTimes } from "react-icons/fa";
-import { NavLink } from "react-router-dom";
+import React, { useEffect, useRef, useState } from "react";
+import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
+import { NavLink, useLocation } from "react-router-dom";
 // import logo from "./photos/finalewhite.png";
 import logo from "./photos/finalewhite_1.png";
+
+// "Services" opens a choice between the two services. Route strings must
+// match seo-pages.mjs and App.jsx exactly.
+const services = [
+  { name: "Database", note: "Verified decision-maker contact data", path: "/" },
+  { name: "CRM & ABM creatives", note: "Campaign images for email, WhatsApp & ABM", path: "/creative-services" },
+];
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(true);
+  const servicesRef = useRef(null);
+  const { pathname } = useLocation();
   const links = [
-    { name: "Services", path: "/" },
     { name: "Industry", path: "/Industries" },
     { name: "Pricing", path: "/Pricing" },
     { name: "Contact", path: "/Contact" },
   ];
+  const servicesActive = services.some((s) => s.path === pathname);
+
   useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "auto";
     return () => {
       document.body.style.overflow = "auto";
     };
   }, [isOpen]);
+
+  // Close menus when the page changes.
+  useEffect(() => {
+    setServicesOpen(false);
+    setIsOpen(false);
+  }, [pathname]);
+
+  // Close the Services choice on an outside click or Escape.
+  useEffect(() => {
+    if (!servicesOpen) return undefined;
+    const onClick = (e) => {
+      if (servicesRef.current && !servicesRef.current.contains(e.target)) setServicesOpen(false);
+    };
+    const onKey = (e) => {
+      if (e.key === "Escape") setServicesOpen(false);
+    };
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [servicesOpen]);
+
   const navLinkClass = ({ isActive }) =>
     `relative group transition duration-300 ${isActive ? "text-white" : "text-gray-400"}`;
   return (
@@ -32,6 +69,50 @@ export default function Navbar() {
         </NavLink>
         {/* Desktop Menu */}
         <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-[11px] lg:text-[12px] tracking-[0.15em] uppercase">
+          {/* Services: choice between Database and CRM & ABM creatives */}
+          <div
+            ref={servicesRef}
+            className="relative"
+            onMouseEnter={() => setServicesOpen(true)}
+            onMouseLeave={() => setServicesOpen(false)}
+          >
+            <button
+              type="button"
+              aria-haspopup="true"
+              aria-expanded={servicesOpen}
+              onClick={() => setServicesOpen(true)}
+              className={`relative group inline-flex items-center gap-1.5 uppercase tracking-[0.15em] transition duration-300 ${
+                servicesActive || servicesOpen ? "text-white" : "text-gray-400"
+              }`}
+            >
+              <span className="group-hover:text-white transition duration-300">Services</span>
+              <FaChevronDown className={`text-[9px] transition-transform duration-300 ${servicesOpen ? "rotate-180" : ""}`} />
+              <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full"></span>
+            </button>
+            {/* Always in the page so search engines see both links; shown on hover or click */}
+            <div
+              className={`absolute left-1/2 -translate-x-1/2 top-full pt-4 w-72 transition duration-200 ${
+                servicesOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1"
+              }`}
+            >
+              <div className="rounded-2xl bg-black/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)] p-2 normal-case tracking-normal">
+                {services.map((s) => (
+                  <NavLink
+                    key={s.path}
+                    to={s.path}
+                    end
+                    onClick={() => setServicesOpen(false)}
+                    className={({ isActive }) =>
+                      `block rounded-xl px-4 py-3 transition ${isActive ? "bg-white/10" : "hover:bg-white/5"}`
+                    }
+                  >
+                    <span className="block text-sm text-white">{s.name}</span>
+                    <span className="block text-xs text-gray-400 mt-0.5">{s.note}</span>
+                  </NavLink>
+                ))}
+              </div>
+            </div>
+          </div>
           {links.map((item) => (
             <NavLink key={item.name} to={item.path} className={navLinkClass}>
               <span className="group-hover:text-white transition duration-300">{item.name}</span>
@@ -52,10 +133,39 @@ export default function Navbar() {
       {/* Mobile Menu */}
       <div
         className={`md:hidden overflow-hidden transition-all duration-300 ${
-          isOpen ? "max-h-96 opacity-100 mt-3" : "max-h-0 opacity-0"
+          isOpen ? "max-h-[32rem] opacity-100 mt-3" : "max-h-0 opacity-0"
         }`}
       >
         <nav className="rounded-2xl bg-black/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)] p-3">
+          <button
+            type="button"
+            aria-expanded={mobileServicesOpen}
+            onClick={() => setMobileServicesOpen((prev) => !prev)}
+            className={`w-full flex items-center justify-between rounded-xl px-4 py-3 text-sm tracking-[0.12em] uppercase transition ${
+              servicesActive ? "text-white" : "text-gray-400 hover:bg-white/5 hover:text-white"
+            }`}
+          >
+            Services
+            <FaChevronDown className={`text-xs transition-transform duration-300 ${mobileServicesOpen ? "rotate-180" : ""}`} />
+          </button>
+          <div className={mobileServicesOpen ? "block" : "hidden"}>
+            {services.map((s) => (
+              <NavLink
+                key={s.path}
+                to={s.path}
+                end
+                onClick={() => setIsOpen(false)}
+                className={({ isActive }) =>
+                  `block rounded-xl ml-3 px-4 py-3 border-l border-white/10 transition ${
+                    isActive ? "bg-white/10 text-white" : "text-gray-300 hover:bg-white/5 hover:text-white"
+                  }`
+                }
+              >
+                <span className="block text-sm">{s.name}</span>
+                <span className="block text-xs text-gray-500 mt-0.5">{s.note}</span>
+              </NavLink>
+            ))}
+          </div>
           {links.map((item) => (
             <NavLink
               key={item.name}

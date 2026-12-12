@@ -1,9 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import useSeo from "../utils/useSeo";
 
-// CRM & ABM creatives, shown as a section of the Services (home) page.
-// It used to be its own page at /creative-services; that URL now redirects
-// here (see vercel.json). Client names are deliberately not shown.
+// Creative services page. Client names are deliberately not shown.
 const offers = [
   {
     title: "CRM & ABM infographics",
@@ -54,18 +53,25 @@ const faqSchema = {
   })),
 };
 
-export default function CreativeServicesSection() {
+export default function CreativeServices() {
+  useSeo({
+    title: "CRM & ABM Creatives | Infographic Images for Campaigns | VitalHawks",
+    description:
+      "VitalHawks designs CRM and ABM creatives: on-brand infographic images for email, WhatsApp and account-based marketing campaigns, in monthly batches or bulk.",
+    path: "/creative-services",
+  });
+
   return (
-    <section id="crm-abm-creatives" className="relative scroll-mt-28 bg-[#050507] text-white overflow-hidden border-t border-white/10">
+    <div className="relative bg-[#050507] text-white overflow-hidden">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20 pb-12 text-center">
+      <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Creative services</p>
-        <h2 className="text-3xl sm:text-5xl font-semibold leading-tight">
+        <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
           CRM & ABM creatives{" "}
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">for your brand</span>
-        </h2>
+        </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
           Besides prospect data, our team designs CRM and account-based marketing creatives: infographic images for
           email, WhatsApp and newsletter campaigns, monthly batches and seasonal campaign sets. We produce monthly
@@ -77,43 +83,43 @@ export default function CreativeServicesSection() {
             Share your creative brief
           </Link>
         </div>
-      </div>
+      </section>
 
-      <div className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h3 className="text-2xl sm:text-3xl font-semibold mb-8">What we design</h3>
+          <h2 className="text-3xl font-semibold mb-8">What we design</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {offers.map((o) => (
               <div key={o.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h4 className="font-semibold mb-2 text-purple-300">{o.title}</h4>
+                <h3 className="font-semibold mb-2 text-purple-300">{o.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{o.text}</p>
               </div>
             ))}
           </div>
         </div>
-      </div>
+      </section>
 
-      <div className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h3 className="text-2xl sm:text-3xl font-semibold mb-8">How it works</h3>
+          <h2 className="text-3xl font-semibold mb-8">How it works</h2>
           <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {steps.map((s, i) => (
               <li key={s.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h4 className="font-semibold mb-2 text-purple-300">{i + 1}. {s.title}</h4>
+                <h3 className="font-semibold mb-2 text-purple-300">{i + 1}. {s.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{s.text}</p>
               </li>
             ))}
           </ol>
         </div>
-      </div>
+      </section>
 
-      <div className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-white/10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h3 className="text-2xl sm:text-3xl font-semibold mb-8">Common questions</h3>
+          <h2 className="text-3xl font-semibold mb-8">Common questions</h2>
           <div className="space-y-6">
             {faqs.map((f) => (
               <div key={f.q} className="border-b border-white/10 pb-5">
-                <h4 className="text-lg mb-2">{f.q}</h4>
+                <h3 className="text-lg mb-2">{f.q}</h3>
                 <p className="text-gray-400 leading-relaxed">{f.a}</p>
               </div>
             ))}
@@ -123,7 +129,7 @@ export default function CreativeServicesSection() {
             <Link to="/Contact" className="text-purple-300 underline">Send us your brief</Link> and we will reply with a quote.
           </p>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }
