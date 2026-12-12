@@ -37,9 +37,9 @@ export const pages = [
   },
   {
     path: '/lead-generation',
-    title: 'B2B Lead Generation: First Calls With Your Potential Customers | VitalHawks',
+    title: 'B2B Lead Generation: Meetings Booked With Your Sales Team | VitalHawks',
     description:
-      'Getting the first call is the hardest part of B2B sales. VitalHawks helps you get that first call with your potential customer, and helps your team walk in ready.',
+      'VitalHawks starts conversations with the right companies, checks there is a real need and books meetings with your sales team, then joins to introduce them so they show up. Works across industries.',
     priority: '0.8',
     changefreq: 'monthly',
   },

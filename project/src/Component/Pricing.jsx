@@ -135,7 +135,7 @@ export default function Pricing() {
 
         <span className="block text-sm sm:text-base text-gray-100">
 
-          Book a 15-min video call — we'll size it for you
+          Book a call and we'll size it for you
 
         </span>
 
@@ -492,7 +492,7 @@ export default function Pricing() {
           Still have questions?
         </h3>
         <p className="text-gray-400 text-sm">
-          Book a quick call and we’ll help you.
+          Book a call and we’ll help you.
         </p>
       </div>
 
