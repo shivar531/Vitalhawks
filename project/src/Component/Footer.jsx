@@ -7,7 +7,6 @@ const mainLinks = [
   { name: "Services", path: "/" },
   { name: "Pricing", path: "/Pricing" },
   { name: "Plans & packages", path: "/Plan" },
-  { name: "CRM & ABM creatives", path: "/creative-services" },
   { name: "Free sample list", path: "/SampleList" },
   { name: "Industries", path: "/Industries" },
   { name: "Clients", path: "/Client" },

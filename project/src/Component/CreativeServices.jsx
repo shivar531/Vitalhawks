@@ -69,18 +69,19 @@ export default function CreativeServices() {
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Creative services</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
-          CRM & ABM creatives{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">for your brand</span>
+          Is your campaign calendar{" "}
+          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">waiting on design?</span>
         </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
-          Besides prospect data, our team designs CRM and account-based marketing creatives: infographic images for
-          email, WhatsApp and newsletter campaigns, monthly batches and seasonal campaign sets. We produce monthly
-          creative batches for the marketing team of a leading Indian insurance platform. Everything is made to your brand guidelines and
+          It sounds like the campaigns are planned and the creatives are what's holding them up. Besides prospect data,
+          our team designs CRM and account-based marketing creatives: infographic images for email, WhatsApp and
+          newsletter campaigns, monthly batches and seasonal campaign sets. We produce monthly creative batches for the
+          marketing team of a leading Indian insurance platform. Everything is made to your brand guidelines and
           delivered ready to post, whether you need ten creatives or a few hundred.
         </p>
         <div className="mt-8">
           <Link to="/Contact" className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">
-            Share your creative brief
+            Send one brief and judge for yourself
           </Link>
         </div>
       </section>
@@ -125,8 +126,8 @@ export default function CreativeServices() {
             ))}
           </div>
           <p className="text-gray-400 mt-8">
-            Planning a campaign?{" "}
-            <Link to="/Contact" className="text-purple-300 underline">Send us your brief</Link> and we will reply with a quote.
+            Planning a campaign and not sure your team has the design hands for it?{" "}
+            <Link to="/Contact" className="text-purple-300 underline">Send us your brief</Link>, and we'll tell you honestly what it would take.
           </p>
         </div>
       </section>

@@ -36,6 +36,7 @@ const CMODatabase = lazy(() => import('./Component/CMODatabase.jsx'));
 const SalesHeadDatabase = lazy(() => import('./Component/SalesHeadDatabase.jsx'));
 const COODatabase = lazy(() => import('./Component/COODatabase.jsx'));
 const CreativeServices = lazy(() => import('./Component/CreativeServices.jsx'));
+const LeadGeneration = lazy(() => import('./Component/LeadGeneration.jsx'));
 const DoneForYouLists = lazy(() => import('./Component/DoneForYouLists.jsx'));
 const BuyB2BLeadList = lazy(() => import('./Component/BuyB2BLeadList.jsx'));
 const B2BDataUAE = lazy(() => import('./Component/B2BDataUAE.jsx'));
@@ -44,6 +45,7 @@ const B2BLeadListPricing = lazy(() => import('./Component/B2BLeadListPricing.jsx
 const CustomListVsDatabase = lazy(() => import('./Component/CustomListVsDatabase.jsx'));
 const SalesNavigatorEmailList = lazy(() => import('./Component/SalesNavigatorEmailList.jsx'));
 const VerifiedEmailAccuracy = lazy(() => import('./Component/VerifiedEmailAccuracy.jsx'));
+const B2BMobileNumberList = lazy(() => import('./Component/B2BMobileNumberList.jsx'));
 const ApolloAlternative = lazy(() => import('./Component/ApolloAlternative.jsx'));
 const LushaAlternative = lazy(() => import('./Component/LushaAlternative.jsx'));
 const ZoomInfoAlternative = lazy(() => import('./Component/ZoomInfoAlternative.jsx'));
@@ -77,6 +79,7 @@ export function AppShell() {
             <Route path="/Client" element={<Client />} />
             <Route path="/Pricing" element={<Pricing />} />
             <Route path="/creative-services" element={<CreativeServices />} />
+            <Route path="/lead-generation" element={<LeadGeneration />} />
             <Route path="/Plan" element={<Plan />} />
             <Route path="/Popupform" element={<Popupform />} />
             <Route path="/SampleList" element={<SampleList />} />
@@ -109,6 +112,7 @@ export function AppShell() {
             <Route path="/custom-lead-list-vs-database" element={<CustomListVsDatabase />} />
             <Route path="/sales-navigator-email-list" element={<SalesNavigatorEmailList />} />
             <Route path="/verified-email-accuracy" element={<VerifiedEmailAccuracy />} />
+            <Route path="/b2b-mobile-number-list" element={<B2BMobileNumberList />} />
             <Route path="/apollo-alternative" element={<ApolloAlternative />} />
             <Route path="/lusha-alternative" element={<LushaAlternative />} />
             <Route path="/zoominfo-alternative" element={<ZoomInfoAlternative />} />
