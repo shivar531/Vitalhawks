@@ -37,9 +37,9 @@ export const pages = [
   },
   {
     path: '/lead-generation',
-    title: 'B2B Lead Generation for High-Ticket Sellers | VitalHawks',
+    title: 'B2B Lead Generation & Appointment Setting | VitalHawks',
     description:
-      'Done-for-you lead generation for companies selling high-ticket B2B products and services, minimum deal value ₹1 crore. We find, qualify and book meetings with your buyers.',
+      'Done-for-you B2B lead generation. We find your ideal buyers, reach out on your behalf, qualify them and book the first meeting with your team.',
     priority: '0.8',
     changefreq: 'monthly',
   },
