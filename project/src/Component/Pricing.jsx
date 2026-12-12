@@ -29,6 +29,10 @@ export default function Pricing() {
       a: "Simply flag the wrong mobile numbers and send them back. We verify and replace them within 24–48 hours."
     },
     {
+      q: "Can I test before paying?",
+      a: "Yes. Ask for 10 free verified leads built to your target roles, industry and country. Check the mobile numbers and emails yourself, then decide whether to order."
+    },
+    {
       q: "What's included in every lead?",
       a: "Verified mobile number, work email, LinkedIn profile, job title, company name, company size, revenue range and tech stack — delivered as an Excel and CSV file ready to import into your CRM."
     },
@@ -53,6 +57,24 @@ export default function Pricing() {
       a: "Yes. US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, our practices are GDPR-aligned, and all data comes from public and business sources only."
     }
   ];
+
+  const schemaQuestions = [
+    "What is your accuracy guarantee?",
+    "Can I test before paying?",
+    "What's included in every lead?",
+    "Can I filter by role, industry, or location?",
+  ];
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs
+      .filter((f) => schemaQuestions.includes(f.q))
+      .map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+  };
 
   return (
     <>
@@ -80,7 +102,7 @@ export default function Pricing() {
 
   {/* Heading */}
 
-  <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight mb-6">
+  <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight mb-6">
 
     Simple pricing.
 
@@ -92,15 +114,17 @@ export default function Pricing() {
 
     </span>
 
-  </h2>
+  </h1>
 
   {/* Description */}
 
   <p className="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-6 lg:mb-10">
 
-    One flat rate per verified lead — direct mobile number and work email
+    $1.25 per verified lead on the 3,000-lead plan, with a direct mobile number
 
-    included. No subscriptions, no surprises.
+    and work email included. No subscriptions, no surprises. Test 10 free
+
+    verified leads before you pay anything.
 
   </p>
 
@@ -241,9 +265,9 @@ export default function Pricing() {
         </div>
 
         <div className="md:text-right">
-          <h1 className="text-6xl sm:text-[80px] md:text-[100px] font-light leading-none">
+          <p className="text-6xl sm:text-[80px] md:text-[100px] font-light leading-none">
             95%
-          </h1>
+          </p>
           <p className="text-gray-500 text-sm mt-2">
             Verified accuracy rate
           </p>
@@ -487,6 +511,11 @@ export default function Pricing() {
 
     </div>
 
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+    />
+
     {/* CTA */}
     <div className="mt-10 flex flex-col md:flex-row justify-between gap-4 border border-white/10 rounded-2xl px-4 sm:px-6 lg:px-8 py-6">
 
@@ -529,6 +558,7 @@ export default function Pricing() {
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+          { name: "Lead generation & appointment setting", path: "/lead-generation" },
         ]}
       />
     </>

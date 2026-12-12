@@ -27,6 +27,55 @@ const industries = [
   "Staffing & Recruiting",
 ];
 
+const HOME_FAQS = [
+  {
+    q: "What does VitalHawks sell?",
+    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, checked by hand.",
+  },
+  {
+    q: "Which markets do you cover?",
+    a: "Decision-makers in the US, the UK and the UAE.",
+  },
+  {
+    q: "How much does it cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan. Larger plans cost less per lead.",
+  },
+  {
+    q: "How accurate is the data?",
+    a: "Lists are 95% accurate at delivery, and every wrong mobile number is replaced free on paid plans.",
+  },
+  {
+    q: "Can I try it before paying?",
+    a: "Yes. Ask for 10 free verified leads built to your target, check them yourself, then decide.",
+  },
+];
+
+const HOME_FAQ_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
+const KEY_LINKS = [
+  { name: "Pricing", path: "/Pricing" },
+  { name: "Get 10 free leads", path: "/SampleList" },
+  { name: "B2B mobile number lists", path: "/b2b-mobile-number-list" },
+  { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
+  { name: "Lead generation & appointment setting", path: "/lead-generation" },
+  { name: "Industries we cover", path: "/Industries" },
+  { name: "CFO database", path: "/cfo-database" },
+  { name: "CEO database", path: "/ceo-database" },
+  { name: "B2B data for the UK", path: "/b2b-data-uk" },
+  { name: "B2B data for the UAE", path: "/b2b-data-uae" },
+  { name: "Apollo alternative", path: "/apollo-alternative" },
+  { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
+  { name: "Lusha alternative", path: "/lusha-alternative" },
+];
+
 export default function Hero() {
   const [open, setOpen] = useState(false);
   return (
@@ -66,6 +115,13 @@ export default function Hero() {
             48 hours, so those hours go back into real conversations.
           </p>
 
+          <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
+            VitalHawks builds custom, hand-verified B2B lead lists for sales
+            teams selling into the US, UK and UAE. Every lead has a direct
+            mobile number and a verified work email, at $1.25 per lead on the
+            3,000-lead plan, and you can test 10 free leads first.
+          </p>
+
           {/* Buttons */}
 
           <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -76,6 +132,12 @@ export default function Hero() {
 
               <p className="mt-4 text-sm text-gray-500">
                 If we're not the right fit, we'll tell you.
+              </p>
+
+              <p className="mt-3 text-sm">
+                <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+                  Or get 10 free verified leads first
+                </Link>
               </p>
 
               {/* MODAL */}
@@ -491,6 +553,44 @@ export default function Hero() {
           {/* MODAL (keep OUTSIDE button area) */}
 
           <Popupform isOpen={open} onClose={() => setOpen(false)} />
+        </div>
+      </section>
+
+      {/* FAQ + key pages */}
+      <section className="bg-[#050507] text-white border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl md:text-3xl font-light text-gray-200 mb-6">
+            Common questions
+          </h2>
+          <div className="divide-y divide-white/10 border-t border-white/10">
+            {HOME_FAQS.map((f) => (
+              <details key={f.q} className="py-4">
+                <summary className="cursor-pointer text-base text-gray-200 list-none">
+                  {f.q}
+                </summary>
+                <p className="mt-3 text-sm text-gray-400 leading-relaxed">{f.a}</p>
+              </details>
+            ))}
+          </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_FAQ_SCHEMA) }}
+          />
+
+          <p className="mt-12 text-xs tracking-[0.2em] text-purple-400 uppercase mb-4">
+            Popular pages
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {KEY_LINKS.map((l) => (
+              <Link
+                key={l.path}
+                to={l.path}
+                className="px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 hover:text-white hover:border-purple-500/40 transition"
+              >
+                {l.name}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </>

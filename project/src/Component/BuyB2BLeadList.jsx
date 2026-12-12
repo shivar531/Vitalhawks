@@ -29,7 +29,7 @@ const faqs = [
     a: "Yes. We build 10 verified leads to your exact criteria for free. Run the emails through your own verifier, check the people against LinkedIn and your CRM, and decide for yourself.",
   },
   {
-    q: "How accurate are the emails?",
+    q: "How accurate are the mobile numbers and emails?",
     a: "Every direct mobile number and work email is checked by hand before delivery, with 95% accuracy at delivery. People change jobs, so any list starts to decay after it is delivered. Use it while it is fresh.",
   },
   {
@@ -265,6 +265,7 @@ export default function BuyB2BLeadList() {
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
           { name: "UK B2B lead lists", path: "/b2b-data-uk" },
           { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
+          { name: "Verified email accuracy", path: "/verified-email-accuracy" },
         ]}
       />
     </div>

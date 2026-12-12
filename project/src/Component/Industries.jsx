@@ -31,6 +31,39 @@ const BROWSE_ROLES = [
   { name: "Sales heads", path: "/sales-head-database" },
 ];
 
+const FAQS = [
+  {
+    q: "What does VitalHawks deliver?",
+    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, checked by hand.",
+  },
+  {
+    q: "Which countries do you cover?",
+    a: "We build lists of decision-makers in the US, the UK and the UAE.",
+  },
+  {
+    q: "How accurate is the data?",
+    a: "Lists are 95% accurate at delivery, and every wrong mobile number is replaced free on paid plans.",
+  },
+  {
+    q: "How much does it cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan, with the direct mobile and work email included.",
+  },
+  {
+    q: "Can I test it first?",
+    a: "Yes. Ask for 10 free verified leads built to your target, check them yourself, then decide.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
 export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
@@ -91,6 +124,29 @@ export default function HowItWorks() {
     and delivered within 48 hours — so your team starts outreach immediately.
 
   </p>
+
+  <p className="mt-5 text-gray-300 text-base leading-relaxed max-w-3xl mx-auto">
+    Short answer: you tell us the roles, industries and countries you sell to
+    (US, UK or UAE). We build the list by hand, with a direct mobile number and
+    a verified work email for each decision-maker, at $1.25 per lead on the
+    3,000-lead plan. You can{" "}
+    <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+      test 10 free verified leads
+    </Link>{" "}
+    first.
+  </p>
+
+  <div className="mt-6 flex flex-wrap justify-center gap-2 max-w-3xl mx-auto">
+    {BROWSE_INDUSTRIES.map((i) => (
+      <Link
+        key={i.path}
+        to={i.path}
+        className="px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 hover:text-white hover:border-purple-500/40 transition"
+      >
+        {i.name}
+      </Link>
+    ))}
+  </div>
 
 </div>
 
@@ -827,6 +883,29 @@ export default function HowItWorks() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="relative z-10 bg-[#050507] border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl md:text-3xl font-light text-gray-200 mb-6">
+            Common questions
+          </h2>
+          <div className="divide-y divide-white/10 border-t border-white/10">
+            {FAQS.map((f) => (
+              <details key={f.q} className="py-4 group">
+                <summary className="cursor-pointer text-base text-gray-200 list-none">
+                  {f.q}
+                </summary>
+                <p className="mt-3 text-sm text-gray-400 leading-relaxed">{f.a}</p>
+              </details>
+            ))}
+          </div>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
         </div>
       </section>
 

@@ -301,6 +301,9 @@ export default function B2BLeadListPricing() {
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
           { name: "Pricing", path: "/Pricing" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+          { name: "UK B2B lead lists", path: "/b2b-data-uk" },
+          { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
+          { name: "Verified email accuracy", path: "/verified-email-accuracy" },
         ]}
       />
     </div>

@@ -310,6 +310,7 @@ export default function DoneForYouLists() {
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
           { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+          { name: "Lead generation & appointment setting", path: "/lead-generation" },
         ]}
       />
     </div>

@@ -90,6 +90,22 @@ export default function Testimonials() {
           Real words from real B2B teams — the ones who keep coming back,
           project after project.
         </p>
+
+        <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
+          Our clients buy custom, hand-verified B2B lead lists with a direct
+          mobile number and work email for each decision-maker, at $1.25 per
+          lead on the 3,000-lead plan. Most start with 10 free leads to check
+          the data for themselves.
+        </p>
+
+        <div className="mt-6">
+          <Link
+            to="/SampleList"
+            className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+          >
+            Get 10 free verified leads
+          </Link>
+        </div>
       </section>
 
       {/* Featured testimonial */}
@@ -264,16 +280,16 @@ export default function Testimonials() {
               Want a list that lands right the first time?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target — get a free verified sample before you spend
-              a rupee.
+              Tell us your target and get 10 free verified leads before you
+              pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

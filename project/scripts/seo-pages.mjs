@@ -40,9 +40,9 @@ export const pages = [
   {
     path: '/lead-generation',
     lastmod: '2026-12-12',
-    title: 'B2B Lead Generation: Meetings Booked for You | VitalHawks',
+    title: 'B2B Lead Generation & Appointment Setting | VitalHawks',
     description:
-      'VitalHawks starts conversations with the right companies, checks there is a real need and books meetings with your sales team, then joins to introduce them so they show up. Works across industries.',
+      'B2B appointment setting for US, UK and UAE teams: we book meetings with buyers who have a real need and join each call to introduce them.',
     priority: '0.8',
     changefreq: 'monthly',
   },
@@ -212,7 +212,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'CFO Database, Direct Mobiles of CFOs | VitalHawks',
     description:
-      'Verified CFO and finance head contacts — direct mobile numbers and work emails at 95% accuracy. Over 31,000 CFO contacts delivered in 12 months.',
+      'Verified CFO and finance head contacts — direct mobile numbers and work emails at 95% accuracy. $1.25 per lead, with 10 free leads to test first.',
     priority: '1.0',
     changefreq: 'monthly',
   },

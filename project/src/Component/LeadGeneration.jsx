@@ -1,5 +1,6 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
+import { Link } from "react-router-dom";
 
 // Lead generation, written around the gap: where the reader is today, where they could be,
 // and how we close the distance. We book meetings with their sales team and join to introduce the prospect.
@@ -87,7 +88,7 @@ export default function LeadGeneration() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Lead generation</p>
+        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">B2B lead generation &amp; appointment setting for US, UK and UAE</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
           Where would your business be if{" "}
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">the right meetings showed up every week?</span>
@@ -96,6 +97,16 @@ export default function LeadGeneration() {
           We do lead generation for B2B companies in any industry. We start the conversations, book the meetings with
           your sales team and join each one to introduce the prospect, so they show up. Your team does what it does best:
           sell.
+        </p>
+        <p className="mt-4 text-gray-400 max-w-3xl mx-auto text-base leading-relaxed">
+          In short, this is appointment setting done for you: we book meetings
+          with B2B buyers who have a real need, send your team a short brief on
+          each one, and join the call to introduce them. Want to check the
+          quality of our data first?{" "}
+          <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+            Get 10 free verified leads
+          </Link>
+          .
         </p>
         <div className="mt-8">
           <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
