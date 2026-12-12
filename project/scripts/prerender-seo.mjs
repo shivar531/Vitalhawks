@@ -247,8 +247,47 @@ for (const page of pages) {
   if (await writePage(page, indexable)) fullCount++
 }
 
+// Pages with capitals in their path (e.g. /Pricing) also get a copy at the
+// lowercase path, because the site no longer falls back to the home page for
+// unknown paths. The copy keeps the real page's canonical.
+let lowerCount = 0
+for (const page of pages) {
+  const lower = page.path.toLowerCase()
+  if (lower === page.path || seen.has(lower)) continue
+  const html = readFileSync(join(distDir, page.path.replace(/^\//, ''), 'index.html'), 'utf8')
+  const outDir = join(distDir, lower.replace(/^\//, ''))
+  mkdirSync(outDir, { recursive: true })
+  writeFileSync(join(outDir, 'index.html'), html, 'utf8')
+  lowerCount++
+}
+
+// Real 404 page. Vercel serves dist/404.html with a 404 status for any path
+// that has no file, so unknown URLs are no longer soft 404s showing the home
+// page. The React app still loads and shows the NotFound screen.
+function write404(indexable) {
+  const head = `
+    <title>Page not found | VitalHawks</title>
+    <meta name="robots" content="noindex, follow" />
+`
+  const body = buildBody(
+    {
+      path: '/404',
+      h1: 'Page not found',
+      title: 'Page not found | VitalHawks',
+      description: 'This page does not exist. Try one of the pages below, or get 10 free verified leads.',
+    },
+    indexable
+  )
+  const html = stripExistingMeta(template)
+    .replace(/<\/head>/i, `${head}  </head>`)
+    .replace(/<div id="root"><\/div>/i, () => body)
+  writeFileSync(join(distDir, '404.html'), html, 'utf8')
+}
+
 writeSitemap(indexable)
 writeRobots()
+write404(indexable)
+console.log(`[seo] wrote 404.html and ${lowerCount} lowercase copies of mixed-case paths`)
 
 console.log(
   `\n[seo] generated ${pages.length} page(s) — ${indexable.length} in sitemap, ` +

@@ -93,11 +93,5 @@
       "destination": "https://www.vitalhawks.com/:path*",
       "permanent": true
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/((?!assets/|.*\\.[a-zA-Z0-9]+$).*)",
-      "destination": "/index.html"
-    }
   ]
 }
