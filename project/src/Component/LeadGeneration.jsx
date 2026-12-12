@@ -1,45 +1,44 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 
-// Lead generation: we start the conversation and set up the first call with the client's team.
+// Lead generation: we work as the client's SDR team and hand meetings to their AEs.
 // No price on the page: every engagement is quoted after a call.
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
 const signs = [
-  "Your team is good once they are in the room, but getting into the room takes up most of their week.",
-  "Messages go out, and the replies that come back are polite, slow or not there at all.",
-  "The few first calls that do happen are with people who cannot actually say yes.",
+  "Your AEs spend half their week prospecting instead of running demos.",
+  "Hiring and training SDRs takes months, and many leave before they ramp up.",
+  "The demos that do get booked are with people who were never going to buy.",
 ];
 
-const help = [
-  {
-    title: "We start the conversation",
-    text: "We reach out to your potential customers on your behalf, in a tone that sounds like your company, not a script.",
-  },
-  {
-    title: "We check it is worth your time",
-    text: "Before anything reaches your calendar, we make sure there is a real need and someone who can make the decision.",
-  },
-  {
-    title: "We set up the first call with your team",
-    text: "When they are ready to talk, we book the call with your team and tell you what they want to discuss.",
-  },
+const ourPart = [
+  "Pick the right accounts to go after, together with you",
+  "Start the conversation with the right people there",
+  "Qualify need, timing and who makes the decision",
+  "Book the meeting on your AE's calendar",
+  "Hand over a short brief: who they are, why they said yes and what they care about",
 ];
+
+const yourPart = ["Run the demo", "Move the deal forward and close it"];
 
 const steps = [
-  { title: "A short call", text: "We ask about your customers, your offer and what a good first call looks like for you." },
-  { title: "We start reaching out", text: "Once we agree on who to talk to and what to say, we begin." },
-  { title: "First calls with your team", text: "Your team shows up to calls with people who want to talk, and we keep you updated along the way." },
+  { title: "A short call", text: "We learn your offer, your best customers and what a good demo looks like for your AEs." },
+  { title: "We start as your SDRs", text: "Once we agree on the accounts and the message, we start reaching out." },
+  { title: "Demos on your AE's calendar", text: "Every meeting comes with a handover brief, and we keep you updated along the way." },
 ];
 
 const faqs = [
   {
     q: "What does VitalHawks do in lead generation?",
-    a: "We start conversations with your potential customers and set up the first call with your team. From that call on, your team leads.",
+    a: "We work as your SDR team. We start conversations, qualify them and book meetings for your AEs, with a handover brief for each one. Your AE runs the demo and closes.",
   },
   {
-    q: "How do we know if this is right for us?",
-    a: "Ask yourself one thing: if your team had more first calls with the right people, would revenue follow? If the answer is yes, it is worth a short conversation.",
+    q: "Why not just hire SDRs?",
+    a: "You can. It is worth asking how long it takes to hire, train and ramp one up, and what happens to your pipeline while you wait. We start once we agree the plan, without the hiring.",
+  },
+  {
+    q: "Do you join the demo?",
+    a: "No. Once the meeting is booked and handed over, the call belongs to your AE. That keeps the line clear between our work and yours.",
   },
   {
     q: "How is it priced?",
@@ -62,9 +61,9 @@ const ctaClass =
 
 export default function LeadGeneration() {
   useSeo({
-    title: "B2B Lead Generation: We Set Up Your First Call | VitalHawks",
+    title: "Outsourced SDR & B2B Lead Generation | VitalHawks",
     description:
-      "VitalHawks does B2B lead generation: we start conversations with your potential customers and set up the first call with your team.",
+      "VitalHawks works as your SDR team: we start conversations, qualify them and book meetings for your AEs, with a handover brief for each. Your AE runs the demo and closes.",
     path: "/lead-generation",
   });
 
@@ -76,12 +75,13 @@ export default function LeadGeneration() {
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Lead generation</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
-          Is getting the first call{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">harder than closing the deal?</span>
+          What if your AEs{" "}
+          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">only walked into demos?</span>
         </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
-          We do lead generation for B2B teams. We start the conversation with your potential customers and set up the
-          first call with your team, so your people can spend their time doing what they do best: closing.
+          We work as your SDR team. We do everything that comes before the demo: picking the right accounts, starting the
+          conversation, qualifying the interest and booking the meeting. Your AE takes it from there, runs the demo and
+          closes.
         </p>
         <div className="mt-8">
           <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
@@ -102,23 +102,39 @@ export default function LeadGeneration() {
             ))}
           </ul>
           <p className="mt-8 text-gray-400 leading-relaxed">
-            It probably feels like your pipeline depends on luck more than it should. And every week without new first
-            calls is a week someone else may be getting them instead.
+            It probably feels like your best closers are stuck doing a job that isn't theirs. And every hour they spend
+            chasing a first meeting is an hour they are not closing.
           </p>
         </div>
       </section>
 
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl font-semibold mb-3">What we do</h2>
-          <p className="text-gray-400 mb-8">We do lead generation, and our job ends where yours begins: at the first call.</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {help.map((h) => (
-              <div key={h.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="font-semibold mb-2 text-purple-300">{h.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{h.text}</p>
-              </div>
-            ))}
+          <h2 className="text-3xl font-semibold mb-3">How we split the work</h2>
+          <p className="text-gray-400 mb-8">We do the SDR's job. Your AE does the AE's job.</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="rounded-2xl border border-purple-500/30 bg-purple-500/10 p-6">
+              <h3 className="font-semibold mb-4 text-purple-300">What we do, as your SDR team</h3>
+              <ul className="space-y-3">
+                {ourPart.map((t) => (
+                  <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
+                    <span className="text-purple-400">✓</span>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 className="font-semibold mb-4 text-purple-300">What your AE does</h3>
+              <ul className="space-y-3">
+                {yourPart.map((t) => (
+                  <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
+                    <span className="text-purple-400">✓</span>
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -150,8 +166,8 @@ export default function LeadGeneration() {
           </div>
           <div className="mt-10 text-center">
             <p className="text-gray-300 mb-5">
-              Would it be a bad idea to spend 15 minutes finding out whether we can get your team more first calls with
-              the right people?
+              Would it be a bad idea to spend 15 minutes finding out what your AEs could do with a calendar full of
+              demos?
             </p>
             <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
               Book a call

@@ -37,9 +37,9 @@ export const pages = [
   },
   {
     path: '/lead-generation',
-    title: 'B2B Lead Generation: We Set Up Your First Call | VitalHawks',
+    title: 'Outsourced SDR & B2B Lead Generation | VitalHawks',
     description:
-      'VitalHawks does B2B lead generation: we start conversations with your potential customers and set up the first call with your team.',
+      'VitalHawks works as your SDR team: we start conversations, qualify them and book meetings for your AEs, with a handover brief for each. Your AE runs the demo and closes.',
     priority: '0.8',
     changefreq: 'monthly',
   },
