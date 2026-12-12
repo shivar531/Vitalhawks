@@ -55,24 +55,6 @@ export default function Clients() {
     { name: "Jify", logo: jiffy },
   ];
 
-  // Only real words clients wrote to us by email, with their name and company.
-  const testimonials = [
-    {
-      quote:
-        "We are pleased with your service. We appreciate the due diligence you do before responding to our request.",
-      name: "Sandip Borkar",
-      company: "Cordiso",
-      logo: logoCordiso,
-    },
-    {
-      quote:
-        "Thank you for sharing the list so quickly. I really appreciate your effort and support.",
-      name: "Boni Bose",
-      company: "Cordiso",
-      logo: logoCordiso,
-    },
-  ];
-
   return (
     <div className="relative bg-[#050507] text-white overflow-hidden">
       {/* Background Glow */}
@@ -150,50 +132,6 @@ export default function Clients() {
                 </p>
               )}
             </motion.div>
-          ))}
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-        <div className="text-center mb-10">
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">
-            In their words
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold">
-            What our clients told us
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {testimonials.map((t, i) => (
-            <motion.figure
-              key={t.name}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={fadeIn}
-              custom={i}
-              className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 flex flex-col justify-between"
-            >
-              <blockquote className="text-lg text-gray-200 leading-relaxed">
-                <span className="text-purple-400 text-3xl leading-none mr-1">&ldquo;</span>
-                {t.quote}
-              </blockquote>
-              <figcaption className="mt-6 flex items-center gap-4">
-                <div className="h-12 w-20 rounded-lg bg-white/95 flex items-center justify-center p-2 shrink-0">
-                  <img
-                    src={t.logo}
-                    alt={t.company}
-                    loading="lazy"
-                    className="max-h-8 max-w-full object-contain"
-                  />
-                </div>
-                <div>
-                  <p className="text-white font-medium">{t.name}</p>
-                  <p className="text-gray-400 text-sm">{t.company}</p>
-                </div>
-              </figcaption>
-            </motion.figure>
           ))}
         </div>
       </section>
