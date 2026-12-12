@@ -148,6 +148,9 @@ export default function VerifiedEmailAccuracy() {
             (and how do you test it?)
           </span>
         </h1>
+        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+          If your last &quot;verified&quot; list still bounced, who paid for it: the vendor, or your domain?
+        </p>
 
         <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
           <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-3">

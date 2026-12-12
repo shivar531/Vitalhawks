@@ -109,6 +109,9 @@ export default function SalesNavigatorEmailList() {
           </span>
           , without scraping
         </h1>
+        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+          You've built the perfect Sales Navigator search. So how do you get mobile numbers and emails for 500 people without paying credits one profile at a time?
+        </p>
 
         <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
           <p className="text-sm uppercase tracking-widest text-purple-300 mb-3">
@@ -290,7 +293,7 @@ export default function SalesNavigatorEmailList() {
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
           <h2 className="text-3xl font-semibold mb-4">
-            Test it on your own Sales Navigator search
+            Would it be a bad idea to test it on your own Sales Navigator search?
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-8">
             Send the filters you already use. We'll build 10 verified leads to

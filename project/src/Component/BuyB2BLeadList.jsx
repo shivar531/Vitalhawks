@@ -101,7 +101,10 @@ export default function BuyB2BLeadList() {
             built for your market.
           </span>
         </h1>
-        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-gray-400 max-w-3xl mx-auto text-lg leading-relaxed">
+          Have you bought a list before that looked fine in the sample and fell apart on the first day of calling?
+        </p>
+        <p className="mt-4 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
           You can buy a custom B2B lead list from VitalHawks at $1.25 per verified lead on the 3,000-lead plan. You tell us the industry, company size, location and job titles; we build the list from scratch around each decision-maker's direct mobile number and check every mobile and work email by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
           Before you pay anything, we build 10 verified leads to your criteria
           for free so you can judge the data yourself.
@@ -247,7 +250,7 @@ export default function BuyB2BLeadList() {
         <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">See the data before you buy it.</h2>
+            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">Would it be a bad idea to see the data before you buy it?</h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
               Tell us who you sell to. We build 10 verified leads to that brief for free, mobiles included, and you judge them for yourself.
             </p>

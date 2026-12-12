@@ -146,6 +146,9 @@ export default function B2BMobileNumberList() {
         <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
           Buy a B2B mobile number list of decision-makers
         </h1>
+        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+          How many of the &quot;mobile numbers&quot; on your last list rang through to a switchboard or a dead line?
+        </p>
 
         <div className="mt-8 rounded-2xl border border-purple-500/30 bg-white/[0.03] p-6 sm:p-8">
           <p className="text-sm uppercase tracking-widest text-purple-300 mb-3">
@@ -391,7 +394,7 @@ export default function B2BMobileNumberList() {
       {/* CTA */}
       <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-24 text-center">
         <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          Dial 10 free leads before you pay anything
+          Would it be a bad idea to dial 10 free leads before you pay anything?
         </h2>
         <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
           Tell us who you sell to. We build 10 verified leads to your criteria

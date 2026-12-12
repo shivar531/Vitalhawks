@@ -144,6 +144,7 @@ export default function ContactPage() {
             </h1>
 
             <p className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10 max-w-md">
+              What's getting in the way of reaching the people you sell to?
               Tell us who you need to reach. We'll build a verified list of
               direct mobile numbers and emails — delivered within 48 hours.
             </p>

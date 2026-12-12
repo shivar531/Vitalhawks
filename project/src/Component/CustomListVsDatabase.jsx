@@ -143,6 +143,9 @@ export default function CustomListVsDatabase() {
             which one fits your team?
           </span>
         </h1>
+        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+          Are you paying for database seats your team barely uses, just to build one list a quarter?
+        </p>
 
         <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
           <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-3">
@@ -315,7 +318,7 @@ export default function CustomListVsDatabase() {
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
           <h2 className="text-2xl sm:text-3xl font-semibold">
-            Not sure yet? Test 10 leads before you decide.
+            Not sure yet? Would it be a bad idea to test 10 leads before you decide?
           </h2>
           <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
             Tell us who you sell to. We build 10 verified leads to that brief

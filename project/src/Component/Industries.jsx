@@ -119,6 +119,8 @@ export default function HowItWorks() {
 
   <p className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
 
+    Where does your team's week go: finding people, or talking to them?
+
     No scraping. No databases. Every list is hand-researched, human-verified,
 
     and delivered within 48 hours — so your team starts outreach immediately.
@@ -803,7 +805,7 @@ export default function HowItWorks() {
 
       <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
 
-        Ready to talk to the right people?
+        Would it be a bad idea to see 10 of the right people first?
 
       </h2>
 
