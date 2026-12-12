@@ -17,6 +17,7 @@ const BROWSE_INDUSTRIES = [
   { name: "SaaS companies", path: "/saas-companies-database" },
   { name: "Cybersecurity", path: "/cybersecurity-companies-database" },
   { name: "Logistics & supply chain", path: "/logistics-database" },
+  { name: "Ecommerce & D2C brands", path: "/ecommerce-database" },
 ];
 
 const BROWSE_ROLES = [
