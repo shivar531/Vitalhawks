@@ -250,6 +250,7 @@ export default function CybersecurityDatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CISO contact list", path: "/ciso-database" },
           { name: "CIO database", path: "/cio-database" },
           { name: "IT services company database", path: "/it-company-database" },
           { name: "SaaS company database", path: "/saas-companies-database" },

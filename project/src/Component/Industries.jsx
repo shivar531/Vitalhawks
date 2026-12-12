@@ -26,6 +26,7 @@ const BROWSE_ROLES = [
   { name: "CIOs & CTOs", path: "/cio-database" },
   { name: "CMOs & marketing heads", path: "/cmo-database" },
   { name: "COOs & operations heads", path: "/coo-database" },
+  { name: "CISOs & security heads", path: "/ciso-database" },
   { name: "HR directors", path: "/hr-director-database" },
   { name: "Procurement heads", path: "/procurement-head-database" },
   { name: "Sales heads", path: "/sales-head-database" },
