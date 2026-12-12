@@ -94,7 +94,7 @@ export default function DirectDialVsMobile() {
       ]}
       faqs={faqs}
       related={[
-        { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+        { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
         { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },

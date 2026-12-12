@@ -67,6 +67,7 @@ const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspect
 const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
 const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
+const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -140,6 +141,7 @@ export function AppShell() {
             <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
             <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />
+            <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

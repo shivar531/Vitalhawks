@@ -60,6 +60,7 @@ const seoSections = [
       { name: "UK B2B lead lists", path: "/b2b-data-uk" },
       { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
       { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+      { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
       { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
