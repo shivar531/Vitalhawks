@@ -1,14 +1,21 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 
-// Lead generation: we start conversations and book meetings with the client's sales team, then join to introduce them.
-// No price on the page: every engagement is quoted after a call.
+// Lead generation, written around the gap: where the reader is today, where they could be,
+// and how we close the distance. We book meetings with their sales team and join to introduce the prospect.
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
-const signs = [
-  "Your sales team spends half its week chasing first meetings instead of selling.",
-  "Hiring and training people just to set up meetings takes months, and many leave before they settle in.",
-  "The meetings that do get booked are with people who were never going to buy.",
+const today = [
+  "How are your first meetings happening right now: referrals, cold outreach, or whoever happens to reply?",
+  "Who on your team is chasing those meetings, and what are they not doing while they chase?",
+  "How many meetings did your team have last month with people who could actually buy?",
+];
+
+const future = [
+  "Your team starts every week with the right first meetings already on the calendar.",
+  "Every meeting is with someone who has a real need and can make the decision.",
+  "Your best people spend the whole week selling, not chasing.",
+  "You plan your next quarter around a pipeline you can count on.",
 ];
 
 const ourPart = [
@@ -64,6 +71,8 @@ const faqSchema = {
 const ctaClass =
   "inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition";
 
+const Tick = () => <span className="text-purple-400">✓</span>;
+
 export default function LeadGeneration() {
   useSeo({
     title: "B2B Lead Generation: Meetings Booked With Your Sales Team | VitalHawks",
@@ -80,13 +89,13 @@ export default function LeadGeneration() {
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Lead generation</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
-          What if your sales team{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">only walked into meetings?</span>
+          Where would your business be if{" "}
+          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">the right meetings showed up every week?</span>
         </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
-          We do everything that comes before the first meeting: picking the right companies to go after, starting the
-          conversation, checking there is a real need and booking the meeting with your team. We join the meeting to
-          introduce them, so they show up. Your team takes it from there and closes.
+          We do lead generation for B2B companies in any industry. We start the conversations, book the meetings with
+          your sales team and join each one to introduce the prospect, so they show up. Your team does what it does best:
+          sell.
         </p>
         <div className="mt-8">
           <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
@@ -97,33 +106,57 @@ export default function LeadGeneration() {
 
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl font-semibold mb-8">Does any of this sound familiar?</h2>
+          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">Where you are today</p>
+          <h2 className="text-3xl font-semibold mb-8">Be honest for a moment</h2>
           <ul className="space-y-4">
-            {signs.map((q) => (
+            {today.map((q) => (
               <li key={q} className="flex gap-3 text-gray-300 text-lg leading-relaxed">
-                <span className="text-purple-400">•</span>
+                <span className="text-purple-400">?</span>
                 <span>{q}</span>
               </li>
             ))}
           </ul>
           <p className="mt-8 text-gray-400 leading-relaxed">
-            It probably feels like your best people are stuck doing a job that isn't theirs. And every hour they spend
-            chasing a first meeting is an hour they are not closing.
+            What has that cost you this year? The deals that went to a competitor who reached the buyer first. The months
+            your best people spent chasing meetings instead of closing them. The Monday mornings that start with an empty
+            calendar. It probably feels like growth depends on luck more than it should.
+          </p>
+        </div>
+      </section>
+
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">Where you could be</p>
+          <h2 className="text-3xl font-semibold mb-8">Now picture this</h2>
+          <ul className="space-y-4">
+            {future.map((t) => (
+              <li key={t} className="flex gap-3 text-gray-200 text-lg leading-relaxed">
+                <Tick />
+                <span>{t}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 text-gray-400 leading-relaxed">
+            Hiring, targets and growth stop being guesses, because you know where next month's sales are coming from.
           </p>
         </div>
       </section>
 
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl font-semibold mb-3">How we split the work</h2>
-          <p className="text-gray-400 mb-8">We bring the right people to the table. Your team closes.</p>
+          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">The gap</p>
+          <h2 className="text-3xl font-semibold mb-3">How we close it</h2>
+          <p className="text-gray-400 mb-8 max-w-3xl leading-relaxed">
+            The distance between those two pictures is rarely your product or your team. It is the work that happens
+            before the first meeting, and that is the part we take off your plate.
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-purple-500/30 bg-purple-500/10 p-6">
               <h3 className="font-semibold mb-4 text-purple-300">What we do</h3>
               <ul className="space-y-3">
                 {ourPart.map((t) => (
                   <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
-                    <span className="text-purple-400">✓</span>
+                    <Tick />
                     <span>{t}</span>
                   </li>
                 ))}
@@ -134,7 +167,7 @@ export default function LeadGeneration() {
               <ul className="space-y-3">
                 {yourPart.map((t) => (
                   <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
-                    <span className="text-purple-400">✓</span>
+                    <Tick />
                     <span>{t}</span>
                   </li>
                 ))}
@@ -171,7 +204,7 @@ export default function LeadGeneration() {
           </div>
           <div className="mt-10 text-center">
             <p className="text-gray-300 mb-5">
-              Would it be a bad idea to find out what your team could do with a calendar full of the right meetings?
+              Would it be a bad idea to find out how big that gap really is for your business?
             </p>
             <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
               Book a call
