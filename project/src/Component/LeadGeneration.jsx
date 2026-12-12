@@ -1,45 +1,49 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 
-// Lead generation: we work as the client's SDR team and hand meetings to their AEs.
+// Lead generation: we start conversations and book meetings with the client's sales team, then join to introduce them.
 // No price on the page: every engagement is quoted after a call.
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
 const signs = [
-  "Your AEs spend half their week prospecting instead of running demos.",
-  "Hiring and training SDRs takes months, and many leave before they ramp up.",
-  "The demos that do get booked are with people who were never going to buy.",
+  "Your sales team spends half its week chasing first meetings instead of selling.",
+  "Hiring and training people just to set up meetings takes months, and many leave before they settle in.",
+  "The meetings that do get booked are with people who were never going to buy.",
 ];
 
 const ourPart = [
-  "Pick the right accounts to go after, together with you",
+  "Pick the right companies to go after, together with you",
   "Start the conversation with the right people there",
-  "Qualify need, timing and who makes the decision",
-  "Book the meeting on your AE's calendar",
+  "Check there is a real need, the right timing and someone who can decide",
+  "Book the meeting with your team",
   "Hand over a short brief: who they are, why they said yes and what they care about",
-  "Join the demo to introduce the prospect and make sure they show up",
+  "Join the meeting to introduce them and make sure they show up",
 ];
 
-const yourPart = ["Run the demo", "Move the deal forward and close it"];
+const yourPart = ["Run the meeting", "Move the deal forward and close it"];
 
 const steps = [
-  { title: "Getting started", text: "We learn your offer, your best customers and what a good demo looks like for your AEs." },
-  { title: "We start as your SDRs", text: "Once we agree on the accounts and the message, we start reaching out." },
-  { title: "Demos on your AE's calendar", text: "Every meeting comes with a handover brief, and we join the demo to introduce the prospect to your AE." },
+  { title: "Getting started", text: "We learn what you sell, who your best customers are and what a good first meeting looks like for your team." },
+  { title: "We start the conversations", text: "Once we agree on the companies and the message, we start reaching out." },
+  { title: "Meetings with your team", text: "Every meeting comes with a short brief, and we join to introduce the prospect to your team." },
 ];
 
 const faqs = [
   {
     q: "What does VitalHawks do in lead generation?",
-    a: "We work as your SDR team. We start conversations, qualify them and book meetings for your AEs, with a handover brief for each one. We join the demo to introduce the prospect, and your AE runs the demo and closes.",
+    a: "We start conversations with the right companies, check there is a real need and book meetings with your team, with a short brief for each one. We join the meeting to introduce them, and your team takes it from there.",
   },
   {
-    q: "Why not just hire SDRs?",
-    a: "You can. It is worth asking how long it takes to hire, train and ramp one up, and what happens to your pipeline while you wait. We start once we agree the plan, without the hiring.",
+    q: "Does this work for our industry?",
+    a: "It works wherever a sale starts with a first meeting, whether you sell software, services, equipment or anything else to other businesses.",
   },
   {
-    q: "Do you join the demo?",
-    a: "Yes. Someone from VitalHawks joins the demo to introduce the prospect to your AE and make sure they show up. From there, your AE runs the demo and closes.",
+    q: "Why not hire someone to do this in-house?",
+    a: "You can. It is worth asking how long it takes to hire and train someone, and what happens to your pipeline while you wait. We start once we agree the plan, without the hiring.",
+  },
+  {
+    q: "Do you join the meeting?",
+    a: "Yes. Someone from VitalHawks joins to introduce the prospect to your team and make sure they show up. From there, your team runs the meeting and closes.",
   },
   {
     q: "How is it priced?",
@@ -62,9 +66,9 @@ const ctaClass =
 
 export default function LeadGeneration() {
   useSeo({
-    title: "Outsourced SDR & B2B Lead Generation | VitalHawks",
+    title: "B2B Lead Generation: Meetings Booked With Your Sales Team | VitalHawks",
     description:
-      "VitalHawks works as your SDR team: we start conversations, qualify them and book meetings for your AEs, with a handover brief for each. Your AE runs the demo and closes.",
+      "VitalHawks starts conversations with the right companies, checks there is a real need and books meetings with your sales team, then joins to introduce them so they show up. Works across industries.",
     path: "/lead-generation",
   });
 
@@ -76,13 +80,13 @@ export default function LeadGeneration() {
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Lead generation</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
-          What if your AEs{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">only walked into demos?</span>
+          What if your sales team{" "}
+          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">only walked into meetings?</span>
         </h1>
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
-          We work as your SDR team. We do everything that comes before the demo: picking the right accounts, starting the
-          conversation, qualifying the interest, booking the meeting and making sure the prospect shows up. Your AE runs
-          the demo and closes.
+          We do everything that comes before the first meeting: picking the right companies to go after, starting the
+          conversation, checking there is a real need and booking the meeting with your team. We join the meeting to
+          introduce them, so they show up. Your team takes it from there and closes.
         </p>
         <div className="mt-8">
           <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
@@ -103,7 +107,7 @@ export default function LeadGeneration() {
             ))}
           </ul>
           <p className="mt-8 text-gray-400 leading-relaxed">
-            It probably feels like your best closers are stuck doing a job that isn't theirs. And every hour they spend
+            It probably feels like your best people are stuck doing a job that isn't theirs. And every hour they spend
             chasing a first meeting is an hour they are not closing.
           </p>
         </div>
@@ -112,10 +116,10 @@ export default function LeadGeneration() {
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-3">How we split the work</h2>
-          <p className="text-gray-400 mb-8">We do the SDR's job. Your AE does the AE's job.</p>
+          <p className="text-gray-400 mb-8">We bring the right people to the table. Your team closes.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-purple-500/30 bg-purple-500/10 p-6">
-              <h3 className="font-semibold mb-4 text-purple-300">What we do, as your SDR team</h3>
+              <h3 className="font-semibold mb-4 text-purple-300">What we do</h3>
               <ul className="space-y-3">
                 {ourPart.map((t) => (
                   <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
@@ -126,7 +130,7 @@ export default function LeadGeneration() {
               </ul>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-4 text-purple-300">What your AE does</h3>
+              <h3 className="font-semibold mb-4 text-purple-300">What your team does</h3>
               <ul className="space-y-3">
                 {yourPart.map((t) => (
                   <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
@@ -167,7 +171,7 @@ export default function LeadGeneration() {
           </div>
           <div className="mt-10 text-center">
             <p className="text-gray-300 mb-5">
-              Would it be a bad idea to find out what your AEs could do with a calendar full of demos?
+              Would it be a bad idea to find out what your team could do with a calendar full of the right meetings?
             </p>
             <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>
               Book a call

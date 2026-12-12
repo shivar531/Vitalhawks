@@ -37,9 +37,9 @@ export const pages = [
   },
   {
     path: '/lead-generation',
-    title: 'Outsourced SDR & B2B Lead Generation | VitalHawks',
+    title: 'B2B Lead Generation: Meetings Booked With Your Sales Team | VitalHawks',
     description:
-      'VitalHawks works as your SDR team: we start conversations, qualify them and book meetings for your AEs, with a handover brief for each. Your AE runs the demo and closes.',
+      'VitalHawks starts conversations with the right companies, checks there is a real need and books meetings with your sales team, then joins to introduce them so they show up. Works across industries.',
     priority: '0.8',
     changefreq: 'monthly',
   },
