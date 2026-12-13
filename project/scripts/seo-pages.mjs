@@ -547,6 +547,15 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/construction-database',
+    lastmod: '2026-12-13',
+    title: 'Construction Company Database, Mobiles $1.25 | VitalHawks',
+    description:
+      'Direct mobiles of owners, project managers and estimators at US, UK and UAE construction firms, hand-verified with work emails. 10 free leads, $1.25 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
 
   // --- competitor comparison pages (batch 3) -------------------------------
   {

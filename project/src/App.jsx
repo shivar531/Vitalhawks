@@ -27,6 +27,7 @@ const SaaSDatabase = lazy(() => import('./Component/SaaSDatabase.jsx'));
 const CybersecurityDatabase = lazy(() => import('./Component/CybersecurityDatabase.jsx'));
 const LogisticsDatabase = lazy(() => import('./Component/LogisticsDatabase.jsx'));
 const EcommerceDatabase = lazy(() => import('./Component/EcommerceDatabase.jsx'));
+const ConstructionDatabase = lazy(() => import('./Component/ConstructionDatabase.jsx'));
 const CFODatabase = lazy(() => import('./Component/CFODatabase.jsx'));
 const CIODatabase = lazy(() => import('./Component/CIODatabase.jsx'));
 const CEODatabase = lazy(() => import('./Component/CEODatabase.jsx'));
@@ -105,6 +106,7 @@ export function AppShell() {
             <Route path="/cybersecurity-companies-database" element={<CybersecurityDatabase />} />
             <Route path="/logistics-database" element={<LogisticsDatabase />} />
             <Route path="/ecommerce-database" element={<EcommerceDatabase />} />
+            <Route path="/construction-database" element={<ConstructionDatabase />} />
             <Route path="/cfo-database" element={<CFODatabase />} />
             <Route path="/cio-database" element={<CIODatabase />} />
             <Route path="/ceo-database" element={<CEODatabase />} />

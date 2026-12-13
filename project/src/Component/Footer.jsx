@@ -31,6 +31,7 @@ const seoSections = [
       { name: "Cybersecurity", path: "/cybersecurity-companies-database" },
       { name: "Logistics & supply chain", path: "/logistics-database" },
       { name: "Ecommerce & D2C brands", path: "/ecommerce-database" },
+      { name: "Construction & contractors", path: "/construction-database" },
     ],
   },
   {
