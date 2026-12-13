@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 
 const BROWSE_INDUSTRIES = [
   { name: "Financial services", path: "/financial-services" },
+  { name: "Law firms & attorneys", path: "/law-firm-database" },
   { name: "Insurance", path: "/insurance-contact-data" },
   { name: "Manufacturing", path: "/manufacturing-database" },
   { name: "Pharmaceutical", path: "/pharmaceutical-database" },

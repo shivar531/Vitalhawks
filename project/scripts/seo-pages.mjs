@@ -132,6 +132,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/law-firm-database',
+    lastmod: '2026-12-13',
+    title: 'Law Firm Database, Attorney Mobiles $1.25 | VitalHawks',
+    description:
+      'Direct mobiles of managing partners and firm administrators at US, UK and UAE law firms, hand-verified with work emails. 10 free leads, $1.25 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
     path: '/insurance-contact-data',
     lastmod: '2026-12-12',
     title: 'Insurance Contact Data, Direct Mobiles | VitalHawks',
