@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 import RelatedGuides from "./RelatedGuides";
+import GuideByline from "./GuideByline";
 
 // Shared layout for answer-first buyer guides. Each guide passes plain data:
 // a short answer, sections (paragraphs, bullet lists, a table, links) and FAQs.
@@ -161,6 +162,7 @@ export default function GuidePage({
             </>
           ) : null}
         </h1>
+        <GuideByline path={path} />
 
         <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
           <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-3">Short answer</p>

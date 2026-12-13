@@ -1,5 +1,6 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
+import GuideByline from "./GuideByline";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
 
@@ -123,6 +124,7 @@ export default function B2BLeadListPricing() {
         <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
           How much does a B2B lead list cost?
         </h1>
+        <GuideByline path="/b2b-lead-list-pricing" />
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
           Is the price per lead the number that matters, or the price per lead that actually connects?
         </p>

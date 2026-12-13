@@ -1,5 +1,6 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
+import GuideByline from "./GuideByline";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
 
@@ -143,6 +144,7 @@ export default function CustomListVsDatabase() {
             which one fits your team?
           </span>
         </h1>
+        <GuideByline path="/custom-lead-list-vs-database" />
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
           Are you paying for database seats your team barely uses, just to build one list a quarter?
         </p>

@@ -1,5 +1,6 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
+import GuideByline from "./GuideByline";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
 
@@ -148,6 +149,7 @@ export default function VerifiedEmailAccuracy() {
             (and how do you test it?)
           </span>
         </h1>
+        <GuideByline path="/verified-email-accuracy" />
         <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
           If your last &quot;verified&quot; list still bounced, who paid for it: the vendor, or your domain?
         </p>
