@@ -61,6 +61,7 @@ const seoSections = [
       { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
       { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
       { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+      { name: "Fiverr lead list vs data provider", path: "/fiverr-lead-list-vs-data-provider" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
