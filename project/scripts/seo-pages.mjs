@@ -295,14 +295,14 @@ export const pages = [
     lastmod: '2026-12-12',
     title: "Saudi Arabia B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
-      "Custom B2B lists for Riyadh, Jeddah and the rest of Saudi Arabia, built around hand-verified direct mobile numbers of decision-makers, with work emails. $1.25 a lead, 10 free.",
+      "Custom B2B lists for Riyadh, Jeddah and all of Saudi Arabia: hand-verified direct mobiles of decision-makers, plus work emails. $1.25 a lead, 10 free.",
     priority: '0.8',
     changefreq: 'monthly',
   },
   {
     path: '/b2b-cold-calling-mobile-rules',
     lastmod: '2026-12-12',
-    title: "Can You Cold Call Cell Phones B2B? US Rules for 2026 | VitalHawks",
+    title: "Cold Calling Cell Phones B2B: US Rules 2026 | VitalHawks",
     description:
       "When a B2B cold call to a US mobile is allowed, what the TCPA and Do Not Call rules cover, and what changed on 25 November 2026. Plain words, not legal advice.",
     priority: '0.7',
@@ -349,7 +349,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
-      "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
+      "Build a B2B prospect list that reaches decision-makers: define the target, find the people, get direct mobiles and work emails, verify before you call.",
     priority: '0.7',
     changefreq: 'monthly',
   },
@@ -374,7 +374,7 @@ export const pages = [
   {
     path: '/lead-lists-for-agencies',
     lastmod: '2026-12-12',
-    title: "White-Label Lead Lists for Agencies, Built per Client | VitalHawks",
+    title: "White-Label Lead Lists for Agencies | VitalHawks",
     description:
       "A separate list for each client, with direct mobiles and verified work emails, white-label on request. $1.25 per lead, no seats, 10 free leads to test.",
     priority: '0.7',
@@ -440,7 +440,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'ZoomInfo Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'ZoomInfo starts around $15,000 a year on an annual contract. VitalHawks delivers verified decision-maker contacts at $1.25 per lead, no contract, 95% accuracy.',
+      'A done-for-you ZoomInfo alternative: hand-verified direct mobiles of decision-makers, with work emails. No annual contract, $1.25 a lead. Test 10 free leads.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -543,7 +543,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Ecommerce & D2C Brands Database, Mobiles | VitalHawks',
     description:
-      'Direct mobile numbers of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
+      'Direct mobiles of founders and ecommerce heads at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },

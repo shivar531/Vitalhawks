@@ -87,9 +87,9 @@ const related = [
 
 export default function EcommerceDatabase() {
   useSeo({
-    title: "Ecommerce & D2C Brands Database | Direct Mobiles of Founders",
+    title: "Ecommerce & D2C Brands Database, Mobiles | VitalHawks",
     description:
-      "Direct mobile numbers of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
+      "Direct mobiles of founders and ecommerce heads at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
     path: "/ecommerce-database",
   });
 

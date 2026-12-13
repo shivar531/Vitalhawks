@@ -4,9 +4,10 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "ZoomInfo",
   path: "/zoominfo-alternative",
-  title: "ZoomInfo Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  // Fallback only: the live title and description come from scripts/seo-pages.mjs.
+  title: "ZoomInfo Alternative: Direct Mobiles at $1.25 | VitalHawks",
   description:
-    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you ZoomInfo alternative: hand-verified direct mobiles of decision-makers, with work emails. No annual contract, $1.25 a lead. Test 10 free leads.",
   heroSub:
     "Are you paying for intent data and org charts when what your team really uses is the phone numbers? ZoomInfo is the enterprise standard, with the contract to match. If you mainly need accurate contacts, an annual enterprise contract may be more platform than you need.",
   fairPlay:
