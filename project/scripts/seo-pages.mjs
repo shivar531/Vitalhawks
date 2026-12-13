@@ -412,7 +412,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: "Buy a B2B Mobile Number List, $1.25 a Lead | VitalHawks",
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, US mobiles DNC-checked. 10 free leads.",
     priority: '0.9',
     changefreq: 'monthly',
   },

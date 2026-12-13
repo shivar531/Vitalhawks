@@ -1,6 +1,7 @@
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import RelatedGuides from "./RelatedGuides";
 
 // Answer-first page for "buy B2B mobile number list" / "purchasing leads with
 // phone numbers" / "business cell phone list" / "verified direct dials".
@@ -124,9 +125,9 @@ const scorecard = [
 
 export default function B2BMobileNumberList() {
   useSeo({
-    title: "Buy a B2B Mobile Number List | Hand-Verified Direct Mobiles at $1.25",
+    title: "Buy a B2B Mobile Number List, $1.25 a Lead | VitalHawks",
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, US mobiles DNC-checked. 10 free leads.",
     path: "/b2b-mobile-number-list",
   });
 
@@ -371,6 +372,17 @@ export default function B2BMobileNumberList() {
           .
         </p>
       </section>
+
+      {/* Guides that answer a mobile-number buyer's next question */}
+      <RelatedGuides
+        heading="Before you buy mobile numbers"
+        links={[
+          { path: "/direct-dial-vs-mobile", name: "Direct dial vs mobile number: which reaches the person?" },
+          { path: "/b2b-cold-calling-mobile-rules", name: "Can you cold call cell phones B2B? US rules" },
+          { path: "/mobile-number-providers-compared", name: "B2B mobile number providers compared" },
+          { path: "/waterfall-enrichment-vs-hand-verified", name: "Waterfall enrichment vs hand-verified mobiles" },
+        ]}
+      />
 
       {/* FAQ - answers always in the HTML */}
       <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
