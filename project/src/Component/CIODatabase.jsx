@@ -28,6 +28,14 @@ const faqs = [
     q: "Is the data handled compliantly?",
     a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
   },
+  {
+    q: "How much does a CIO list cost?",
+    a: "$1.25 per verified lead on the 3,000-lead plan, priced in USD. Each lead is built around the person's direct mobile number, with their verified work email alongside. There are no seats, credits or subscription.",
+  },
+  {
+    q: "Can I test the data before paying?",
+    a: "Yes. Send us the segment you want (job titles, industry, company size, location) and we will send 10 verified leads free, so you can check the mobile numbers and emails yourself before you order.",
+  },
 ];
 
 const faqSchema = {

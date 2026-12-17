@@ -21,6 +21,10 @@ export default function Pricing() {
 
   const faqs = [
     {
+      q: "How much does VitalHawks cost?",
+      a: "$1.25 per verified lead on the 3,000-lead plan, priced in USD. Every lead has the decision-maker's direct mobile number and a verified work email. There are no seats, credits or subscription, and you can test 10 free verified leads built to your brief first."
+    },
+    {
       q: "What is your accuracy guarantee?",
       a: "Your list is 95% accurate at delivery. On top of that, every wrong mobile number is replaced free — no questions asked. Free replacement applies to mobile numbers."
     },
@@ -59,6 +63,7 @@ export default function Pricing() {
   ];
 
   const schemaQuestions = [
+    "How much does VitalHawks cost?",
     "What is your accuracy guarantee?",
     "Can I test before paying?",
     "What's included in every lead?",
