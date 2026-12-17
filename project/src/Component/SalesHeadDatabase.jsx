@@ -77,7 +77,7 @@ export default function SalesHeadDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Sales head database for US, UK & UAE teams,
+          Sales head database for US, UK & UAE teams,{" "}
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
             built to your ICP.

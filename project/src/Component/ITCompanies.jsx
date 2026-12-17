@@ -81,7 +81,7 @@ export default function ITCompanies() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          IT services company database
+          IT services company database{" "}
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
             for US, UK & UAE sales teams.

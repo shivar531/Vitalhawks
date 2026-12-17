@@ -99,7 +99,7 @@ export default function Hero() {
           {/* Heading */}
 
           <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight">
-            How much of your team's week
+            How much of your team's week{" "}
             <br />
             <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
               goes into finding who to call?
@@ -152,9 +152,9 @@ export default function Hero() {
         <div className="border-t border-white/10">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 md:grid-cols-3 gap-5 sm:p-4 sm:p-6 lg:p-8 text-center">
             <div>
-              <h2 className="text-4xl font-semibold">
+              <p className="text-4xl font-semibold">
                 80<span className="text-purple-500">hrs</span>
-              </h2>
+              </p>
 
               <p className="text-gray-500 mt-2 text-sm">
                 Saved per month per team
@@ -162,7 +162,7 @@ export default function Hero() {
             </div>
 
             <div>
-              <h2 className="text-4xl font-semibold">350+</h2>
+              <p className="text-4xl font-semibold">350+</p>
 
               <p className="text-gray-500 mt-2 text-sm">
                 B2B revenue teams served
@@ -170,7 +170,7 @@ export default function Hero() {
             </div>
 
             <div>
-              <h2 className="text-4xl font-semibold">48h</h2>
+              <p className="text-4xl font-semibold">48h</p>
 
               <p className="text-gray-500 mt-2 text-sm">
                 From brief to verified list

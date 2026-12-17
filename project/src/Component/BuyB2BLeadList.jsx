@@ -95,7 +95,7 @@ export default function BuyB2BLeadList() {
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
         <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">Custom B2B lead lists</p>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Buy a B2B lead list
+          Buy a B2B lead list{" "}
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
             built for your market.

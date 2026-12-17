@@ -104,7 +104,7 @@ export default function Pricing() {
 
   <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight mb-6">
 
-    What does a lead that
+    What does a lead that{" "}
 
     <br />
 
