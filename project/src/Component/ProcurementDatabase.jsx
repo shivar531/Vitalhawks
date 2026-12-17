@@ -164,7 +164,7 @@ export default function ProcurementDatabase() {
                 <li>→ Manufacturing and industrial companies</li>
                 <li>→ Pharma and chemicals</li>
                 <li>→ Hospitals and healthcare groups</li>
-                <li>→ Real estate, EPC and infrastructure</li>
+                <li>→ Real estate, construction and infrastructure</li>
                 <li>→ IT and enterprise technology</li>
                 <li>→ Retail, FMCG and logistics</li>
               </ul>

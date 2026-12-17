@@ -161,7 +161,7 @@ export default function LogisticsDatabase() {
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
               <h3 className="font-semibold mb-4 text-purple-300">Logistics roles we cover</h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Founders, promoters and MDs</li>
+                <li>→ Founders, owners and MDs</li>
                 <li>→ COOs and operations heads</li>
                 <li>→ Supply chain and logistics heads</li>
                 <li>→ Warehouse and fulfilment heads</li>

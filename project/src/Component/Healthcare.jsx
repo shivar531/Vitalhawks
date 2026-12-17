@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Which healthcare roles can you reach?",
-    a: "Hospital directors and medical superintendents, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or promoters. We build to the roles you name — including administrators who rarely sit in generic databases.",
+    a: "Hospital directors and medical superintendents, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or owners. We build to the roles you name — including administrators who rarely sit in generic databases.",
   },
   {
     q: "Which healthcare sub-sectors do you cover?",
@@ -173,7 +173,7 @@ export default function Healthcare() {
                 <li>→ Procurement and materials heads</li>
                 <li>→ Administration and operations heads</li>
                 <li>→ Lab directors and diagnostics heads</li>
-                <li>→ Founders, promoters and managing directors</li>
+                <li>→ Founders, owners and managing directors</li>
               </ul>
             </div>
 

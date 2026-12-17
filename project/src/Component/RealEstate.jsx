@@ -6,15 +6,15 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Which real estate roles can you reach?",
-    a: "Promoters and managing directors, project heads and directors, procurement and purchase heads, construction and site heads, design and technical heads, and facility or operations heads. We build to the roles you name.",
+    a: "Owners, founders and managing directors, project heads and directors, procurement and purchase heads, construction and site heads, design and technical heads, and facility or operations heads. We build to the roles you name.",
   },
   {
     q: "Which real estate sub-sectors do you cover?",
-    a: "Residential, commercial and retail developers, EPC and infrastructure contractors, industrial and warehousing developers, township projects, and facility management companies. We deliberately exclude brokers, listing portals, and consultants unless you ask for them.",
+    a: "Residential, commercial and retail developers, general contractors and design-build firms, industrial and warehousing developers, master-planned community developers, and facility management companies. We deliberately exclude brokers, listing portals, and consultants unless you ask for them.",
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. In real estate, a mobile number is the only reliable way to reach a promoter or project head — sales gallery lines never get there.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. In real estate, a mobile number is the only reliable way to reach an owner or project head — sales-office lines never get there.",
   },
   {
     q: "How fast can we get a list?",
@@ -70,14 +70,14 @@ export default function RealEstate() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How much of your last real estate list was brokers and portals instead of builders? Direct mobile numbers and verified work emails of builders,
           developers, project heads, and procurement leaders — real developers
-          and EPC contractors, not brokers and portals. Verified by hand, in
+          and general contractors, not brokers and portals. Verified by hand, in
           your inbox within 48 hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
           <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
           <p className="text-gray-300 text-sm leading-relaxed">
-            VitalHawks builds custom lists of real estate decision-makers (founders, MDs, heads of sales, marketing and projects) at developers, builders and brokerages, led by their direct
+            VitalHawks builds custom lists of real estate decision-makers (founders, MDs, heads of sales, marketing and projects) at developers, builders and commercial real estate firms, led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into the US, UK and UAE. Every mobile number and work email is
             checked by hand, with 95% accuracy at delivery. Wrong mobile
@@ -114,7 +114,7 @@ export default function RealEstate() {
                 Brokers drown out builders
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Generic real estate lists are 80% brokers, portals, and
+                Generic real estate lists are mostly brokers, portals and
                 consultants. We filter for companies that actually develop and
                 build.
               </p>
@@ -124,8 +124,8 @@ export default function RealEstate() {
                 Site offices, not decision-makers
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Most listings hand you a sales-gallery number. That reaches a
-                property salesperson, never the promoter or project head.
+                Most listings hand you a sales-office number. That reaches a
+                property salesperson, never the owner or project head.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -155,7 +155,7 @@ export default function RealEstate() {
                 Decision-maker roles
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Promoters, founders and managing directors</li>
+                <li>→ Owners, founders and managing directors</li>
                 <li>→ Project heads and project directors</li>
                 <li>→ Procurement and purchase heads</li>
                 <li>→ Construction and site heads</li>
@@ -171,9 +171,9 @@ export default function RealEstate() {
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Residential developers and builders</li>
                 <li>→ Commercial and retail developers</li>
-                <li>→ EPC and infrastructure contractors</li>
+                <li>→ General contractors and design-build firms</li>
                 <li>→ Industrial and warehousing developers</li>
-                <li>→ Township and integrated projects</li>
+                <li>→ Master-planned community developers</li>
                 <li>→ Facility management companies</li>
               </ul>
             </div>

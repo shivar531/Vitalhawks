@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Which leadership roles can you reach?",
-    a: "CEOs, founders and co-founders, managing directors and promoters, business and country heads, directors, and partners. We build to the seniority and company profile you name.",
+    a: "CEOs, founders and co-founders, managing directors and owners, business and country heads, directors, and partners. We build to the seniority and company profile you name.",
   },
   {
     q: "Can you filter CEOs by industry and company size?",
@@ -129,7 +129,7 @@ export default function CEODatabase() {
                 The real decision-maker
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                In owner-run companies, the promoter decides — not a committee. One correct mobile number can be worth an entire department's worth of outreach.
+                In owner-run companies, the owner decides — not a committee. One correct mobile number can be worth an entire department's worth of outreach.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -167,7 +167,7 @@ export default function CEODatabase() {
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ CEOs and Chief Executive Officers</li>
                 <li>→ Founders and co-founders</li>
-                <li>→ Managing directors and promoters</li>
+                <li>→ Managing directors and owners</li>
                 <li>→ Business heads and country heads</li>
                 <li>→ Directors and board members</li>
                 <li>→ Partners at firms and practices</li>

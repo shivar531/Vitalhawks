@@ -337,7 +337,7 @@ export default function AlternativeLayout({ data }) {
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
                 Plant heads, quality leaders, hospital administrators and
-                promoters often have no active professional profile. Tools built
+                company owners often have no active professional profile. Tools built
                 on profile data simply don't have them.
               </p>
             </div>
