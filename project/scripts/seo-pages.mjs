@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/zoominfo-pricing',
+    lastmod: '2026-12-17',
+    title: "ZoomInfo Pricing 2026: What It Costs, What to Ask | VitalHawks",
+    description:
+      "ZoomInfo says Teams packages start at $3K a year, sized to your team and paid in credits. What drives the quote, what to ask, and when a $1.25-a-lead list fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
