@@ -52,6 +52,7 @@ const seoSections = [
       { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
       { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
       { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+      { name: "Apollo pricing explained", path: "/apollo-pricing" },
       { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
       { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
       { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
