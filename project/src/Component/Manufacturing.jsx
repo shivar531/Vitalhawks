@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Which manufacturing sub-sectors do you cover?",
-    a: "Industrial machinery and equipment, electrical and electronics, automotive components, metals and fabrication, plastics and polymers, chemicals, packaging, textiles, and FMCG and food processing, including mid-sized manufacturers outside the big industrial hubs. For drug makers see our pharmaceutical database; for buying teams see our procurement head database.",
+    a: "Industrial machinery and equipment, electrical and electronics, automotive components, metals and fabrication, plastics and polymers, chemicals, packaging, textiles, and FMCG and food processing, including mid-sized manufacturers across the US, UK and UAE. For drug makers see our pharmaceutical database; for buying teams see our procurement head database.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -87,8 +87,8 @@ export default function Manufacturing() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many plant heads on your current list can you actually reach on the phone? Direct mobile numbers and verified work emails of plant heads,
           operations directors, and quality and engineering leaders at
-          industrial manufacturers. Verified by hand, in your inbox by the next
-          morning.
+          industrial manufacturers. Verified by hand, in your inbox within 48
+          hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -155,12 +155,12 @@ export default function Manufacturing() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Beyond the big hubs
+                Mid-sized plants get missed
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Manufacturing sits in industrial belts and smaller
-                cities. Coverage in global tools thins out fast outside the
-                big hubs — that's where we research by hand.
+                Many manufacturers in the US, UK and UAE are mid-sized plants
+                in smaller towns, and global tools cover them thinly. That&apos;s
+                where we research by hand.
               </p>
             </div>
           </div>

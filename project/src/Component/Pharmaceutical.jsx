@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Which pharma sub-sectors do you cover?",
-    a: "Formulations and generics, APIs and intermediates, contract manufacturers (CDMO/CMO), nutraceuticals, herbal and supplement manufacturing, plus pharma packaging and machinery suppliers — including plants well outside the major hubs.",
+    a: "Formulations and generics, APIs and intermediates, contract manufacturers (CDMO/CMO), nutraceuticals, herbal and supplement manufacturing, plus pharma packaging and machinery suppliers — including smaller plants and contract sites across the US, UK and UAE.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -87,8 +87,8 @@ export default function Pharmaceutical() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           Is your pharma pipeline stalling at the technical heads who never answer a cold email? Direct mobile numbers and verified work emails of R&amp;D heads,
           QA and QC leaders, regulatory affairs heads, and plant leaders at
-          pharma companies. Verified by hand, in your inbox by the next
-          morning.
+          pharma companies. Verified by hand, in your inbox within 48
+          hours.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -136,32 +136,34 @@ export default function Pharmaceutical() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Technical leaders aren't online
+                The decision sits with QA and regulatory
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                R&amp;D and QA leaders spend their day in a lab or on a
-                production floor, not on a profile page. Scraped databases
-                simply don't have them.
+                A new supplier, excipient or machine has to clear QA/QC and
+                regulatory affairs before purchasing will sign. Those heads
+                rarely keep a public profile, so scraped databases miss the
+                people who actually approve you.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Switchboards, not people
+                R&amp;D heads don&apos;t answer the board line
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Most pharma listings give you a plant board line and a generic
-                inbox. Neither reaches the person who qualifies your product or
-                signs the order.
+                Formulation and R&amp;D leaders work in the lab, and calls to a
+                plant board line or a generic info@ inbox seldom reach them.
+                Their direct mobile number is what gets you a conversation.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Beyond the big hubs
+                CDMOs and contract sites are hard to map
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Pharma manufacturing runs well beyond the big hubs, into
-                regional plants and clusters. Global tools thin out fast outside the
-                big hubs — that's where we research by hand.
+                Contract manufacturers and individual plant sites often sit
+                under a parent brand, so global tools list the head office and
+                skip the site head. We research each site by hand, for the US,
+                UK or UAE market you sell into.
               </p>
             </div>
           </div>
