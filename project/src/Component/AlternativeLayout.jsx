@@ -158,6 +158,15 @@ export default function AlternativeLayout({ data }) {
               the 3,000-lead plan, with the direct mobile number and work email
               included and checked by hand.
             </p>
+            {data.pricing.guide && (
+              <p className="text-gray-300 leading-relaxed mb-4">
+                Full breakdown:{" "}
+                <Link to={data.pricing.guide.to} className="text-purple-300 underline">
+                  {data.pricing.guide.label}
+                </Link>
+                .
+              </p>
+            )}
             <p className="text-xs text-gray-500 leading-relaxed">
               Checked on {data.competitor}'s own{" "}
               <a

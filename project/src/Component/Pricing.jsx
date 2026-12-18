@@ -416,7 +416,7 @@ export default function Pricing() {
             </thead>
             <tbody className="divide-y divide-white/10 text-gray-300">
               {[
-                { name: "ZoomInfo", price: "From ~$15,000 / year", contract: "Annual only", guarantee: false, built: false },
+                { name: "ZoomInfo", price: "Teams from $3K / year + credits", contract: "Yearly packages", guarantee: false, built: false },
                 { name: "Apollo", price: "~$3 per mobile", contract: "Monthly seats", guarantee: false, built: false },
                 { name: "Lusha", price: "~$1 per contact", contract: "Monthly seats", guarantee: false, built: false },
                 { name: "VitalHawks", price: "$1.25 per lead", contract: "None — pay per list", guarantee: true, built: true, us: true },
@@ -433,7 +433,7 @@ export default function Pricing() {
           </table>
         </div>
         <p className="text-xs text-gray-500 mt-4 text-center">
-          Competitor pricing based on publicly available information, November 2026. Prices may vary by plan.
+          Competitor pricing based on publicly available information, December 2026 (ZoomInfo from its own pricing FAQ, checked 17 December 2026). Prices may vary by plan.
         </p>
       </div>
     </section>

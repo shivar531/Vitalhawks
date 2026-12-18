@@ -446,10 +446,10 @@ export const pages = [
   },
   {
     path: '/zoominfo-alternative',
-    lastmod: '2026-12-12',
+    lastmod: '2026-12-18',
     title: 'ZoomInfo Alternative: Direct Mobiles at $1.25 | VitalHawks',
     description:
-      'ZoomInfo starts around $15,000 a year on an annual contract. VitalHawks delivers verified decision-maker contacts at $1.25 per lead, no contract, 95% accuracy.',
+      'ZoomInfo Teams packages start at $3K/year plus credits. VitalHawks hand-verifies decision-maker direct mobiles and work emails at $1.25 a lead. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },

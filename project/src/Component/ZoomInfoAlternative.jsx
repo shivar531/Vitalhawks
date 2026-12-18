@@ -16,7 +16,7 @@ const data = {
   table: [
     { label: "What you buy", them: "Enterprise GTM platform - data, intent, org charts, integrations", us: "A finished, verified contact list" },
     { label: "Who builds the list", them: "Your team, inside the platform", us: "Our research team, from your brief" },
-    { label: "Pricing model", them: "Quote from sales, based on licences, features and credit usage", us: "Per verified contact - no contract, no seats" },
+    { label: "Pricing model", them: "Teams packages from $3K per year (published), sized to your team; credits or an unmetered package, unlimited users", us: "Per verified contact - no contract, no seats" },
     { label: "Commitment", them: "Terms agreed with ZoomInfo's sales team", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
     { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
@@ -24,24 +24,25 @@ const data = {
     { label: "Best suited to", them: "Large enterprise GTM teams needing the full stack", us: "Teams who mainly need accurate contacts" },
   ],
   tableNote:
-    "ZoomInfo details reflect the vendor's publicly described platform and widely reported commercial model. ZoomInfo pricing is quoted directly by their sales team - contact them for current terms.",
-  asOf: "July 2026",
-  themPrice: "Not published; quoted by sales based on licences, features and credits",
+    "ZoomInfo details reflect the vendor's own pricing FAQ (zoominfo.com/faqs/pricing, checked 17 December 2026) and its publicly described platform. Your actual ZoomInfo price is a quote from its sales team - contact them for current terms.",
+  asOf: "December 2026",
+  themPrice: "Teams packages from $3K per year, then a quote sized to your team",
   pricing: {
-    sourceUrl: "https://www.zoominfo.com/pricing",
-    checked: "12 December 2026",
+    sourceUrl: "https://www.zoominfo.com/faqs/pricing",
+    checked: "17 December 2026",
     points: [
-      "ZoomInfo does not publish prices. Buyers get a quote from its sales team.",
-      "Its pricing page says pricing is based on features and functionality, the number of licences, and credit usage.",
-      "It also says the cost of credits depends on the depth of information a customer needs, and that payment frequency is agreed with sales.",
+      "ZoomInfo's pricing FAQ says Teams packages start at $3K per year. There is no single monthly price: each package is sized to your team, and your actual price is a quote.",
+      "Under its GTM One packaging, users are unlimited. You buy ZoomInfo credits for the contacts and companies you add, and Workflow credits for work it does for you.",
+      "You can choose a credit package, where you commit to a number of credits, or an unmetered package. You pay for a record once, then can view, update and sync it free for 12 months.",
     ],
     perContact:
-      "Because the price is a quote, ask for the cost per usable contact, not only the platform fee, and compare it with a per-lead price.",
+      "Because the price is a quote, ask for the total per year and how many credits one contact with a mobile number uses, then compare the cost per usable contact with a per-lead price.",
+    guide: { to: "/zoominfo-pricing", label: "how much ZoomInfo costs in 2026" },
   },
   faqs: [
     {
       q: "Is VitalHawks cheaper than ZoomInfo?",
-      a: "We're a different model, so the comparison isn't like-for-like. ZoomInfo prices by quote, based on licences, features and credit usage. We charge per verified contact with no subscription — you spend only on the lists you actually order.",
+      a: "Not always, and the two aren't like-for-like. ZoomInfo's pricing FAQ (checked 17 December 2026) says Teams packages start at $3K per year, sized to your team, with credits or an unmetered package. A 3,000-lead VitalHawks order is $3,750 ($1.25 per lead), which is more than that starting price. The difference is what you get: a year of platform access your team uses to find contacts, versus 3,000 contacts already found and checked by hand, each with a direct mobile number. We charge per verified contact with no subscription, so you spend only on the lists you order.",
     },
     {
       q: "What do I give up by not using ZoomInfo?",
