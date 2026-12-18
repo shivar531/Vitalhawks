@@ -309,6 +309,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/b2b-telemarketing-data',
+    lastmod: '2026-12-18',
+    title: "B2B Telemarketing Data: Calling Lists | VitalHawks",
+    description:
+      "What B2B telemarketing data should include, how to check a calling list before you buy, and DNC/TPS basics. Direct mobiles at $1.25 a lead, 10 free.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/b2b-data-uk',
     lastmod: '2026-12-12',
     title: "UK B2B Lead Lists, TPS/CTPS-Checked Mobiles | VitalHawks",
