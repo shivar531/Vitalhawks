@@ -18,7 +18,7 @@ const industries = [
   "SaaS & Software",
   "Financial Services",
   "Enterprise IT",
-  "BFSI",
+  "Banking & Insurance",
   "Management Consulting",
   "Cybersecurity",
   "Healthcare IT",

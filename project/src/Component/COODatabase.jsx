@@ -153,7 +153,7 @@ export default function COODatabase() {
                 <li>→ IT services, SaaS and technology</li>
                 <li>→ Healthcare and pharma</li>
                 <li>→ Real estate and infrastructure</li>
-                <li>→ Mid-sized companies beyond the major cities</li>
+                <li>→ Mid-sized companies outside the big hubs (not just NYC, London or Dubai)</li>
               </ul>
             </div>
           </div>

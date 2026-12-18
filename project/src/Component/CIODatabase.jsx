@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can you filter CIOs by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver CIOs at 500+ employee manufacturers, hospital IT heads across a region, or BFSI technology leaders, depending on your target.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver CIOs at 500+ employee manufacturers, hospital IT heads across a region, or technology leaders at banks and insurers, depending on your target.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -166,7 +166,7 @@ export default function CIODatabase() {
                 <li>→ Banking, lending and insurance</li>
                 <li>→ IT services and SaaS companies</li>
                 <li>→ Retail and logistics</li>
-                <li>→ Mid-market companies beyond the major cities</li>
+                <li>→ Mid-market companies outside the big hubs (not just NYC, London or Dubai)</li>
               </ul>
             </div>
           </div>

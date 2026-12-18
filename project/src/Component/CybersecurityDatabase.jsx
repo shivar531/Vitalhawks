@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can you target both security vendors and security buyers?",
-    a: "Yes. If you sell to cybersecurity companies, we build lists of decision-makers at security vendors, MSSPs and product firms. If you sell security products, we build lists of CISOs and security-buying leaders across enterprises, BFSI, IT and regulated industries. Same process, different brief.",
+    a: "Yes. If you sell to cybersecurity companies, we build lists of decision-makers at security vendors, MSSPs and product firms. If you sell security products, we build lists of CISOs and security-buying leaders across enterprises, banking and insurance, IT and regulated industries. Same process, different brief.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -149,11 +149,11 @@ export default function CybersecurityDatabase() {
               <h3 className="font-semibold mb-4 text-purple-300">Where we find them</h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Cybersecurity product vendors and MSSPs</li>
-                <li>→ BFSI, fintech and payments</li>
+                <li>→ Banking, insurance, fintech and payments</li>
                 <li>→ IT services and SaaS companies</li>
                 <li>→ Healthcare, pharma and regulated industries</li>
                 <li>→ Large enterprises and manufacturers</li>
-                <li>→ Mid-sized firms beyond the major cities</li>
+                <li>→ Mid-sized firms outside the big hubs (not just NYC, London or Dubai)</li>
               </ul>
             </div>
           </div>

@@ -166,7 +166,7 @@ export default function HRDatabase() {
                 <li>→ Banking, lending and insurance</li>
                 <li>→ Healthcare and hospital groups</li>
                 <li>→ Retail, logistics and staffing</li>
-                <li>→ Mid-market companies beyond the major cities</li>
+                <li>→ Mid-market companies outside the big hubs (not just NYC, London or Dubai)</li>
               </ul>
             </div>
           </div>

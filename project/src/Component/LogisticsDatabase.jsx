@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Can you filter by logistics sub-sector and size?",
-    a: "Yes. Every list is custom-built around your ICP — sub-sector (3PL, freight forwarding, warehousing, last-mile, cold chain, e-commerce fulfilment), company size, revenue band and geography. We can deliver ops heads at 3PL firms in Chicago, or supply chain heads at cold-chain companies nationwide, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — sub-sector (3PL, freight forwarding, warehousing, last-mile, cold chain, e-commerce fulfilment), company size, revenue band and geography. We can deliver ops heads at 3PL firms in Chicago, or supply chain heads at cold-chain companies across the US, UK and UAE, or whatever your target is.",
   },
   {
     q: "Do you provide direct mobile numbers?",

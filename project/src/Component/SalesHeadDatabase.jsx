@@ -164,10 +164,10 @@ export default function SalesHeadDatabase() {
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ SaaS, technology and IT services</li>
                 <li>→ Manufacturing and industrial</li>
-                <li>→ BFSI, fintech and financial services</li>
+                <li>→ Banking, insurance, fintech and financial services</li>
                 <li>→ Healthcare and pharma</li>
                 <li>→ Real estate and infrastructure</li>
-                <li>→ Mid-sized companies beyond the major cities</li>
+                <li>→ Mid-sized companies outside the big hubs (not just NYC, London or Dubai)</li>
               </ul>
             </div>
           </div>

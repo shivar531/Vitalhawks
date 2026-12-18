@@ -174,7 +174,7 @@ export default function DoneForYouLists() {
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ The roles you want to reach</li>
                 <li>→ The industries and company profile</li>
-                <li>→ The geography — a city, a state, or nationwide</li>
+                <li>→ The geography — a city, a state or region, or a whole country (US, UK, UAE)</li>
                 <li>→ How many contacts, and how often</li>
               </ul>
               <p className="text-gray-500 text-sm leading-relaxed mt-4">
