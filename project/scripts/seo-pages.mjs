@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/lusha-pricing',
+    lastmod: '2026-12-17',
+    title: "Lusha Pricing 2026: Plans, Credits, Phones | VitalHawks",
+    description:
+      "Lusha plans start at $37.45 a month billed yearly and a phone reveal costs 5 credits. What that buys per year, and when a $1.25-a-lead mobile list fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
