@@ -16,6 +16,10 @@ const faqs = [
     a: "IT services and consulting firms, managed service providers (MSPs), system integrators and value-added resellers, cloud and infrastructure services firms, and technology staffing companies - from the big names to the mid-sized firms most tools overlook.",
   },
   {
+    q: "Can you filter IT companies by size, location or service?",
+    a: "Yes. Every list is custom-built around your ICP - company type (MSP, system integrator, IT consultancy, cloud services), headcount, revenue band and geography. We can deliver owners of 20-200 employee MSPs in Texas, heads of delivery at system integrators in London, or managing directors of IT services firms in Dubai - whatever your target is in the US, UK or UAE.",
+  },
+  {
     q: "How much does an IT company list cost?",
     a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no subscription and no credits - you pay once and keep the file.",
   },

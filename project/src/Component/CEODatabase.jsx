@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Can you filter CEOs by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver founders of 50-200 employee manufacturers in the Midwest, or SaaS CEOs in Austin, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver founders of 50-200 employee manufacturers in the Midwest, managing directors of logistics firms in Manchester, or CEOs of distribution companies in Dubai - whatever your target is in the US, UK or UAE.",
   },
   {
     q: "Do you provide direct mobile numbers?",

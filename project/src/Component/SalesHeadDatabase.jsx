@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Can you filter sales leaders by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver sales heads at 200+ employee IT firms in Dallas, or BD heads at manufacturers in Michigan, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver sales heads at 200+ employee IT firms in Dallas, business development heads at manufacturers in the UK Midlands, or sales directors at distributors in Dubai and Abu Dhabi - whatever your target is in the US, UK or UAE.",
   },
   {
     q: "Do you provide direct mobile numbers?",

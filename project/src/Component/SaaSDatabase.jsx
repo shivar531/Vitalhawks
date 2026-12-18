@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Can you filter SaaS companies by stage, size or category?",
-    a: "Yes. Every list is custom-built around your ICP — funding stage, headcount, revenue band, SaaS category (vertical, horizontal, fintech, martech, devtools, HR tech) and geography. We can deliver Series A fintech-SaaS founders in San Francisco, or marketing heads at 200+ employee SaaS firms across the US, UK and UAE, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — funding stage, headcount, revenue band, SaaS category (vertical, horizontal, fintech, martech, devtools, HR tech) and geography. We can deliver Series A fintech-SaaS founders in San Francisco, sales heads at B2B SaaS firms in London, or marketing heads at 200+ employee software companies in Dubai - whatever your target is in the US, UK or UAE.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -73,7 +73,7 @@ export default function SaaSDatabase() {
           SaaS company database,
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            built to your ICP.
+            for US, UK & UAE, built to your ICP.
           </span>
         </h1>
 
