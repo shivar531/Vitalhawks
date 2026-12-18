@@ -102,6 +102,7 @@ export default function DirectDialVsMobile() {
       faqs={faqs}
       ctaHeading="Would it be a bad idea to call 10 direct mobiles before you decide?"
       related={[
+        { name: "How to find executive phone numbers", path: "/executive-mobile-numbers" },
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },

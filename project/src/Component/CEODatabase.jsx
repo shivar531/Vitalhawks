@@ -52,6 +52,7 @@ const related = [
   { to: "/cfo-database", label: "CFO database" },
   { to: "/sales-head-database", label: "Sales head database" },
   { to: "/hr-director-database", label: "HR director database" },
+  { to: "/executive-mobile-numbers", label: "How to find executive phone numbers" },
   { to: "/done-for-you-lead-lists", label: "Done-for-you lead lists" },
   { to: "/zoominfo-alternative", label: "ZoomInfo alternative" },
   { to: "/Pricing", label: "Pricing" },
