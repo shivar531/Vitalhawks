@@ -69,7 +69,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'B2B Contact Data by Industry | VitalHawks',
     description:
-      'Verified decision-maker contact lists built for specific industries — financial services, insurance, manufacturing, pharma, healthcare, IT and real estate.',
+      'Custom B2B lists by industry for the US, UK and UAE: direct mobiles of decision-makers, hand-verified with work emails. $1.25 a lead. Test 10 free leads.',
     priority: '0.8',
     changefreq: 'monthly',
   },
@@ -136,7 +136,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'Insurance Contact Data, Direct Mobiles | VitalHawks',
     description:
-      'Verified contact data for insurers, brokers and insurtech decision-makers. Direct mobile numbers and work emails at 95% accuracy, delivered in 48 hours.',
+      'Direct mobile numbers of decision-makers at US, UK and UAE insurers, brokers and insurtechs, hand-verified with work emails. $1.25 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -203,7 +203,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'CFO Database, Direct Mobiles of CFOs | VitalHawks',
     description:
-      'Verified CFO and finance head contacts — direct mobile numbers and work emails at 95% accuracy. $1.25 per lead, with 10 free leads to test first.',
+      'Direct mobile numbers of CFOs, finance directors and controllers in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
@@ -230,7 +230,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'HR Director Database, Direct Mobiles | VitalHawks',
     description:
-      'Verified HR director and people leader contacts. Direct mobile numbers and work emails at 95% accuracy, delivered within 48 hours.',
+      'Direct mobile numbers of CHROs and HR directors at US, UK and UAE companies, hand-verified with work emails. $1.25 a lead, 10 free to test first.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -266,7 +266,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'COO Database, Direct Mobiles of COOs | VitalHawks',
     description:
-      'Verified COO and operations head contacts — direct mobile numbers and work emails at 95% accuracy, delivered within 48 hours.',
+      'Direct mobile numbers of COOs and operations heads at US, UK and UAE companies, hand-verified with work emails. $1.25 a lead, 10 free to test first.',
     priority: '0.9',
     changefreq: 'monthly',
   },

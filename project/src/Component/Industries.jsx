@@ -68,7 +68,7 @@ export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
     description:
-      "See how VitalHawks builds verified B2B contact lists — hand-researched, human-verified direct mobiles and work emails, delivered within 48 hours.",
+      "Custom B2B lists by industry for the US, UK and UAE: direct mobiles of decision-makers, hand-verified with work emails. $1.25 a lead. Test 10 free leads.",
     path: "/Industries",
   });
 
@@ -121,7 +121,7 @@ export default function HowItWorks() {
 
     Where does your team's week go: finding people, or talking to them?
 
-    No scraping. No databases. Every list is hand-researched, human-verified,
+    No scraping. No bulk dumps. Every list is hand-researched, human-verified,
 
     and delivered within 48 hours — so your team starts outreach immediately.
 

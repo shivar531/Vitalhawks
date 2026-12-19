@@ -44,7 +44,7 @@ export default function HRDatabase() {
   useSeo({
     title: "HR Director Database | CHRO & HR Head Contacts | VitalHawks",
     description:
-      "Verified HR contact lists — direct mobile numbers and work emails of CHROs, HR directors and talent heads at the companies you target. 95% accuracy, fast delivery.",
+      "Direct mobile numbers of CHROs and HR directors at US, UK and UAE companies, hand-verified with work emails. $1.25 a lead, 10 free to test first.",
     path: "/hr-director-database",
   });
 

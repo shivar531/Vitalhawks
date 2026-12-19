@@ -44,7 +44,7 @@ export default function CFODatabase() {
   useSeo({
     title: "CFO Database | Verified CFO Contacts | VitalHawks",
     description:
-      "Verified CFO contact lists — direct mobile numbers and work emails of CFOs and finance heads at the companies you target. 95% accuracy, 48-hour delivery.",
+      "Direct mobile numbers of CFOs, finance directors and controllers in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free to test.",
     path: "/cfo-database",
   });
 

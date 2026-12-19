@@ -44,7 +44,7 @@ export default function BusinessInsurance() {
   useSeo({
     title: "B2B Contact Data for Insurance Companies | VitalHawks",
     description:
-      "Verified contact lists for insurance sales teams — direct mobiles and work emails of decision-makers at insurers, brokers and InsurTech. 95% accuracy.",
+      "Direct mobile numbers of decision-makers at US, UK and UAE insurers, brokers and insurtechs, hand-verified with work emails. $1.25 a lead, 10 free.",
     path: "/insurance-contact-data",
   });
 

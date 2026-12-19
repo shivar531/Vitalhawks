@@ -44,7 +44,7 @@ export default function COODatabase() {
   useSeo({
     title: "COO Database | Verified COO & Operations Head Contacts | VitalHawks",
     description:
-      "Verified COO contact lists — direct mobile numbers and work emails of COOs and operations heads at the companies you target. 95% accuracy, 48-hour delivery.",
+      "Direct mobile numbers of COOs and operations heads at US, UK and UAE companies, hand-verified with work emails. $1.25 a lead, 10 free to test first.",
     path: "/coo-database",
   });
 
