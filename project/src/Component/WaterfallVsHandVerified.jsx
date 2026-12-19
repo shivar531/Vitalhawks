@@ -95,6 +95,7 @@ export default function WaterfallVsHandVerified() {
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
+        { name: "FullEnrich pricing explained", path: "/fullenrich-pricing" },
         { name: "Pricing", path: "/Pricing" },
       ]}
     />

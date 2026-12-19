@@ -372,6 +372,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/fullenrich-pricing',
+    lastmod: '2026-12-19',
+    title: "FullEnrich Pricing 2026: Credits & Mobile Cost | VitalHawks",
+    description:
+      "FullEnrich Pro starts at $29 a month for 500 credits and a mobile costs 10 credits, about $0.58 each. What that buys, and when a $1.25-a-lead mobile list fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/lead-lists-for-agencies',
     lastmod: '2026-12-12',
     title: "White-Label Lead Lists for Agencies, Built per Client | VitalHawks",

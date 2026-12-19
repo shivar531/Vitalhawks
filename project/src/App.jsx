@@ -65,6 +65,7 @@ const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx
 const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspectList.jsx'));
 const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
+const FullEnrichPricing = lazy(() => import('./Component/FullEnrichPricing.jsx'));
 const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
 const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
 const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
@@ -141,6 +142,7 @@ export function AppShell() {
             <Route path="/how-to-build-a-prospect-list" element={<HowToBuildProspectList />} />
             <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
+            <Route path="/fullenrich-pricing" element={<FullEnrichPricing />} />
             <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />
             <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
             <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />

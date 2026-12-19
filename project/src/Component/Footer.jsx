@@ -65,6 +65,7 @@ const seoSections = [
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
       { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+      { name: "FullEnrich pricing explained", path: "/fullenrich-pricing" },
       { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },
     ],
   },
