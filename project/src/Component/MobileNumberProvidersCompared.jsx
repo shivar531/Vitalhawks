@@ -116,6 +116,7 @@ export default function MobileNumberProvidersCompared() {
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
         { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
+        { name: "Swordfish alternative", path: "/swordfish-alternative" },
       ]}
     />
   );

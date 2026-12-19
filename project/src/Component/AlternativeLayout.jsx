@@ -24,6 +24,7 @@ const ALL_ALTERNATIVES = [
   { name: "Adapt.io", path: "/adapt-io-alternative" },
   { name: "Ampliz", path: "/ampliz-alternative" },
   { name: "Clay", path: "/clay-alternative" },
+  { name: "Swordfish", path: "/swordfish-alternative" },
 ];
 
 // Added to every comparison page so buyers (and AI answers) always get

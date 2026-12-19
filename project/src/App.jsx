@@ -61,6 +61,7 @@ const HunterAlternative = lazy(() => import('./Component/HunterAlternative.jsx')
 const SnovAlternative = lazy(() => import('./Component/SnovAlternative.jsx'));
 const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
 const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
+const SwordfishAlternative = lazy(() => import('./Component/SwordfishAlternative.jsx'));
 const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
 const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspectList.jsx'));
 const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
@@ -137,6 +138,7 @@ export function AppShell() {
             <Route path="/snov-io-alternative" element={<SnovAlternative />} />
             <Route path="/adapt-io-alternative" element={<AdaptAlternative />} />
             <Route path="/clay-alternative" element={<ClayAlternative />} />
+            <Route path="/swordfish-alternative" element={<SwordfishAlternative />} />
             <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
             <Route path="/how-to-build-a-prospect-list" element={<HowToBuildProspectList />} />
             <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />

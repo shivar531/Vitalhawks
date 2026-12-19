@@ -594,4 +594,13 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
+  {
+    path: '/swordfish-alternative',
+    lastmod: '2026-12-19',
+    title: 'Swordfish Alternative | Verified Direct Mobiles at $1.25 a Lead',
+    description:
+      'A done-for-you Swordfish AI alternative: direct mobile numbers of decision-makers, checked by a person, with work emails. No seat to run. $1.25 a lead. Test 10 free leads.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
 ]
