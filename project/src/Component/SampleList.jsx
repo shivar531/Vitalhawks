@@ -14,6 +14,14 @@ const faqs = [
     a: "10 decision-makers that match your target role, industry and location, each with their direct mobile number, work email, title and company. It is built the same way as a paid list, so you are judging the real thing.",
   },
   {
+    q: "How long does the free sample take?",
+    a: "The 10 verified leads are in your inbox within 48 hours of your brief, the same turnaround as a paid list.",
+  },
+  {
+    q: "Can the sample cover UK or UAE contacts?",
+    a: "Yes. The sample is built for the market you sell into, whether that is the US, the UK or the UAE, and it is built the same way as a paid list for that market, direct mobile numbers first with verified work emails alongside.",
+  },
+  {
     q: "How should I check the sample?",
     a: "Call a few of the direct mobile numbers, run the emails through any verifier you trust, and check the people against LinkedIn and your CRM. Then decide for yourself.",
   },
