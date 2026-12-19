@@ -29,10 +29,11 @@ const data = {
   themPrice: "Phone numbers start on Pro + Phone: $75 a month billed yearly ($899 a year)",
   pricing: {
     sourceUrl: "https://rocketreach.co/pricing",
-    checked: "12 December 2026",
+    checked: "19 December 2026",
     points: [
       "RocketReach's Essentials plan, $33 a month billed yearly, does not include phone numbers.",
       "Phone numbers start on Pro + Phone, at $75 a month billed yearly ($899 a year) or $119 billed monthly. Ultimate + Phone is $142 a month billed yearly or $209 billed monthly.",
+      "On annual billing, the + Phone plans are capped by exports: 3,600 a year on Pro + Phone and 20,000 a year on Ultimate + Phone.",
       "On monthly billing, Pro + Phone includes 250 lookups a month and Ultimate + Phone 1,000. Team plans are priced per seat, and Enterprise is custom.",
     ],
     perContact:
@@ -41,7 +42,7 @@ const data = {
   faqs: [
     {
       q: "Why consider an alternative for direct mobiles?",
-      a: "Lookup tools are built for breadth of profiles, and independent tests consistently find phone data is their weakest part. If direct dials drive your outreach, that gap costs you conversations — so we verify every mobile by hand.",
+      a: "Lookup tools are built for breadth of profiles, and your team still runs each lookup and checks whether the number reaches the right person. If direct mobiles drive your outreach, we verify every one by hand before delivery.",
     },
     {
       q: "How is your model different?",
