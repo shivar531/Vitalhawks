@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Hunter.io details reflect the vendor's publicly published plans and widely reported product behaviour. Hunter publishes transparent self-serve pricing - check their site for current figures, as plans change.",
-  asOf: "August 2026",
+  asOf: "December 2026",
   themPrice: "From $34 a month billed yearly; email only, no phone numbers listed",
   pricing: {
     sourceUrl: "https://hunter.io/pricing",

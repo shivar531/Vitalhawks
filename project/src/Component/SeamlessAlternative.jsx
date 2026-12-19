@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Seamless.AI details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Not published on its pricing page; free trial, then Seamless Pro",
   pricing: {
     sourceUrl: "https://seamless.ai/pricing",

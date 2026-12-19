@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Cognism details reflect the vendor's publicly reported product and positioning. Pricing is quote-based - check their site or your rep for current terms, as plans change.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Not published; quote based on product, team and usage",
   pricing: {
     sourceUrl: "https://www.cognism.com/pricing",

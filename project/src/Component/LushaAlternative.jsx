@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Lusha details reflect the vendor's publicly published plans and widely reported product behaviour, including its documented credit model where phone reveals cost more credits than emails. Verify current plans on Lusha's website.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "From $37.45 per user a month billed yearly; a phone reveal costs 5 credits",
   pricing: {
     sourceUrl: "https://www.lusha.com/pricing/",

@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "ZoomInfo details reflect the vendor's publicly described platform and widely reported commercial model. ZoomInfo pricing is quoted directly by their sales team - contact them for current terms.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Not published; quoted by sales based on licences, features and credits",
   pricing: {
     sourceUrl: "https://www.zoominfo.com/pricing",

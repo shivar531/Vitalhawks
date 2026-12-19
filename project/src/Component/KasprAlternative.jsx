@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Kaspr details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Starter $49 to $65 and Business $79 to $99 per user a month, depending on billing",
   pricing: {
     sourceUrl: "https://www.kaspr.io/pricing",

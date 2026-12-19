@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Apollo.io details reflect the vendor's publicly published plans and widely reported product behaviour. Apollo.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Per-user plans with pooled credits; prices not listed on its pricing page",
   pricing: {
     sourceUrl: "https://www.apollo.io/pricing",

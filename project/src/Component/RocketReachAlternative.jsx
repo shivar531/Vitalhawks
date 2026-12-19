@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "RocketReach details reflect the vendor's publicly published plans, including its documented tier structure where phone number access sits on higher plans. RocketReach publishes pricing openly - check their site for current figures.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "Phone numbers start on Pro + Phone: $75 a month billed yearly ($899 a year)",
   pricing: {
     sourceUrl: "https://rocketreach.co/pricing",

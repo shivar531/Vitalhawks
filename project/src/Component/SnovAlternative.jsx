@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "Snov.io details reflect the vendor's publicly published plans and widely reported product behaviour. Snov.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
-  asOf: "August 2026",
+  asOf: "December 2026",
   themPrice: "From $29.25 a month billed yearly; phone numbers charged separately in tokens",
   pricing: {
     sourceUrl: "https://snov.io/pricing",

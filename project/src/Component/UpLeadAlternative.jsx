@@ -25,7 +25,7 @@ const data = {
   ],
   tableNote:
     "UpLead details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
-  asOf: "July 2026",
+  asOf: "December 2026",
   themPrice: "From $74 a month billed yearly for 170 credits; 1 credit = 1 contact",
   pricing: {
     sourceUrl: "https://www.uplead.com/pricing/",
