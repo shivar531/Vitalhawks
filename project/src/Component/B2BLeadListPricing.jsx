@@ -302,6 +302,7 @@ export default function B2BLeadListPricing() {
         links={[
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Is buying a lead list worth it?", path: "/is-buying-a-lead-list-worth-it" },
           { name: "Pricing", path: "/Pricing" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
           { name: "UK B2B lead lists", path: "/b2b-data-uk" },
