@@ -236,10 +236,10 @@ export const pages = [
   },
   {
     path: '/procurement-head-database',
-    lastmod: '2026-12-12',
-    title: 'Procurement Head Database, Mobiles | VitalHawks',
+    lastmod: '2026-12-21',
+    title: 'Procurement Head Database, Mobiles $1.25 | VitalHawks',
     description:
-      'Verified procurement head and purchase decision-maker contacts across enterprises. Direct mobiles and work emails, 95% accuracy, 48-hour delivery.',
+      'Direct mobile numbers of procurement heads, CPOs and purchase managers in the US, UK and UAE, with verified work emails. $1.25 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },

@@ -6,7 +6,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Which procurement roles can you reach?",
-    a: "Procurement heads and CPOs, purchase managers, supply chain and sourcing heads, materials and stores heads, vendor management leaders, and category managers. You define the roles; we build to them.",
+    a: "Procurement heads and CPOs, purchase managers, supply chain and sourcing heads, materials and inventory heads, vendor management leaders, and category managers. You define the roles; we build to them.",
   },
   {
     q: "Can you filter procurement heads by industry and company size?",
@@ -42,9 +42,9 @@ const faqSchema = {
 
 export default function ProcurementDatabase() {
   useSeo({
-    title: "Procurement Head Database | Purchase Contacts | VitalHawks",
+    title: "Procurement Head Database, Mobiles $1.25 | VitalHawks",
     description:
-      "Verified procurement contact lists — direct mobile numbers and work emails of procurement and purchase heads at the companies you target. 95% accuracy, fast delivery.",
+      "Direct mobile numbers of procurement heads, CPOs and purchase managers in the US, UK and UAE, with verified work emails. $1.25 a lead, 10 free.",
     path: "/procurement-head-database",
   });
 
@@ -150,7 +150,7 @@ export default function ProcurementDatabase() {
                 <li>→ Procurement heads and CPOs</li>
                 <li>→ Purchase managers and purchase heads</li>
                 <li>→ Supply chain and sourcing heads</li>
-                <li>→ Materials and stores heads</li>
+                <li>→ Materials and inventory heads</li>
                 <li>→ Vendor management leaders</li>
                 <li>→ Category and commodity managers</li>
               </ul>
@@ -166,7 +166,7 @@ export default function ProcurementDatabase() {
                 <li>→ Hospitals and healthcare groups</li>
                 <li>→ Real estate, EPC and infrastructure</li>
                 <li>→ IT and enterprise technology</li>
-                <li>→ Retail, FMCG and logistics</li>
+                <li>→ Retail, consumer goods (CPG) and logistics</li>
               </ul>
             </div>
           </div>
