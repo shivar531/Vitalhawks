@@ -368,6 +368,10 @@ export default function B2BMobileNumberList() {
           <Link to="/buy-b2b-lead-list" className="text-purple-300 underline">
             how to buy a custom B2B lead list
           </Link>
+          . Comparing every option? See{" "}
+          <Link to="/how-to-get-phone-numbers-for-cold-calling" className="text-purple-300 underline">
+            the four ways to get phone numbers for cold calling
+          </Link>
           .
         </p>
       </section>

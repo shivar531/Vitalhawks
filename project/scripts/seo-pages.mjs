@@ -345,6 +345,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/how-to-get-phone-numbers-for-cold-calling',
+    lastmod: '2026-12-20',
+    title: "How to Get Phone Numbers for Cold Calling | VitalHawks",
+    description:
+      "Four ways to get phone numbers for B2B cold calling: finder tools, database exports, bought lists and hand-checked custom lists. How to test direct mobiles first.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/how-to-build-a-prospect-list',
     lastmod: '2026-12-12',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",

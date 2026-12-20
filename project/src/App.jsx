@@ -62,6 +62,7 @@ const SnovAlternative = lazy(() => import('./Component/SnovAlternative.jsx'));
 const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
 const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
 const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
+const PhoneNumbersForColdCalling = lazy(() => import('./Component/PhoneNumbersForColdCalling.jsx'));
 const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspectList.jsx'));
 const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
@@ -138,6 +139,7 @@ export function AppShell() {
             <Route path="/adapt-io-alternative" element={<AdaptAlternative />} />
             <Route path="/clay-alternative" element={<ClayAlternative />} />
             <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
+            <Route path="/how-to-get-phone-numbers-for-cold-calling" element={<PhoneNumbersForColdCalling />} />
             <Route path="/how-to-build-a-prospect-list" element={<HowToBuildProspectList />} />
             <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />

@@ -114,6 +114,7 @@ export default function MobileNumberProvidersCompared() {
       related={[
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "How to get phone numbers for cold calling", path: "/how-to-get-phone-numbers-for-cold-calling" },
         { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       ]}

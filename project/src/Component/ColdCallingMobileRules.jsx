@@ -123,6 +123,7 @@ export default function ColdCallingMobileRules() {
         { name: "Direct dial vs mobile numbers", path: "/direct-dial-vs-mobile" },
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Verified email accuracy", path: "/verified-email-accuracy" },
+        { name: "How to get phone numbers for cold calling", path: "/how-to-get-phone-numbers-for-cold-calling" },
         { name: "Privacy policy", path: "/Privacy" },
       ]}
     />
