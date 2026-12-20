@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can you filter HR leaders by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver HR heads at 500+ employee IT firms, or talent heads across manufacturing in a specific state, depending on your target.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver HR heads at 500+ employee IT firms, talent heads across manufacturing in a single US state, HR directors at UK retail chains, or HR heads at UAE hospitality and healthcare groups, depending on your target.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -111,7 +111,7 @@ export default function HRDatabase() {
                 Everyone is selling to them
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                HR leaders are pitched by every HRMS, payroll, insurance, training and staffing vendor in the market. Standing out starts with reaching the right person.
+                HR leaders are pitched by every HRIS, payroll, benefits, training and staffing vendor in the market. Standing out starts with reaching the right person.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">

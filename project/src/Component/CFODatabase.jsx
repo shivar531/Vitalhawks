@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can you filter CFOs by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver CFOs at 200+ employee manufacturers in Ohio, or fintech finance heads in New York, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver CFOs at 200+ employee manufacturers in Ohio, fintech finance heads in New York, finance directors at London fintechs, or CFOs at Dubai trading and real estate groups, or whatever your target is.",
   },
   {
     q: "Do you provide direct mobile numbers?",

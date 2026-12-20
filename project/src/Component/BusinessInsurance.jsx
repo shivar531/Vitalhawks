@@ -9,6 +9,10 @@ const faqs = [
     a: "Founders and directors, branch and agency heads, sales and distribution heads, underwriting and claims leaders, operations heads, and channel partners — across insurers, brokers, agencies, InsurTech platforms, and TPAs. You define the roles and geography; we build the list around them.",
   },
   {
+    q: "Can you filter insurance contacts by line of business and country?",
+    a: "Yes. For example, commercial lines brokers in Texas, MGAs and Lloyd's brokers in London, or insurers in Dubai and Abu Dhabi. You set the line of business, roles and country; we build the list to it.",
+  },
+  {
     q: "Do you provide direct mobile numbers?",
     a: "Yes. Direct mobile numbers plus verified work emails on every contact. In the insurance sector especially, decision-makers are mobile-first and rarely reachable through board lines or generic inboxes.",
   },
@@ -169,8 +173,8 @@ export default function BusinessInsurance() {
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
                 Founders, principals, agency heads, and channel leaders —
-                including firms outside the major cities that most global databases
-                miss entirely.
+                including independent brokers and agencies that most global databases
+                miss.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">

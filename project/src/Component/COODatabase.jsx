@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can you filter COOs by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver COOs at 200+ employee manufacturers in Ohio, or ops heads at logistics firms in Texas, or whatever your target is.",
+    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver COOs at 200+ employee manufacturers in Ohio, ops heads at logistics firms in Texas, operations directors at UK manufacturers, or COOs at Dubai logistics groups, or whatever your target is.",
   },
   {
     q: "Do you provide direct mobile numbers?",
