@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/rocketreach-pricing',
+    lastmod: '2026-12-20',
+    title: "RocketReach Pricing 2026: Plans, Phone, Exports | VitalHawks",
+    description:
+      "RocketReach Pro + Phone is $75 and Ultimate + Phone $142 a month billed yearly, with 3,600 or 20,000 exports a year. Cost per contact, and when a $1.25 list fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
