@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. Accuracy is 95% at delivery, and any wrong mobile number is replaced free on paid plans.",
   },
   {
     q: "Can you handle sustained, high-volume delivery?",
@@ -130,7 +130,7 @@ export default function BusinessInsurance() {
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy at delivery
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -222,11 +222,11 @@ export default function BusinessInsurance() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                95% or free
+                95% at delivery
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                If more than 5% of your list is wrong, we replace those contacts
-                free. In writing, on every order.
+                Every mobile and email is checked by hand before it reaches you.
+                Any wrong mobile number is replaced free on paid plans.
               </p>
             </div>
           </div>

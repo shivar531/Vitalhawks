@@ -254,8 +254,8 @@ export default function Testimonials() {
                 95% accuracy
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Every list is 95% accurate — and if more than 5% is wrong, we
-                replace those contacts free. In writing, on every order.
+                Every list is 95% accurate at delivery, and any wrong mobile
+                number is replaced free on paid plans.
               </p>
             </div>
           </div>

@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. Accuracy is 95% at delivery, and any wrong mobile number is replaced free on paid plans.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -182,7 +182,7 @@ export default function COODatabase() {
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy — or replaced free</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy at delivery</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">48 hours</p>
