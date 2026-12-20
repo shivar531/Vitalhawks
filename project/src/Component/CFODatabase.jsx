@@ -9,6 +9,10 @@ const faqs = [
     a: "CFOs, finance directors, VPs of Finance, finance heads, controllers, treasury and FP&A heads, and founders or MDs who own the finance decision. You define the seniority; we build to it.",
   },
   {
+    q: "Which finance title should I target?",
+    a: "At small companies, the founder, MD or finance manager. At mid-size companies, the controller, finance director or VP of Finance. At large companies, the CFO signs off while FP&A, treasury and accounts payable heads run the evaluation. In the UK, 'Finance Director' is often the top finance title. Not sure which level buys? Split your free 10 leads across two titles and see which one picks up.",
+  },
+  {
     q: "Can you filter CFOs by industry and company size?",
     a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver CFOs at 200+ employee manufacturers in Ohio, or fintech finance heads in New York, or whatever your target is.",
   },
@@ -218,6 +222,45 @@ export default function CFODatabase() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Which title to target */}
+      <section className="relative z-10 border-t border-white/10">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
+            Which finance title should you target, by company size?
+          </h2>
+          <p className="text-gray-300 leading-relaxed mb-8">
+            It depends on company size. At small companies the founder, MD or a finance manager usually signs off on finance purchases. At mid-size companies it is the controller, finance director or VP of Finance. At large companies the CFO owns the budget, but FP&A, treasury and accounts payable heads often run the evaluation, so a list that covers both levels gets you more conversations.
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-white/10">
+            <table className="w-full text-sm text-left">
+              <thead className="bg-white/5 text-gray-300">
+                <tr>
+                  <th className="px-4 py-3 font-medium">Company size</th>
+                  <th className="px-4 py-3 font-medium">Who usually owns the decision</th>
+                  <th className="px-4 py-3 font-medium">Test it</th>
+                </tr>
+              </thead>
+              <tbody className="text-gray-400">
+                {[["Small (roughly under 50 staff)", "Founder, MD or owner; finance manager or head of accounts"], ["Mid-size (roughly 50 to 500 staff)", "Controller, finance director or VP of Finance"], ["Large (500+ staff)", "CFO for budget sign-off; FP&A, treasury, accounts payable and finance systems heads for the evaluation"]].map(([size, who]) => (
+                  <tr key={size} className="border-t border-white/10">
+                    <td className="px-4 py-3 text-gray-300">{size}</td>
+                    <td className="px-4 py-3">{who}</td>
+                    <td className="px-4 py-3">
+                      <Link to="/SampleList" className="text-purple-300 hover:text-purple-200 underline">
+                        Get 10 free leads for this title
+                      </Link>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-400 text-sm mt-4 leading-relaxed">
+            Selling into the UK? 'Finance Director' is often the top finance role there, even at companies with no CFO title, so we search both titles for UK lists.
+          </p>
         </div>
       </section>
 
