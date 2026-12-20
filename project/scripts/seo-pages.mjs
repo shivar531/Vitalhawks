@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/kaspr-pricing',
+    lastmod: '2026-12-20',
+    title: "Kaspr Pricing 2026: Plans, Phone Credits, UK | VitalHawks",
+    description:
+      "Kaspr Starter is $49 and Business $79 per user a month billed yearly, with 100 or 200 phone credits a month. The cost per mobile, and when a $1.25 list fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
