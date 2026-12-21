@@ -104,6 +104,7 @@ export default function MobileNumberProvidersCompared() {
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
             { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+            { name: "How to test a data provider", path: "/how-to-test-a-b2b-data-provider" },
             { name: "Pricing", path: "/Pricing" },
           ],
         },
@@ -114,7 +115,6 @@ export default function MobileNumberProvidersCompared() {
       related={[
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
-        { name: "How to test a data provider", path: "/how-to-test-a-b2b-data-provider" },
         { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       ]}
