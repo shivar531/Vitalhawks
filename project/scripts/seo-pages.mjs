@@ -235,6 +235,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/facility-manager-database',
+    lastmod: '2026-12-21',
+    title: 'Facility Manager Contact List with Mobiles | VitalHawks',
+    description:
+      'Direct mobile numbers of facility managers and facilities directors in the US, UK and UAE, with verified work emails. $1.25 a lead, 10 free to test.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
     path: '/procurement-head-database',
     lastmod: '2026-12-12',
     title: 'Procurement Head Database, Mobiles | VitalHawks',

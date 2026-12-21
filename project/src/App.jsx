@@ -32,6 +32,7 @@ const CIODatabase = lazy(() => import('./Component/CIODatabase.jsx'));
 const CEODatabase = lazy(() => import('./Component/CEODatabase.jsx'));
 const HRDatabase = lazy(() => import('./Component/HRDatabase.jsx'));
 const ProcurementDatabase = lazy(() => import('./Component/ProcurementDatabase.jsx'));
+const FacilityManagerDatabase = lazy(() => import('./Component/FacilityManagerDatabase.jsx'));
 const CMODatabase = lazy(() => import('./Component/CMODatabase.jsx'));
 const SalesHeadDatabase = lazy(() => import('./Component/SalesHeadDatabase.jsx'));
 const COODatabase = lazy(() => import('./Component/COODatabase.jsx'));
@@ -110,6 +111,7 @@ export function AppShell() {
             <Route path="/ceo-database" element={<CEODatabase />} />
             <Route path="/hr-director-database" element={<HRDatabase />} />
             <Route path="/procurement-head-database" element={<ProcurementDatabase />} />
+            <Route path="/facility-manager-database" element={<FacilityManagerDatabase />} />
             <Route path="/cmo-database" element={<CMODatabase />} />
             <Route path="/sales-head-database" element={<SalesHeadDatabase />} />
             <Route path="/coo-database" element={<COODatabase />} />

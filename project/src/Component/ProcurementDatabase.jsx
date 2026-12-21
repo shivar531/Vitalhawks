@@ -280,6 +280,7 @@ export default function ProcurementDatabase() {
           { name: "Manufacturing database", path: "/manufacturing-database" },
           { name: "Logistics database", path: "/logistics-database" },
           { name: "COO database", path: "/coo-database" },
+          { name: "Facility manager contact list", path: "/facility-manager-database" },
           { name: "Pharma database", path: "/pharmaceutical-database" },
           { name: "Pricing", path: "/Pricing" },
         ]}

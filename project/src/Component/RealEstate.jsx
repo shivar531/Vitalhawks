@@ -287,6 +287,7 @@ export default function RealEstate() {
         heading="Related lists"
         links={[
           { name: "CEO database", path: "/ceo-database" },
+          { name: "Facility manager contact list", path: "/facility-manager-database" },
           { name: "CMO database", path: "/cmo-database" },
           { name: "Financial services contacts", path: "/financial-services" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },

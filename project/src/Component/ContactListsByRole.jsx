@@ -41,6 +41,7 @@ const roles = [
   { name: "COOs and operations heads", path: "/coo-database", note: "operations, logistics, process tools" },
   { name: "HR directors", path: "/hr-director-database", note: "HR tech, benefits, recruitment" },
   { name: "Procurement heads", path: "/procurement-head-database", note: "supplier and sourcing decisions" },
+  { name: "Facility managers", path: "/facility-manager-database", note: "cleaning, security, HVAC, maintenance" },
   { name: "Sales heads", path: "/sales-head-database", note: "sales tools, data and training" },
 ];
 

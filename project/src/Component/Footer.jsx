@@ -43,6 +43,7 @@ const seoSections = [
       { name: "COO & operations heads", path: "/coo-database" },
       { name: "Sales heads", path: "/sales-head-database" },
       { name: "HR directors", path: "/hr-director-database" },
+      { name: "Facility managers", path: "/facility-manager-database" },
       { name: "Procurement heads", path: "/procurement-head-database" },
     ],
   },
