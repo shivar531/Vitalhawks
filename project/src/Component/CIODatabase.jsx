@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact — which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact — which helps with technology buyers, who hear from a lot of vendors by email.",
   },
   {
     q: "How fast can we get a list?",

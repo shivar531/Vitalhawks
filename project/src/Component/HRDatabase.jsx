@@ -111,7 +111,7 @@ export default function HRDatabase() {
                 Everyone is selling to them
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                HRMS, payroll, insurance, training and staffing vendors all pitch the same HR leaders. Standing out starts with reaching the right person.
+                HR leaders are pitched by every HRMS, payroll, insurance, training and staffing vendor in the market. Standing out starts with reaching the right person.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
