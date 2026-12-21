@@ -63,6 +63,7 @@ const seoSections = [
       { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
+      { name: "How to test a data provider", path: "/how-to-test-a-b2b-data-provider" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
       { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
       { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },

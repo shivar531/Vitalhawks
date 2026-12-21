@@ -345,6 +345,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/how-to-test-a-b2b-data-provider',
+    lastmod: '2026-12-21',
+    title: 'How to Test a B2B Data Provider First | VitalHawks',
+    description:
+      'Test direct mobile numbers before you buy: one brief, call every number, score the results and compare cost per person reached. 10 free leads to try.',
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/how-to-build-a-prospect-list',
     lastmod: '2026-12-12',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",

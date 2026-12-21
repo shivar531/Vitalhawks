@@ -63,6 +63,7 @@ const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
 const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
 const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
 const HowToBuildProspectList = lazy(() => import('./Component/HowToBuildProspectList.jsx'));
+const HowToTestDataProvider = lazy(() => import('./Component/HowToTestDataProvider.jsx'));
 const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx'));
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
 const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
@@ -139,6 +140,7 @@ export function AppShell() {
             <Route path="/clay-alternative" element={<ClayAlternative />} />
             <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
             <Route path="/how-to-build-a-prospect-list" element={<HowToBuildProspectList />} />
+            <Route path="/how-to-test-a-b2b-data-provider" element={<HowToTestDataProvider />} />
             <Route path="/b2b-contact-lists-by-role" element={<ContactListsByRole />} />
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
             <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />

@@ -272,7 +272,9 @@ export default function SampleList() {
           </div>
           <p className="text-gray-400 mt-8">
             See full plans on the{" "}
-            <a href="/Pricing" className="text-purple-400 underline">Pricing page</a>.
+            <a href="/Pricing" className="text-purple-400 underline">Pricing page</a>. Want a simple way to score
+            the sample? Read{" "}
+            <a href="/how-to-test-a-b2b-data-provider" className="text-purple-400 underline">how to test a B2B data provider</a>.
           </p>
         </div>
       </div>
