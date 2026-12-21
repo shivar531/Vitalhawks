@@ -67,6 +67,7 @@ const ContactListsByRole = lazy(() => import('./Component/ContactListsByRole.jsx
 const WaterfallVsHandVerified = lazy(() => import('./Component/WaterfallVsHandVerified.jsx'));
 const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies.jsx'));
 const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
+const WrongNumberGuarantee = lazy(() => import('./Component/WrongNumberGuarantee.jsx'));
 const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
 const ColdCallingMobileRules = lazy(() => import('./Component/ColdCallingMobileRules.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
@@ -143,6 +144,7 @@ export function AppShell() {
             <Route path="/waterfall-enrichment-vs-hand-verified" element={<WaterfallVsHandVerified />} />
             <Route path="/lead-lists-for-agencies" element={<LeadListsForAgencies />} />
             <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
+            <Route path="/wrong-number-guarantee-compared" element={<WrongNumberGuarantee />} />
             <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />
             <Route path="/b2b-cold-calling-mobile-rules" element={<ColdCallingMobileRules />} />
             <Route path="*" element={<NotFound />} />

@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/wrong-number-guarantee-compared',
+    lastmod: '2026-12-21',
+    title: 'Wrong Number Refunds: B2B Data Compared | VitalHawks',
+    description:
+      'What Lusha, Seamless.AI, LeadIQ and Apollo say about wrong phone numbers, and how to get direct mobiles that are replaced free if wrong. 10 free leads.',
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",

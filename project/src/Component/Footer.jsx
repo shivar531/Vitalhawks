@@ -62,6 +62,7 @@ const seoSections = [
       { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
       { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
+      { name: "Wrong-number guarantees compared", path: "/wrong-number-guarantee-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
       { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },

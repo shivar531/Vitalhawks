@@ -370,6 +370,7 @@ export default function VerifiedEmailAccuracy() {
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Wrong-number guarantees compared", path: "/wrong-number-guarantee-compared" },
         ]}
       />
     </div>
