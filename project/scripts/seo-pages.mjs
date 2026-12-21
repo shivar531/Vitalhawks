@@ -47,6 +47,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/how-to-test-a-b2b-data-provider',
+    lastmod: '2026-12-21',
+    title: 'How to Test a B2B Data Provider First | VitalHawks',
+    description:
+      'Test direct mobile numbers before you buy: one brief, call every number, score the results and compare cost per person reached. 10 free leads to try.',
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/creative-services',
     lastmod: '2026-12-12',
     title: 'CRM & ABM Campaign Creatives | VitalHawks',
@@ -341,15 +350,6 @@ export const pages = [
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
     description:
       "What a direct dial, a direct mobile and a switchboard number each reach, which one gets you the decision-maker, and how to check a phone list before you buy.",
-    priority: '0.7',
-    changefreq: 'monthly',
-  },
-  {
-    path: '/how-to-test-a-b2b-data-provider',
-    lastmod: '2026-12-21',
-    title: 'How to Test a B2B Data Provider First | VitalHawks',
-    description:
-      'Test direct mobile numbers before you buy: one brief, call every number, score the results and compare cost per person reached. 10 free leads to try.',
     priority: '0.7',
     changefreq: 'monthly',
   },
