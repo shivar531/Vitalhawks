@@ -25,7 +25,7 @@ const data = {
     { label: "Who builds the list", them: "Your reps, lookup by lookup", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Per seat; current plans unlimited within a fair use policy", us: "Per verified contact - no seats, no credits" },
     { label: "Primary workflow", them: "Search and look up contacts in the app", us: "You send a brief; we send a file" },
-    { label: "Accuracy guarantee", them: "See Swordfish's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See Swordfish's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Automated, from its data sources", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Daily, rep-led prospecting", us: "Bulk lists for one segment, ready to call" },
