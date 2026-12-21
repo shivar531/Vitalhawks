@@ -38,6 +38,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/wrong-number-guarantee-compared',
+    lastmod: '2026-12-21',
+    title: 'Wrong Number Refunds: B2B Data Compared | VitalHawks',
+    description:
+      'What Lusha, Seamless.AI, LeadIQ and Apollo say about wrong phone numbers, and how to get direct mobiles that are replaced free if wrong. 10 free leads.',
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/lead-generation',
     lastmod: '2026-12-12',
     title: 'B2B Lead Generation & Appointment Setting | VitalHawks',
@@ -332,15 +341,6 @@ export const pages = [
     title: "Mobile Number Data Providers Compared | VitalHawks",
     description:
       "Where to buy direct mobile numbers: how Apollo, Cognism, Lusha, Kaspr, UpLead and RocketReach charge for phones vs a hand-verified list at $1.25 a lead.",
-    priority: '0.7',
-    changefreq: 'monthly',
-  },
-  {
-    path: '/wrong-number-guarantee-compared',
-    lastmod: '2026-12-21',
-    title: 'Wrong Number Refunds: B2B Data Compared | VitalHawks',
-    description:
-      'What Lusha, Seamless.AI, LeadIQ and Apollo say about wrong phone numbers, and how to get direct mobiles that are replaced free if wrong. 10 free leads.',
     priority: '0.7',
     changefreq: 'monthly',
   },
