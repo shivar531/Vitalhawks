@@ -26,12 +26,12 @@ const data = {
   tableNote:
     "Snov.io details reflect the vendor's publicly published plans and widely reported product behaviour. Snov.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "August 2026",
-  themPrice: "From $29.25 a month billed yearly; phone numbers charged separately in tokens",
+  themPrice: "From $36.75 a month billed yearly; phone numbers charged separately in tokens",
   pricing: {
     sourceUrl: "https://snov.io/pricing",
-    checked: "12 December 2026",
+    checked: "21 December 2026",
     points: [
-      "Snov.io's Starter plan is $39 a month ($29.25 billed yearly) with 1,000 credits, and Pro S is $99 a month ($74.25 billed yearly) with 5,000 credits. Larger plans go up to Ultra at $738 a month.",
+      "Snov.io's Starter plan is $49 a month ($36.75 billed yearly) with 1,500 credits, and Pro S is $119 a month ($89.25 billed yearly) with 5,000 credits. Larger plans go up to Ultra at $799 a month.",
       "Phone numbers are not paid for with credits. They use enrichment tokens, starting at 10 tokens per phone number.",
       "Its FAQ prices tokens at $0.02 each and says you are only charged when data is found.",
     ],
@@ -41,7 +41,11 @@ const data = {
   faqs: [
     {
       q: "Does Snov.io include phone numbers?",
-      a: "Snov.io charges for phone numbers separately from its credits, using enrichment tokens, starting at 10 tokens a number on its pricing page when we checked on 12 December 2026. With VitalHawks the direct mobile number is part of every lead, checked by hand, at $1.25 a lead on the 3,000-lead plan.",
+      a: "Snov.io charges for phone numbers separately from its credits, using enrichment tokens, starting at 10 tokens a number on its pricing page when we checked on 21 December 2026. With VitalHawks the direct mobile number is part of every lead, checked by hand, at $1.25 a lead on the 3,000-lead plan.",
+    },
+    {
+      q: "Does Snov.io have a free plan, and does it include phone numbers?",
+      a: "Yes. Snov.io's free Trial gives 50 credits, 100 recipients and 25 enrichment tokens, according to its pricing page when we checked on 21 December 2026. Phone numbers are paid for with tokens, starting at 10 tokens a number, so the Trial covers only a couple of phone lookups. Our free option is a 10-lead sample built to your brief, with a direct mobile and work email on each lead, checked by hand.",
     },
     {
       q: "Is VitalHawks a replacement for Snov.io?",
