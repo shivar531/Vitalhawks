@@ -112,8 +112,8 @@ export default function Popupform({ isOpen, onClose }) {
           <h2 className="text-xl font-semibold text-white mb-1">Book a call</h2>
 
           <p className="text-gray-400 text-xs mb-5 leading-relaxed">
-            Two questions, one call. We'll have your verified list ready before
-            you hang up.
+            Tell us your target on one call. Your verified list follows within
+            48 hours.
           </p>
 
           <form

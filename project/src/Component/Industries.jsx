@@ -336,7 +336,7 @@ export default function HowItWorks() {
         </h2>
 
         <p className="text-gray-400 text-base sm:text-lg mb-8 lg:mb-12 max-w-2xl">
-          Every list includes name, title, company, verified email, and LinkedIn — clean and ready to use.
+          Every list includes name, title, company, direct mobile number and verified work email.
         </p>
 
         {/* Table Container */}
@@ -357,7 +357,7 @@ export default function HowItWorks() {
   </div>
 
   <span className="w-fit text-[11px] sm:text-xs px-3 sm:px-4 py-1 rounded-full bg-green-500/10 text-green-400 border border-green-500/20 whitespace-nowrap">
-    10 verified contacts
+    Example layout, not real contacts
   </span>
 </div>
 
@@ -370,8 +370,8 @@ export default function HowItWorks() {
                   <th className="px-6 py-4">NAME</th>
                   <th className="px-6 py-4">TITLE</th>
                   <th className="px-6 py-4">COMPANY</th>
-                  <th className="px-6 py-4">EMAIL</th>
-                  <th className="px-6 py-4">LINKEDIN</th>
+                  <th className="px-6 py-4">DIRECT MOBILE</th>
+                  <th className="px-6 py-4">WORK EMAIL</th>
                   <th className="px-6 py-4">STATUS</th>
                 </tr>
               </thead>
@@ -383,8 +383,8 @@ export default function HowItWorks() {
                   <td className="px-6 py-4">James Whitfield</td>
                   <td className="px-6 py-4">CFO</td>
                   <td className="px-6 py-4">Meridian Capital</td>
-                  <td className="px-6 py-4">j.whitfield@meridiancap.com</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 whitespace-nowrap">+1 (•••) •••-••••</td>
+                  <td className="px-6 py-4">james@example.com</td>
                   <td className="px-6 py-4 text-green-400">● Verified</td>
                 </tr>
 
@@ -393,8 +393,8 @@ export default function HowItWorks() {
                   <td className="px-6 py-4">Priya Nair</td>
                   <td className="px-6 py-4">Co-founder & CFO</td>
                   <td className="px-6 py-4">Stackr Finance</td>
-                  <td className="px-6 py-4">priya@stackrfinance.io</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 whitespace-nowrap">+44 7••• ••••••</td>
+                  <td className="px-6 py-4">priya@example.com</td>
                   <td className="px-6 py-4 text-green-400">● Verified</td>
                 </tr>
 
@@ -403,8 +403,8 @@ export default function HowItWorks() {
                   <td className="px-6 py-4">Marcus Chen</td>
                   <td className="px-6 py-4">Chief Financial Officer</td>
                   <td className="px-6 py-4">Vortex Payments</td>
-                  <td className="px-6 py-4">m.chen@vortexpay.com</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 whitespace-nowrap">+971 5• ••• ••••</td>
+                  <td className="px-6 py-4">marcus@example.com</td>
                   <td className="px-6 py-4 text-green-400">● Verified</td>
                 </tr>
 
@@ -425,16 +425,16 @@ export default function HowItWorks() {
           </div>
 
           {/* Bottom CTA */}
-          <div className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-6">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 py-6">
             <p className="text-gray-500 text-sm">
-              Remaining 7 contacts unlocked after request
+              Tell us who you sell to. Your free sample has 10 real contacts, mobiles included.
             </p>
 
             <Link
-  to="/Contact"
-  className="px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-medium hover:scale-105 transition inline-block"
+  to="/SampleList"
+  className="shrink-0 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-medium hover:scale-105 transition inline-block"
 >
-  Get full sample list
+  Get 10 free verified leads
 </Link>
           </div>
 
@@ -703,7 +703,7 @@ export default function HowItWorks() {
 
               Most data providers charge extra for speed or make you wait days.
 
-              We deliver complete lists — mobile numbers, emails, LinkedIn —
+              We deliver complete lists — direct mobiles and work emails,
 
               within 48 hours as standard.
 
@@ -811,7 +811,7 @@ export default function HowItWorks() {
 
       <p className="mt-2 text-gray-400 text-base leading-relaxed">
 
-        Two questions, one call. Your list is ready before you hang up.
+        Tell us your target on one call. Your list follows within 48 hours.
 
       </p>
 
@@ -848,8 +848,8 @@ export default function HowItWorks() {
             Pick your industry, pick your role
           </h2>
           <p className="mt-3 text-gray-400 text-base leading-relaxed max-w-2xl">
-            Each one shows what data we hold, and you can ask for a sample from
-            any of them.
+            Each page shows who we can reach for you, and you can ask for a free
+            sample from any of them.
           </p>
 
           <div className="mt-10">
