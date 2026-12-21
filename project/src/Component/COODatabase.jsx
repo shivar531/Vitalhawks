@@ -6,7 +6,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Which operations roles can you reach?",
-    a: "COOs, operations directors, VPs of Operations, general managers, plant and supply-chain heads, service-delivery heads, and founders who run operations. You define the seniority; we build to it.",
+    a: "COOs, operations directors, VPs of Operations, general managers, plant managers, supply-chain heads, service-delivery heads, and founders who run operations. You define the seniority; we build to it.",
   },
   {
     q: "Can you filter COOs by industry and company size?",
@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Operations leaders live in execution, not their inbox — a direct line is how you actually reach them.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Operations leaders live in execution, not their inbox — a direct mobile is how you reach them.",
   },
   {
     q: "How fast can we get a list?",
@@ -114,7 +114,7 @@ export default function COODatabase() {
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">Blurry titles</h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                COO, Operations Head, VP Operations, GM, Plant Head — the label shifts by company, and generic databases guess wrong.
+                COO, Operations Head, VP Operations, GM, Plant Manager — the label shifts by company, and generic databases guess wrong.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -138,7 +138,7 @@ export default function COODatabase() {
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ COOs and Chief Operating Officers</li>
                 <li>→ Operations directors and VPs of Operations</li>
-                <li>→ General managers and plant heads</li>
+                <li>→ General managers and plant managers</li>
                 <li>→ Supply chain and logistics heads</li>
                 <li>→ Service delivery and quality heads</li>
                 <li>→ Founders who run operations</li>

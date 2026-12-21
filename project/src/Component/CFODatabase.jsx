@@ -124,10 +124,10 @@ export default function CFODatabase() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                They move often
+                People move on
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Finance leadership rotates. A list built six months ago is calling people who left — which is exactly why every contact of ours is checked before delivery.
+                Finance leaders change jobs. A list built six months ago can send you to people who have left — which is why every contact of ours is checked before delivery.
               </p>
             </div>
           </div>
@@ -152,7 +152,7 @@ export default function CFODatabase() {
                 <li>→ Finance heads and controllers</li>
                 <li>→ Treasury and FP&A heads</li>
                 <li>→ Founders and MDs who own the finance call</li>
-                <li>→ Company secretaries and compliance heads</li>
+                <li>→ Compliance and risk heads</li>
               </ul>
             </div>
 

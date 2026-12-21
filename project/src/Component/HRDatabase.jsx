@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. HR leaders receive more vendor email than almost anyone — a direct number is how you get an actual conversation.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. HR leaders get a lot of vendor email, so a direct mobile gives your team another way to start the conversation.",
   },
   {
     q: "How fast can we get a list?",
@@ -99,10 +99,10 @@ export default function HRDatabase() {
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Why HR lists go stale fastest
+            Why HR lists go out of date
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            It sounds like HR is the function most targeted by vendors, and the one where titles and people change most often.
+            It sounds like your HR contacts hear from a lot of vendors, and their titles vary from company to company.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -111,7 +111,7 @@ export default function HRDatabase() {
                 Everyone is selling to them
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                HR leaders are pitched by every HRMS, payroll, insurance, training and staffing vendor in the market. Standing out starts with reaching the right person.
+                HRMS, payroll, insurance, training and staffing vendors all pitch the same HR leaders. Standing out starts with reaching the right person.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -124,10 +124,10 @@ export default function HRDatabase() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                High rotation
+                People move on
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                HR leadership moves frequently. A database export from last year is full of people who have already left — which is why every contact of ours is verified before it ships.
+                HR leaders change jobs like everyone else. A database export from last year can include people who have already left — which is why every contact of ours is verified before it ships.
               </p>
             </div>
           </div>

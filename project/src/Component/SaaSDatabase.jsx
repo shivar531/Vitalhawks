@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. SaaS inboxes are the most saturated in B2B — a direct line is often the only way to actually start a conversation.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. SaaS leaders get a lot of vendor email, so a direct mobile gives your team another way to reach the person.",
   },
   {
     q: "How fast can we get a list?",
@@ -114,9 +114,9 @@ export default function SaaSDatabase() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">The most saturated inbox in B2B</h3>
+              <h3 className="font-semibold mb-2 text-purple-300">SaaS leaders get a lot of vendor email</h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                SaaS leaders get pitched by everyone selling to SaaS. Generic email lists land in a sea of identical outreach — a direct mobile is how you break through.
+                Generic email lists land next to a lot of similar outreach. A direct mobile lets your team call the person instead.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">

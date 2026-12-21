@@ -102,16 +102,16 @@ export default function CIODatabase() {
             Why reaching CIOs takes more than an email
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            It sounds like your emails are landing in the most pitched-to inbox in B2B. Getting through takes the right person and the right channel.
+            It sounds like your emails are landing in an inbox full of other vendors' pitches. Getting through takes the right person and the right channel.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Saturated inboxes
+                Crowded inboxes
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                A CIO receives dozens of vendor emails a day. Yours is one of them — unless you can call the number that actually rings on their desk.
+                CIOs hear from a lot of vendors by email. Yours is one of many — unless you can call the mobile they carry.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -162,7 +162,7 @@ export default function CIODatabase() {
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Manufacturing and industrial enterprises</li>
-                <li>→ Hospitals and diagnostics chains</li>
+                <li>→ Hospitals and health systems</li>
                 <li>→ Banking, lending and insurance</li>
                 <li>→ IT services and SaaS companies</li>
                 <li>→ Retail and logistics</li>

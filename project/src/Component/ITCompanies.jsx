@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
+    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which helps with technology buyers, who hear from a lot of vendors by email.",
   },
   {
     q: "How fast can we get a list?",
@@ -129,7 +129,7 @@ export default function ITCompanies() {
             Why tech decision-makers are hard to reach
           </h2>
           <p className="text-gray-400 max-w-2xl mb-10">
-            It sounds like technology leaders are the most marketed-to people in B2B. Reaching them takes a real number, not another email into a full inbox.
+            It sounds like the technology leaders you want hear from a lot of vendors. Reaching them takes a real number, not another email into a full inbox.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -138,18 +138,15 @@ export default function ITCompanies() {
                 Everyone has their email
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                A CTO's inbox receives dozens of pitches a day. A direct mobile
-                number is the difference between being deleted and being
-                answered.
+                CTOs hear from a lot of vendors by email. A direct mobile number gives your team another way to reach them.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">
-                Titles change every quarter
+                Titles and teams change
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Tech teams restructure constantly. Databases go stale fast — the
-                VP you're calling moved on two quarters ago.
+                Tech teams restructure and databases go out of date. The person you are calling may have moved on, so we check every contact before delivery.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
