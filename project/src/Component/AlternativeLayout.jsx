@@ -35,7 +35,7 @@ const SHARED_FAQS = [
   },
   {
     q: "What happens if a mobile number is wrong?",
-    a: "On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery, so your team knows which ones are on it.",
+    a: "On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery, and UK mobiles against TPS and CTPS, so your team knows which ones are registered.",
   },
   {
     q: "Can I test the data before paying?",
@@ -102,10 +102,10 @@ export default function AlternativeLayout({ data }) {
 
         <div className="mt-10 flex items-center justify-center">
           <Link
-            to="/Contact"
+            to="/SampleList"
             className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
           >
-            Get a free sample list
+            Get 10 free verified leads
           </Link>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function AlternativeLayout({ data }) {
           </h2>
           <p className="text-gray-300 text-lg leading-relaxed">
             {data.shortAnswer ||
-              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact by hand, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan, with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
+              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact by hand, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free on paid plans. US mobiles are checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS. It costs $1.25 per verified lead on the 3,000-lead plan, with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
           </p>
         </div>
       </section>
@@ -184,7 +184,7 @@ export default function AlternativeLayout({ data }) {
           <p className="text-gray-400 max-w-2xl mb-10">
             {data.competitor} sells you access to a database and a set of
             filters. You search, you filter, you spend credits, you export, you
-            clean, you check what bounced. VitalHawks sells you the finished
+            check the results. VitalHawks sells you the finished
             list.
           </p>
 
@@ -197,7 +197,7 @@ export default function AlternativeLayout({ data }) {
                 <li>→ You subscribe, whether you use it or not</li>
                 <li>→ Your team does the searching and filtering</li>
                 <li>→ Credits burn on records you end up discarding</li>
-                <li>→ You find out what's wrong after your SDR calls it</li>
+                <li>→ Checking the results is your team's job</li>
                 <li>→ Coverage is whatever the database happens to hold</li>
               </ul>
             </div>
@@ -211,7 +211,8 @@ export default function AlternativeLayout({ data }) {
                 <li>→ Our team builds and verifies the list by hand</li>
                 <li>→ You pay per verified contact, not per subscription</li>
                 <li>→ Direct mobile numbers first, work emails alongside</li>
-                <li>→ Wrong mobile numbers replaced free; US mobiles checked against the Do Not Call list</li>
+                <li>→ Wrong mobile numbers replaced free on paid plans</li>
+                <li>→ US mobiles checked against the Do Not Call list, UK mobiles against TPS and CTPS</li>
                 <li>→ Brief us once, list in your inbox within 48 hours</li>
               </ul>
             </div>
@@ -288,10 +289,18 @@ export default function AlternativeLayout({ data }) {
             ,{" "}
             <Link to="/custom-lead-list-vs-database" className="text-purple-300 underline">
               custom list vs B2B database
-            </Link>{" "}
-            and{" "}
+            </Link>
+            ,{" "}
             <Link to="/b2b-lead-list-pricing" className="text-purple-300 underline">
               B2B lead list pricing
+            </Link>
+            ,{" "}
+            <Link to="/b2b-data-uk" className="text-purple-300 underline">
+              B2B data for the UK
+            </Link>{" "}
+            and{" "}
+            <Link to="/b2b-data-uae" className="text-purple-300 underline">
+              B2B data for the UAE
             </Link>
             .
           </p>
@@ -369,8 +378,8 @@ export default function AlternativeLayout({ data }) {
               <p className="text-gray-300 text-sm leading-relaxed">
                 you need direct mobile numbers that
                 actually connect, you'd rather brief someone than run searches
-                yourself, or you want a list you can start calling tomorrow
-                morning without cleaning it first.
+                yourself, or you want a list you can start calling within
+                48 hours of your brief.
               </p>
             </div>
           </div>
@@ -401,7 +410,7 @@ export default function AlternativeLayout({ data }) {
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free on paid plans</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">48 hours</p>
@@ -491,10 +500,10 @@ export default function AlternativeLayout({ data }) {
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
-              to="/Contact"
+              to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
             >
-              Request a sample
+              Get 10 free verified leads
             </Link>
           </div>
         </div>

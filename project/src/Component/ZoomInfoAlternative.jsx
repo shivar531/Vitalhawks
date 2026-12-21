@@ -19,7 +19,7 @@ const data = {
     { label: "Pricing model", them: "Quote from sales, based on licences, features and credit usage", us: "Per verified contact - no contract, no seats" },
     { label: "Commitment", them: "Terms agreed with ZoomInfo's sales team", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
-    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Turnaround", them: "Instant export from the platform", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Large enterprise GTM teams needing the full stack", us: "Teams who mainly need accurate contacts" },
   ],
@@ -53,7 +53,7 @@ const data = {
     },
     {
       q: "How accurate is your data?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "How fast is delivery?",

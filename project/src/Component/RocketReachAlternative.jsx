@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using search and lookups", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Published self-serve tiers with lookup allowances; phone access on higher plans", us: "Per verified contact - no allowances, no seats" },
     { label: "Pricing transparency", them: "Published openly - no sales call needed", us: "Flat per-contact rate, quoted upfront" },
-    { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Broad profile lookups, self-serve", us: "Verified lists with direct mobiles, done for you" },
@@ -53,7 +53,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "Can you deliver at volume?",

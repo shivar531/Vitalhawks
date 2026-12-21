@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, revealing contacts one at a time", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Credit plans; unlimited seats sharing one credit pool", us: "Per verified contact - no credits, no seats" },
     { label: "Seats", them: "Unlimited users on paid plans", us: "Not applicable - you're buying a list, not logins" },
-    { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Verified at the point of reveal", us: "Checked by a person before every delivery" },
     { label: "Turnaround", them: "Instant per reveal", us: "List in your inbox within 48 hours" },
     { label: "Best suited to", them: "Recruiters and teams sourcing profile-by-profile", us: "Bulk lists including contacts with no profile" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "Can you handle sustained volume?",

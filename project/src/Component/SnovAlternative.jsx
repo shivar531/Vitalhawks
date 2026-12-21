@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, using search and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no credits" },
     { label: "What you get per contact", them: "Work email (mobile coverage limited)", us: "Verified work email + direct mobile number" },
-    { label: "Accuracy guarantee", them: "See Snov.io's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See Snov.io's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Automated email verification", us: "Checked by a person before every delivery" },
     { label: "Direct mobiles", them: "Global database; direct mobiles thinner", us: "Direct mobile on every contact, hand-verified" },
     { label: "Best suited to", them: "Self-run email sequencing on a budget", us: "Verified lists with direct mobiles, done for you" },
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "How fast is delivery?",

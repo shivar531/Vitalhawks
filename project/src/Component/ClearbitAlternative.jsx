@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "Your team, via enrichment and filters", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Platform subscription, often enterprise-tier", us: "Per verified contact - no subscription, no seats" },
     { label: "Net-new contacts", them: "Best when you already have records to enrich", us: "We source net-new decision-makers from scratch" },
-    { label: "Accuracy guarantee", them: "See Clearbit/HubSpot current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See Clearbit/HubSpot current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Automated enrichment at scale", us: "Checked by a person before every delivery" },
     { label: "Direct mobiles", them: "Strong firmographics; direct mobiles thinner", us: "Direct mobile on every contact, hand-verified" },
     { label: "Best suited to", them: "Enriching and routing inbound at scale, in-house", us: "Verified lists with direct mobiles, done for you" },
@@ -41,7 +41,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "How fast is delivery?",

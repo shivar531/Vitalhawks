@@ -18,7 +18,7 @@ const data = {
     { label: "Who builds the list", them: "You, domain by domain", us: "Our research team, from your brief" },
     { label: "What you get per contact", them: "A work email (pattern-based)", us: "Verified work email + direct mobile number" },
     { label: "Finding the right person", them: "You still decide who to target", us: "We identify the right decision-makers for you" },
-    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
+    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
     { label: "Verification", them: "Automated email verification", us: "Checked by a person before every delivery" },
     { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, hand-verified" },
     { label: "Best suited to", them: "Self-serve email finding at known companies", us: "Multi-channel lists with mobiles, done for you" },
@@ -53,7 +53,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
     },
     {
       q: "How fast is delivery?",
