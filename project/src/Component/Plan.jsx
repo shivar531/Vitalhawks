@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FiCheck } from "react-icons/fi";
+import { FiCheck, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
 import { PACKS, PRICE_INR, formatPrice, formatTotal, formatSaving, useCurrency } from "../utils/pricing";
 import CurrencyToggle from "./CurrencyToggle";
@@ -17,6 +17,35 @@ const features = [
   "Lead scoring based on your business, with buying-intent signals",
   "CRM-ready CSV, easy to upload to HubSpot, Salesforce, Zoho and more",
   "Delivered within 48 hours",
+];
+
+// "How we're different": the work a team does itself with a data tool,
+// next to what we hand over. Only claims already made elsewhere on the site.
+const backendWork = [
+  {
+    diy: "Search the database and export contacts, credit by credit",
+    us: "You send one brief: roles, industry, company size, location",
+  },
+  {
+    diy: "Check which mobile numbers and emails actually work",
+    us: "Every mobile number and email is checked by a person before delivery",
+  },
+  {
+    diy: "Remove duplicates, wrong roles and people who have left",
+    us: "Only decision-makers who match your brief make the list",
+  },
+  {
+    diy: "Work out which leads to call first",
+    us: "Leads scored for your business, with buying-intent signals",
+  },
+  {
+    diy: "Clean and reformat the file before it goes into your CRM",
+    us: "A CRM-ready CSV you can upload to HubSpot, Salesforce, Zoho and more",
+  },
+  {
+    diy: "Pay for seats and credits whether or not the numbers connect",
+    us: "Pay per verified lead. Wrong mobile numbers replaced free",
+  },
 ];
 
 export default function PricingSection() {
@@ -157,6 +186,52 @@ export default function PricingSection() {
         <p className="text-center text-gray-500 text-sm mt-10">
           All prices in {currency === "INR" ? "Indian rupees (INR)" : "US dollars (USD)"} · Savings compared with the standard per-lead price · Free replacement applies to mobile numbers
         </p>
+
+        {/* HOW WE'RE DIFFERENT */}
+        <div className="mt-16 lg:mt-24">
+          <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">HOW WE'RE DIFFERENT</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">
+            Your team does zero backend work
+          </h2>
+          <p className="text-gray-400 max-w-2xl mb-8 lg:mb-10">
+            With a data tool, your team still has to search, check, clean and sort
+            every list before anyone can call. With VitalHawks, you tell us who you
+            want to reach, and your reps get a list that is ready to dial.
+          </p>
+
+          <div className="overflow-hidden rounded-2xl border border-white/10">
+            <div className="hidden md:grid grid-cols-2 bg-white/5 text-xs tracking-widest uppercase text-gray-400">
+              <div className="px-6 py-4">With a data tool, your team does it</div>
+              <div className="px-6 py-4 text-purple-300">With VitalHawks, we do it for you</div>
+            </div>
+            <ul className="divide-y divide-white/10">
+              {backendWork.map((row) => (
+                <li key={row.diy} className="grid grid-cols-1 md:grid-cols-2">
+                  <div className="flex items-start gap-3 px-6 py-4 text-gray-400">
+                    <FiX className="text-gray-600 shrink-0 mt-1" />
+                    <span>{row.diy}</span>
+                  </div>
+                  <div className="flex items-start gap-3 px-6 pb-4 md:py-4 text-gray-100 md:bg-purple-500/5">
+                    <FiCheck className="text-green-400 shrink-0 mt-1" />
+                    <span>{row.us}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <Link
+              to="/SampleList"
+              className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium hover:opacity-90 transition"
+            >
+              Get 10 free verified leads
+            </Link>
+            <p className="text-sm text-gray-500">
+              See a ready-to-dial list built to your brief before you pay anything.
+            </p>
+          </div>
+        </div>
 
       </div>
     </section>
