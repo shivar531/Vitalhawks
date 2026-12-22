@@ -61,40 +61,39 @@ export default function LogisticsDatabase() {
   useSeo({
     title: "Logistics Database | Direct Mobiles of Ops & Supply Chain Heads",
     description:
-      "Direct mobile numbers of operations, supply chain and warehouse heads at US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
+      "Direct mobile numbers of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
     path: "/logistics-database",
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           Logistics &amp; Supply Chain Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Logistics &amp; supply chain database for US, UK &amp; UAE,
+          Logistics &amp; supply chain database for India, US, UK &amp; UAE,
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             built to your ICP.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How many logistics owners pick up a call from a number they don't know, and how many never see your email? Direct mobile numbers and verified work emails of founders, operations and supply chain leaders at logistics, 3PL, freight and warehousing companies — filtered by sub-sector, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
-          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
-          <p className="text-gray-300 text-sm leading-relaxed">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
+          <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
+          <p className="text-soft text-sm leading-relaxed">
             VitalHawks builds custom lists of logistics and supply chain
             decision-makers (founders, COOs, operations, supply chain, transport
             and warehouse heads) at 3PL, freight, warehousing and last-mile
             companies, led by their direct mobile numbers, for sales teams
-            selling into the US, UK and UAE. Every mobile number and work email
+            selling into India, the US, UK and UAE. Every mobile number and work email
             is human-verified, with a 100% accuracy guarantee: every wrong
             number is replaced free on paid plans, and US mobiles are checked
             against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
@@ -105,13 +104,13 @@ export default function LogisticsDatabase() {
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
           <Link
             to="/Pricing"
-            className="px-6 py-3 rounded-lg border border-white/20 text-sm font-medium text-gray-200 hover:bg-white/5 transition"
+            className="px-6 py-3 rounded-lg border border-line text-sm font-medium text-ink hover:bg-surface transition"
           >
             See pricing
           </Link>
@@ -119,31 +118,31 @@ export default function LogisticsDatabase() {
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why logistics decision-makers slip past generic lists
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It seems like logistics is a fragmented, field-heavy industry where the people who decide are rarely at a desk.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">On the ground, not on email</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">On the ground, not on email</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Ops and transport heads spend their day at hubs, warehouses and on calls. A generic email rarely surfaces — a direct mobile does.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">A long tail beyond the big names</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">A long tail beyond the big names</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Past the national 3PLs sits a huge base of regional freight, warehousing and last-mile firms in smaller cities — where global databases thin out and our researchers dig in.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">Titles vary widely</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">Titles vary widely</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 COO, Head of Supply Chain, Logistics Head, GM Operations, Branch Head — the label shifts by company, and generic databases guess wrong.
               </p>
             </div>
@@ -152,40 +151,40 @@ export default function LogisticsDatabase() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">Logistics roles we cover</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Founders, promoters and MDs</li>
-                <li>→ COOs and operations heads</li>
-                <li>→ Supply chain and logistics heads</li>
-                <li>→ Warehouse and fulfilment heads</li>
-                <li>→ Procurement and vendor heads</li>
-                <li>→ Branch and regional heads</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">Logistics roles we cover</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Founders, promoters and MDs</li>
+                <li className="tick">COOs and operations heads</li>
+                <li className="tick">Supply chain and logistics heads</li>
+                <li className="tick">Warehouse and fulfilment heads</li>
+                <li className="tick">Procurement and vendor heads</li>
+                <li className="tick">Branch and regional heads</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">Sub-sectors we cover</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ 3PL and contract logistics</li>
-                <li>→ Freight forwarding and shipping</li>
-                <li>→ Warehousing and distribution</li>
-                <li>→ Last-mile and courier</li>
-                <li>→ Cold chain and temperature-controlled</li>
-                <li>→ E-commerce fulfilment and supply chain tech</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">Sub-sectors we cover</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">3PL and contract logistics</li>
+                <li className="tick">Freight forwarding and shipping</li>
+                <li className="tick">Warehousing and distribution</li>
+                <li className="tick">Last-mile and courier</li>
+                <li className="tick">Cold chain and temperature-controlled</li>
+                <li className="tick">E-commerce fulfilment and supply chain tech</li>
               </ul>
-              <p className="mt-4 text-gray-500 text-xs leading-relaxed">
+              <p className="mt-4 text-mute text-xs leading-relaxed">
                 Selling to the shippers themselves? See the{" "}
-                <Link to="/manufacturing-database" className="text-purple-300 underline">
+                <Link to="/manufacturing-database" className="text-accent underline">
                   manufacturing database
                 </Link>
                 . Selling to buying teams? See the{" "}
-                <Link to="/procurement-head-database" className="text-purple-300 underline">
+                <Link to="/procurement-head-database" className="text-accent underline">
                   procurement head database
                 </Link>
                 .
@@ -196,13 +195,13 @@ export default function LogisticsDatabase() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">Built for scale</p>
+          <p className="text-sm text-accent mb-4">Built for scale</p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
             Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -211,43 +210,43 @@ export default function LogisticsDatabase() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">a day for a marketplace, 3 weeks straight</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — every wrong number replaced free</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
-              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
+              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">verified, every batch</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">verified, every batch</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">
                     +
                   </span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -259,7 +258,7 @@ export default function LogisticsDatabase() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
             Related lists
@@ -269,7 +268,7 @@ export default function LogisticsDatabase() {
               <Link
                 key={r.to}
                 to={r.to}
-                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+                className="px-4 py-2 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
               >
                 {r.label}
               </Link>
@@ -280,20 +279,19 @@ export default function LogisticsDatabase() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 logistics decision-makers from your own target first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>
