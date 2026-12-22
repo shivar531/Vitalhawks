@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a SaaS contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no subscription and no credits to manage: you pay for the list built to your criteria and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits to manage: you pay for the list built to your criteria and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -49,9 +49,9 @@ export default function SaaSDatabase() {
   };
 
   useSeo({
-    title: "SaaS Company Database | Verified Direct Mobiles at $1.25",
+    title: "SaaS Company Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of SaaS founders, sales and marketing leaders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free. $1.25 a lead.",
+      "Direct mobile numbers of SaaS founders, sales and marketing leaders in the US, UK and UAE, human-verified with work emails. 100% accuracy guarantee. From ₹24 a lead.",
     path: "/saas-companies-database",
   });
 
@@ -78,14 +78,13 @@ export default function SaaSDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Verified by hand, in your inbox within 48 hours.
+          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-purple-400/30 bg-purple-500/5 p-5">
           <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">Short answer</p>
           <p className="text-gray-300 leading-relaxed">
-            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on
-            the 3,000-lead plan, and you can get 10 verified leads to your criteria free before you pay anything.
+            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
           </p>
         </div>
 
@@ -177,7 +176,7 @@ export default function SaaSDatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of SaaS founders or sustained delivery across an entire category, the process is the same.
@@ -189,12 +188,12 @@ export default function SaaSDatabase() {
               <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">Human</p>
@@ -232,7 +231,7 @@ export default function SaaSDatabase() {
             <li><Link to="/cio-database" className="text-purple-300 hover:underline">CIO contact database</Link></li>
             <li><Link to="/cybersecurity-companies-database" className="text-purple-300 hover:underline">Cybersecurity company database</Link></li>
             <li><Link to="/apollo-alternative" className="text-purple-300 hover:underline">Apollo alternative</Link></li>
-            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: $1.25 per verified lead</Link></li>
+            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: from ₹24 a lead</Link></li>
           </ul>
         </div>
       </section>

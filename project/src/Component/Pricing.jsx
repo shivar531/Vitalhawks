@@ -14,7 +14,7 @@ export default function Pricing() {
   useSeo({
     title: "Pricing: ₹29 per Lead with Mobile + Email | VitalHawks",
     description:
-      "₹29 per verified lead for India contacts, down to ₹24 on 10,000 leads; ₹36 for international contacts. Each lead has a direct mobile and work email. Try 10 free leads.",
+      "₹29 per lead for India contacts, down to ₹24 on 10,000 leads; ₹36 for international contacts. Each lead has a direct mobile and work email. Try 10 free leads.",
     path: "/Pricing",
   });
 
@@ -32,7 +32,7 @@ export default function Pricing() {
   const faqs = [
     {
       q: "What is your accuracy guarantee?",
-      a: "100% accuracy guarantee: every number on your list is checked by a person before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
+      a: "100% accuracy guarantee: every number on your list is human-verified before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
     },
     {
       q: "How do I claim a replacement?",
@@ -285,7 +285,7 @@ export default function Pricing() {
           </h2>
 
           <p className="text-gray-400 text-base max-w-lg">
-            Every number is checked by a person before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
+            Every number is human-verified before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
           </p>
         </div>
 

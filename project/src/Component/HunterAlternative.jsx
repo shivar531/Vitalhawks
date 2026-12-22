@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Hunter",
   path: "/hunter-alternative",
-  title: "Hunter Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Hunter Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "How often does a best-guess email from a domain reach the person who actually decides? Hunter is a fast, clean way to find email patterns. If you need named decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
@@ -18,9 +18,9 @@ const data = {
     { label: "Who builds the list", them: "You, domain by domain", us: "Our research team, from your brief" },
     { label: "What you get per contact", them: "A work email (pattern-based)", us: "Verified work email + direct mobile number" },
     { label: "Finding the right person", them: "You still decide who to target", us: "We identify the right decision-makers for you" },
-    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Automated email verification", us: "Checked by a person before every delivery" },
-    { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, hand-verified" },
+    { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Automated email verification", us: "Human-verified before every delivery" },
+    { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, human-verified" },
     { label: "Best suited to", them: "Self-serve email finding at known companies", us: "Multi-channel lists with mobiles, done for you" },
   ],
   tableNote:
@@ -49,15 +49,15 @@ const data = {
     },
     {
       q: "Do I need a subscription?",
-      a: "No. There's no subscription, no seats, and no credits. You pay per verified contact on the list you asked for.",
+      a: "No. There's no subscription, no seats, and no credits. You pay per verified contact on the list you asked for: $0.40 a lead, down to $0.36 on 10,000 leads.",
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

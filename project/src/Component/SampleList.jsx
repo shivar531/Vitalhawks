@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "What does a full list cost after the sample?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. On paid plans, any direct mobile number that turns out to be wrong is replaced free. Larger plans are listed on the Pricing page.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every paid list comes with a 100% accuracy guarantee: any direct mobile number that turns out to be wrong is replaced free within 48 hours. Larger packs are listed on the Pricing page.",
   },
 ];
 
@@ -150,16 +150,16 @@ export default function SampleList() {
         {/* ANSWER-FIRST PARAGRAPH */}
         <p className="text-gray-300 text-lg leading-relaxed mb-6">
           Not sure a list from us would work for your market? Tell us who you sell to and we will build 10 real decision-makers that
-          match, each with a hand-verified direct mobile number and work email.
+          match, each with a human-verified direct mobile number and work email.
           It costs nothing and there is no contract. Call a few of the numbers
           yourself, then decide if a full list is worth it.
         </p>
 
         <ul className="text-gray-400 space-y-2 mb-12 list-disc pl-5">
           <li>Built from scratch to your role, industry and location</li>
-          <li>Direct mobile numbers first, work emails alongside, all checked by hand</li>
+          <li>Direct mobile numbers first, work emails alongside, all human-verified</li>
           <li>US mobile numbers checked against the National Do Not Call Registry</li>
-          <li>Full lists from $1.25 per verified lead (3,000-lead plan), wrong mobiles replaced free</li>
+          <li>Full lists from ₹24 a lead, with a 100% accuracy guarantee: every wrong number replaced free</li>
         </ul>
 
         {/* CHAT FLOW */}

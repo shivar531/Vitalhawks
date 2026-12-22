@@ -8,9 +8,10 @@ import RelatedGuides from "./RelatedGuides";
 // FAQ answers are always in the HTML and mirrored in inline FAQPage JSON-LD.
 //
 // Offer facts used across guides (confirmed): custom lists built around direct
-// mobile numbers of decision-makers with verified work emails alongside, checked
-// by hand, 95% accuracy at delivery, wrong mobiles replaced free on paid plans,
-// $1.25 per lead on the 3,000-lead plan, 10 free verified leads first.
+// mobile numbers of decision-makers with verified work emails alongside, human-verified,
+// 100% accuracy guarantee (every wrong number replaced free),
+// ₹29 per lead for India contacts and ₹36 (about $0.40) for international
+// contacts, 10 free verified leads first.
 
 const linkClass = "text-purple-300 underline underline-offset-4 hover:text-white";
 
@@ -167,7 +168,7 @@ export default function GuidePage({
           <p className="text-gray-200 text-lg leading-relaxed">{shortAnswer}</p>
           <p className="text-gray-400 mt-4 leading-relaxed">
             {offerLine ||
-              "VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Every mobile and email is checked by hand, accuracy is 95% at delivery, and the price is $1.25 per lead on the 3,000-lead plan."}{" "}
+              "VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Every mobile and email is human-verified, every wrong number is replaced free under our 100% accuracy guarantee, and the price is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts."}{" "}
             <Link to="/SampleList" className={linkClass}>
               Get 10 free verified leads
             </Link>{" "}
