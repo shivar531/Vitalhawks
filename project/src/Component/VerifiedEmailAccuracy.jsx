@@ -10,7 +10,8 @@ import RelatedGuides from "./RelatedGuides";
 // Facts used only from the confirmed offer: mobile-number-focused custom lists built to
 // criteria (direct mobiles + work emails, confirmed by Shiva 11 Dec 2026), checked by hand, 95% accuracy at delivery, $1.25 per verified lead on the 3,000-lead
 // plan, 10 free verified leads first. Shiva confirmed 11 Dec 2026: wrong mobiles are
-// replaced free and US mobiles are scrubbed against the National Do Not Call Registry.
+// replaced free on paid plans and US mobiles are scrubbed against the National Do Not Call
+// Registry; 12 Dec 2026: UK mobiles are checked against TPS and CTPS. No UAE screening claim.
 // No bounce-rate guarantee, refund, delivery-time or other compliance claims. Outside numbers are cited by name + link + date.
 
 const TITLE =
@@ -25,7 +26,7 @@ const LUSHA_URL = "https://www.lusha.com/blog/b2b-data-decay/";
 const faqs = [
   {
     q: "What does 95% accuracy at delivery mean?",
-    a: "It means that on the day VitalHawks hands over your list, at least 95 out of every 100 contacts were checked by hand: the direct mobile number and work email belong to the right person, at the right company, in the right role. It is a measure of the list when it reaches you, not a promise about how the list will look months later, because people change jobs.",
+    a: "Every contact is checked by hand before delivery, and on the day VitalHawks hands over your list at least 95 of every 100 are correct: the direct mobile number and work email belong to the right person, at the right company, in the right role. It is a measure of the list when it reaches you, not a promise about how the list will look months later, because people change jobs.",
   },
   {
     q: "Do VitalHawks lists include mobile numbers?",
@@ -33,11 +34,11 @@ const faqs = [
   },
   {
     q: "What if a mobile number turns out to be wrong?",
-    a: "Tell us and we replace that mobile number free. You should not pay for a number that does not reach the person you asked for.",
+    a: "Tell us and we replace that mobile number free on paid plans. You should not pay for a number that does not reach the person you asked for.",
   },
   {
-    q: "Are US mobile numbers checked against the Do Not Call list?",
-    a: "Yes. Every US mobile number is scrubbed against the National Do Not Call Registry before your list is delivered.",
+    q: "Are mobile numbers checked against Do Not Call lists?",
+    a: "Yes, for the US and the UK. Every US mobile number is scrubbed against the National Do Not Call Registry, and every UK mobile number is checked against TPS and CTPS, before your list is delivered.",
   },
   {
     q: "What is the difference between a 'verified' email and a hand-verified one?",
@@ -49,7 +50,7 @@ const faqs = [
   },
   {
     q: "Why do verified emails go bad after delivery?",
-    a: "Because people move. Lusha's own measurement, updated in December 2026, found that roughly 12% of US VP and C-suite sales leaders in its database changed company within 12 months. Any list, from any provider, starts going stale the day it is delivered, so send to it soon and re-check older lists before reusing them.",
+    a: "Because people move. Lusha's December 2026 measurement found that about 12% of US VP and C-suite sales leaders changed jobs within 12 months, and about 21% in the UK. Any list, from any provider, starts going stale the day it is delivered, so send to it soon and re-check older lists before reusing them.",
   },
   {
     q: "How do I test the 10 free leads?",
@@ -157,14 +158,15 @@ export default function VerifiedEmailAccuracy() {
             Short answer
           </p>
           <p className="text-gray-200 text-lg leading-relaxed">
-            At VitalHawks, 95% accuracy at delivery means that when your list
-            reaches you, at least 95 of every 100 contacts were checked by hand:
-            the direct mobile number and work email match the right person,
-            company and title. It is not
+            At VitalHawks, every contact is checked by hand before delivery, and
+            95% accuracy at delivery means that when your list reaches you, at
+            least 95 of every 100 are correct: the direct mobile number and work
+            email match the right person, company and title. It is not
             a promise that nobody will change jobs later, so the honest way to
             judge any provider is to test a sample yourself. If a mobile turns
-            out to be wrong, we replace it free, and US mobiles are scrubbed
-            against the National Do Not Call Registry before delivery.
+            out to be wrong, we replace it free on paid plans. US mobiles are
+            scrubbed against the National Do Not Call Registry and UK mobiles
+            against TPS and CTPS before delivery.
           </p>
           <p className="text-gray-400 mt-4 leading-relaxed">
             We build custom B2B lead lists around direct mobile numbers, with
@@ -260,9 +262,9 @@ export default function VerifiedEmailAccuracy() {
             Why accurate mobile numbers and emails still go stale
           </h3>
           <p className="text-gray-300 leading-relaxed max-w-3xl">
-            People move. Lusha&apos;s own measurement found that roughly 12% of
-            US VP and C-suite sales leaders in its database changed company
-            within 12 months (
+            People move. Lusha&apos;s December 2026 measurement found that about
+            12% of US VP and C-suite sales leaders changed jobs within 12
+            months, and about 21% in the UK (
             <a
               href={LUSHA_URL}
               target="_blank"
@@ -300,6 +302,14 @@ export default function VerifiedEmailAccuracy() {
             Comparing providers? See{" "}
             <Link to="/custom-lead-list-vs-database" className="text-purple-300 underline">
               custom list vs database subscription
+            </Link>
+            ,{" "}
+            <Link to="/waterfall-enrichment-vs-hand-verified" className="text-purple-300 underline">
+              waterfall enrichment vs hand-verified data
+            </Link>
+            ,{" "}
+            <Link to="/direct-dial-vs-mobile" className="text-purple-300 underline">
+              direct dial vs mobile numbers
             </Link>
             ,{" "}
             <Link to="/apollo-alternative" className="text-purple-300 underline">
