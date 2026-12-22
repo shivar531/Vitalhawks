@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a law firm contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. Every contact is researched and checked by hand, not exported from a stale database. On paid plans, any direct mobile number that turns out to be wrong is replaced free.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. Every contact is researched fresh and human-verified, not exported from a stale database.",
   },
   {
     q: "Can I cold call law firm mobiles in the US and UK?",
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
 ];
 
@@ -83,7 +83,7 @@ const compareRows = [
   {
     label: "Who checks it",
     bulk: "Usually nobody after export; the age of the data is often unknown",
-    custom: "Every mobile and work email checked by hand before delivery",
+    custom: "Every mobile and work email human-verified before delivery",
   },
   {
     label: "Filters",
@@ -93,7 +93,7 @@ const compareRows = [
   {
     label: "Price model",
     bulk: "Low flat price for a big file, or credits per contact",
-    custom: "$1.25 per verified lead on the 3,000-lead plan",
+    custom: "₹29 per lead (India) or ₹36, about $0.40 (international)",
   },
   {
     label: "Wrong numbers",
@@ -122,9 +122,9 @@ const related = [
 
 export default function LawFirmDatabase() {
   useSeo({
-    title: "Law Firm Database, Attorney Mobiles $1.25 | VitalHawks",
+    title: "Law Firm Database, Attorney Mobiles from ₹24 | VitalHawks",
     description:
-      "Direct mobiles of managing partners and firm administrators at US, UK and UAE law firms, hand-verified with work emails. 10 free leads, $1.25 a lead.",
+      "Direct mobiles of managing partners and firm administrators at US, UK and UAE law firms, human-verified with work emails. From ₹24 a lead, 10 free leads.",
     path: "/law-firm-database",
   });
 
@@ -147,7 +147,7 @@ export default function LawFirmDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of your calls to a law firm end at reception, and how many emails to a partner get read between billable hours? Direct mobile numbers and verified work emails of managing partners, firm administrators and practice heads, filtered by practice area, firm size and location. Verified by hand, in your inbox within 48 hours.
+          How many of your calls to a law firm end at reception, and how many emails to a partner get read between billable hours? Direct mobile numbers and verified work emails of managing partners, firm administrators and practice heads, filtered by practice area, firm size and location. Researched fresh, human-verified, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -157,10 +157,10 @@ export default function LawFirmDatabase() {
             (managing partners, firm administrators and COOs, practice group
             leaders, and the heads of IT, finance and marketing), led by their
             direct mobile numbers, for sales teams selling into the US, UK and
-            UAE. Every mobile number and work email is checked by hand, with
-            95% accuracy at delivery. Wrong mobile numbers are replaced free on
-            paid plans. It costs $1.25 per verified lead on the 3,000-lead
-            plan, and you can get 10 verified leads built to your brief for
+            UAE. Every mobile number and work email is human-verified and
+            backed by a 100% accuracy guarantee: every wrong mobile number is
+            replaced free within 48 hours on paid plans. It costs ₹29 per lead
+            for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to your brief for
             free first.
           </p>
         </div>
@@ -375,7 +375,7 @@ export default function LawFirmDatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks, with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of law firms in one city or steady delivery across
@@ -384,16 +384,16 @@ export default function LawFirmDatabase() {
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy at delivery, wrong mobiles replaced free</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy guarantee, every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">$1.25</p>
-              <p className="text-xs text-gray-500 mt-1">per verified lead, 3,000-lead plan</p>
+              <p className="text-2xl font-semibold text-purple-300">From ₹24</p>
+              <p className="text-xs text-gray-500 mt-1">per verified lead</p>
             </div>
           </div>
         </div>

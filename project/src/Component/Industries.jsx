@@ -35,7 +35,7 @@ const BROWSE_ROLES = [
 const FAQS = [
   {
     q: "What does VitalHawks deliver?",
-    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, checked by hand.",
+    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, human-verified.",
   },
   {
     q: "Which countries do you cover?",
@@ -43,11 +43,11 @@ const FAQS = [
   },
   {
     q: "How accurate is the data?",
-    a: "Lists are 95% accurate at delivery, and every wrong mobile number is replaced free on paid plans.",
+    a: "Every list comes with a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans.",
   },
   {
     q: "How much does it cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, with the direct mobile and work email included.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, with the direct mobile and work email included.",
   },
   {
     q: "Can I test it first?",
@@ -69,7 +69,7 @@ export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
     description:
-      "See how VitalHawks builds verified B2B contact lists — hand-researched, human-verified direct mobiles and work emails, delivered within 48 hours.",
+      "See how VitalHawks builds verified B2B contact lists — human-researched, human-verified direct mobiles and work emails, up to 2,000 a day.",
     path: "/Industries",
   });
 
@@ -122,17 +122,16 @@ export default function HowItWorks() {
 
     Where does your team's week go: finding people, or talking to them?
 
-    No scraping. No databases. Every list is hand-researched, human-verified,
+    No scraping. No databases. Every list is human-researched, human-verified,
 
-    and delivered within 48 hours — so your team starts outreach immediately.
+    with up to 2,000 fresh contacts delivered a day — so your team starts outreach immediately.
 
   </p>
 
   <p className="mt-5 text-gray-300 text-base leading-relaxed max-w-3xl mx-auto">
     Short answer: you tell us the roles, industries and countries you sell to
-    (US, UK or UAE). We build the list by hand, with a direct mobile number and
-    a verified work email for each decision-maker, at $1.25 per lead on the
-    3,000-lead plan. You can{" "}
+    (US, UK or UAE). We build the list for you, human-verified, with a direct mobile number and
+    a verified work email for each decision-maker, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You can{" "}
     <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
       test 10 free verified leads
     </Link>{" "}
@@ -259,9 +258,9 @@ export default function HowItWorks() {
 
       <p className="text-gray-400 text-sm leading-relaxed mb-4">
 
-        Our team manually researches and verifies every mobile number and
+        Our team manually researches and human-verifies every mobile number and
 
-        email address by hand. No bots, no bulk scraping — every contact is
+        email address. No bots, no bulk scraping — every contact is
 
         checked before it reaches you.
 
@@ -301,7 +300,7 @@ export default function HowItWorks() {
 
       <p className="text-gray-400 text-sm leading-relaxed mb-4">
 
-        You receive a clean, verified list within 48 hours — direct mobile
+        You receive a clean, verified list, up to 2,000 fresh contacts a day — direct mobile
 
         numbers and work emails, ready to plug into your CRM or outreach tool.
 
@@ -309,7 +308,7 @@ export default function HowItWorks() {
 
       <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
 
-        Delivered within 48h
+        Up to 2,000 contacts a day
 
       </span>
 
@@ -515,7 +514,7 @@ export default function HowItWorks() {
 
                 <p className="text-xs text-gray-500 mt-5">
 
-                  Delivered within 48 hours • 100% human-verified
+                  Up to 2,000 fresh contacts a day • 100% human-verified
 
                 </p>
 
@@ -696,7 +695,7 @@ export default function HowItWorks() {
 
             <h3 className="text-lg font-semibold mb-2">
 
-              Ready within 48 hours
+              Up to 2,000 contacts a day
 
             </h3>
 
@@ -706,7 +705,7 @@ export default function HowItWorks() {
 
               We deliver complete lists — mobile numbers, emails, LinkedIn —
 
-              within 48 hours as standard.
+              researched fresh, up to 2,000 contacts a day as standard.
 
             </p>
 
@@ -720,7 +719,7 @@ export default function HowItWorks() {
 
               <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
 
-                ● 48h standard delivery
+                ● 2,000 fresh contacts a day
 
               </span>
 

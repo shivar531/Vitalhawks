@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a pharma contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. Every contact is researched and checked by hand, not exported from a stale database. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -61,7 +61,7 @@ export default function Pharmaceutical() {
   useSeo({
     title: "Pharma Database | Direct Mobiles of R&D, QA & Plant Heads",
     description:
-      "Direct mobile numbers of R&D, QA/QC, regulatory and plant heads at US, UK and UAE pharma companies, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
+      "Direct mobile numbers of R&D, QA/QC, regulatory and plant heads at US, UK and UAE pharma companies, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
     path: "/pharmaceutical-database",
   });
 
@@ -87,7 +87,7 @@ export default function Pharmaceutical() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           Is your pharma pipeline stalling at the technical heads who never answer a cold email? Direct mobile numbers and verified work emails of R&amp;D heads,
           QA and QC leaders, regulatory affairs heads, and plant leaders at
-          pharma companies. Verified by hand, in your inbox by the next
+          pharma companies. Human-verified, in your inbox by the next
           morning.
         </p>
 
@@ -98,11 +98,10 @@ export default function Pharmaceutical() {
             and formulation heads, QA/QC and regulatory heads, plant heads and
             founders) at formulation, API, CDMO and nutraceutical companies,
             led by their direct mobile numbers, for sales teams selling into
-            the US, UK and UAE. Every mobile number and work email is checked
-            by hand, with 95% accuracy at delivery. Wrong mobile numbers are
+            the US, UK and UAE. Every mobile number and work email is
+            human-verified, with a 100% accuracy guarantee: every wrong number is
             replaced free on paid plans, and US mobiles are checked against the
-            National Do Not Call Registry. It costs $1.25 per verified lead on
-            the 3,000-lead plan, and you can get 10 verified leads built to
+            National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to
             your brief for free first.
           </p>
         </div>
@@ -161,7 +160,7 @@ export default function Pharmaceutical() {
               <p className="text-gray-400 text-sm leading-relaxed">
                 Pharma manufacturing runs well beyond the big hubs, into
                 regional plants and clusters. Global tools thin out fast outside the
-                big hubs — that's where we research by hand.
+                big hubs — that's where our researchers dig in.
               </p>
             </div>
           </div>
@@ -229,7 +228,7 @@ export default function Pharmaceutical() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of R&amp;D heads or sustained delivery across the
@@ -244,17 +243,17 @@ export default function Pharmaceutical() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                Up to 2,000
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+                fresh contacts delivered a day
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

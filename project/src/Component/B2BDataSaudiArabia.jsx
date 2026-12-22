@@ -11,7 +11,7 @@ import GuidePage from "./GuidePage";
 const faqs = [
   {
     q: "Can you build a B2B lead list for Saudi Arabia?",
-    a: "Yes. Tell us the industry, company size, city and job titles you want to reach in Saudi Arabia, and we build the list from scratch around each decision-maker's direct mobile number, with their work email alongside, checked by hand before delivery.",
+    a: "Yes. Tell us the industry, company size, city and job titles you want to reach in Saudi Arabia, and we build the list from scratch around each decision-maker's direct mobile number, with their work email alongside, human-verified before delivery.",
   },
   {
     q: "Do your Saudi lists include direct mobile numbers?",
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "How much does a Saudi Arabia B2B lead list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, in USD. There are no seats, no credits and no annual contract, and you can test 10 free verified leads first.",
+    a: "$0.40 per verified lead (down to $0.36 on 10,000 leads), in USD. There are no seats, no credits and no annual contract, and you can test 10 free verified leads first.",
   },
   {
     q: "Can I target Riyadh, Jeddah or the Eastern Province only?",
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every direct mobile number and work email is checked by a person before it reaches you, and accuracy at delivery is 95%. On paid plans, wrong mobile numbers are replaced free.",
+    a: "Every direct mobile number and work email is human-verified before it reaches you, and every list comes with a 100% accuracy guarantee: on paid plans, every wrong mobile number is replaced free within 48 hours.",
   },
   {
     q: "Is a ready-made Saudi email list cheaper?",
@@ -46,14 +46,14 @@ export default function B2BDataSaudiArabia() {
       eyebrow="Saudi Arabia B2B data"
       h1="Custom B2B lead lists for Saudi Arabia,"
       h1Accent="built around direct mobile numbers"
-      shortAnswer="VitalHawks builds B2B prospect lists for teams selling into Saudi Arabia. You tell us the industry, company size, city and job titles; we build the list from scratch around each decision-maker's direct mobile number, with a work email alongside, and check every contact by hand, with 95% accuracy at delivery. It costs $1.25 per verified lead on the 3,000-lead plan, and you can test 10 free verified leads first."
-      offerLine="$1.25 per verified lead · 3,000-lead plan · 10 free leads to test first"
+      shortAnswer="VitalHawks builds B2B prospect lists for teams selling into Saudi Arabia. You tell us the industry, company size, city and job titles; we build the list from scratch around each decision-maker's direct mobile number, with a work email alongside, and human-verify every contact, backed by a 100% accuracy guarantee: every wrong number is replaced free. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first."
+      offerLine="$0.40 per verified lead · down to $0.36 on 10,000 · 10 free leads to test first"
       sections={[
         {
           h2: "Does this sound familiar?",
           paras: [
             "You bought a Saudi contact list. Half the numbers were switchboards, a good share of the emails bounced, and the people who did answer had left the company a year ago. Was it the market, or was it the list?",
-            "It seems like most Saudi data on sale is built for volume, not for reaching the person who signs. What would it change for your pipeline if every number on the list was the decision-maker's own mobile, checked by a person before you got it?",
+            "It seems like most Saudi data on sale is built for volume, not for reaching the person who signs. What would it change for your pipeline if every number on the list was the decision-maker's own mobile, human-verified before you got it?",
           ],
         },
         {
@@ -71,9 +71,9 @@ export default function B2BDataSaudiArabia() {
             head: ["", "B2B database", "Ready-made bulk Saudi list", "Custom list (VitalHawks)"],
             rows: [
               ["How you get it", "Search and export yourself", "One file sold to many buyers", "Built to your brief"],
-              ["Direct mobile numbers", "Extra credits per number", "Rarely checked", "On every lead, checked by hand"],
+              ["Direct mobile numbers", "Extra credits per number", "Rarely checked", "On every lead, human-verified"],
               ["Who checks the data", "Automated checks", "Usually nobody", "A person, before delivery"],
-              ["How you pay", "Seats or credits, often yearly", "Per file", "$1.25 per lead (3,000-lead plan)"],
+              ["How you pay", "Seats or credits, often yearly", "Per file", "$0.40 per lead, down to $0.36 on 10,000"],
               ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
             ],
           },
@@ -83,7 +83,7 @@ export default function B2BDataSaudiArabia() {
           steps: [
             { title: "Tell us who you sell to in Saudi Arabia.", text: "Industry, company size, city or region, and the job titles you want to reach." },
             { title: "Test 10 free leads.", text: "We build 10 verified leads to that brief. Call the mobiles and check the emails yourself." },
-            { title: "Get the full list.", text: "If the sample holds up, we build the rest at $1.25 per verified lead on the 3,000-lead plan. The file is yours." },
+            { title: "Get the full list.", text: "If the sample holds up, we build the rest at $0.40 per verified lead (down to $0.36 on 10,000 leads). The file is yours." },
           ],
         },
         {
