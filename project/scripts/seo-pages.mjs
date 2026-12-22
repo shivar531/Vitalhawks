@@ -31,9 +31,9 @@ export const pages = [
   {
     path: '/Pricing',
     lastmod: '2026-12-22',
-    title: 'Pricing: ₹24 per Lead with Mobile + Email | VitalHawks',
+    title: 'Pricing: ₹29 per Lead with Mobile + Email | VitalHawks',
     description:
-      '₹24 per verified lead for India contacts and ₹30 for international contacts, each with a direct mobile number and work email. Prices in INR or USD. Try 10 free leads.',
+      '₹29 per verified lead for India contacts, down to ₹24 on 10,000 leads; ₹36 for international contacts. Each lead has a direct mobile and work email. Try 10 free leads.',
     priority: '0.9',
     changefreq: 'monthly',
   },

@@ -2,12 +2,19 @@ import { useEffect, useState } from "react";
 
 // Single source of truth for VitalHawks lead prices.
 // Each lead = direct mobile number + verified work email.
-//   India contacts:          Rs 24 per lead
-//   International contacts:  Rs 30 per lead
+//   India contacts:          Rs 29 per lead (Rs 26 at 5,000, Rs 24 at 10,000)
+//   International contacts:  Rs 36 per lead (Rs 34 at 5,000, Rs 32 at 10,000)
 // USD prices are a conversion at USD_RATE (rupees per US dollar),
 // rounded to the cent. Update USD_RATE here and every price on the
 // site follows.
-export const PRICE_INR = { india: 24, international: 30 };
+export const PRICE_INR = { india: 29, international: 36 };
+
+// Packs: per-lead price drops with volume. 1,000 leads is the base price.
+export const PACKS = [
+  { name: "Starter", leads: 1000, inr: { india: 29, international: 36 } },
+  { name: "Growth", leads: 5000, inr: { india: 26, international: 34 }, popular: true },
+  { name: "Scale", leads: 10000, inr: { india: 24, international: 32 } },
+];
 export const USD_RATE = 90;
 
 export const CURRENCIES = ["INR", "USD"];
@@ -70,4 +77,14 @@ export function useCurrency() {
   };
 
   return [currency, setCurrency];
+}
+
+// Saving on a pack versus buying the same number of leads at the base price,
+// worked out from the rounded per-lead prices shown on the page.
+export function formatSaving(currency, baseInr, packInr, leads) {
+  const diff = priceIn(currency, baseInr) - priceIn(currency, packInr);
+  const saving = Math.round(diff * leads * 100) / 100;
+  return currency === "USD"
+    ? "$" + saving.toLocaleString("en-US", { maximumFractionDigits: 0 })
+    : "₹" + saving.toLocaleString("en-IN", { maximumFractionDigits: 0 });
 }

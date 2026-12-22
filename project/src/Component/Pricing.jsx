@@ -9,18 +9,22 @@ import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
 import RelatedGuides from "./RelatedGuides";
 import CurrencyToggle from "./CurrencyToggle";
-import { PRICE_INR, formatPrice, useCurrency } from "../utils/pricing";
+import { PACKS, PRICE_INR, formatPrice, useCurrency } from "../utils/pricing";
 export default function Pricing() {
   useSeo({
-    title: "Pricing: ₹24 per Lead with Mobile + Email | VitalHawks",
+    title: "Pricing: ₹29 per Lead with Mobile + Email | VitalHawks",
     description:
-      "₹24 per verified lead for India contacts and ₹30 for international contacts, each with a direct mobile number and work email. Prices in INR or USD. Try 10 free leads.",
+      "₹29 per verified lead for India contacts, down to ₹24 on 10,000 leads; ₹36 for international contacts. Each lead has a direct mobile and work email. Try 10 free leads.",
     path: "/Pricing",
   });
 
   const [currency, setCurrency] = useCurrency();
   const india = formatPrice(currency, PRICE_INR.india);
   const intl = formatPrice(currency, PRICE_INR.international);
+  const top = PACKS[PACKS.length - 1];
+  const indiaLow = formatPrice(currency, top.inr.india);
+  const intlLow = formatPrice(currency, top.inr.international);
+  const topLeads = top.leads.toLocaleString("en-US");
 
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -52,7 +56,7 @@ export default function Pricing() {
     },
     {
       q: "How much does a lead cost?",
-      a: `${india} per verified lead for contacts in India and ${intl} per lead for international contacts. Every lead includes a direct mobile number and a work email. You can view prices in Indian rupees or US dollars.`
+      a: `${india} per verified lead for contacts in India and ${intl} per lead for international contacts. Bigger packs cost less per lead, down to ${indiaLow} (India) and ${intlLow} (international) on ${topLeads} leads. Every lead includes a direct mobile number and a work email. You can view prices in Indian rupees or US dollars.`
     },
     {
       q: "How do I pay?",
@@ -131,7 +135,8 @@ export default function Pricing() {
 
     that reached the right person? Here it is {india} per verified lead for
     contacts in India and {intl} for international contacts, with a direct
-    mobile number and work email included. No
+    mobile number and work email included, and down to {indiaLow} a lead on
+    {topLeads} leads. No
 
     subscriptions, no surprises. Test 10 free verified leads before you pay
 
@@ -359,13 +364,13 @@ export default function Pricing() {
           className="block rounded-2xl border border-white/10 bg-white/5 p-6 lg:p-8 hover:border-purple-500/40 transition"
         >
           <p className="text-xs tracking-[0.25em] text-purple-400 mb-3">
-            PRICES
+            PACKS
           </p>
           <h3 className="text-xl sm:text-2xl font-light mb-2 text-gray-200">
-            See the per-lead prices
+            See the packs and prices
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
-            One flat price per lead for India or international contacts, in INR or USD.
+            Packs of 1,000, 5,000 or 10,000 leads. The bigger the pack, the less each lead costs.
           </p>
         </Link>
 
