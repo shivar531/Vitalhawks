@@ -15,7 +15,6 @@ import logoMoneyview from "./photos/moneyviewlogo.png";
 import logoGallabox from "./photos/gallaboxlogo.png";
 import logoCordiso from "./photos/cordisologo.png";
 import logoPre6 from "./photos/pre6logo.png";
-import logoVirtuBox from "./photos/virtuboxlogo.png";
 import logoCloudCache from "./photos/cloudcachelogo.png";
 import logoProkraya from "./photos/prokrayalogo.png";
 
@@ -46,7 +45,6 @@ export default function Clients() {
     { name: "Gallabox", logo: logoGallabox },
     { name: "Cordiso", logo: logoCordiso },
     { name: "Pre6", logo: logoPre6 },
-    { name: "VirtuBox", logo: logoVirtuBox },
     { name: "CloudCache Consulting", logo: logoCloudCache },
     { name: "Prokraya", logo: logoProkraya },
     { name: "Finfinity", logo: logoFinfinity },

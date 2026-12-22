@@ -14,7 +14,6 @@ import logoMoneyview from "./photos/moneyviewlogo.png";
 import logoGallabox from "./photos/gallaboxlogo.png";
 import logoCordiso from "./photos/cordisologo.png";
 import logoPre6 from "./photos/pre6logo.png";
-import logoVirtuBox from "./photos/virtuboxlogo.png";
 import logoCloudCache from "./photos/cloudcachelogo.png";
 import logoProkraya from "./photos/prokrayalogo.png";
 
@@ -31,7 +30,6 @@ const clientLogos = [
   { name: "Gallabox", img: logoGallabox },
   { name: "Cordiso", img: logoCordiso },
   { name: "Pre6", img: logoPre6 },
-  { name: "VirtuBox", img: logoVirtuBox },
   { name: "CloudCache Consulting", img: logoCloudCache },
   { name: "Prokraya", img: logoProkraya },
 ];
@@ -129,6 +127,41 @@ export default function Testimonials() {
           >
             Get 10 free verified leads
           </Link>
+        </div>
+      </section>
+
+      {/* Logos */}
+      <section className="relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
+            Teams that use VitalHawks
+          </h2>
+          <p className="text-gray-400 max-w-2xl mb-8">
+            Telecom, media, finance, real estate, SaaS, scientific instruments
+            and education: 7+ industries, all backed by our 100% accuracy guarantee.
+          </p>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+            {clientLogos.map((c) => (
+              <div
+                key={c.name}
+                className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white/95 border border-white/10 opacity-80 hover:opacity-100 transition duration-300"
+              >
+                {c.img ? (
+                  <img
+                    src={c.img}
+                    alt={c.name}
+                    loading="lazy"
+                    className="max-h-10 max-w-full w-auto object-contain"
+                  />
+                ) : (
+                  <span className="text-base sm:text-lg font-semibold text-gray-800 text-center leading-tight">
+                    {c.name}
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -255,41 +288,6 @@ export default function Testimonials() {
                 Every wrong number is replaced free within 48 hours. In writing, on every order.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Logos */}
-      <section className="relative z-10 border-t border-white/10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
-            Teams that use VitalHawks
-          </h2>
-          <p className="text-gray-400 max-w-2xl mb-8">
-            Telecom, media, finance, real estate, SaaS, scientific instruments
-            and education: 7+ industries, all backed by our 100% accuracy guarantee.
-          </p>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
-            {clientLogos.map((c) => (
-              <div
-                key={c.name}
-                className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white/95 border border-white/10 opacity-80 hover:opacity-100 transition duration-300"
-              >
-                {c.img ? (
-                  <img
-                    src={c.img}
-                    alt={c.name}
-                    loading="lazy"
-                    className="max-h-10 max-w-full w-auto object-contain"
-                  />
-                ) : (
-                  <span className="text-base sm:text-lg font-semibold text-gray-800 text-center leading-tight">
-                    {c.name}
-                  </span>
-                )}
-              </div>
-            ))}
           </div>
         </div>
       </section>
