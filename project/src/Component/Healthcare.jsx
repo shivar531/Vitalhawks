@@ -13,11 +13,11 @@ const faqs = [
   },
   {
     q: "Which healthcare roles can you reach?",
-    a: "Hospital directors and medical superintendents, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or promoters. We build to the roles you name — including administrators who rarely sit in generic databases.",
+    a: "Hospital directors, medical directors and chief medical officers, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or owners. We build to the roles you name — including administrators who rarely sit in generic databases.",
   },
   {
     q: "Which healthcare sub-sectors do you cover?",
-    a: "Multi-speciality and super-speciality hospitals, diagnostics and pathology chains, imaging centres, clinic networks, day-care and speciality centres, and healthcare technology platforms — in major cities and smaller markets alike.",
+    a: "Hospitals and health systems, diagnostics and pathology chains, imaging centers, clinic and urgent care networks, ambulatory surgery and specialty centers, and EHR and health IT platforms — in the US, UK and UAE, in major cities and smaller markets alike.",
   },
   {
     q: "Do you provide direct mobile numbers?",
@@ -70,7 +70,7 @@ export default function Healthcare() {
           Healthcare contact
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            database, built to your ICP.
+            database for US, UK & UAE, built to your ICP.
           </span>
         </h1>
 
@@ -146,7 +146,7 @@ export default function Healthcare() {
                 Chains, groups and standalones
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                From multi-city chains to single-location diagnostics centres,
+                From multi-site health systems to single-location diagnostics centers,
                 structures differ wildly. We map who actually decides in each,
                 by hand.
               </p>
@@ -168,12 +168,12 @@ export default function Healthcare() {
                 Decision-maker roles
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Hospital directors and medical superintendents</li>
+                <li>→ Hospital directors, medical directors and chief medical officers</li>
                 <li>→ CIOs, IT heads and digital transformation leads</li>
                 <li>→ Procurement and materials heads</li>
                 <li>→ Administration and operations heads</li>
                 <li>→ Lab directors and diagnostics heads</li>
-                <li>→ Founders, promoters and managing directors</li>
+                <li>→ Founders, owners and managing directors</li>
               </ul>
             </div>
 
@@ -182,12 +182,12 @@ export default function Healthcare() {
                 Sub-sectors we know
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Multi-speciality and super-speciality hospitals</li>
+                <li>→ Hospitals and health systems</li>
                 <li>→ Diagnostics and pathology lab chains</li>
-                <li>→ Imaging and radiology centres</li>
-                <li>→ Clinic and polyclinic networks</li>
-                <li>→ Day-care and speciality centres</li>
-                <li>→ Healthcare technology and HIS platforms</li>
+                <li>→ Imaging and radiology centers</li>
+                <li>→ Clinic and urgent care networks</li>
+                <li>→ Ambulatory surgery and specialty centers</li>
+                <li>→ EHR and health IT platforms</li>
               </ul>
             </div>
           </div>
