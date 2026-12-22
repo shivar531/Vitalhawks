@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { FiCheck, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
-import { PACKS, PRICE_INR, formatPrice, formatTotal, formatSaving, useCurrency } from "../utils/pricing";
+import { PACKS, PRICE_INR, DAILY_CAPACITY, deliveryDays, formatPrice, formatTotal, formatSaving, useCurrency } from "../utils/pricing";
 import CurrencyToggle from "./CurrencyToggle";
 
 // Three packs; the per-lead price drops with volume (see utils/pricing.js).
@@ -16,7 +16,6 @@ const features = [
   "Custom role, industry and location filter",
   "Lead scoring based on your business, with buying-intent signals",
   "CRM-ready CSV, easy to upload to HubSpot, Salesforce, Zoho and more",
-  "Delivered within 48 hours",
 ];
 
 // "How we're different": the work a team does itself with a data tool,
@@ -68,7 +67,8 @@ export default function PricingSection() {
           <p className="text-gray-400 max-w-2xl">
             Every lead includes a verified mobile number and work email.
             100% accuracy guarantee: every wrong number replaced free.
-            The more leads you order, the less each one costs.
+            The more leads you order, the less each one costs. We research and
+            deliver up to {DAILY_CAPACITY.toLocaleString("en-US")} fresh contacts a day.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 mt-6">
@@ -149,6 +149,12 @@ export default function PricingSection() {
                   <li className="flex items-start gap-2">
                     <FiCheck className="text-green-400 shrink-0 mt-0.5" />
                     {pack.leads.toLocaleString("en-US")} verified contacts
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <FiCheck className="text-green-400 shrink-0 mt-0.5" />
+                    {deliveryDays(pack.leads) === 1
+                      ? "Fresh contacts delivered within 1 day"
+                      : `Fresh contacts delivered in ${deliveryDays(pack.leads)} days`}
                   </li>
                   {features.map((f) => (
                     <li key={f} className="flex items-center gap-2">

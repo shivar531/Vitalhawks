@@ -17,6 +17,12 @@ export const PACKS = [
 ];
 export const USD_RATE = 90;
 
+// Delivery capacity: freshly researched contacts delivered per day.
+export const DAILY_CAPACITY = 2000;
+export function deliveryDays(leads) {
+  return Math.max(1, Math.ceil(leads / DAILY_CAPACITY));
+}
+
 export const CURRENCIES = ["INR", "USD"];
 const STORAGE_KEY = "vh-currency";
 const EVENT = "vh-currency-change";

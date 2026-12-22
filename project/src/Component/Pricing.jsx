@@ -48,7 +48,7 @@ export default function Pricing() {
     },
     {
       q: "How long does delivery take?",
-      a: "Delivered within 48 hours as standard. Need it faster? Add rush delivery and get your list within 12 hours."
+      a: "We deliver up to 2,000 freshly researched contacts a day. A 1,000-lead pack arrives within a day, 5,000 leads in about 3 days and 10,000 leads in about 5 days. Every contact is researched for your order, not pulled from an old database."
     },
     {
       q: "Can I filter by role, industry, or location?",
@@ -60,7 +60,7 @@ export default function Pricing() {
     },
     {
       q: "How do I pay?",
-      a: "Start with a free sample list. Once you're happy, we send an invoice in INR or USD and payment is 100% upfront by bank transfer or card. Your list is delivered within 48 hours of payment."
+      a: "Start with a free sample list. Once you're happy, we send an invoice in INR or USD and payment is 100% upfront by bank transfer or card. Delivery starts as soon as payment is in, at up to 2,000 fresh contacts a day."
     },
     {
       q: "Is your data compliant?",
@@ -397,7 +397,7 @@ export default function Pricing() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            { icon: <FiZap />, name: "Rush delivery", price: "On request", unit: "", desc: "Your list delivered within 12 hours instead of 48." },
+            { icon: <FiZap />, name: "Daily delivery", price: "2,000", unit: "fresh contacts / day", desc: "Contacts are researched fresh for your order and delivered as they are ready." },
             { icon: <FiDatabase />, name: "Company data", price: "Free", unit: "included", desc: "Company size, revenue range and tech stack for every contact." },
             { icon: <FiUpload />, name: "CRM-ready file", price: "Free", unit: "included", desc: "Excel and CSV, ready to import straight into HubSpot, Salesforce, Pipedrive or Zoho." },
             { icon: <FiRefreshCw />, name: "Monthly re-verification", price: "On request", unit: "", desc: "We re-check your list every month and replace contacts who've moved on." },
@@ -495,7 +495,7 @@ export default function Pricing() {
             {[
               { icon: <FiCheck />, t: "Free sample first", d: "Check the data yourself before you pay anything." },
               { icon: <FiFileText />, t: "Invoiced in INR or USD", d: "No hidden fees." },
-              { icon: <FiCreditCard />, t: "Bank transfer or card", d: "100% upfront. List delivered within 48 hours of payment." },
+              { icon: <FiCreditCard />, t: "Bank transfer or card", d: "100% upfront. Delivery starts as soon as payment is in." },
               { icon: <FiX />, t: "No contracts, no seats", d: "Pay per list. Come back whenever you need more." },
             ].map((c, i) => (
               <li key={i} className="flex gap-3">
