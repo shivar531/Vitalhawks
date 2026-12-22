@@ -67,7 +67,7 @@ export default function PricingSection() {
 
           <p className="text-gray-400 max-w-2xl">
             Every lead includes a verified mobile number and work email.
-            95% accurate at delivery. Every wrong mobile number replaced free.
+            100% accuracy guarantee: every wrong number replaced free.
             The more leads you order, the less each one costs.
           </p>
 
@@ -158,11 +158,11 @@ export default function PricingSection() {
                   ))}
                   <li className="flex items-start gap-2 text-green-400">
                     <FiCheck className="shrink-0 mt-0.5" />
-                    95% accurate at delivery
+                    100% accuracy guarantee
                   </li>
                   <li className="flex items-start gap-2 text-green-400">
                     <FiCheck className="shrink-0 mt-0.5" />
-                    Every wrong mobile number replaced free
+                    Every wrong number replaced free
                   </li>
                 </ul>
 

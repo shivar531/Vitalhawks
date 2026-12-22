@@ -32,11 +32,11 @@ export default function Pricing() {
   const faqs = [
     {
       q: "What is your accuracy guarantee?",
-      a: "Your list is 95% accurate at delivery. On top of that, every wrong mobile number is replaced free — no questions asked. Free replacement applies to mobile numbers."
+      a: "100% accuracy guarantee: every number on your list is checked by a person before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
     },
     {
       q: "How do I claim a replacement?",
-      a: "Simply flag the wrong mobile numbers and send them back. We verify and replace them within 48 hours."
+      a: "Simply flag the wrong numbers and send them back. We verify and replace them within 48 hours."
     },
     {
       q: "Can I test before paying?",
@@ -244,13 +244,13 @@ export default function Pricing() {
 
         <p className="text-emerald-400 font-medium">
 
-          95% accurate at delivery
+          100% accuracy guarantee
 
         </p>
 
         <p className="text-xs text-gray-400">
 
-          Every wrong mobile number replaced free
+          Every wrong number replaced free
 
         </p>
 
@@ -292,20 +292,20 @@ export default function Pricing() {
           </p>
 
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-light mb-4">
-            95% accurate. Every wrong mobile replaced free.
+            100% accuracy guarantee. Every wrong number replaced free.
           </h2>
 
           <p className="text-gray-400 text-base max-w-lg">
-            Your list is 95% accurate at delivery. Find a wrong mobile number? We replace it — every single one.
+            Every number is checked by a person before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
           </p>
         </div>
 
         <div className="md:text-right">
           <p className="text-6xl sm:text-[80px] md:text-[100px] font-light leading-none">
-            95%
+            100%
           </p>
           <p className="text-gray-500 text-sm mt-2">
-            Verified accuracy rate
+            Accuracy guarantee
           </p>
         </div>
 
