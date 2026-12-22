@@ -3,7 +3,7 @@
 
 import React, { useState } from "react";
 import useSeo from "../utils/useSeo";
-import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard } from "react-icons/fi";
+import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard, FiTrendingUp, FiTarget, FiUsers } from "react-icons/fi";
 import Plan from "./Plan";
 import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
@@ -415,47 +415,53 @@ export default function Pricing() {
       </div>
     </section>
 
-    {/* COMPARISON */}
+    {/* OUTSOURCED MODEL */}
     <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-8 lg:mb-12 text-center">
-          <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">HOW WE COMPARE</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">What you pay for a mobile number that works</h2>
-          <p className="text-gray-400 max-w-2xl mx-auto">How the big data tools charge, next to a list built and checked for you.</p>
+          <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">AN OUTSOURCED MODEL</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">
+            A data tool gives you a database.
+            <br className="hidden md:block" /> We give your team its time back.
+          </h2>
+          <p className="text-gray-400 max-w-3xl mx-auto">
+            With a data tool, your team still does the backend work: searching,
+            checking, cleaning and sorting before anyone picks up the phone.
+            VitalHawks works as your outsourced research team. We do all of that,
+            so the people responsible for revenue and lead generation spend their
+            time on conversations, not on building lists.
+          </p>
         </div>
 
-        <div className="overflow-x-auto rounded-2xl border border-white/10">
-          <table className="w-full min-w-[640px] text-sm text-left">
-            <thead className="bg-white/5 text-gray-400">
-              <tr>
-                <th className="px-5 py-4 font-normal"></th>
-                <th className="px-5 py-4 font-normal">Price</th>
-                <th className="px-5 py-4 font-normal">Contract</th>
-                <th className="px-5 py-4 font-normal">Wrong number replaced free</th>
-                <th className="px-5 py-4 font-normal">List built for you</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-white/10 text-gray-300">
-              {[
-                { name: "ZoomInfo", price: "Packages from $3K / year, paid in credits or unmetered", contract: "Yearly package", guarantee: false, built: false },
-                { name: "Apollo", price: "From $49 per user / month (billed yearly); a mobile costs several credits", contract: "Per user", guarantee: false, built: false },
-                { name: "Lusha", price: "From $37.45 / month (billed yearly) for 400 credits; 5 credits per phone number", contract: "Monthly or yearly plan", guarantee: false, built: false },
-                { name: "VitalHawks", price: `${india} per lead (India) · ${intl} international`, contract: "None — pay per list", guarantee: true, built: true, us: true },
-              ].map((r, i) => (
-                <tr key={i} className={r.us ? "bg-purple-500/10 text-white" : ""}>
-                  <td className={`px-5 py-4 ${r.us ? "font-medium text-purple-300" : ""}`}>{r.name}</td>
-                  <td className="px-5 py-4">{r.price}</td>
-                  <td className="px-5 py-4">{r.contract}</td>
-                  <td className="px-5 py-4">{r.guarantee ? <FiCheck className="text-green-400" /> : <span className="text-gray-500 text-xs">See their terms</span>}</td>
-                  <td className="px-5 py-4">{r.built ? <FiCheck className="text-green-400" /> : <FiX className="text-gray-600" />}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {[
+            {
+              icon: <FiTrendingUp />,
+              who: "Sales reps",
+              t: "Spend the day selling",
+              d: "Reps start with a scored, ready-to-dial list instead of hours of searching and checking contacts.",
+            },
+            {
+              icon: <FiTarget />,
+              who: "SDR and lead-generation teams",
+              t: "Dial, don't dig",
+              d: "Your team works the list. Finding, verifying and formatting the contacts is our job.",
+            },
+            {
+              icon: <FiUsers />,
+              who: "Founders and sales leaders",
+              t: "Nothing to manage",
+              d: "No seats, credits or data clean-up to oversee. You send a brief and get a finished list.",
+            },
+          ].map((c) => (
+            <div key={c.who} className="rounded-2xl border border-white/10 bg-[#0b0b12] p-6 lg:p-8">
+              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-purple-500/15 text-purple-300 mb-5">{c.icon}</div>
+              <p className="text-xs tracking-widest uppercase text-gray-500 mb-2">{c.who}</p>
+              <h3 className="text-xl sm:text-2xl font-light text-white mb-3">{c.t}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">{c.d}</p>
+            </div>
+          ))}
         </div>
-        <p className="text-xs text-gray-500 mt-4 text-center">
-          Competitor prices taken from each company's own pricing pages, checked December 2026. Prices change, so check their sites before you decide.
-        </p>
       </div>
     </section>
 
