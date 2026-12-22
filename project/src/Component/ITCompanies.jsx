@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "What is in an IT services company list from VitalHawks?",
-    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in the US, UK and UAE. Every contact is built to your criteria and human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
+    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in India, the US, UK and UAE. Every contact is built to your criteria and human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
   },
   {
     q: "Which IT roles can you reach?",
@@ -65,41 +65,40 @@ export default function ITCompanies() {
   useSeo({
     title: "IT Services Company Database | Direct Mobiles",
     description:
-      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. Human-verified, from ₹24 a lead. Get 10 free leads.",
+      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. Human-verified, from ₹24 a lead. Get 10 free leads.",
     path: "/it-company-database",
   });
 
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           IT & Technology
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
           IT services company database
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            for US, UK & UAE sales teams.
+          <span className="">
+            for Indian, US, UK & UAE sales teams.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How many CTOs and delivery heads did your team actually reach last
           month, and how many emails went unread?
         </p>
 
-        <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-purple-500/30 bg-white/5 p-5 sm:p-6 text-left">
-          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">
+        <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-line bg-surface p-5 sm:p-6 text-left">
+          <p className="text-sm text-accent mb-2">
             Short answer
           </p>
-          <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
+          <p className="text-soft text-base sm:text-lg leading-relaxed">
             VitalHawks builds custom lists of decision-makers at IT services
-            firms, MSPs, system integrators and IT consultancies in the US, UK
+            firms, MSPs, system integrators and IT consultancies in India, the US, UK
             and UAE, led by their direct mobile numbers with verified work
             emails alongside. Every contact is human-verified, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
             judge them yourself.
@@ -109,13 +108,13 @@ export default function ITCompanies() {
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
           <Link
             to="/Pricing"
-            className="px-6 py-3 rounded-lg border border-white/20 text-gray-200 text-sm font-medium hover:bg-white/5 transition"
+            className="px-6 py-3 rounded-lg border border-line text-ink text-sm font-medium hover:bg-surface transition"
           >
             See pricing
           </Link>
@@ -123,40 +122,40 @@ export default function ITCompanies() {
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why tech decision-makers are hard to reach
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It sounds like technology leaders are the most marketed-to people in B2B. Reaching them takes a real number, not another email into a full inbox.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Everyone has their email
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 A CTO's inbox receives dozens of pitches a day. A direct mobile
                 number is the difference between being deleted and being
                 answered.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Titles change every quarter
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 Tech teams restructure constantly. Databases go stale fast — the
                 VP you're calling moved on two quarters ago.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Beyond the big names
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 The big tech names are well covered by every tool. The
                 mid-sized IT firms most databases overlook are
                 where we do the work.
@@ -167,42 +166,42 @@ export default function ITCompanies() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Who we help you reach
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Decision-maker roles
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Founders and managing directors</li>
-                <li>→ CTOs and heads of delivery</li>
-                <li>→ IT heads and practice / service-line heads</li>
-                <li>→ Heads of alliances and partnerships</li>
-                <li>→ Procurement and vendor management heads</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Founders and managing directors</li>
+                <li className="tick">CTOs and heads of delivery</li>
+                <li className="tick">IT heads and practice / service-line heads</li>
+                <li className="tick">Heads of alliances and partnerships</li>
+                <li className="tick">Procurement and vendor management heads</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Sub-sectors we know
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ IT services and consulting firms</li>
-                <li>→ Managed service providers (MSPs)</li>
-                <li>→ System integrators and value-added resellers</li>
-                <li>→ Cloud and infrastructure services firms</li>
-                <li>→ Technology staffing companies</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">IT services and consulting firms</li>
+                <li className="tick">Managed service providers (MSPs)</li>
+                <li className="tick">System integrators and value-added resellers</li>
+                <li className="tick">Cloud and infrastructure services firms</li>
+                <li className="tick">Technology staffing companies</li>
               </ul>
-              <p className="mt-4 text-gray-500 text-xs leading-relaxed">
+              <p className="mt-4 text-mute text-xs leading-relaxed">
                 Selling to SaaS or security companies? See the{" "}
-                <Link to="/saas-companies-database" className="text-purple-300 underline">SaaS company database</Link>{" "}
+                <Link to="/saas-companies-database" className="text-accent underline">SaaS company database</Link>{" "}
                 and{" "}
-                <Link to="/cybersecurity-companies-database" className="text-purple-300 underline">cybersecurity company database</Link>.
+                <Link to="/cybersecurity-companies-database" className="text-accent underline">cybersecurity company database</Link>.
               </p>
             </div>
           </div>
@@ -210,15 +209,15 @@ export default function ITCompanies() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">
+          <p className="text-sm text-accent mb-4">
             Built for scale
           </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
             Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -228,29 +227,29 @@ export default function ITCompanies() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">
                 a day for a marketplace, 3 weeks straight
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
                 accuracy guarantee — every wrong number replaced free
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">
                 Up to 2,000
               </p>
-              <p className="text-xs text-gray-500 mt-1">
+              <p className="text-xs text-mute mt-1">
                 fresh contacts delivered a day
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">
                 verified, every batch
               </p>
             </div>
@@ -259,7 +258,7 @@ export default function ITCompanies() {
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Common questions
@@ -268,15 +267,15 @@ export default function ITCompanies() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">
                     +
                   </span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">
                   {f.a}
                 </p>
               </details>
@@ -290,7 +289,7 @@ export default function ITCompanies() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <h2 className="text-2xl font-semibold mb-6">Related lists</h2>
           <div className="flex flex-wrap gap-3">
@@ -298,7 +297,7 @@ export default function ITCompanies() {
               <Link
                 key={r.to}
                 to={r.to}
-                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:border-purple-400/50 transition"
+                className="px-4 py-2 rounded-lg border border-line bg-surface text-sm text-soft hover:border-line transition"
               >
                 {r.label}
               </Link>
@@ -309,20 +308,19 @@ export default function ITCompanies() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 IT services decision-makers from your own target first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>

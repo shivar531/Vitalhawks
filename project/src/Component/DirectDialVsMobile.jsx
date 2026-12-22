@@ -90,7 +90,7 @@ export default function DirectDialVsMobile() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into India, the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

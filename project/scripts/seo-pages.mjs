@@ -42,7 +42,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'B2B Lead Generation & Appointment Setting | VitalHawks',
     description:
-      'B2B appointment setting for US, UK and UAE teams: we book meetings with buyers who have a real need and join each call to introduce them.',
+      'B2B appointment setting for Indian, US, UK and UAE teams: we book meetings with buyers who have a real need and join each call to introduce them.',
     priority: '0.8',
     changefreq: 'monthly',
   },
@@ -87,7 +87,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'About VitalHawks | Founded by Shiva Rathi, Gurugram',
     description:
-      'Why Shiva Rathi started VitalHawks in Gurugram: human-verified direct mobile numbers and work emails of decision-makers for sales teams in the US, UK and UAE.',
+      'Why Shiva Rathi started VitalHawks in Gurugram: human-verified direct mobile numbers and work emails of decision-makers for sales teams in India, the US, UK and UAE.',
     priority: '0.6',
     changefreq: 'monthly',
   },
@@ -127,7 +127,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Financial Services Contacts, Direct Mobiles | VitalHawks',
     description:
-      'Direct mobiles of CFOs, founders and finance leaders at lenders, fintechs and insurers in the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
+      'Direct mobiles of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -145,7 +145,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobile numbers of plant, operations and quality heads at US, UK and UAE manufacturers, human-verified with work emails. 10 free leads, then from ₹24.',
+      'Direct mobile numbers of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, human-verified with work emails. 10 free leads, then from ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -154,7 +154,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Pharma Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobiles of R&D, QA/QC, regulatory and plant heads at US, UK and UAE pharma companies, human-verified with work emails. 10 free leads, then from ₹24.',
+      'Direct mobiles of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, human-verified with work emails. 10 free leads, then from ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -163,7 +163,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Healthcare Contacts, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
+      'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -172,7 +172,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
-      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. From ₹24 a lead. 10 free.',
+      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -212,7 +212,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'CEO Database, Direct Mobiles of CEOs | VitalHawks',
     description:
-      'Direct mobile numbers of CEOs and founders in the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
+      'Direct mobile numbers of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
     priority: '1.0',
     changefreq: 'monthly',
   },
@@ -257,7 +257,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Sales Head Database, VP Sales & CRO Mobiles | VitalHawks',
     description:
-      'Direct mobiles of sales heads, VPs of Sales and CROs in the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
+      'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -516,7 +516,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'SaaS Company Database, Direct Mobiles | VitalHawks',
     description:
-      'Direct mobiles of SaaS founders, sales and marketing leaders in the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free. From ₹24.',
+      'Direct mobiles of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free. From ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -534,7 +534,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Logistics Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobiles of operations, supply chain and warehouse heads at US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. From ₹24.',
+      'Direct mobiles of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. From ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -543,7 +543,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Ecommerce & D2C Brands Database, Mobiles | VitalHawks',
     description:
-      'Direct mobiles of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, human-verified with work emails. From ₹24 a lead, 10 free.',
+      'Direct mobiles of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, human-verified with work emails. From ₹24 a lead, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
