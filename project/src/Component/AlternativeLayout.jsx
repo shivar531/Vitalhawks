@@ -384,10 +384,10 @@ export default function AlternativeLayout({ data }) {
             What we can do
           </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
-            A leading marketplace needed verified contacts
+            Proof it holds up at scale: a leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
             clean data. We delivered 500–600 human-verified contacts every
             working day for three consecutive weeks — no drop in accuracy from
@@ -397,7 +397,7 @@ export default function AlternativeLayout({ data }) {
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
+              <p className="text-xs text-gray-500 mt-1">a day for a marketplace, 3 weeks straight</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">100%</p>

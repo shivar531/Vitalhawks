@@ -209,7 +209,7 @@ export default function Healthcare() {
             across ten healthcare sub-verticals, filtered every contact for
             role-level relevance, and de-duplicated at the person level so the
             same buyer never appeared twice. That is the level of targeting we
-            bring to healthcare lists — and we can sustain 500–600 verified
+            bring to healthcare lists — and we now deliver up to 2,000 fresh
             contacts a day when you need volume.
           </p>
 

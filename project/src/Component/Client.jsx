@@ -191,13 +191,13 @@ export default function Clients() {
           </div>
           <div>
             <h2 className="text-4xl font-semibold">
-              95<span className="text-purple-500">%</span>
+              100<span className="text-purple-500">%</span>
             </h2>
-            <p className="text-gray-500 mt-2 text-sm">Data accuracy</p>
+            <p className="text-gray-500 mt-2 text-sm">Accuracy guarantee</p>
           </div>
           <div>
-            <h2 className="text-4xl font-semibold">48h</h2>
-            <p className="text-gray-500 mt-2 text-sm">Brief to verified list</p>
+            <h2 className="text-4xl font-semibold">2,000</h2>
+            <p className="text-gray-500 mt-2 text-sm">Fresh contacts delivered a day</p>
           </div>
         </div>
       </section>
