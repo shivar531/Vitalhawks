@@ -57,6 +57,7 @@ const seoSections = [
       { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
       { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
       { name: "UK B2B lead lists", path: "/b2b-data-uk" },
+      { name: "UK company directors' mobiles", path: "/uk-company-directors-database" },
       { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
       { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
       { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },

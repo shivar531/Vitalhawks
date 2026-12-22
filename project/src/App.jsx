@@ -41,6 +41,7 @@ const DoneForYouLists = lazy(() => import('./Component/DoneForYouLists.jsx'));
 const BuyB2BLeadList = lazy(() => import('./Component/BuyB2BLeadList.jsx'));
 const B2BDataUAE = lazy(() => import('./Component/B2BDataUAE.jsx'));
 const B2BDataUK = lazy(() => import('./Component/B2BDataUK.jsx'));
+const UKCompanyDirectors = lazy(() => import('./Component/UKCompanyDirectors.jsx'));
 const B2BLeadListPricing = lazy(() => import('./Component/B2BLeadListPricing.jsx'));
 const CustomListVsDatabase = lazy(() => import('./Component/CustomListVsDatabase.jsx'));
 const SalesNavigatorEmailList = lazy(() => import('./Component/SalesNavigatorEmailList.jsx'));
@@ -117,6 +118,7 @@ export function AppShell() {
             <Route path="/buy-b2b-lead-list" element={<BuyB2BLeadList />} />
             <Route path="/b2b-data-uae" element={<B2BDataUAE />} />
             <Route path="/b2b-data-uk" element={<B2BDataUK />} />
+            <Route path="/uk-company-directors-database" element={<UKCompanyDirectors />} />
             <Route path="/b2b-lead-list-pricing" element={<B2BLeadListPricing />} />
             <Route path="/custom-lead-list-vs-database" element={<CustomListVsDatabase />} />
             <Route path="/sales-navigator-email-list" element={<SalesNavigatorEmailList />} />

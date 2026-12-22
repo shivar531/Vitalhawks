@@ -318,6 +318,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/uk-company-directors-database',
+    lastmod: '2026-12-22',
+    title: 'UK Company Directors: Direct Mobile Numbers | VitalHawks',
+    description:
+      'Companies House lists UK directors but no phone numbers. Get their direct mobiles, TPS/CTPS-checked, with work emails: $1.25 a lead, 10 free leads to test.',
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/b2b-lead-list-pricing',
     lastmod: '2026-12-12',
     title: "B2B Lead List Pricing: Cost per Mobile | VitalHawks",
