@@ -307,6 +307,7 @@ export default function B2BLeadListPricing() {
           { name: "UK B2B lead lists", path: "/b2b-data-uk" },
           { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
           { name: "Verified email accuracy", path: "/verified-email-accuracy" },
+          { name: "D&B Hoovers alternative", path: "/dnb-hoovers-alternative" },
         ]}
       />
     </div>
