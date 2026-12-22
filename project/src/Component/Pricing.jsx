@@ -202,31 +202,20 @@ export default function Pricing() {
 
     {/* Price */}
 
-    <div className="px-8 py-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] backdrop-blur-xl text-left">
+    <div className="grid grid-cols-2 divide-x divide-white/10 rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] backdrop-blur-xl text-left">
 
-      <h3 className="text-4xl font-semibold">
-
-        {india}{" "}
-
-        <span className="text-sm text-gray-400 font-normal">
-
-          per lead · India contacts
-
-        </span>
-
-      </h3>
-
-      <p className="text-2xl font-semibold mt-2">
-
-        {intl}{" "}
-
-        <span className="text-sm text-gray-400 font-normal">
-
-          per lead · international contacts
-
-        </span>
-
-      </p>
+      {[
+        { price: india, label: "India" },
+        { price: intl, label: "International" },
+      ].map((p) => (
+        <div key={p.label} className="px-6 sm:px-8 py-5">
+          <p className="text-xs tracking-widest uppercase text-gray-400 mb-1">{p.label}</p>
+          <h3 className="text-3xl sm:text-4xl font-semibold">
+            {p.price}{" "}
+            <span className="text-sm text-gray-400 font-normal">per lead</span>
+          </h3>
+        </div>
+      ))}
 
     </div>
 
