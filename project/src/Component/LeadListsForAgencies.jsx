@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "Which markets do you cover?",
-    a: "Decision-makers in the US, the UK and the UAE.",
+    a: "Decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "Can we test the data on one client first?",
@@ -46,7 +46,7 @@ export default function LeadListsForAgencies() {
       eyebrow="For agencies"
       h1="White-label lead lists for agencies,"
       h1Accent="built per client, paid per lead"
-      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Ask for white-label delivery and the file carries no VitalHawks branding. Test it on one client first with 10 free leads."
+      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in India, the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Ask for white-label delivery and the file carries no VitalHawks branding. Test it on one client first with 10 free leads."
       sections={[
         {
           h2: "Does this sound like your agency?",

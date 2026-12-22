@@ -57,20 +57,20 @@ export default function Navbar() {
   }, [servicesOpen]);
 
   const navLinkClass = ({ isActive }) =>
-    `relative group transition duration-300 ${isActive ? "text-white" : "text-gray-400"}`;
+    `relative group transition duration-300 ${isActive ? "text-ink" : "text-soft"}`;
   return (
-    <header className="fixed top-3 left-1/2 -translate-x-1/2 z-50 w-[94%] sm:w-[90%] max-w-7xl">
-      <div className="flex items-center justify-between px-4 sm:px-6 py-2 rounded-2xl bg-black/70 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)]">
+    <header className="on-plum fixed inset-x-0 top-0 z-50 bg-plum border-b border-line">
+      <div className="wrap flex h-[72px] items-center justify-between">
         {/* Logo */}
-        <NavLink to="/" className="flex items-center m-2" onClick={() => setIsOpen(false)}>
+        <NavLink to="/" className="flex items-center" onClick={() => setIsOpen(false)}>
           <img
             src={logo}
             alt="VitalHawks Logo"
-            className="h-14 w-auto object-contain opacity-90 hover:opacity-100 transition duration-300"
+            className="h-11 w-auto object-contain opacity-90 hover:opacity-100 transition duration-300"
           />
         </NavLink>
         {/* Desktop Menu */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-[11px] lg:text-[12px] tracking-[0.15em] uppercase">
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-base ">
           {/* Services: choice between Database and CRM & ABM creatives */}
           <div
             ref={servicesRef}
@@ -83,13 +83,13 @@ export default function Navbar() {
               aria-haspopup="true"
               aria-expanded={servicesOpen}
               onClick={() => setServicesOpen(true)}
-              className={`relative group inline-flex items-center gap-1.5 uppercase tracking-[0.15em] transition duration-300 ${
-                servicesActive || servicesOpen ? "text-white" : "text-gray-400"
+              className={`relative group inline-flex items-center gap-1.5 transition duration-300 ${
+                servicesActive || servicesOpen ? "text-ink" : "text-soft"
               }`}
             >
-              <span className="group-hover:text-white transition duration-300">Services</span>
+              <span className="group-hover:text-ink transition duration-300">Services</span>
               <FaChevronDown className={`text-[9px] transition-transform duration-300 ${servicesOpen ? "rotate-180" : ""}`} />
-              <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-ink transition-all duration-300 group-hover:w-full"></span>
             </button>
             {/* Always in the page so search engines see both links; shown on hover or click */}
             <div
@@ -97,7 +97,7 @@ export default function Navbar() {
                 servicesOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1"
               }`}
             >
-              <div className="rounded-2xl bg-black/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)] p-2 normal-case tracking-normal">
+              <div className="rounded-2xl bg-plum border border-line p-2 normal-case tracking-normal">
                 {services.map((s) => (
                   <NavLink
                     key={s.path}
@@ -105,11 +105,11 @@ export default function Navbar() {
                     end
                     onClick={() => setServicesOpen(false)}
                     className={({ isActive }) =>
-                      `block rounded-xl px-4 py-3 transition ${isActive ? "bg-white/10" : "hover:bg-white/5"}`
+                      `block rounded-xl px-4 py-3 transition ${isActive ? "bg-surface" : "hover:bg-surface"}`
                     }
                   >
-                    <span className="block text-sm text-white">{s.name}</span>
-                    <span className="block text-xs text-gray-400 mt-0.5">{s.note}</span>
+                    <span className="block text-sm text-ink">{s.name}</span>
+                    <span className="block text-xs text-soft mt-0.5">{s.note}</span>
                   </NavLink>
                 ))}
               </div>
@@ -117,13 +117,13 @@ export default function Navbar() {
           </div>
           {links.map((item) => (
             <NavLink key={item.name} to={item.path} className={navLinkClass}>
-              <span className="group-hover:text-white transition duration-300">{item.name}</span>
-              <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-white/70 transition-all duration-300 group-hover:w-full"></span>
+              <span className="group-hover:text-ink transition duration-300">{item.name}</span>
+              <span className="absolute left-0 -bottom-1 w-0 h-[1px] bg-ink transition-all duration-300 group-hover:w-full"></span>
             </NavLink>
           ))}
           <NavLink
             to="/SampleList"
-            className="ml-2 px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-xs tracking-[0.12em] uppercase hover:opacity-90 transition"
+            className="ml-2 inline-flex items-center h-11 px-5 rounded-lg bg-call hover:bg-call-deep text-white text-base font-semibold transition-colors"
           >
             Get 10 free leads
           </NavLink>
@@ -133,7 +133,7 @@ export default function Navbar() {
           type="button"
           aria-label="Toggle navigation menu"
           onClick={() => setIsOpen((prev) => !prev)}
-          className="md:hidden grid place-items-center w-10 h-10 rounded-xl border border-white/10 bg-white/5 text-white text-lg"
+          className="md:hidden grid place-items-center w-10 h-10 rounded-xl border border-line bg-surface text-ink text-lg"
         >
           {isOpen ? <FaTimes /> : <FaBars />}
         </button>
@@ -144,13 +144,13 @@ export default function Navbar() {
           isOpen ? "max-h-[36rem] opacity-100 mt-3" : "max-h-0 opacity-0"
         }`}
       >
-        <nav className="rounded-2xl bg-black/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.6)] p-3">
+        <nav className="rounded-2xl bg-plum border border-line p-3">
           <button
             type="button"
             aria-expanded={mobileServicesOpen}
             onClick={() => setMobileServicesOpen((prev) => !prev)}
-            className={`w-full flex items-center justify-between rounded-xl px-4 py-3 text-sm tracking-[0.12em] uppercase transition ${
-              servicesActive ? "text-white" : "text-gray-400 hover:bg-white/5 hover:text-white"
+            className={`w-full flex items-center justify-between rounded-xl px-4 py-3 text-sm transition ${
+              servicesActive ? "text-ink" : "text-soft hover:bg-surface hover:text-ink"
             }`}
           >
             Services
@@ -164,13 +164,13 @@ export default function Navbar() {
                 end
                 onClick={() => setIsOpen(false)}
                 className={({ isActive }) =>
-                  `block rounded-xl ml-3 px-4 py-3 border-l border-white/10 transition ${
-                    isActive ? "bg-white/10 text-white" : "text-gray-300 hover:bg-white/5 hover:text-white"
+                  `block rounded-xl ml-3 px-4 py-3 border-l border-line transition ${
+                    isActive ? "bg-surface text-ink" : "text-soft hover:bg-surface hover:text-ink"
                   }`
                 }
               >
                 <span className="block text-sm">{s.name}</span>
-                <span className="block text-xs text-gray-500 mt-0.5">{s.note}</span>
+                <span className="block text-xs text-mute mt-0.5">{s.note}</span>
               </NavLink>
             ))}
           </div>
@@ -180,8 +180,8 @@ export default function Navbar() {
               to={item.path}
               onClick={() => setIsOpen(false)}
               className={({ isActive }) =>
-                `block rounded-xl px-4 py-3 text-sm tracking-[0.12em] uppercase transition ${
-                  isActive ? "bg-white/10 text-white" : "text-gray-400 hover:bg-white/5 hover:text-white"
+                `block rounded-xl px-4 py-3 text-sm transition ${
+                  isActive ? "bg-surface text-ink" : "text-soft hover:bg-surface hover:text-ink"
                 }`
               }
             >
@@ -191,7 +191,7 @@ export default function Navbar() {
           <NavLink
             to="/SampleList"
             onClick={() => setIsOpen(false)}
-            className="block mt-2 rounded-xl px-4 py-3 text-sm tracking-[0.12em] uppercase text-center text-white bg-gradient-to-r from-purple-500 to-indigo-500"
+            className="block mt-2 rounded-xl px-4 py-3 text-sm text-center text-white bg-call hover:bg-call-deep"
           >
             Get 10 free leads
           </NavLink>

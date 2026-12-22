@@ -61,38 +61,37 @@ export default function CEODatabase() {
   useSeo({
     title: "CEO Database | Direct Mobiles of Founders & CEOs from ₹24",
     description:
-      "Direct mobiles of CEOs and founders in the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24 a lead.",
+      "Direct mobiles of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24 a lead.",
     path: "/ceo-database",
   });
 
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           CEO & Founder Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CEO database for US, UK & UAE,
+          CEO database for India, US, UK & UAE,
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             built to your ICP.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           When your reps call a founder, how often do they get the founder, and how often an assistant or a dead line? Direct mobile numbers and verified work emails of CEOs, founders, and managing directors — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
-          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
-          <p className="text-gray-300 text-sm leading-relaxed">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
+          <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
+          <p className="text-soft text-sm leading-relaxed">
             VitalHawks builds custom lists of CEOs, founders and managing
-            directors, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
+            directors, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
             and you can get 10 verified leads built to your brief for free first.
           </p>
         </div>
@@ -100,13 +99,13 @@ export default function CEODatabase() {
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
           <Link
             to="/Pricing"
-            className="px-6 py-3 rounded-lg border border-white/20 text-sm font-medium text-gray-200 hover:bg-white/5 transition"
+            className="px-6 py-3 rounded-lg border border-line text-sm font-medium text-ink hover:bg-surface transition"
           >
             See pricing
           </Link>
@@ -114,37 +113,37 @@ export default function CEODatabase() {
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why founder contacts are worth getting right
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It sounds like you already know the founder signs off on most purchases in a mid-market company. The hard part is reaching them before a competitor does.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 The real decision-maker
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 In owner-run companies, the promoter decides — not a committee. One correct mobile number can be worth an entire department's worth of outreach.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Impossible to reach cold
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 Founders don't answer generic office lines and rarely read info@ inboxes. Without a direct number, you're not in the conversation.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Owner-run, not listed
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 The mid-market is full of profitable owner-run companies that big databases barely cover. Those are exactly the ones our researchers dig into.
               </p>
             </div>
@@ -153,38 +152,38 @@ export default function CEODatabase() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Who we help you reach
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Leadership roles we cover
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ CEOs and Chief Executive Officers</li>
-                <li>→ Founders and co-founders</li>
-                <li>→ Managing directors and promoters</li>
-                <li>→ Business heads and country heads</li>
-                <li>→ Directors and board members</li>
-                <li>→ Partners at firms and practices</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">CEOs and Chief Executive Officers</li>
+                <li className="tick">Founders and co-founders</li>
+                <li className="tick">Managing directors and promoters</li>
+                <li className="tick">Business heads and country heads</li>
+                <li className="tick">Directors and board members</li>
+                <li className="tick">Partners at firms and practices</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Where we find them
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Manufacturing and industrial companies</li>
-                <li>→ IT services, SaaS and technology</li>
-                <li>→ Financial services and insurance</li>
-                <li>→ Healthcare and pharma</li>
-                <li>→ Real estate and construction</li>
-                <li>→ Owner-run mid-market firms</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Manufacturing and industrial companies</li>
+                <li className="tick">IT services, SaaS and technology</li>
+                <li className="tick">Financial services and insurance</li>
+                <li className="tick">Healthcare and pharma</li>
+                <li className="tick">Real estate and construction</li>
+                <li className="tick">Owner-run mid-market firms</li>
               </ul>
             </div>
           </div>
@@ -192,15 +191,15 @@ export default function CEODatabase() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">
+          <p className="text-sm text-accent mb-4">
             Built for scale
           </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -209,29 +208,29 @@ export default function CEODatabase() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">
-                verified contacts per day
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">
+                a day for a marketplace, 3 weeks straight
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
                 accuracy guarantee — wrong mobiles replaced free
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">
                 2,000
               </p>
-              <p className="text-xs text-gray-500 mt-1">
+              <p className="text-xs text-mute mt-1">
                 fresh contacts delivered a day
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">
                 verified, every batch
               </p>
             </div>
@@ -240,7 +239,7 @@ export default function CEODatabase() {
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Common questions
@@ -249,15 +248,15 @@ export default function CEODatabase() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">
                     +
                   </span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">
                   {f.a}
                 </p>
               </details>
@@ -271,7 +270,7 @@ export default function CEODatabase() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
             Related lists
@@ -281,7 +280,7 @@ export default function CEODatabase() {
               <Link
                 key={r.to}
                 to={r.to}
-                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+                className="px-4 py-2 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
               >
                 {r.label}
               </Link>
@@ -292,20 +291,19 @@ export default function CEODatabase() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 founders from your own target list first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>

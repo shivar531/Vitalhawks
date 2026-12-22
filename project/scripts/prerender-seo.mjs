@@ -74,7 +74,7 @@ async function fullBody(page) {
     const html = await quietly(() => renderPage(page.path))
     // Sanity check: real content, not an empty shell or the loading screen.
     const text = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
-    if (text.split(' ').length < 80 || /Loading Experience/i.test(text)) return null
+    if (text.split(' ').length < 80 || /Loading VitalHawks/i.test(text)) return null
     return `<div id="root">${html}</div>`
   } catch (err) {
     console.warn(`[seo] full render failed for ${page.path}: ${err?.message || err}`)

@@ -62,78 +62,77 @@ export default function SalesHeadDatabase() {
   useSeo({
     title: "Sales Head Database | Direct Mobiles of VPs of Sales & CROs",
     description:
-      "Direct mobile numbers of sales heads, VPs of Sales and CROs in the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead.",
+      "Direct mobile numbers of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead.",
     path: "/sales-head-database",
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           Sales Head & VP Sales Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Sales head database for US, UK & UAE teams,
+          Sales head database for Indian, US, UK & UAE teams,
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             built to your ICP.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/10 p-5 text-left">
-          <p className="text-xs tracking-[0.2em] text-purple-300 uppercase mb-2">Short answer</p>
-          <p className="text-gray-200 text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into the US, UK and UAE. Every mobile number and work email is human-verified, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
+          <p className="text-sm text-accent mb-2">Short answer</p>
+          <p className="text-ink text-sm sm:text-base leading-relaxed">
+            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
           </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
-          <Link to="/Pricing" className="text-sm text-purple-300 hover:text-white underline underline-offset-4">
+          <Link to="/Pricing" className="text-sm text-accent hover:text-ink underline underline-offset-4">
             See pricing
           </Link>
         </div>
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why sales leaders are the hardest buyers to cold-pitch
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It seems like sales leaders run the exact playbook you are using, so they spot generic outreach the moment it lands.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">They screen harder than anyone</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">They screen harder than anyone</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Sales leaders live and breathe outbound. They recognise a templated cold email instantly, and it goes straight to trash.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">Title inflation</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">Title inflation</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 VP Sales, Sales Head, CRO, National Sales Manager, Sales Director — generic databases blur seniority and you pitch the wrong level.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">High mobility</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">High mobility</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Sales leadership moves for the next quota and the next title. Six-month-old data is calling people who have already left — which is why every contact of ours is checked before delivery.
               </p>
             </div>
@@ -142,32 +141,32 @@ export default function SalesHeadDatabase() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">Sales roles we cover</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ VPs of Sales and Sales Heads</li>
-                <li>→ Chief Revenue Officers (CROs)</li>
-                <li>→ National and regional sales managers</li>
-                <li>→ Sales and business-development directors</li>
-                <li>→ Inside sales and channel sales heads</li>
-                <li>→ Founders who own the sales number</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">Sales roles we cover</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">VPs of Sales and Sales Heads</li>
+                <li className="tick">Chief Revenue Officers (CROs)</li>
+                <li className="tick">National and regional sales managers</li>
+                <li className="tick">Sales and business-development directors</li>
+                <li className="tick">Inside sales and channel sales heads</li>
+                <li className="tick">Founders who own the sales number</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">Where we find them</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ SaaS, technology and IT services</li>
-                <li>→ Manufacturing and industrial</li>
-                <li>→ BFSI, fintech and financial services</li>
-                <li>→ Healthcare and pharma</li>
-                <li>→ Real estate and infrastructure</li>
-                <li>→ Mid-sized companies beyond the major cities</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">Where we find them</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">SaaS, technology and IT services</li>
+                <li className="tick">Manufacturing and industrial</li>
+                <li className="tick">BFSI, fintech and financial services</li>
+                <li className="tick">Healthcare and pharma</li>
+                <li className="tick">Real estate and infrastructure</li>
+                <li className="tick">Mid-sized companies beyond the major cities</li>
               </ul>
             </div>
           </div>
@@ -175,13 +174,13 @@ export default function SalesHeadDatabase() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">Built for scale</p>
+          <p className="text-sm text-accent mb-4">Built for scale</p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -190,38 +189,38 @@ export default function SalesHeadDatabase() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — wrong mobiles replaced free</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong mobiles replaced free</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">2,000</p>
-              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">2,000</p>
+              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">verified, every batch</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">verified, every batch</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
-              <details key={f.q} className="group rounded-xl border border-white/10 bg-white/5">
+              <details key={f.q} className="group rounded-xl border border-line bg-surface">
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -233,7 +232,7 @@ export default function SalesHeadDatabase() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">Related lists</h2>
           <ul className="flex flex-wrap gap-3">
@@ -241,7 +240,7 @@ export default function SalesHeadDatabase() {
               <li key={r.to}>
                 <Link
                   to={r.to}
-                  className="inline-block px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+                  className="inline-block px-4 py-2 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
                 >
                   {r.label}
                 </Link>
@@ -253,20 +252,19 @@ export default function SalesHeadDatabase() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 sales leaders from your own target list first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>
