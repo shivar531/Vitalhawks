@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Kaspr",
   path: "/kaspr-alternative",
-  title: "Kaspr Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Kaspr Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Kaspr alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Kaspr alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "How many hours a week does your team spend revealing contacts one LinkedIn profile at a time? Kaspr is handy for that. If you need a whole verified list of decision-makers without the manual work, a done-for-you service may fit better.",
   fairPlay:
@@ -18,9 +18,9 @@ const data = {
     { label: "Who builds the list", them: "You, one LinkedIn profile at a time", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Freemium with credit-based reveals", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See Kaspr's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Reveal-time from aggregated sources", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per profile, list built manually by you", us: "List in your inbox within 48 hours" },
+    { label: "Accuracy guarantee", them: "See Kaspr's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Reveal-time from aggregated sources", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant per profile, list built manually by you", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Hands-on, one-by-one LinkedIn prospecting", us: "Whole lists, done for you, at volume" },
   ],
   tableNote:
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "How is your data different from Kaspr's?",
-      a: "Kaspr surfaces a contact per profile while you prospect. We research and hand-verify a full list of decision-makers with direct mobiles, then deliver it ready to use — no browsing or reveal-by-reveal work.",
+      a: "Kaspr surfaces a contact per profile while you prospect. We research and human-verify a full list of decision-makers with direct mobiles, then deliver it ready to use — no browsing or reveal-by-reveal work.",
     },
     {
       q: "Do I need to prospect on LinkedIn myself?",
@@ -53,11 +53,11 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

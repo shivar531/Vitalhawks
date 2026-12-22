@@ -10,7 +10,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, checked by hand, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     q: "Where can I buy a custom B2B lead list?",
-    a: "You can buy one from a data platform (self-serve, you build and export it yourself), a freelancer marketplace gig, or a done-for-you list builder like VitalHawks. With VitalHawks you send your criteria and get back a list built to them, with every direct mobile number and work email checked by hand before delivery.",
+    a: "You can buy one from a data platform (self-serve, you build and export it yourself), a freelancer marketplace gig, or a done-for-you list builder like VitalHawks. With VitalHawks you send your criteria and get back a list built to them, with every direct mobile number and work email human-verified before delivery.",
   },
   {
     q: "How much does a custom B2B lead list cost?",
-    a: "VitalHawks charges $1.25 per verified lead on the 3,000-lead plan. Prices across the market range from a few cents for bulk, unverified records to a few dollars per contact. What matters is the cost per lead you can actually reach, not the sticker price per row.",
+    a: "VitalHawks charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs. Prices across the market range from a few cents for bulk, unverified records to a few dollars per contact. What matters is the cost per lead you can actually reach, not the sticker price per row.",
   },
   {
     q: "Can I test the data before I buy?",
@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "How accurate are the mobile numbers and emails?",
-    a: "Every direct mobile number and work email is checked by hand before delivery, with 95% accuracy at delivery. People change jobs, so any list starts to decay after it is delivered. Use it while it is fresh.",
+    a: "Every direct mobile number and work email is human-verified before delivery, and every list carries a 100% accuracy guarantee: any wrong number is replaced free within 48 hours. People change jobs, so any list starts to decay after it is delivered. Use it while it is fresh.",
   },
   {
     q: "Is a custom list better than a prebuilt or bulk email list?",
@@ -54,11 +54,11 @@ const faqSchema = {
 
 const rows = [
   { label: "Who builds the list", platform: "You, inside the tool", gig: "One freelancer", vh: "Our team, to your brief" },
-  { label: "Direct mobile numbers", platform: "Extra credits per phone reveal", gig: "Rarely included", vh: "On every lead, checked by hand" },
-  { label: "Verification", platform: "Automated checks", gig: "Varies by seller", vh: "Every mobile and work email checked by hand" },
+  { label: "Direct mobile numbers", platform: "Extra credits per phone reveal", gig: "Rarely included", vh: "On every lead, human-verified" },
+  { label: "Verification", platform: "Automated checks", gig: "Varies by seller", vh: "Every mobile and work email human-verified" },
   { label: "Wrong numbers", platform: "Credits are usually spent either way", gig: "Rarely covered", vh: "Wrong mobiles replaced free (paid plans)" },
-  { label: "Accuracy you can hold them to", platform: "Depends on the plan", gig: "Rarely stated", vh: "95% at delivery" },
-  { label: "Pricing model", platform: "Seats, credits, annual plans", gig: "Per gig or per batch", vh: "$1.25 per verified lead (3,000-lead plan)" },
+  { label: "Accuracy you can hold them to", platform: "Depends on the plan", gig: "Rarely stated", vh: "100% accuracy guarantee: every wrong number replaced free" },
+  { label: "Pricing model", platform: "Seats, credits, annual plans", gig: "Per gig or per batch", vh: "₹29 per lead (India) or ₹36, about $0.40 (international)" },
   { label: "Try before you pay", platform: "Free tier with limits", gig: "Sometimes", vh: "10 verified leads to your criteria, free" },
 ];
 
@@ -75,9 +75,9 @@ const checks = [
 
 export default function BuyB2BLeadList() {
   useSeo({
-    title: "Buy a Custom B2B Lead List | Verified Direct Mobiles at $1.25 a Lead",
+    title: "Buy a Custom B2B Lead List | Verified Direct Mobiles From ₹24 a Lead",
     description:
-      "Buy a B2B lead list built around hand-verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B lead list built around human-verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
     path: "/buy-b2b-lead-list",
     // FAQPage schema is rendered inline below; passing faqs here too would
     // add a second FAQPage block, which Google reports as a duplicate.
@@ -105,7 +105,7 @@ export default function BuyB2BLeadList() {
           Have you bought a list before that looked fine in the sample and fell apart on the first day of calling?
         </p>
         <p className="mt-4 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
-          You can buy a custom B2B lead list from VitalHawks at $1.25 per verified lead on the 3,000-lead plan. You tell us the industry, company size, location and job titles; we build the list from scratch around each decision-maker's direct mobile number and check every mobile and work email by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
+          You can buy a custom B2B lead list from VitalHawks at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You tell us the industry, company size, location and job titles; we build the list from scratch around each decision-maker's direct mobile number and human-verify every mobile and work email. Every list carries a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
           Before you pay anything, we build 10 verified leads to your criteria
           for free so you can judge the data yourself.
         </p>
@@ -141,8 +141,8 @@ export default function BuyB2BLeadList() {
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-semibold mb-2 text-purple-300">3. Get the full list</h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                If the sample holds up, we build the full list at $1.25 per
-                verified lead, ready to import into your CRM or sending tool.
+                If the sample holds up, we build the full list from ₹24 a lead,
+                with up to 2,000 fresh contacts delivered a day, ready to import into your CRM or sending tool.
               </p>
             </div>
           </div>
@@ -203,9 +203,9 @@ export default function BuyB2BLeadList() {
               reputation, and a burned domain can take weeks to recover.
             </p>
             <p>
-              At VitalHawks you pay $1.25 per verified lead on the 3,000-lead
-              plan. That price covers building the list to your criteria and
-              checking each direct mobile number and work email by hand before it reaches you. If a mobile number turns out to be wrong, we replace it free. No seats,
+              At VitalHawks you pay ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs.
+              That price covers building the list to your criteria and
+              human-verifying each direct mobile number and work email before it reaches you. If a mobile number turns out to be wrong, we replace it free. No seats,
               no credits, no annual contract.
             </p>
           </div>

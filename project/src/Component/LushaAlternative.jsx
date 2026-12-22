@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Lusha",
   path: "/lusha-alternative",
-  title: "Lusha Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Lusha Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Lusha alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Lusha alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "What happens to your credit balance when you need a few thousand mobile numbers instead of a handful? Lusha's extension is excellent for quick lookups one profile at a time. At list scale, credit-based lookups stop being the efficient path.",
   fairPlay:
@@ -18,9 +18,9 @@ const data = {
     { label: "Who builds the list", them: "Your reps, one profile at a time", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credits; phone reveals consume more credits than emails", us: "Per verified contact - no credits, no seats" },
     { label: "Primary workflow", them: "Chrome extension on professional profiles", us: "You send a brief; we send a file" },
-    { label: "Accuracy guarantee", them: "See Lusha's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Platform-verified at database scale", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
+    { label: "Accuracy guarantee", them: "See Lusha's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Platform-verified at database scale", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant per lookup", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Fast, low-volume lookups on profiles", us: "Bulk lists including contacts with no profile" },
   ],
   tableNote:
@@ -41,11 +41,11 @@ const data = {
   faqs: [
     {
       q: "Why would I switch from Lusha for bulk lists?",
-      a: "Lusha is built around one-at-a-time lookups on profiles. If your targets are manufacturers, hospitals or regional firms — where many decision-makers have no active profile — there's often nothing to look up. We research those contacts by hand instead.",
+      a: "Lusha is built around one-at-a-time lookups on profiles. If your targets are manufacturers, hospitals or regional firms — where many decision-makers have no active profile — there's often nothing to look up. We research those contacts ourselves instead.",
     },
     {
       q: "How does pricing compare?",
-      a: "Different model entirely. Lusha sells credits on a subscription, with phone reveals typically costing more credits than emails. We charge per verified contact delivered — no subscription, no seats, no credits expiring unused.",
+      a: "Different model entirely. Lusha sells credits on a subscription, with phone reveals typically costing more credits than emails. We charge $0.40 per verified lead delivered (down to $0.36 on 10,000 leads), with a direct mobile and work email on each — no subscription, no seats, no credits expiring unused. On Lusha Pro billed yearly, a phone reveal works out at about $0.44 if every credit goes on phones, before anyone checks that the number reaches the right person.",
     },
     {
       q: "Do you provide mobile numbers?",
@@ -53,11 +53,11 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "Can you handle large volumes?",
-      a: "Yes. We've delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace.",
+      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Before that, we delivered 500–600 human-verified contacts every working day for three consecutive weeks for a leading marketplace.",
     },
   ],
 };

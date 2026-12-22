@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -44,7 +44,7 @@ export default function CIODatabase() {
   useSeo({
     title: "CIO Database | CIO & IT Head Contacts | VitalHawks",
     description:
-      "Verified CIO contact lists — direct mobile numbers and work emails of CIOs, IT heads and technology leaders at the companies you target. 95% accuracy, fast delivery.",
+      "Verified CIO contact lists — direct mobile numbers and work emails of CIOs, IT heads and technology leaders at companies you target. 100% accuracy guarantee.",
     path: "/cio-database",
   });
 
@@ -68,7 +68,7 @@ export default function CIODatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of your emails to CIOs got a reply last quarter? Direct mobile numbers and verified work emails of CIOs, IT heads, and technology decision-makers — across enterprises, manufacturers, hospitals, and financial institutions. Verified by hand, in your inbox within 48 hours.
+          How many of your emails to CIOs got a reply last quarter? Direct mobile numbers and verified work emails of CIOs, IT heads, and technology decision-makers — across enterprises, manufacturers, hospitals, and financial institutions. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -77,10 +77,8 @@ export default function CIODatabase() {
             VitalHawks builds custom lists of CIOs, IT heads, IT directors and infrastructure leaders, led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into the US, UK and UAE. Every mobile number and work email is
-            checked by hand, with 95% accuracy at delivery. Wrong mobile
-            numbers are replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs $1.25 per
-            verified lead on the 3,000-lead plan, and you can get 10 verified
+            human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
+            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
           </p>
         </div>
@@ -127,7 +125,7 @@ export default function CIODatabase() {
                 Enterprise vs mid-market
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Global tools cover large enterprise CIOs well. Mid-sized manufacturers, hospitals, and regional firms — where the buying is often faster — are where we research by hand.
+                Global tools cover large enterprise CIOs well. Mid-sized manufacturers, hospitals, and regional firms — where the buying is often faster — are where our researchers dig in.
               </p>
             </div>
           </div>
@@ -184,7 +182,7 @@ export default function CIODatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of CIOs or sustained delivery across an entire sector, the process is the same.
@@ -198,17 +196,17 @@ export default function CIODatabase() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy guarantee — wrong numbers replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                2,000
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+                fresh contacts delivered a day
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

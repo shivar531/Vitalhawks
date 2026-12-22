@@ -10,15 +10,15 @@ const faqs = [
   },
   {
     q: "How is this different from a data tool like Apollo or Lusha?",
-    a: "Tools are self-serve — your reps still do the searching, exporting, and cleaning, and you pay per seat whether they use it or not. VitalHawks is done-for-you: a person builds and hand-verifies your list to the brief, so your team never touches the research at all. See our Apollo alternative page for the full comparison.",
+    a: "Tools are self-serve — your reps still do the searching, exporting, and cleaning, and you pay per seat whether they use it or not. VitalHawks is done-for-you: a person builds and human-verifies your list to the brief, so your team never touches the research at all. See our Apollo alternative page for the full comparison.",
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, and sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "What if some of the contacts are wrong?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Which roles and industries do you cover?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "How is it priced?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. No seat fees, no annual platform licence, no credits to burn — you pay for the finished contacts you receive. See our Pricing page for details.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs. No seat fees, no annual platform licence, no credits to burn — you pay for the finished contacts you receive. See our Pricing page for details.",
   },
   {
     q: "Can I test the data before paying?",
@@ -50,9 +50,9 @@ const faqSchema = {
 
 export default function DoneForYouLists() {
   useSeo({
-    title: "Done-for-You B2B Lead Lists | Verified Direct Mobiles at $1.25",
+    title: "Done-for-You B2B Lead Lists | Verified Direct Mobiles From ₹24",
     description:
-      "Done-for-you B2B lead lists built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.",
+      "Done-for-you B2B lead lists built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24 a lead.",
     path: "/done-for-you-lead-lists",
     // FAQPage schema is rendered inline below so it is in the prerendered HTML
   });
@@ -81,7 +81,7 @@ export default function DoneForYouLists() {
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many hours did your reps spend building lists last week instead of calling? Done-for-you prospect lists — direct mobile numbers and verified work
-          emails, built to your ICP and in your inbox within 48 hours. Your
+          emails, built to your ICP, with up to 2,000 fresh contacts delivered a day. Your
           team stops building lists and starts dialing.
         </p>
 
@@ -91,7 +91,7 @@ export default function DoneForYouLists() {
           </p>
           <p className="text-gray-300 text-sm leading-relaxed">
             A done-for-you lead list is a finished prospect file that a person
-            builds and verifies for you, instead of your reps searching a data tool. VitalHawks builds each list around the direct mobile numbers of the decision-makers you name, for teams selling into the US, UK and UAE, checks every mobile number and work email by hand (95% accuracy at delivery) and charges $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. You can test 10 verified leads built to your
+            builds and verifies for you, instead of your reps searching a data tool. VitalHawks builds each list around the direct mobile numbers of the decision-makers you name, for teams selling into the US, UK and UAE, human-verifies every mobile number and work email and charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every list carries a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. You can test 10 verified leads built to your
             brief for free before paying anything.
           </p>
         </div>
@@ -185,14 +185,14 @@ export default function DoneForYouLists() {
 
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
               <h3 className="font-semibold mb-4 text-purple-300">
-                What lands within 48 hours
+                What lands in your inbox
               </h3>
               <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
                 <li>→ Direct mobile numbers on every contact</li>
                 <li>→ US mobiles checked against the Do Not Call list</li>
                 <li>→ Verified work emails, not guessed patterns</li>
                 <li>→ Deduped and formatted for your CRM</li>
-                <li>→ 95% accurate at delivery — wrong mobile numbers replaced free</li>
+                <li>→ 100% accuracy guarantee — every wrong number replaced free</li>
               </ul>
               <p className="text-gray-500 text-sm leading-relaxed mt-4">
                 A finished list your reps can import and start dialing the same
@@ -219,7 +219,7 @@ export default function DoneForYouLists() {
             three hours. Across a team, that's the better part of a full-time
             role spent on admin instead of pipeline. Done-for-you lists hand that
             time straight back — and when a leading marketplace needed
-            volume, we delivered 500–600 hand-verified contacts every working day
+            volume, we delivered 500–600 human-verified contacts every working day
             for three straight weeks, with no drop in accuracy from day one to
             day twenty-one.
           </p>
@@ -227,14 +227,14 @@ export default function DoneForYouLists() {
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                2,000
               </p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

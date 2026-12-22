@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     q: "How much does a B2B mobile number list cost?",
-    a: "Platforms usually charge extra credits for each phone reveal on top of seat fees, and bulk phone lists are cheap per row but rarely checked. At VitalHawks a custom list costs $1.25 per verified lead on the 3,000-lead plan, and each lead includes the decision-maker's direct mobile number and work email.",
+    a: "Platforms usually charge extra credits for each phone reveal on top of seat fees, and bulk phone lists are cheap per row but rarely checked. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and each lead includes the decision-maker's direct mobile number and work email.",
   },
   {
     q: "How are the mobile numbers verified?",
-    a: "Every direct mobile number and work email is checked by hand before delivery, with 95% accuracy at delivery. On paid plans, any mobile number that turns out to be wrong is replaced free.",
+    a: "Every direct mobile number and work email is human-verified before delivery, and every list carries a 100% accuracy guarantee: on paid plans, any mobile number that turns out to be wrong is replaced free within 48 hours.",
   },
   {
     q: "Is it legal to cold call B2B mobile numbers?",
@@ -93,8 +93,8 @@ const options = [
   },
   {
     option: "Custom mobile list (VitalHawks)",
-    pay: "$1.25 per verified lead on the 3,000-lead plan; no seats or contract",
-    check: "Every direct mobile and work email checked by hand before delivery",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); no seats or contract",
+    check: "Every direct mobile and work email human-verified before delivery",
     fits: "One market done well, ready for your reps to dial",
   },
 ];
@@ -124,9 +124,9 @@ const scorecard = [
 
 export default function B2BMobileNumberList() {
   useSeo({
-    title: "Buy a B2B Mobile Number List | Hand-Verified Direct Mobiles at $1.25",
+    title: "Buy a B2B Mobile Number List | Human-Verified Direct Mobiles From ₹24",
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, checked by hand, with work emails. $1.25 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B list built around decision-makers' direct mobile numbers, human-verified, with work emails. From ₹24 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
     path: "/b2b-mobile-number-list",
   });
 
@@ -159,10 +159,9 @@ export default function B2BMobileNumberList() {
             phone credits), as a bulk phone list, or as a custom list built for
             you. VitalHawks builds custom lists for the US, UK and UAE around
             each decision-maker's <strong>direct mobile number</strong>, with
-            their work email alongside, all checked by hand with 95% accuracy at
-            delivery. It costs <strong>$1.25 per verified lead</strong> on the
-            3,000-lead plan. Wrong mobile numbers are replaced free on paid
-            plans, and US mobiles are checked against the National Do Not Call
+            their work email alongside, all human-verified. It costs 
+            <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong>, with a 100% accuracy guarantee: every wrong
+            number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call
             Registry. Start with 10 free verified leads and dial them yourself.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
@@ -306,7 +305,7 @@ export default function B2BMobileNumberList() {
           the scorecard next to any other provider and keep whichever does
           better on your own numbers. More on what "verified" should mean is in{" "}
           <Link to="/verified-email-accuracy" className="text-purple-300 underline">
-            what 95% verified accuracy means
+            what a 100% accuracy guarantee means
           </Link>
           .
         </p>
@@ -352,12 +351,13 @@ export default function B2BMobileNumberList() {
           What each VitalHawks lead includes
         </h2>
         <ul className="space-y-3 text-gray-300">
-          <li>• The decision-maker's direct mobile number, checked by hand</li>
+          <li>• The decision-maker's direct mobile number, human-verified</li>
           <li>• Their verified work email alongside</li>
           <li>• Their name, job title and company</li>
           <li>• Built to your industry, company size, country and job titles, for the US, UK or UAE</li>
-          <li>• 95% accuracy at delivery; wrong mobiles replaced free on paid plans</li>
-          <li>• $1.25 per verified lead on the 3,000-lead plan; no seats, no annual contract, you keep the file</li>
+          <li>• 100% accuracy guarantee; every wrong number replaced free on paid plans</li>
+          <li>• Up to 2,000 fresh contacts delivered a day, researched for your order</li>
+          <li>• ₹29 per lead for India contacts, ₹36 (about $0.40) for international, down to ₹24 on bigger packs; no seats, no annual contract, you keep the file</li>
         </ul>
         <p className="text-gray-400 mt-6">
           See how this compares with other pricing models in{" "}

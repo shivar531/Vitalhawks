@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Are the numbers in VitalHawks lists mobiles or direct dials?",
-    a: "VitalHawks is a mobile-number focused company. Every lead is built around the decision-maker's direct mobile number, checked by hand, with a verified work email alongside. Wrong mobile numbers are replaced free on paid plans.",
+    a: "VitalHawks is a mobile-number focused company. Every lead is built around the decision-maker's direct mobile number, human-verified, with a verified work email alongside. Wrong mobile numbers are replaced free on paid plans.",
   },
   {
     q: "Can I test the mobile numbers before buying?",
@@ -90,11 +90,11 @@ export default function DirectDialVsMobile() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is checked by hand before delivery, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
-            { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
+            { name: "What our 100% accuracy guarantee means", path: "/verified-email-accuracy" },
             { name: "Pricing", path: "/Pricing" },
           ],
         },
@@ -105,7 +105,7 @@ export default function DirectDialVsMobile() {
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
-        { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+        { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
       ]}
     />
   );
