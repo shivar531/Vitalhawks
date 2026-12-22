@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "SignalHire",
   path: "/signalhire-alternative",
-  title: "SignalHire Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "SignalHire Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you SignalHire alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you SignalHire alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are your reps finding people one at a time when they need a whole list? SignalHire is quick and recruiter-friendly, with unlimited seats. It isn't built to hand your sales team a finished, verified list, and that is what we do.",
   fairPlay:
@@ -18,9 +18,9 @@ const data = {
     { label: "Who builds the list", them: "Your team, revealing contacts one at a time", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Credit plans; unlimited seats sharing one credit pool", us: "Per verified contact - no credits, no seats" },
     { label: "Seats", them: "Unlimited users on paid plans", us: "Not applicable - you're buying a list, not logins" },
-    { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Verified at the point of reveal", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per reveal", us: "List in your inbox within 48 hours" },
+    { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Verified at the point of reveal", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant per reveal", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Recruiters and teams sourcing profile-by-profile", us: "Bulk lists including contacts with no profile" },
   ],
   tableNote:
@@ -29,11 +29,11 @@ const data = {
   faqs: [
     {
       q: "Why would a sales team look elsewhere?",
-      a: "Single-source databases can only return what they hold. In manufacturing, healthcare and regional business, many decision-makers have no active professional profile to reveal — so we research and verify them by hand instead.",
+      a: "Single-source databases can only return what they hold. In manufacturing, healthcare and regional business, many decision-makers have no active professional profile to reveal — so we research and human-verify them instead.",
     },
     {
       q: "How does the pricing model differ?",
-      a: "SignalHire sells credits, with reveals consumed one contact at a time and higher tiers gated by allowances. We charge per verified contact delivered, with no subscription, no seats and no credit expiry.",
+      a: "SignalHire sells credits, with reveals consumed one contact at a time and higher tiers gated by allowances. We charge $0.40 per verified contact delivered (down to $0.36 on 10,000 leads), with no subscription, no seats and no credit expiry.",
     },
     {
       q: "Do you provide mobile numbers?",
@@ -41,11 +41,11 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "Can you handle sustained volume?",
-      a: "Yes. We delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace.",
+      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Before that, we delivered 500–600 human-verified contacts every working day for three consecutive weeks for a leading marketplace.",
     },
   ],
 };

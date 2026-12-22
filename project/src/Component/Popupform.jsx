@@ -160,26 +160,26 @@ export default function Popupform({ isOpen, onClose }) {
                 className="w-full px-3 py-2 text-sm rounded-lg bg-[#11111a] border border-white/10 text-white outline-none focus:border-purple-500"
               >
                 <option value="">Select a plan</option>
-                <option value="Starter — 3,000 leads · $3,750">
-                  Starter — 3,000 leads · $3,750
+                <option value="India — 1,000 leads · ₹29,000 (₹29/lead)">
+                  India — 1,000 leads · ₹29,000 (₹29/lead)
                 </option>
-                <option value="Growth — 5,000 leads · $6,000">
-                  Growth — 5,000 leads · $6,000
+                <option value="India — 5,000 leads · ₹1,30,000 (₹26/lead)">
+                  India — 5,000 leads · ₹1,30,000 (₹26/lead)
                 </option>
-                <option value="Advanced — 7,000 leads · $8,050">
-                  Advanced — 7,000 leads · $8,050
+                <option value="India — 10,000 leads · ₹2,40,000 (₹24/lead)">
+                  India — 10,000 leads · ₹2,40,000 (₹24/lead)
                 </option>
-                <option value="Pro — 10,000 leads · $11,000">
-                  Pro — 10,000 leads · $11,000
+                <option value="International — ₹36/lead (about $0.40)">
+                  International — ₹36/lead (about $0.40)
                 </option>
-                <option value="Scale — 15,000 leads · $15,750">
-                  Scale — 15,000 leads · $15,750
+                <option value="International — 5,000 leads · ₹34/lead (about $0.38)">
+                  International — 5,000 leads · ₹34/lead (about $0.38)
                 </option>
-                <option value="Enterprise — 20,000 leads · $20,000">
-                  Enterprise — 20,000 leads · $20,000
+                <option value="International — 10,000 leads · ₹32/lead (about $0.36)">
+                  International — 10,000 leads · ₹32/lead (about $0.36)
                 </option>
-                <option value="Custom — 20,000+ leads">
-                  Custom — 20,000+ leads
+                <option value="Custom — 10,000+ leads">
+                  Custom — 10,000+ leads
                 </option>
                 <option value="Not sure yet">Not sure yet</option>
               </select>

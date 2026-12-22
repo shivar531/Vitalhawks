@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "What is in an IT services company list from VitalHawks?",
-    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in the US, UK and UAE. Every contact is built to your criteria and checked by hand before delivery, with 95% accuracy at delivery.",
+    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in the US, UK and UAE. Every contact is built to your criteria and human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
   },
   {
     q: "Which IT roles can you reach?",
@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "How much does an IT company list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no subscription and no credits - you pay once and keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits - you pay once and keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -29,11 +29,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -63,9 +63,9 @@ const related = [
 
 export default function ITCompanies() {
   useSeo({
-    title: "IT Services Company Database | Direct Mobiles of Decision-Makers at $1.25",
+    title: "IT Services Company Database | Direct Mobiles",
     description:
-      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. Hand-verified, $1.25 per lead. Get 10 free leads.",
+      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in the US, UK and UAE. Human-verified, from ₹24 a lead. Get 10 free leads.",
     path: "/it-company-database",
   });
 
@@ -101,7 +101,7 @@ export default function ITCompanies() {
             VitalHawks builds custom lists of decision-makers at IT services
             firms, MSPs, system integrators and IT consultancies in the US, UK
             and UAE, led by their direct mobile numbers with verified work
-            emails alongside. Every contact is checked by hand, with 95% accuracy at delivery, at $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
+            emails alongside. Every contact is human-verified, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
             judge them yourself.
           </p>
         </div>
@@ -220,7 +220,7 @@ export default function ITCompanies() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of CTOs or sustained delivery across the whole
@@ -235,17 +235,17 @@ export default function ITCompanies() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                Up to 2,000
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+                fresh contacts delivered a day
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

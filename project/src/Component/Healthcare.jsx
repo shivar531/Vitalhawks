@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a healthcare contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. You pay per verified contact and keep the file — no seats, credits or annual contract.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You pay per verified contact and keep the file — no seats, credits or annual contract.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -39,9 +39,9 @@ const faqs = [
 
 export default function Healthcare() {
   useSeo({
-    title: "Healthcare Contact Database | Verified Direct Mobiles at $1.25",
+    title: "Healthcare Contact Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free leads.",
+      "Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in the US, UK and UAE, human-verified with work emails. From ₹24 a lead, 10 free leads.",
     path: "/healthcare-database",
   });
 
@@ -77,8 +77,8 @@ export default function Healthcare() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many hospital calls last week ended at the front desk? Direct mobile numbers and verified work emails of hospital
           directors, CIOs, procurement and administration heads across
-          hospitals, diagnostics chains, and clinic networks. Verified by hand,
-          in your inbox within 48 hours.
+          hospitals, diagnostics chains, and clinic networks. Researched fresh, human-verified,
+          up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/5 px-5 py-4 text-left">
@@ -89,8 +89,7 @@ export default function Healthcare() {
             VitalHawks builds custom healthcare contact lists for sales teams
             selling into the US, UK and UAE: hospital directors, healthcare
             CIOs, procurement and administration heads, chosen to your exact
-            criteria. Each lead comes with the person's direct mobile number and work email, checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is $1.25 per verified lead on the 3,000-lead
-            plan, and you can test 10 free verified leads first.
+            criteria. Each lead comes with the person's direct mobile number and work email, human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free verified leads first.
           </p>
         </div>
 
@@ -147,8 +146,8 @@ export default function Healthcare() {
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
                 From multi-city chains to single-location diagnostics centres,
-                structures differ wildly. We map who actually decides in each,
-                by hand.
+                structures differ wildly. Our researchers map who actually decides
+                in each.
               </p>
             </div>
           </div>
@@ -222,17 +221,17 @@ export default function Healthcare() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                Up to 2,000
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+                fresh contacts delivered a day
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -286,7 +285,7 @@ export default function Healthcare() {
             <li><Link to="/procurement-head-database" className="text-purple-300 hover:underline">Procurement head contacts</Link></li>
             <li><Link to="/done-for-you-lead-lists" className="text-purple-300 hover:underline">Done-for-you lead lists</Link></li>
             <li><Link to="/zoominfo-alternative" className="text-purple-300 hover:underline">ZoomInfo alternative</Link></li>
-            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: $1.25 per verified lead</Link></li>
+            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: from ₹24 a lead</Link></li>
           </ul>
         </div>
       </section>
