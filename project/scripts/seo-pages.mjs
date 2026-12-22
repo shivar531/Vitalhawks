@@ -577,6 +577,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/snov-io-pricing',
+    lastmod: '2026-12-22',
+    title: 'Snov.io Pricing 2026: Plans, Phone Tokens | VitalHawks',
+    description:
+      "Snov.io pricing checked 22 Dec 2026: Starter $49/mo, Pro S $119, Ultra $799, after this month's rise. Phone numbers cost extra tokens. Compare with $1.25 direct mobile leads.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/adapt-io-alternative',
     lastmod: '2026-12-12',
     title: 'Adapt.io Alternative: Direct Mobiles at $1.25 | VitalHawks',

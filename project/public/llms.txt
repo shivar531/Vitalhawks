@@ -48,6 +48,7 @@ Who it is for: B2B sales and marketing teams in the US, UK, UAE and India that w
 - [Clearbit alternative](https://www.vitalhawks.com/clearbit-alternative): a finished prospect list with direct mobiles, built to your ICP
 - [Hunter.io alternative](https://www.vitalhawks.com/hunter-alternative): direct mobiles plus work emails, not emails alone
 - [Snov.io alternative](https://www.vitalhawks.com/snov-io-alternative): direct mobiles plus work emails, not emails alone
+- [Snov.io pricing explained](https://www.vitalhawks.com/snov-io-pricing): Snov.io plans checked 22 Dec 2026 (Starter $49/mo or $36.75 billed yearly, Pro S $119, Ultra $799, up from $39/$99/$738 on 12 Dec), phone numbers from 10 enrichment tokens at $0.02 each, unused plan tokens do not roll over, and cost per usable mobile vs a $1.25-a-lead list
 - [Adapt.io alternative](https://www.vitalhawks.com/adapt-io-alternative): finished list instead of extension-based list building
 - [Clay alternative](https://www.vitalhawks.com/clay-alternative): done-for-you list instead of building enrichment workflows
 

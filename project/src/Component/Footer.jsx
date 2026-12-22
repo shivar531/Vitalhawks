@@ -84,6 +84,7 @@ const seoSections = [
       { name: "Clearbit alternative", path: "/clearbit-alternative" },
       { name: "Hunter.io alternative", path: "/hunter-alternative" },
       { name: "Snov.io alternative", path: "/snov-io-alternative" },
+      { name: "Snov.io pricing explained", path: "/snov-io-pricing" },
       { name: "Adapt.io alternative", path: "/adapt-io-alternative" },
       { name: "Clay alternative", path: "/clay-alternative" },
     ],

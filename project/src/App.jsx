@@ -59,6 +59,7 @@ const AmplizAlternative = lazy(() => import('./Component/AmplizAlternative.jsx')
 const ClearbitAlternative = lazy(() => import('./Component/ClearbitAlternative.jsx'));
 const HunterAlternative = lazy(() => import('./Component/HunterAlternative.jsx'));
 const SnovAlternative = lazy(() => import('./Component/SnovAlternative.jsx'));
+const SnovPricing = lazy(() => import('./Component/SnovPricing.jsx'));
 const AdaptAlternative = lazy(() => import('./Component/AdaptAlternative.jsx'));
 const ClayAlternative = lazy(() => import('./Component/ClayAlternative.jsx'));
 const DirectDialVsMobile = lazy(() => import('./Component/DirectDialVsMobile.jsx'));
@@ -135,6 +136,7 @@ export function AppShell() {
             <Route path="/clearbit-alternative" element={<ClearbitAlternative />} />
             <Route path="/hunter-alternative" element={<HunterAlternative />} />
             <Route path="/snov-io-alternative" element={<SnovAlternative />} />
+            <Route path="/snov-io-pricing" element={<SnovPricing />} />
             <Route path="/adapt-io-alternative" element={<AdaptAlternative />} />
             <Route path="/clay-alternative" element={<ClayAlternative />} />
             <Route path="/direct-dial-vs-mobile" element={<DirectDialVsMobile />} />
