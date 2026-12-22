@@ -8,13 +8,19 @@ import Plan from "./Plan";
 import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
 import RelatedGuides from "./RelatedGuides";
+import CurrencyToggle from "./CurrencyToggle";
+import { PRICE_INR, formatPrice, useCurrency } from "../utils/pricing";
 export default function Pricing() {
   useSeo({
-    title: "Pricing | Verified B2B Contact Data | VitalHawks",
+    title: "Pricing: ₹24 per Lead with Mobile + Email | VitalHawks",
     description:
-      "Simple pricing for verified B2B contact data — $1.25 per verified lead, direct mobile and work email included. 95% accurate at delivery, every wrong mobile number replaced free.",
+      "₹24 per verified lead for India contacts and ₹30 for international contacts, each with a direct mobile number and work email. Prices in INR or USD. Try 10 free leads.",
     path: "/Pricing",
   });
+
+  const [currency, setCurrency] = useCurrency();
+  const india = formatPrice(currency, PRICE_INR.india);
+  const intl = formatPrice(currency, PRICE_INR.international);
 
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -45,12 +51,12 @@ export default function Pricing() {
       a: "Yes — you define your exact target and we build the list accordingly."
     },
     {
-      q: "What is the launch offer?",
-      a: "Our first 20 US customers get 20% off any plan — $1.00 per lead instead of $1.25 on the Starter plan. All prices are in USD with no taxes added."
+      q: "How much does a lead cost?",
+      a: `${india} per verified lead for contacts in India and ${intl} per lead for international contacts. Every lead includes a direct mobile number and a work email. You can view prices in Indian rupees or US dollars.`
     },
     {
       q: "How do I pay?",
-      a: "Start with a free sample list. Once you're happy, we send an invoice in USD and payment is 100% upfront by bank transfer or card. Your list is delivered within 48 hours of payment."
+      a: "Start with a free sample list. Once you're happy, we send an invoice in INR or USD and payment is 100% upfront by bank transfer or card. Your list is delivered within 48 hours of payment."
     },
     {
       q: "Is your data compliant?",
@@ -60,6 +66,7 @@ export default function Pricing() {
 
   const schemaQuestions = [
     "What is your accuracy guarantee?",
+    "How much does a lead cost?",
     "Can I test before paying?",
     "What's included in every lead?",
     "Can I filter by role, industry, or location?",
@@ -122,9 +129,9 @@ export default function Pricing() {
 
     Have you worked out what your last data tool really cost per number
 
-    that reached the right person? Here it is $1.25 per verified lead on the
-
-    3,000-lead plan, with a direct mobile number and work email included. No
+    that reached the right person? Here it is {india} per verified lead for
+    contacts in India and {intl} for international contacts, with a direct
+    mobile number and work email included. No
 
     subscriptions, no surprises. Test 10 free verified leads before you pay
 
@@ -158,7 +165,7 @@ export default function Pricing() {
 
         <span className="block text-[11px] tracking-[0.2em] text-purple-300">
 
-          NOT SURE WHICH PLAN?
+          NOT SURE WHAT YOU NEED?
 
         </span>
 
@@ -176,25 +183,45 @@ export default function Pricing() {
 
   </div>
 
+  {/* Currency switch */}
+
+  <div className="flex justify-center mb-6">
+
+    <CurrencyToggle currency={currency} setCurrency={setCurrency} />
+
+  </div>
+
   {/* Pricing Boxes */}
 
   <div className="flex flex-col md:flex-row items-center justify-center gap-4 mb-6">
 
     {/* Price */}
 
-    <div className="px-8 py-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] backdrop-blur-xl">
+    <div className="px-8 py-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] backdrop-blur-xl text-left">
 
       <h3 className="text-4xl font-semibold">
 
-        $1.25{" "}
+        {india}{" "}
 
         <span className="text-sm text-gray-400 font-normal">
 
-          per verified lead
+          per lead · India contacts
 
         </span>
 
       </h3>
+
+      <p className="text-2xl font-semibold mt-2">
+
+        {intl}{" "}
+
+        <span className="text-sm text-gray-400 font-normal">
+
+          per lead · international contacts
+
+        </span>
+
+      </p>
 
     </div>
 
@@ -232,7 +259,7 @@ export default function Pricing() {
 
   <p className="text-xs text-gray-500">
 
-    Mobile number + email included · Launch offer: $1.00/lead for our first 20 US customers
+    Mobile number + email included in every lead · Prices shown in {currency === "INR" ? "Indian rupees" : "US dollars"}
 
   </p>
 
@@ -291,7 +318,7 @@ export default function Pricing() {
           </p>
 
           <h3 className="text-2xl sm:text-3xl md:text-5xl font-light mb-4">
-            Need more than 20,000 leads?
+            Need a large or recurring list?
           </h3>
 
           <p className="text-gray-400 text-base mb-6">
@@ -299,7 +326,7 @@ export default function Pricing() {
           </p>
 
           <div className="flex flex-wrap gap-2">
-            {["25,000+", "Multi-industry", "Global", "Recurring"].map((tag, i) => (
+            {["Large volumes", "Multi-industry", "India + international", "Recurring"].map((tag, i) => (
               <span
                 key={i}
                 className="text-xs px-3 py-1.5 border border-white/10 rounded-full text-gray-300"
@@ -332,13 +359,13 @@ export default function Pricing() {
           className="block rounded-2xl border border-white/10 bg-white/5 p-6 lg:p-8 hover:border-purple-500/40 transition"
         >
           <p className="text-xs tracking-[0.25em] text-purple-400 mb-3">
-            PLANS &amp; PACKAGES
+            PRICES
           </p>
           <h3 className="text-xl sm:text-2xl font-light mb-2 text-gray-200">
-            Pick a package that fits your volume
+            See the per-lead prices
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
-            One-off lists, or ongoing monthly delivery of verified contacts.
+            One flat price per lead for India or international contacts, in INR or USD.
           </p>
         </Link>
 
@@ -376,10 +403,10 @@ export default function Pricing() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            { icon: <FiZap />, name: "Rush delivery", price: "+$0.15", unit: "per lead", desc: "Your list delivered within 12 hours instead of 48." },
+            { icon: <FiZap />, name: "Rush delivery", price: "On request", unit: "", desc: "Your list delivered within 12 hours instead of 48." },
             { icon: <FiDatabase />, name: "Company data", price: "Free", unit: "included", desc: "Company size, revenue range and tech stack for every contact." },
             { icon: <FiUpload />, name: "CRM-ready file", price: "Free", unit: "included", desc: "Excel and CSV, ready to import straight into HubSpot, Salesforce, Pipedrive or Zoho." },
-            { icon: <FiRefreshCw />, name: "Monthly re-verification", price: "$0.25", unit: "per lead / month", desc: "We re-check your list every month and replace contacts who've moved on." },
+            { icon: <FiRefreshCw />, name: "Monthly re-verification", price: "On request", unit: "", desc: "We re-check your list every month and replace contacts who've moved on." },
           ].map((a, i) => (
             <div key={i} className="rounded-2xl border border-white/10 bg-[#0b0b12] p-6">
               <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-purple-500/15 text-purple-300 mb-5">{a.icon}</div>
@@ -419,7 +446,7 @@ export default function Pricing() {
                 { name: "ZoomInfo", price: "From ~$15,000 / year", contract: "Annual only", guarantee: false, built: false },
                 { name: "Apollo", price: "~$3 per mobile", contract: "Monthly seats", guarantee: false, built: false },
                 { name: "Lusha", price: "~$1 per contact", contract: "Monthly seats", guarantee: false, built: false },
-                { name: "VitalHawks", price: "$1.25 per lead", contract: "None — pay per list", guarantee: true, built: true, us: true },
+                { name: "VitalHawks", price: `${india} per lead (India) · ${intl} international`, contract: "None — pay per list", guarantee: true, built: true, us: true },
               ].map((r, i) => (
                 <tr key={i} className={r.us ? "bg-purple-500/10 text-white" : ""}>
                   <td className={`px-5 py-4 ${r.us ? "font-medium text-purple-300" : ""}`}>{r.name}</td>
@@ -467,7 +494,7 @@ export default function Pricing() {
           <ul className="space-y-4 text-sm text-gray-300">
             {[
               { icon: <FiCheck />, t: "Free sample first", d: "Check the data yourself before you pay anything." },
-              { icon: <FiFileText />, t: "Invoiced in USD", d: "No taxes added, no hidden fees." },
+              { icon: <FiFileText />, t: "Invoiced in INR or USD", d: "No hidden fees." },
               { icon: <FiCreditCard />, t: "Bank transfer or card", d: "100% upfront. List delivered within 48 hours of payment." },
               { icon: <FiX />, t: "No contracts, no seats", d: "Pay per list. Come back whenever you need more." },
             ].map((c, i) => (
@@ -525,10 +552,10 @@ export default function Pricing() {
 
       <div>
         <h3 className="text-xl font-light mb-2">
-          Not sure which plan fits?
+          Not sure what you need?
         </h3>
         <p className="text-gray-400 text-sm">
-          Would you be against a 15-minute call? Tell us who you sell to and we'll say honestly which plan makes sense, or whether we're the wrong fit.
+          Would you be against a 15-minute call? Tell us who you sell to and we'll say honestly what makes sense, or whether we're the wrong fit.
         </p>
       </div>
 
