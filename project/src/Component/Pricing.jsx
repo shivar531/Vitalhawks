@@ -420,8 +420,8 @@ export default function Pricing() {
       <div className="max-w-5xl mx-auto">
         <div className="mb-8 lg:mb-12 text-center">
           <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">HOW WE COMPARE</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">The only guarantee on mobile numbers</h2>
-          <p className="text-gray-400 max-w-2xl mx-auto">See what you actually pay for a mobile number that works.</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">What you pay for a mobile number that works</h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">How the big data tools charge, next to a list built and checked for you.</p>
         </div>
 
         <div className="overflow-x-auto rounded-2xl border border-white/10">
@@ -431,22 +431,22 @@ export default function Pricing() {
                 <th className="px-5 py-4 font-normal"></th>
                 <th className="px-5 py-4 font-normal">Price</th>
                 <th className="px-5 py-4 font-normal">Contract</th>
-                <th className="px-5 py-4 font-normal">Mobile guarantee</th>
+                <th className="px-5 py-4 font-normal">Wrong number replaced free</th>
                 <th className="px-5 py-4 font-normal">List built for you</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/10 text-gray-300">
               {[
-                { name: "ZoomInfo", price: "From ~$15,000 / year", contract: "Annual only", guarantee: false, built: false },
-                { name: "Apollo", price: "~$3 per mobile", contract: "Monthly seats", guarantee: false, built: false },
-                { name: "Lusha", price: "~$1 per contact", contract: "Monthly seats", guarantee: false, built: false },
+                { name: "ZoomInfo", price: "Packages from $3K / year, paid in credits or unmetered", contract: "Yearly package", guarantee: false, built: false },
+                { name: "Apollo", price: "From $49 per user / month (billed yearly); a mobile costs several credits", contract: "Per user", guarantee: false, built: false },
+                { name: "Lusha", price: "From $37.45 / month (billed yearly) for 400 credits; 5 credits per phone number", contract: "Monthly or yearly plan", guarantee: false, built: false },
                 { name: "VitalHawks", price: `${india} per lead (India) · ${intl} international`, contract: "None — pay per list", guarantee: true, built: true, us: true },
               ].map((r, i) => (
                 <tr key={i} className={r.us ? "bg-purple-500/10 text-white" : ""}>
                   <td className={`px-5 py-4 ${r.us ? "font-medium text-purple-300" : ""}`}>{r.name}</td>
                   <td className="px-5 py-4">{r.price}</td>
                   <td className="px-5 py-4">{r.contract}</td>
-                  <td className="px-5 py-4">{r.guarantee ? <FiCheck className="text-green-400" /> : <FiX className="text-gray-600" />}</td>
+                  <td className="px-5 py-4">{r.guarantee ? <FiCheck className="text-green-400" /> : <span className="text-gray-500 text-xs">See their terms</span>}</td>
                   <td className="px-5 py-4">{r.built ? <FiCheck className="text-green-400" /> : <FiX className="text-gray-600" />}</td>
                 </tr>
               ))}
@@ -454,7 +454,7 @@ export default function Pricing() {
           </table>
         </div>
         <p className="text-xs text-gray-500 mt-4 text-center">
-          Competitor pricing based on publicly available information, November 2026. Prices may vary by plan.
+          Competitor prices taken from each company's own pricing pages, checked December 2026. Prices change, so check their sites before you decide.
         </p>
       </div>
     </section>
