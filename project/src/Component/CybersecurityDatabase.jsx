@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -44,7 +44,7 @@ export default function CybersecurityDatabase() {
   useSeo({
     title: "Cybersecurity Company Database | Verified CISO & Security Contacts | VitalHawks",
     description:
-      "Verified contact lists across the cybersecurity space — direct mobile numbers and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 95% accuracy, 48-hour delivery.",
+      "Verified contact lists across the cybersecurity space — direct mobile numbers and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 100% accuracy guarantee, 2,000 contacts a day.",
     path: "/cybersecurity-companies-database",
   });
 
@@ -67,7 +67,7 @@ export default function CybersecurityDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by hand, in your inbox within 48 hours.
+          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, human-verified, up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -76,10 +76,9 @@ export default function CybersecurityDatabase() {
             VitalHawks builds custom lists of decision-makers at cybersecurity companies (founders, CEOs, heads of sales, partnerships and product), led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into the US, UK and UAE. Every mobile number and work email is
-            checked by hand, with 95% accuracy at delivery. Wrong mobile
-            numbers are replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs $1.25 per
-            verified lead on the 3,000-lead plan, and you can get 10 verified
+            human-verified, with a 100% accuracy guarantee: every wrong
+            number is replaced free on paid plans, and US mobiles are checked
+            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
           </p>
         </div>
@@ -169,7 +168,7 @@ export default function CybersecurityDatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of CISOs or sustained delivery across the security market, the process is the same.
@@ -181,12 +180,12 @@ export default function CybersecurityDatabase() {
               <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy — or replaced free</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">Human</p>

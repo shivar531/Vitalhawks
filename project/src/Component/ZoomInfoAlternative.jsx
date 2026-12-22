@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "ZoomInfo",
   path: "/zoominfo-alternative",
-  title: "ZoomInfo Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "ZoomInfo Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are you paying for intent data and org charts when what your team really uses is the phone numbers? ZoomInfo is the enterprise standard, with the contract to match. If you mainly need accurate contacts, an annual enterprise contract may be more platform than you need.",
   fairPlay:
@@ -19,8 +19,8 @@ const data = {
     { label: "Pricing model", them: "Quote from sales, based on licences, features and credit usage", us: "Per verified contact - no contract, no seats" },
     { label: "Commitment", them: "Terms agreed with ZoomInfo's sales team", us: "Order a list when you need one" },
     { label: "Beyond contacts", them: "Intent signals, technographics, conversation intelligence", us: "Contacts only - that's the whole product" },
-    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Turnaround", them: "Instant export from the platform", us: "List in your inbox within 48 hours" },
+    { label: "Accuracy guarantee", them: "See ZoomInfo's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Turnaround", them: "Instant export from the platform", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Large enterprise GTM teams needing the full stack", us: "Teams who mainly need accurate contacts" },
   ],
   tableNote:
@@ -41,7 +41,7 @@ const data = {
   faqs: [
     {
       q: "Is VitalHawks cheaper than ZoomInfo?",
-      a: "We're a different model, so the comparison isn't like-for-like. ZoomInfo prices by quote, based on licences, features and credit usage. We charge per verified contact with no subscription — you spend only on the lists you actually order.",
+      a: "We're a different model, so the comparison isn't like-for-like. ZoomInfo prices by quote, based on licences, features and credit usage. We charge $0.40 per verified lead (down to $0.36 on 10,000 leads), with a direct mobile and work email on each, and no subscription — you spend only on the lists you actually order. To compare, ask ZoomInfo for its cost per usable contact.",
     },
     {
       q: "What do I give up by not using ZoomInfo?",
@@ -53,11 +53,11 @@ const data = {
     },
     {
       q: "How accurate is your data?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list arrives within 48 hours — with sustained delivery of 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

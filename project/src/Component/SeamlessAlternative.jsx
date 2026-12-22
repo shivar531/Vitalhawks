@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Seamless.AI",
   path: "/seamless-ai-alternative",
-  title: "Seamless.AI Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Seamless.AI Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Seamless.AI alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Seamless.AI alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "How much of your team's week goes into cleaning Seamless.AI results before anyone dials? Seamless gives you real-time, self-serve search with a free tier. If you'd rather skip the cleanup, a finished verified list may fit better.",
   fairPlay:
@@ -18,10 +18,10 @@ const data = {
     { label: "Who builds the list", them: "Your team, using search and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See Seamless.AI's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Algorithmic, verified at search time", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant results, then your team cleans them", us: "List in your inbox within 48 hours" },
-    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, hand-verified" },
+    { label: "Accuracy guarantee", them: "See Seamless.AI's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Algorithmic, verified at search time", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant results, then your team cleans them", us: "Up to 2,000 fresh contacts delivered a day" },
+    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, human-verified" },
   ],
   tableNote:
     "Seamless.AI details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
@@ -35,7 +35,7 @@ const data = {
       "It does not list prices, or how credits are charged for emails and phone numbers.",
     ],
     perContact:
-      "Ask for the price per contact with a mobile number in writing, and compare it with $1.25 per checked lead.",
+      "Ask for the price per contact with a mobile number in writing, and compare it with $0.40 per checked lead (down to $0.36 on 10,000 leads).",
   },
   faqs: [
     {
@@ -44,19 +44,19 @@ const data = {
     },
     {
       q: "How is your data different from Seamless.AI's?",
-      a: "Seamless.AI generates contacts on the fly from its database. Our lists are researched per brief and verified by a person, focused on the right decision-makers and direct mobiles. You get a clean list instead of raw search output to sift.",
+      a: "Seamless.AI generates contacts on the fly from its database. Our lists are researched per brief and human-verified, focused on the right decision-makers and direct mobiles. You get a clean list instead of raw search output to sift.",
     },
     {
       q: "Do I need credits?",
-      a: "No. There are no credits and no subscription. You pay per verified contact on the list you asked for, so nothing is wasted on bad records.",
+      a: "No. There are no credits and no subscription. You pay per verified contact on the list you asked for ($0.40 a lead, down to $0.36 on 10,000 leads), so nothing is wasted on bad records.",
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

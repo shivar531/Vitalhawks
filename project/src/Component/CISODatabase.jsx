@@ -18,15 +18,15 @@ const faqs = [
   },
   {
     q: "How much does a CISO list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, in USD. There are no seats, credits or annual contract, and you do not pay extra for the mobile number. You can test 10 free verified leads built to your brief first.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. There are no seats, credits or annual contract, and you do not pay extra for the mobile number. You can test 10 free verified leads built to your brief first.",
   },
   {
     q: "How fast can I get the list?",
-    a: "Send your brief and the custom-built, hand-verified list is in your inbox within 48 hours.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "How accurate is the data?",
-    a: "Every mobile number and work email is checked by hand before delivery, with 95% accuracy at delivery. If more than 5% of the list is wrong, those contacts are replaced free.",
+    a: "Every mobile number and work email is human-verified before delivery. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Is this different from your cybersecurity company database?",
@@ -56,7 +56,7 @@ export default function CISODatabase() {
   useSeo({
     title: "CISO Contact List with Direct Mobiles | VitalHawks",
     description:
-      "CISO, CSO and Head of Security contacts in the US, UK and UAE, built around direct mobile numbers with verified work emails. $1.25 a lead, 10 free.",
+      "CISO, CSO and Head of Security contacts in the US, UK and UAE, built around direct mobile numbers with verified work emails. From ₹24 a lead, 10 free.",
     path: "/ciso-database",
   });
 
@@ -79,7 +79,7 @@ export default function CISODatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          What happens to a cold email sent to the one person whose job is to distrust cold email? Direct mobile numbers and verified work emails of CISOs, CSOs and Heads of Security at the companies you sell to, in the US, UK and UAE. Verified by hand, in your inbox within 48 hours.
+          What happens to a cold email sent to the one person whose job is to distrust cold email? Direct mobile numbers and verified work emails of CISOs, CSOs and Heads of Security at the companies you sell to, in the US, UK and UAE. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -89,9 +89,11 @@ export default function CISODatabase() {
             Information Security and IT security directors, led by their direct
             mobile numbers with work emails alongside, for teams selling
             security products and services into the US, UK and UAE. Every
-            mobile number and work email is checked by hand, with 95% accuracy
-            at delivery. It costs $1.25 per verified lead on the 3,000-lead
-            plan, with no extra charge for mobiles, and you can get 10 verified
+            mobile number and work email is human-verified and backed by a 100%
+            accuracy guarantee: every wrong number is replaced free within 48
+            hours. It costs ₹29 per lead for India contacts and ₹36 (about
+            $0.40) for international contacts, with no extra charge for
+            mobiles, and you can get 10 verified
             leads built to your brief for free first.
           </p>
         </div>
@@ -183,9 +185,9 @@ export default function CISODatabase() {
                 <li>→ Direct mobile number of the security leader</li>
                 <li>→ Verified work email</li>
                 <li>→ Name, job title and company</li>
-                <li>→ Checked by hand before delivery, 95% accuracy at delivery</li>
+                <li>→ Human-verified, 100% accuracy guarantee: wrong numbers replaced free</li>
                 <li>→ US mobiles checked against the National Do Not Call Registry</li>
-                <li>→ $1.25 per lead on the 3,000-lead plan, mobile included</li>
+                <li>→ ₹29 per lead (India) or ₹36, about $0.40 (international), mobile included</li>
               </ul>
             </div>
 
