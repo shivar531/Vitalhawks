@@ -9,11 +9,11 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Swordfish",
   path: "/swordfish-alternative",
-  title: "Swordfish Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Swordfish Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Swordfish AI alternative: direct mobile numbers of decision-makers, checked by a person, with work emails. No seat to run. $1.25 a lead. Test 10 free leads.",
+    "A done-for-you Swordfish AI alternative: direct mobile numbers of decision-makers, human-verified, with work emails. No seat to run. $0.40 a lead. Test 10 free leads.",
   shortAnswer:
-    "If you use Swordfish mainly to get cell phone numbers for a prospect list, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team finds and checks each decision-maker's direct mobile number by hand, and you get a finished list with work emails alongside. Swordfish sells a seat you run lookups from; we deliver the list. It costs $1.25 per verified lead on the 3,000-lead plan, with no seats or credits, wrong mobile numbers are replaced free on paid plans, and you can test 10 free verified leads from your own segment first.",
+    "If you use Swordfish mainly to get cell phone numbers for a prospect list, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team finds each decision-maker's direct mobile number and human-verifies it, and you get a finished list with work emails alongside. Swordfish sells a seat you run lookups from; we deliver the list. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, every list carries a 100% accuracy guarantee with every wrong number replaced free, and you can test 10 free verified leads from your own segment first.",
   heroSub:
     "How many of the cell numbers your reps pulled last month actually reached the person you wanted? Swordfish is built around finding mobile numbers fast. When you need a few thousand of them for one segment, the question shifts from how many lookups you can run to how many numbers connect.",
   fairPlay:
@@ -25,9 +25,9 @@ const data = {
     { label: "Who builds the list", them: "Your reps, lookup by lookup", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Per seat; current plans unlimited within a fair use policy", us: "Per verified contact - no seats, no credits" },
     { label: "Primary workflow", them: "Search and look up contacts in the app", us: "You send a brief; we send a file" },
-    { label: "Accuracy guarantee", them: "See Swordfish's current terms", us: "95% at delivery - wrong mobile numbers replaced free on paid plans" },
-    { label: "Verification", them: "Automated, from its data sources", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant per lookup", us: "List in your inbox within 48 hours" },
+    { label: "Accuracy guarantee", them: "See Swordfish's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Automated, from its data sources", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant per lookup", us: "Up to 2,000 fresh contacts a day (1,000 leads within a day)" },
     { label: "Best suited to", them: "Daily, rep-led prospecting", us: "Bulk lists for one segment, ready to call" },
   ],
   tableNote:
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "How does pricing compare?",
-      a: "Swordfish charges per seat: Unlimited Solo is listed at $99 a month for one person (checked 19 December 2026). We charge $1.25 per verified lead on the 3,000-lead plan, with no seat or subscription, so you pay only for the list you ask for.",
+      a: "Swordfish charges per seat: Unlimited Solo is listed at $99 a month for one person (checked 19 December 2026). We charge $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seat or subscription, so you pay only for the list you ask for.",
     },
     {
       q: "Do you provide cell phone numbers?",
@@ -65,7 +65,7 @@ const data = {
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
   ],
 };

@@ -10,7 +10,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, checked by hand, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How much does a B2B lead list cost?",
-    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom hand-verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs $1.25 per verified lead on the 3,000-lead plan.",
+    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom human-verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on 10,000 India leads.",
   },
   {
     q: "Why is a verified lead more expensive than a bulk list contact?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "What does VitalHawks charge?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. Each list is built to your criteria (industry, company size, country, job titles) for the US, UK or UAE, and every direct mobile number and work email is checked by hand, with 95% accuracy at delivery. No seats and no annual contract.",
+    a: "India contacts: ₹29 per lead for 1,000 leads, ₹26 for 5,000 and ₹24 for 10,000. International contacts (US, UK, UAE, Saudi and anywhere outside India): ₹36 per lead (about $0.40), ₹34 (about $0.38) for 5,000 and ₹32 (about $0.36) for 10,000. Each list is built to your criteria (industry, company size, country, job titles), every direct mobile number and work email is human-verified, and it comes with a 100% accuracy guarantee: every wrong number replaced free. No seats and no annual contract.",
   },
   {
     q: "Can I test the data before paying?",
@@ -82,11 +82,29 @@ const models = [
     fits: "Small one-off lists",
   },
   {
-    model: "Custom hand-verified list (VitalHawks)",
-    pay: "$1.25 per verified lead (3,000-lead plan)",
-    verify: "Every direct mobile and work email checked by hand before delivery",
+    model: "Custom human-verified list (VitalHawks)",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
+    verify: "Every direct mobile and work email human-verified before delivery",
     own: "The file, no seats or contract",
     fits: "One market done well, ready to send",
+  },
+];
+
+const packs = [
+  {
+    pack: "1,000 leads",
+    india: "₹29 a lead (₹29,000)",
+    intl: "₹36 a lead (about $0.40)",
+  },
+  {
+    pack: "5,000 leads",
+    india: "₹26 a lead (₹1,30,000, save ₹15,000)",
+    intl: "₹34 a lead (about $0.38)",
+  },
+  {
+    pack: "10,000 leads",
+    india: "₹24 a lead (₹2,40,000, save ₹50,000)",
+    intl: "₹32 a lead (about $0.36)",
   },
 ];
 
@@ -103,7 +121,7 @@ export default function B2BLeadListPricing() {
   useSeo({
     title: "B2B Lead List Pricing: What a Verified Direct Mobile Costs | VitalHawks",
     description:
-      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: $1.25 per lead with a hand-verified direct mobile and work email. 10 free.",
+      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: from ₹24 a lead with a human-verified direct mobile and work email. 10 free.",
     path: "/b2b-lead-list-pricing",
   });
 
@@ -136,8 +154,7 @@ export default function B2BLeadListPricing() {
             bulk download to several dollars per contact once you add seats,
             credits and clean-up. What matters is the cost per contact you can
             actually send to. At VitalHawks, a custom list built to your criteria
-            for the US, UK or UAE costs <strong>$1.25 per verified lead</strong>{" "}
-            on the 3,000-lead plan. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
+            costs <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong> such as the US, UK or UAE, down to ₹24 a lead on bigger packs. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all human-verified, with a 100% accuracy guarantee: every wrong number replaced free. Up to 2,000 fresh contacts are delivered a day, and US mobiles are checked against the National Do Not Call Registry.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <Link
@@ -248,17 +265,54 @@ export default function B2BLeadListPricing() {
         </p>
       </section>
 
-      {/* What $1.25 covers */}
+      {/* VitalHawks pack ladder */}
       <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          What $1.25 per lead covers at VitalHawks
+          VitalHawks prices per lead, by pack size
+        </h2>
+        <p className="text-gray-300 leading-relaxed mb-6">
+          Every lead is a direct mobile number plus a verified work email. You
+          pay one price per lead, set by where the contacts are and how many you
+          order.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-white/10">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-white/5 text-gray-300">
+              <tr>
+                <th className="p-4">Pack</th>
+                <th className="p-4">India contacts</th>
+                <th className="p-4">International contacts</th>
+              </tr>
+            </thead>
+            <tbody>
+              {packs.map((p) => (
+                <tr key={p.pack} className="border-t border-white/10 text-gray-300">
+                  <td className="p-4 font-medium text-white">{p.pack}</td>
+                  <td className="p-4">{p.india}</td>
+                  <td className="p-4">{p.intl}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-400 text-sm mt-4">
+          International means the US, UK, UAE, Saudi Arabia and anywhere outside
+          India. Dollar figures use ₹90 = $1.
+        </p>
+      </section>
+
+      {/* What the price covers */}
+      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
+          What the per-lead price covers at VitalHawks
         </h2>
         <ul className="space-y-3 text-gray-300">
           <li>• A list built from scratch to your industry, company size, country and job titles</li>
           <li>• Buyers in the US, UK or UAE</li>
-          <li>• Every direct mobile and work email checked by hand before delivery, 95% accuracy at delivery</li>
+          <li>• Every direct mobile and work email human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free</li>
           <li>• No seats, no credits, no annual contract; you keep the file</li>
-          <li>• 3,000-lead plan, with 10 free verified leads first so you can judge the data</li>
+          <li>• Up to 2,000 fresh contacts delivered a day, researched for your order, not pulled from an old database</li>
+          <li>• 10 free verified leads first so you can judge the data</li>
         </ul>
       </section>
 

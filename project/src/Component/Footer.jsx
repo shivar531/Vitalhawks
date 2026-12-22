@@ -53,7 +53,7 @@ const seoSections = [
       { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
       { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
-      { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
+      { name: "Our 100% accuracy guarantee", path: "/verified-email-accuracy" },
       { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
       { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
       { name: "UK B2B lead lists", path: "/b2b-data-uk" },
@@ -64,7 +64,7 @@ const seoSections = [
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
-      { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+      { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
       { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },
     ],
   },
@@ -117,7 +117,7 @@ export default function Footer() {
             </Link>
             <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
               Verified decision-maker contact data — direct mobiles and work
-              emails, delivered in 48 hours.
+              emails, up to 2,000 fresh contacts delivered a day.
             </p>
           </div>
 

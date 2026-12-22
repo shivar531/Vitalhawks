@@ -19,16 +19,16 @@ const faqs = [
     a: "Not every tool does this, but several price phone numbers higher. On their own pricing pages, checked on 12 December 2026, Lusha charges 5 credits for a phone reveal against 1 for an email, and RocketReach includes phone numbers only on its + Phone plans.",
   },
   {
-    q: "Is a hand-verified list better than a database tool?",
-    a: "It is a different trade. A database gives your team access to search whenever they like. A hand-verified list gives you a finished file where a person has checked each direct mobile and work email. If your reps would rather call than search, a list usually saves them hours. If they need to look people up all day, a database fits better.",
+    q: "Is a human-verified list better than a database tool?",
+    a: "It is a different trade. A database gives your team access to search whenever they like. A human-verified list gives you a finished file where a person has checked each direct mobile and work email. If your reps would rather call than search, a list usually saves them hours. If they need to look people up all day, a database fits better.",
   },
   {
     q: "How much does a verified direct mobile cost with VitalHawks?",
-    a: "$1.25 per lead on the 3,000-lead plan, with the direct mobile number and work email included. There are no seats or credits, and you can test 10 free verified leads first.",
+    a: "$0.40 per verified lead, down to $0.36 on 10,000 leads, with the direct mobile number and work email included. There are no seats or credits, and you can test 10 free verified leads first.",
   },
   {
     q: "What happens if a mobile number is wrong?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours.",
   },
   {
     q: "Which countries do you cover?",
@@ -42,8 +42,8 @@ export default function MobileNumberProvidersCompared() {
       path="/mobile-number-providers-compared"
       eyebrow="Mobile number providers compared"
       h1="Where should you buy direct mobile numbers?"
-      h1Accent="Six data tools and a hand-verified list, side by side"
-      shortAnswer="Most mobile number providers are self-serve databases: you pay per user or per credit, and phone numbers often cost more credits than emails or sit on higher plans. A hand-verified custom list works the other way round: you describe who you sell to, a person finds and checks each direct mobile, and you pay per lead. Which one suits you depends on whether your team wants to search a platform every day or wants finished lists to call."
+      h1Accent="Six data tools and a human-verified list, side by side"
+      shortAnswer="Most mobile number providers are self-serve databases: you pay per user or per credit, and phone numbers often cost more credits than emails or sit on higher plans. A human-verified custom list works the other way round: you describe who you sell to, a person finds and checks each direct mobile, and you pay per lead. Which one suits you depends on whether your team wants to search a platform every day or wants finished lists to call."
       sections={[
         {
           h2: "Does this sound familiar?",
@@ -64,7 +64,7 @@ export default function MobileNumberProvidersCompared() {
               ["Kaspr", "Per user, from $49 a month", "Capped at 100 phone credits a month on Starter, 200 on Business", "Your team looks people up"],
               ["UpLead", "From $74 a month billed yearly, 170 credits", "1 credit unlocks a contact, phone included", "Your team searches the database"],
               ["RocketReach", "From $33 a month billed yearly", "Only on + Phone plans, from $75 a month billed yearly", "Your team runs each lookup"],
-              ["VitalHawks", "$1.25 per lead on the 3,000-lead plan", "A direct mobile on every lead, checked by hand", "We build the list to your brief"],
+              ["VitalHawks", "$0.40 per lead, down to $0.36 on 10,000", "A direct mobile on every lead, human-verified", "We build the list to your brief"],
             ],
           },
           paras: [
@@ -99,7 +99,7 @@ export default function MobileNumberProvidersCompared() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is checked by hand before delivery, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
@@ -114,7 +114,7 @@ export default function MobileNumberProvidersCompared() {
       related={[
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
-        { name: "Waterfall enrichment vs hand-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+        { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
         { name: "Swordfish alternative", path: "/swordfish-alternative" },
       ]}

@@ -88,7 +88,7 @@ export default function Testimonials() {
   useSeo({
     title: "Clients & Testimonials | VitalHawks",
     description:
-      "The B2B teams that use VitalHawks and what they say about the data: hand-verified direct mobiles and work emails, built to their exact target.",
+      "The B2B teams that use VitalHawks and what they say about the data: human-verified direct mobiles and work emails, built to their exact target.",
     path: "/testimonials",
   });
 
@@ -117,9 +117,8 @@ export default function Testimonials() {
         </p>
 
         <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
-          Our clients buy custom, hand-verified B2B lead lists with a direct
-          mobile number and work email for each decision-maker, at $1.25 per
-          lead on the 3,000-lead plan. Most start with 10 free leads to check
+          Our clients buy custom, human-verified B2B lead lists with a direct
+          mobile number and work email for each decision-maker, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Most start with 10 free leads to check
           the data for themselves.
         </p>
 
@@ -241,21 +240,19 @@ export default function Testimonials() {
 
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                48 hours
+                2,000 a day
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Send your brief today, and start calling within 48 hours. 500–600
-                verified contacts a day when you need volume.
+                Send your brief today and get up to 2,000 fresh contacts a day: 1,000 leads within a day, 10,000 in about 5 days. Researched fresh for your order.
               </p>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                95% accuracy
+                100% accuracy guarantee
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Every list is 95% accurate — and if more than 5% is wrong, we
-                replace those contacts free. In writing, on every order.
+                Every wrong number is replaced free within 48 hours. In writing, on every order.
               </p>
             </div>
           </div>
@@ -270,7 +267,7 @@ export default function Testimonials() {
           </h2>
           <p className="text-gray-400 max-w-2xl mb-8">
             Telecom, media, finance, real estate, SaaS, scientific instruments
-            and education: 7+ industries, with 95% accuracy at delivery.
+            and education: 7+ industries, all backed by our 100% accuracy guarantee.
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
