@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "How much does a custom B2B lead list cost at VitalHawks?",
-    a: "VitalHawks charges $1.25 per lead on the 3,000-lead plan. Each lead has the decision-maker's name, title and company, a direct mobile number checked by hand and a verified work email. There are no seats or credits.",
+    a: "VitalHawks charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs. Each lead has the decision-maker's name, title and company, a human-verified direct mobile number and a verified work email. There are no seats or credits.",
   },
   {
     q: "How can I tell if a lead list is worth it before I pay?",
@@ -91,7 +91,7 @@ export default function IsBuyingLeadListWorthIt() {
               ["Phone numbers", "Often switchboards or desk lines", "As good as your sources", "Direct mobiles of the decision-makers at VitalHawks"],
               ["Who checks each contact", "Ask the seller", "Your team", "The provider, before delivery"],
               ["Your team's time", "Low to buy, high to clean", "High", "Low"],
-              ["Cost", "Per record or per file", "Tools plus hours", "Per lead ($1.25 at VitalHawks on 3,000 leads)"],
+              ["Cost", "Per record or per file", "Tools plus hours", "Per lead (₹29, or ₹36 / about $0.40 international, at VitalHawks)"],
               ["Can you test first?", "Sometimes", "Not needed", "Yes: 10 free leads at VitalHawks"],
             ],
           },
@@ -117,7 +117,7 @@ export default function IsBuyingLeadListWorthIt() {
           ],
           links: [
             { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
-            { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
+            { name: "Our 100% accuracy guarantee", path: "/verified-email-accuracy" },
           ],
         },
         {
@@ -135,8 +135,8 @@ export default function IsBuyingLeadListWorthIt() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks is a mobile-number focused company. We build custom B2B lead lists around the direct mobile numbers of decision-makers, with a verified work email alongside, for teams selling into the US, UK and UAE. Each lead has the person's name, title and company, a direct mobile and a work email. Mobiles are checked by hand before delivery, accuracy is 95% at delivery, and wrong mobiles are replaced free on paid plans. US mobiles are checked against the National Do Not Call Registry and UK mobiles against TPS and CTPS.",
-            "It costs $1.25 per lead on the 3,000-lead plan, with no seats or credits. If you are not sure a bought list is worth it, do not take our word for it: ask for 10 free verified leads built to your brief, call them, and judge for yourself.",
+            "VitalHawks is a mobile-number focused company. We build custom B2B lead lists around the direct mobile numbers of decision-makers, with a verified work email alongside, for teams selling into the US, UK and UAE. Each lead has the person's name, title and company, a direct mobile and a work email. Every mobile and work email is human-verified before delivery, and every list carries a 100% accuracy guarantee: any wrong number is replaced free within 48 hours. US mobiles are checked against the National Do Not Call Registry and UK mobiles against TPS and CTPS.",
+            "It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs, with no seats or credits. If you are not sure a bought list is worth it, do not take our word for it: ask for 10 free verified leads built to your brief, call them, and judge for yourself.",
           ],
           links: [
             { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
