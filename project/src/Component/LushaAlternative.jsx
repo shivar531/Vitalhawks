@@ -52,8 +52,8 @@ const data = {
       a: "Yes — direct mobile numbers plus verified work emails on every contact, as standard. Not a separate cost or a premium tier.",
     },
     {
-      q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
+      q: "How accurate is the data?",
+      a: "We guarantee 95% accuracy at delivery. Every contact, with its direct mobile number and work email, is researched and checked by a person on our team before the list is sent, not matched automatically by a tool. You can judge the accuracy yourself first: ask for 10 free verified leads from your own segment.",
     },
     {
       q: "Can you handle large volumes?",

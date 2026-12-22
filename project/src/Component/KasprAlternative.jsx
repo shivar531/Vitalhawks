@@ -41,7 +41,7 @@ const data = {
   faqs: [
     {
       q: "Is VitalHawks a replacement for Kaspr?",
-      a: "For different jobs. Kaspr reveals contacts as you browse LinkedIn, one at a time. VitalHawks builds the entire verified list for you from a brief. Teams that need volume without the manual clicking use us instead.",
+      a: "For building whole prospect lists, yes; for one-by-one LinkedIn reveals, no. Kaspr reveals contacts as you browse LinkedIn, one at a time. VitalHawks builds the entire verified list for you from a brief. Teams that need volume without the manual clicking use us instead.",
     },
     {
       q: "How is your data different from Kaspr's?",
@@ -52,8 +52,8 @@ const data = {
       a: "No. That's the point of a done-for-you service — you send a brief, we build and verify the list. There's no extension to install and no per-profile work.",
     },
     {
-      q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry, and UK mobiles against TPS and CTPS, before delivery.",
+      q: "How accurate is the data?",
+      a: "We guarantee 95% accuracy at delivery. Every contact, with its direct mobile number and work email, is researched and checked by a person on our team before the list is sent, not matched automatically by a tool. You can judge the accuracy yourself first: ask for 10 free verified leads from your own segment.",
     },
     {
       q: "How fast is delivery?",
