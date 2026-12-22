@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: "How does VitalHawks pricing compare with Apollo?",
-    a: "They are different products. Apollo is a platform where your team searches and reveals contacts with credits. VitalHawks builds one finished list to your brief, built around direct mobile numbers of decision-makers with verified work emails alongside, checked by hand. It costs $1.25 per lead on the 3,000-lead plan, with no seats or credits, and you keep the file.",
+    a: "They are different products. Apollo is a platform where your team searches and reveals contacts with credits. VitalHawks builds one finished list to your brief, built around direct mobile numbers of decision-makers with verified work emails alongside, human-verified. It costs ₹36 (about $0.40) per lead for international contacts and ₹29 for India contacts, with no seats or credits, and you keep the file.",
   },
   {
     q: "Can I test VitalHawks before paying?",
@@ -64,7 +64,7 @@ export default function ApolloPricing() {
       h1="How much does Apollo cost?"
       h1Accent="Plans, credits, and what a mobile number uses"
       shortAnswer={`Apollo's own September 2026 plan table lists Free ($0), Basic ($49 per user per month), Professional ($79) and Organization ($119, 3-user minimum), all billed annually, with 30,000 to 72,000 credits a year. A person with a mobile number uses up to 9 credits: 1 for the email and up to 8 more for the mobile. Unused credits expire each cycle. Apollo's live pricing page now names the paid tiers Basic, Professional and Custom, so confirm the current price there before you buy.`}
-      offerLine="If what you need is decision-makers to call for one campaign rather than a platform for the year, there is another way to buy. VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Every mobile and email is checked by hand, accuracy is 95% at delivery, and the price is $1.25 per lead on the 3,000-lead plan."
+      offerLine="If what you need is decision-makers to call for one campaign rather than a platform for the year, there is another way to buy. VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Every mobile and email is human-verified, every list carries a 100% accuracy guarantee with wrong mobiles replaced free, and the price is ₹36 (about $0.40) per lead for international contacts and ₹29 for India contacts."
       sections={[
         {
           h2: "Does this sound familiar?",
@@ -128,7 +128,7 @@ export default function ApolloPricing() {
             head: ["", "Apollo (per its own pages)", "VitalHawks custom list"],
             rows: [
               ["What you buy", "A platform: database, sequences, integrations", "A finished list built to your brief"],
-              ["Price", "From $49 per user per month, billed annually (Basic)", "$1.25 per lead on the 3,000-lead plan"],
+              ["Price", "From $49 per user per month, billed annually (Basic)", "₹36 (about $0.40) per lead international, ₹29 India; from 1,000 leads"],
               ["How you pay", "Credits per user, pooled across the team", "Per lead, one order at a time"],
               ["Mobile numbers", "Up to 8 extra credits each, when the database has one", "Built around direct mobile numbers, each checked by hand"],
               ["Who builds the list", "Your team, inside the platform", "Our research team, from your brief"],
@@ -137,7 +137,7 @@ export default function ApolloPricing() {
             ],
           },
           paras: [
-            "To keep this honest: a 3,000-lead order with VitalHawks is $3,750, which is more than a year of Apollo Basic for one user. The difference is what you get for it. One is credits your team spends to find and check contacts; the other is 3,000 contacts already found, each with a direct mobile number checked by hand.",
+            "To compare fairly: a 1,000-lead order of international contacts with VitalHawks is about $400 (₹36 a lead), a one-off cost rather than a yearly seat. The difference is also what you get for it. One is credits your team spends to find and check contacts; the other is 1,000 contacts already found, each with a direct mobile number that has been human-verified.",
           ],
         },
         {
