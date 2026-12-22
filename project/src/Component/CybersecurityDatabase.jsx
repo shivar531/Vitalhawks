@@ -164,7 +164,7 @@ export default function CybersecurityDatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">Built for scale</p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
@@ -177,7 +177,7 @@ export default function CybersecurityDatabase() {
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
+              <p className="text-xs text-gray-500 mt-1">a day for a marketplace, 3 weeks straight</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">100%</p>

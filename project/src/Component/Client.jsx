@@ -15,7 +15,6 @@ import logoMoneyview from "./photos/moneyviewlogo.png";
 import logoGallabox from "./photos/gallaboxlogo.png";
 import logoCordiso from "./photos/cordisologo.png";
 import logoPre6 from "./photos/pre6logo.png";
-import logoVirtuBox from "./photos/virtuboxlogo.png";
 import logoCloudCache from "./photos/cloudcachelogo.png";
 import logoProkraya from "./photos/prokrayalogo.png";
 
@@ -46,7 +45,6 @@ export default function Clients() {
     { name: "Gallabox", logo: logoGallabox },
     { name: "Cordiso", logo: logoCordiso },
     { name: "Pre6", logo: logoPre6 },
-    { name: "VirtuBox", logo: logoVirtuBox },
     { name: "CloudCache Consulting", logo: logoCloudCache },
     { name: "Prokraya", logo: logoProkraya },
     { name: "Finfinity", logo: logoFinfinity },
@@ -191,13 +189,13 @@ export default function Clients() {
           </div>
           <div>
             <h2 className="text-4xl font-semibold">
-              95<span className="text-purple-500">%</span>
+              100<span className="text-purple-500">%</span>
             </h2>
-            <p className="text-gray-500 mt-2 text-sm">Data accuracy</p>
+            <p className="text-gray-500 mt-2 text-sm">Accuracy guarantee</p>
           </div>
           <div>
-            <h2 className="text-4xl font-semibold">48h</h2>
-            <p className="text-gray-500 mt-2 text-sm">Brief to verified list</p>
+            <h2 className="text-4xl font-semibold">2,000</h2>
+            <p className="text-gray-500 mt-2 text-sm">Fresh contacts delivered a day</p>
           </div>
         </div>
       </section>
