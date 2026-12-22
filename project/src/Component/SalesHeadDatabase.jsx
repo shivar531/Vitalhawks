@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a sales head contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no credits and no annual contract: you pay per verified lead and keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no credits and no annual contract: you pay per verified lead and keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -60,9 +60,9 @@ const related = [
 export default function SalesHeadDatabase() {
   // FAQPage schema is rendered inline below (not via useSeo) so it is in the prerendered HTML.
   useSeo({
-    title: "Sales Head Database | Direct Mobiles of VPs of Sales & CROs at $1.25",
+    title: "Sales Head Database | Direct Mobiles of VPs of Sales & CROs",
     description:
-      "Direct mobile numbers of sales heads, VPs of Sales and CROs in the US, UK and UAE, hand-verified with work emails. US mobiles DNC-checked. $1.25 a lead, 10 free.",
+      "Direct mobile numbers of sales heads, VPs of Sales and CROs in the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead.",
     path: "/sales-head-database",
   });
 
@@ -85,13 +85,13 @@ export default function SalesHeadDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Verified by hand, in your inbox within 48 hours.
+          What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/10 p-5 text-left">
           <p className="text-xs tracking-[0.2em] text-purple-300 uppercase mb-2">Short answer</p>
           <p className="text-gray-200 text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery, at $1.25 per verified lead on the 3,000-lead plan. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Get 10 free verified leads built to your ICP first and judge them yourself.
+            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into the US, UK and UAE. Every mobile number and work email is human-verified, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
           </p>
         </div>
 
@@ -183,7 +183,7 @@ export default function SalesHeadDatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of sales leaders or sustained delivery across an entire industry, the process is the same.
@@ -195,12 +195,12 @@ export default function SalesHeadDatabase() {
               <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — wrong mobiles replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">Human</p>
