@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a CEO contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -59,9 +59,9 @@ const related = [
 
 export default function CEODatabase() {
   useSeo({
-    title: "CEO Database | Direct Mobiles of Founders & CEOs at $1.25",
+    title: "CEO Database | Direct Mobiles of Founders & CEOs from ₹24",
     description:
-      "Direct mobile numbers of CEOs and founders in the US, UK and UAE, hand-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. $1.25 a lead.",
+      "Direct mobiles of CEOs and founders in the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24 a lead.",
     path: "/ceo-database",
   });
 
@@ -85,14 +85,14 @@ export default function CEODatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          When your reps call a founder, how often do they get the founder, and how often an assistant or a dead line? Direct mobile numbers and verified work emails of CEOs, founders, and managing directors — filtered by industry, company size, and geography. Verified by hand, in your inbox within 48 hours.
+          When your reps call a founder, how often do they get the founder, and how often an assistant or a dead line? Direct mobile numbers and verified work emails of CEOs, founders, and managing directors — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
           <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
           <p className="text-gray-300 text-sm leading-relaxed">
             VitalHawks builds custom lists of CEOs, founders and managing
-            directors, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan,
+            directors, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
             and you can get 10 verified leads built to your brief for free first.
           </p>
         </div>
@@ -145,7 +145,7 @@ export default function CEODatabase() {
                 Owner-run, not listed
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                The mid-market is full of profitable owner-run companies that big databases barely cover. Those are exactly the ones we research by hand.
+                The mid-market is full of profitable owner-run companies that big databases barely cover. Those are exactly the ones our researchers dig into.
               </p>
             </div>
           </div>
@@ -202,7 +202,7 @@ export default function CEODatabase() {
           </h2>
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of founders or sustained delivery across an entire market, the process is the same.
@@ -216,17 +216,17 @@ export default function CEODatabase() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — wrong mobiles replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+                2,000
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+                fresh contacts delivered a day
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">

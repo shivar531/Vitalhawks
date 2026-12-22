@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "UpLead",
   path: "/uplead-alternative",
-  title: "UpLead Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "UpLead Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you UpLead alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you UpLead alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are you paying for a subscription when what you need is one good list? UpLead is a clean, self-serve tool with real-time email verification. If you'd rather get a finished verified list, a done-for-you service may fit better.",
   fairPlay:
@@ -18,10 +18,10 @@ const data = {
     { label: "Who builds the list", them: "Your team, using filters and credits", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Free trial to test", us: "Free sample list before you order" },
-    { label: "Accuracy guarantee", them: "See UpLead's current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Real-time email verification at export", us: "Checked by a person before every delivery" },
-    { label: "Turnaround", them: "Instant export, then your team refines it", us: "List in your inbox within 48 hours" },
-    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, hand-verified" },
+    { label: "Accuracy guarantee", them: "See UpLead's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Real-time email verification at export", us: "Human-verified before every delivery" },
+    { label: "Turnaround", them: "Instant export, then your team refines it", us: "Up to 2,000 fresh contacts delivered a day" },
+    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, human-verified" },
   ],
   tableNote:
     "UpLead details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
@@ -45,19 +45,19 @@ const data = {
     },
     {
       q: "How is your data different from UpLead's?",
-      a: "UpLead verifies emails in real time as you export. Our lists are researched per brief and verified by hand, focused on the right decision-makers and direct mobile numbers, and delivered ready to use.",
+      a: "UpLead verifies emails in real time as you export. Our lists are researched per brief and human-verified, focused on the right decision-makers and direct mobile numbers, and delivered ready to use.",
     },
     {
       q: "Do I need a subscription?",
-      a: "No. There's no subscription and no credits. You pay per verified contact on the list you asked for.",
+      a: "No. There's no subscription and no credits. You pay per verified contact on the list you asked for: $0.40 a lead, down to $0.36 on 10,000 leads.",
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

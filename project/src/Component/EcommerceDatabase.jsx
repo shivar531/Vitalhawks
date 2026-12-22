@@ -5,11 +5,11 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "Is buying an ecommerce email list a bad idea?",
-    a: "Buying a bulk, unverified ecommerce file usually is: you don't know how old it is, many rows are generic inboxes like info@ or support@, and a high bounce rate can hurt your sending domain. A custom list built to your criteria and checked by hand is different, but you should still test it. Ask any seller for a free sample, run the emails through your own verifier, dial a few mobiles and spot-check the people on LinkedIn before you buy.",
+    a: "Buying a bulk, unverified ecommerce file usually is: you don't know how old it is, many rows are generic inboxes like info@ or support@, and a high bounce rate can hurt your sending domain. A custom list built to your criteria and human-verified is different, but you should still test it. Ask any seller for a free sample, run the emails through your own verifier, dial a few mobiles and spot-check the people on LinkedIn before you buy.",
   },
   {
     q: "How much does an ecommerce contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. Every contact is researched and checked by hand, not exported from a stale database. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
 ];
 
@@ -52,7 +52,7 @@ const compareRows = [
   {
     label: "Who checks it",
     bulk: "Usually nobody after export; age of the data is often unknown",
-    custom: "Every mobile and work email checked by hand before delivery",
+    custom: "Every mobile and work email human-verified before delivery",
   },
   {
     label: "Filters",
@@ -62,7 +62,7 @@ const compareRows = [
   {
     label: "Price model",
     bulk: "Low flat price for a big file",
-    custom: "$1.25 per verified lead on the 3,000-lead plan",
+    custom: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts",
   },
   {
     label: "Wrong numbers",
@@ -89,7 +89,7 @@ export default function EcommerceDatabase() {
   useSeo({
     title: "Ecommerce & D2C Brands Database | Direct Mobiles of Founders",
     description:
-      "Direct mobile numbers of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
+      "Direct mobile numbers of founders and heads of ecommerce and growth at US, UK and UAE online and D2C brands, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
     path: "/ecommerce-database",
   });
 
@@ -114,8 +114,7 @@ export default function EcommerceDatabase() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           Are you reaching the person who runs the store, or the support inbox? Direct mobile numbers and verified work emails of founders, heads of
           ecommerce, growth and operations at online stores and D2C brands,
-          filtered by category, store platform, size and country. Checked by
-          hand, not pulled from a bulk file.
+          filtered by category, store platform, size and country. Human-verified, not pulled from a bulk file.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -125,10 +124,9 @@ export default function EcommerceDatabase() {
             (founders, heads of ecommerce, growth, marketplace and fulfilment,
             and CMOs), led by their direct mobile numbers, for sales teams
             selling into the US, UK and UAE. Every mobile number and work email
-            is checked by hand, with 95% accuracy at delivery. Wrong mobile
-            numbers are replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs $1.25 per
-            verified lead on the 3,000-lead plan, and you can get 10 verified
+            is human-verified, with a 100% accuracy guarantee: every wrong
+            number is replaced free on paid plans, and US mobiles are checked
+            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
           </p>
         </div>

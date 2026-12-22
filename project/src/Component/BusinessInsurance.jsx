@@ -14,15 +14,15 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects if you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by hand before it reaches you — not exported from a stale database. We guarantee 95% accuracy: if more than 5% of your list is wrong, we replace those contacts free.",
+    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Can you handle sustained, high-volume delivery?",
-    a: "Yes. We have delivered 500–600 hand-verified contacts every working day for three consecutive weeks for a leading marketplace, with no drop in accuracy from the first batch to the last.",
+    a: "Yes. We have delivered 500–600 human-verified contacts every working day for three consecutive weeks for a leading marketplace, with no drop in accuracy from the first batch to the last.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -44,7 +44,7 @@ export default function BusinessInsurance() {
   useSeo({
     title: "B2B Contact Data for Insurance Companies | VitalHawks",
     description:
-      "Verified contact lists for insurance sales teams — direct mobiles and work emails of decision-makers at insurers, brokers and InsurTech. 95% accuracy.",
+      "Verified contact lists for insurance sales teams — direct mobiles and work emails of decision-makers at insurers, brokers and InsurTech. 100% accuracy guarantee, from ₹24 a lead.",
     path: "/insurance-contact-data",
   });
 
@@ -71,7 +71,7 @@ export default function BusinessInsurance() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How many of the insurance contacts you bought last year still reach the person who buys? Direct mobile numbers and verified work emails of decision-makers at
           insurers, brokers, agencies, and InsurTech firms. Built to your ICP,
-          verified by hand, in your inbox within 48 hours.
+          human-verified, up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -80,10 +80,9 @@ export default function BusinessInsurance() {
             VitalHawks builds custom lists of insurance decision-makers (heads of sales, distribution, partnerships, underwriting and claims, and founders) at insurers, brokers, insurtechs and MGAs, led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into the US, UK and UAE. Every mobile number and work email is
-            checked by hand, with 95% accuracy at delivery. Wrong mobile
-            numbers are replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs $1.25 per
-            verified lead on the 3,000-lead plan, and you can get 10 verified
+            human-verified, with a 100% accuracy guarantee: every wrong
+            number is replaced free on paid plans, and US mobiles are checked
+            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
           </p>
         </div>
@@ -110,7 +109,7 @@ export default function BusinessInsurance() {
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             A leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
-            clean data. We delivered 500–600 hand-verified contacts every
+            clean data. We delivered 500–600 human-verified contacts every
             working day for three consecutive weeks — direct mobile numbers and
             work emails, checked by our team before every batch went out. No
             drop in accuracy from day one to day twenty-one.
@@ -128,9 +127,9 @@ export default function BusinessInsurance() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy — or replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -213,20 +212,20 @@ export default function BusinessInsurance() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                48 hours
+                2,000 a day
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Send your brief today, and start calling within 48 hours. No waiting
-                a week for a list.
+                Every list is researched fresh for your order, up to 2,000 contacts
+                a day. 1,000 leads arrive within a day.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6">
               <p className="text-xl font-semibold text-purple-300 mb-2">
-                95% or free
+                100% guarantee
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                If more than 5% of your list is wrong, we replace those contacts
-                free. In writing, on every order.
+                Every wrong number is replaced free within 48 hours. In writing,
+                on every order.
               </p>
             </div>
           </div>

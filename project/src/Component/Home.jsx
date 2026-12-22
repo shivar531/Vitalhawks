@@ -30,7 +30,7 @@ const industries = [
 const HOME_FAQS = [
   {
     q: "What does VitalHawks sell?",
-    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, checked by hand.",
+    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, human-verified.",
   },
   {
     q: "Which markets do you cover?",
@@ -38,11 +38,11 @@ const HOME_FAQS = [
   },
   {
     q: "How much does it cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. Larger plans cost less per lead.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Larger packs cost less per lead.",
   },
   {
     q: "How accurate is the data?",
-    a: "Lists are 95% accurate at delivery, and every wrong mobile number is replaced free on paid plans.",
+    a: "Every list comes with a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans.",
   },
   {
     q: "Can I try it before paying?",
@@ -111,15 +111,13 @@ export default function Hero() {
           <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
             It sounds like your reps are good at selling and are stuck doing
             research instead. We build verified lists of direct mobile numbers
-            and emails around the exact people you sell to, and deliver them in
-            48 hours, so those hours go back into real conversations.
+            and emails around the exact people you sell to, and deliver up to 2,000 fresh contacts a day, so those hours go back into real conversations.
           </p>
 
           <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
-            VitalHawks builds custom, hand-verified B2B lead lists for sales
+            VitalHawks builds custom, human-verified B2B lead lists for sales
             teams selling into the US, UK and UAE. Every lead has a direct
-            mobile number and a verified work email, at $1.25 per lead on the
-            3,000-lead plan, and you can test 10 free leads first.
+            mobile number and a verified work email, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.
           </p>
 
           {/* Buttons */}
@@ -170,10 +168,10 @@ export default function Hero() {
             </div>
 
             <div>
-              <h2 className="text-4xl font-semibold">48h</h2>
+              <h2 className="text-4xl font-semibold">2,000</h2>
 
               <p className="text-gray-500 mt-2 text-sm">
-                From brief to verified list
+                Fresh contacts delivered a day
               </p>
             </div>
           </div>
@@ -269,8 +267,7 @@ export default function Hero() {
             </div>
 
             <p className="text-sm text-gray-500 mt-6">
-              Every contact is human-verified. 95% accurate at delivery — every
-              wrong mobile number replaced free.
+              Every contact is human-verified. 100% accuracy guarantee — every wrong mobile number replaced free.
             </p>
           </div>
 

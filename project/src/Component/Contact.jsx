@@ -8,7 +8,7 @@ export default function ContactPage() {
   useSeo({
     title: "Contact VitalHawks | Get a Verified Sample List",
     description:
-      "Tell us who you need to reach and get a verified B2B contact list within 48 hours. Email info@vitalhawks.com or book a call.",
+      "Tell us who you need to reach and get verified B2B contacts, up to 2,000 fresh a day. Email info@vitalhawks.com or book a call.",
     path: "/Contact",
   });
 
@@ -146,13 +146,12 @@ export default function ContactPage() {
             <p className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10 max-w-md">
               What's getting in the way of reaching the people you sell to?
               Tell us who you need to reach. We'll build a verified list of
-              direct mobile numbers and emails — delivered within 48 hours.
+              direct mobile numbers and emails — up to 2,000 fresh contacts delivered a day.
             </p>
 
             <p className="text-gray-300 text-base mb-6 lg:mb-10 max-w-md">
-              VitalHawks builds custom, hand-verified B2B lead lists for teams
-              selling into the US, UK and UAE, at $1.25 per lead on the
-              3,000-lead plan. Not ready to order? Start with{" "}
+              VitalHawks builds custom, human-verified B2B lead lists for teams
+              selling into the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Not ready to order? Start with{" "}
               <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
                 10 free verified leads
               </Link>
@@ -196,8 +195,8 @@ export default function ContactPage() {
             <div className="grid grid-cols-3 gap-4">
               {[
                 { value: "<4h", label: "Avg response" },
-                { value: "48h", label: "Delivery time" },
-                { value: "95%", label: "Accuracy" },
+                { value: "2,000", label: "Fresh contacts a day" },
+                { value: "100%", label: "Accuracy guarantee" },
               ].map((item, i) => (
                 <div
                   key={i}
@@ -333,26 +332,17 @@ export default function ContactPage() {
                   className={`w-full p-3 rounded-xl bg-[#11111a] text-gray-300 outline-none border ${errors.size ? "border-red-500/60" : "border-white/10"}`}
                 >
                   <option value="">List size needed</option>
-                  <option value="Starter — 3,000 leads · $3,750">
-                    Starter — 3,000 leads · $3,750
+                  <option value="1,000 leads · ₹29/lead India, ₹36 international">
+                    1,000 leads · ₹29/lead India, ₹36 international
                   </option>
-                  <option value="Growth — 5,000 leads · $6,000">
-                    Growth — 5,000 leads · $6,000
+                  <option value="5,000 leads · ₹26/lead India, ₹34 international">
+                    5,000 leads · ₹26/lead India, ₹34 international
                   </option>
-                  <option value="Advanced — 7,000 leads · $8,050">
-                    Advanced — 7,000 leads · $8,050
+                  <option value="10,000 leads · ₹24/lead India, ₹32 international">
+                    10,000 leads · ₹24/lead India, ₹32 international
                   </option>
-                  <option value="Pro — 10,000 leads · $11,000">
-                    Pro — 10,000 leads · $11,000
-                  </option>
-                  <option value="Scale — 15,000 leads · $15,750">
-                    Scale — 15,000 leads · $15,750
-                  </option>
-                  <option value="Enterprise — 20,000 leads · $20,000">
-                    Enterprise — 20,000 leads · $20,000
-                  </option>
-                  <option value="Custom — 20,000+ leads">
-                    Custom — 20,000+ leads
+                  <option value="Custom — 10,000+ leads">
+                    Custom — 10,000+ leads
                   </option>
                   <option value="Not sure yet">Not sure yet</option>
                 </select>
@@ -436,7 +426,7 @@ export default function ContactPage() {
               </p>
 
               <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
-                Within 48 hours
+                Up to 2,000 contacts a day
               </span>
             </div>
 

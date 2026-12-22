@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "How is VitalHawks different from a lead list freelancer?",
-    a: "VitalHawks is a mobile-number focused company. Every list is built to your brief around the direct mobile numbers of decision-makers, with verified work emails alongside, checked by hand, 95% accurate at delivery, and wrong mobiles are replaced free on paid plans. The price is $1.25 per lead on the 3,000-lead plan.",
+    a: "VitalHawks is a mobile-number focused company. Every list is built to your brief around the direct mobile numbers of decision-makers, with verified work emails alongside, human-verified, with a 100% accuracy guarantee: wrong mobiles are replaced free on paid plans. The price is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts.",
   },
   {
     q: "Can I compare VitalHawks with a Fiverr gig before deciding?",
@@ -65,7 +65,7 @@ export default function FiverrVsDataProvider() {
               ["Phone numbers", "Sometimes, type often not stated", "Depends on plan and credits", "Direct mobile of each decision-maker, on every lead"],
               ["Verification", "Depends on the seller", "Automated, at the tool's level", "Each mobile and work email checked by hand"],
               ["Wrong contacts", "Depends on the seller", "Usually your loss", "Wrong mobiles replaced free on paid plans"],
-              ["Price model", "Per gig or per batch", "Seats, subscription or credits", "$1.25 per lead on the 3,000-lead plan"],
+              ["Price model", "Per gig or per batch", "Seats, subscription or credits", "₹29 per lead (India), ₹36 / about $0.40 (international)"],
               ["Fits best when", "Small one-off email list", "You have time to search and clean data yourself", "You call decision-makers or need lists every month"],
             ],
           },
@@ -112,7 +112,7 @@ export default function FiverrVsDataProvider() {
       related={[
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
-        { name: "What 95% verified accuracy means", path: "/verified-email-accuracy" },
+        { name: "What a 100% accuracy guarantee means", path: "/verified-email-accuracy" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       ]}
     />
