@@ -131,33 +131,32 @@ export default function VerifiedEmailAccuracy() {
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero + short answer */}
-      <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase text-center">
+      <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <p className="text-sm text-accent mb-4 text-center">
           Data accuracy, explained
         </p>
         <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
           What does a &quot;100% accuracy guarantee&quot; mean for mobile numbers and emails{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             (and how do you test it?)
           </span>
         </h1>
-        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+        <p className="mt-6 text-soft max-w-3xl mx-auto text-lg leading-relaxed text-center">
           If your last &quot;verified&quot; list still bounced, who paid for it: the vendor, or your domain?
         </p>
 
-        <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
-          <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-3">
+        <div className="mt-10 rounded-2xl border border-line bg-tint p-6 sm:p-8">
+          <p className="text-sm text-accent mb-3">
             Short answer
           </p>
-          <p className="text-gray-200 text-lg leading-relaxed">
+          <p className="text-ink text-lg leading-relaxed">
             At VitalHawks, the 100% accuracy guarantee means every wrong number
             is replaced free. Every contact is human-verified before it reaches
             you, so the direct mobile number and work email match the right
@@ -168,22 +167,22 @@ export default function VerifiedEmailAccuracy() {
             either way. US mobiles are scrubbed against the National Do Not Call
             Registry before delivery.
           </p>
-          <p className="text-gray-400 mt-4 leading-relaxed">
+          <p className="text-soft mt-4 leading-relaxed">
             We build custom B2B lead lists around direct mobile numbers, with
-            verified work emails, for teams selling into the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10
+            verified work emails, for teams selling into India, the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10
             verified leads built to your criteria for free, run them through
             your own checks, and decide for yourself.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               to="/SampleList"
-              className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>
             <Link
               to="/Pricing"
-              className="px-6 py-3 rounded-lg border border-white/20 text-white text-sm font-medium hover:bg-white/5 transition"
+              className="px-6 py-3 rounded-lg border border-line text-ink text-sm font-medium hover:bg-surface transition"
             >
               See pricing
             </Link>
@@ -192,41 +191,41 @@ export default function VerifiedEmailAccuracy() {
       </section>
 
       {/* Verified vs human-verified */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
             &quot;Verified&quot; vs human-verified: not the same check
           </h2>
-          <p className="text-gray-400 mb-8 max-w-3xl">
+          <p className="text-soft mb-8 max-w-3xl">
             Most tools mark an email &quot;verified&quot; when a server says the
             mailbox exists, and a mobile &quot;valid&quot; when the number format checks out. That is useful, but it cannot tell you whether the
             person still works there or answers that phone.
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-white/10">
+          <div className="overflow-x-auto rounded-2xl border border-line">
             <table className="w-full text-sm text-left">
-              <thead className="bg-white/5 text-gray-300">
+              <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"> </th>
                   <th className="p-4 font-medium">Automated check only</th>
-                  <th className="p-4 font-medium text-purple-300">
+                  <th className="p-4 font-medium text-accent">
                     Human-verified (VitalHawks)
                   </th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map((r) => (
-                  <tr key={r.label} className="border-t border-white/10">
-                    <th scope="row" className="p-4 font-medium text-gray-200">
+                  <tr key={r.label} className="border-t border-line">
+                    <th scope="row" className="p-4 font-medium text-ink">
                       {r.label}
                     </th>
-                    <td className="p-4 text-gray-400">{r.auto}</td>
-                    <td className="p-4 text-gray-200">{r.hand}</td>
+                    <td className="p-4 text-soft">{r.auto}</td>
+                    <td className="p-4 text-ink">{r.hand}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-gray-400 mt-8 leading-relaxed max-w-3xl">
+          <p className="text-soft mt-8 leading-relaxed max-w-3xl">
             I started VitalHawks after years around B2B contact data, watching
             good sales teams dial numbers that went nowhere and send to emails
             marked &quot;verified&quot; that still bounced. Their reps and domains
@@ -237,19 +236,19 @@ export default function VerifiedEmailAccuracy() {
       </section>
 
       {/* Bounce benchmark + decay */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
             What bounce rate should you expect from a bought list?
           </h2>
-          <p className="text-gray-300 leading-relaxed max-w-3xl">
+          <p className="text-soft leading-relaxed max-w-3xl">
             A commonly cited benchmark is a total bounce rate under 2%, with
             hard bounces ideally below 1% (
             <a
               href={APOLLO_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-purple-300 underline"
+              className="text-accent underline"
             >
               Apollo, April 2026
             </a>
@@ -258,10 +257,10 @@ export default function VerifiedEmailAccuracy() {
             you to measure it on your own sends.
           </p>
 
-          <h3 className="text-xl font-semibold mt-10 mb-3 text-gray-100">
+          <h3 className="text-xl font-semibold mt-10 mb-3 text-ink">
             Why accurate mobile numbers and emails still go stale
           </h3>
-          <p className="text-gray-300 leading-relaxed max-w-3xl">
+          <p className="text-soft leading-relaxed max-w-3xl">
             People move. Lusha&apos;s own measurement found that roughly 12% of
             US VP and C-suite sales leaders in its database changed company
             within 12 months (
@@ -269,7 +268,7 @@ export default function VerifiedEmailAccuracy() {
               href={LUSHA_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-purple-300 underline"
+              className="text-accent underline"
             >
               Lusha, B2B data decay, updated December 2026
             </a>
@@ -282,7 +281,7 @@ export default function VerifiedEmailAccuracy() {
       </section>
 
       {/* 4-step test */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8">
             How to test any list in 5 steps (start with our 10 free leads)
@@ -291,33 +290,33 @@ export default function VerifiedEmailAccuracy() {
             {steps.map((s, i) => (
               <div
                 key={s.t}
-                className="rounded-2xl border border-white/10 bg-white/5 p-6"
+                className="rounded-2xl border border-line bg-surface p-6"
               >
-                <p className="text-purple-300 text-sm mb-2">Step {i + 1}</p>
-                <h3 className="font-semibold mb-2 text-gray-100">{s.t}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{s.d}</p>
+                <p className="text-accent text-sm mb-2">Step {i + 1}</p>
+                <h3 className="font-semibold mb-2 text-ink">{s.t}</h3>
+                <p className="text-soft text-sm leading-relaxed">{s.d}</p>
               </div>
             ))}
           </div>
-          <p className="text-gray-400 mt-8">
+          <p className="text-soft mt-8">
             Comparing providers? See{" "}
-            <Link to="/custom-lead-list-vs-database" className="text-purple-300 underline">
+            <Link to="/custom-lead-list-vs-database" className="text-accent underline">
               custom list vs database subscription
             </Link>
             ,{" "}
-            <Link to="/apollo-alternative" className="text-purple-300 underline">
+            <Link to="/apollo-alternative" className="text-accent underline">
               Apollo alternative
             </Link>
             ,{" "}
-            <Link to="/uplead-alternative" className="text-purple-300 underline">
+            <Link to="/uplead-alternative" className="text-accent underline">
               UpLead alternative
             </Link>
             ,{" "}
-            <Link to="/zoominfo-alternative" className="text-purple-300 underline">
+            <Link to="/zoominfo-alternative" className="text-accent underline">
               ZoomInfo alternative
             </Link>{" "}
             and{" "}
-            <Link to="/done-for-you-lead-lists" className="text-purple-300 underline">
+            <Link to="/done-for-you-lead-lists" className="text-accent underline">
               done-for-you lead lists
             </Link>
             .
@@ -326,7 +325,7 @@ export default function VerifiedEmailAccuracy() {
       </section>
 
       {/* FAQ - answers always in the HTML */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8">
             Frequently asked questions
@@ -335,13 +334,13 @@ export default function VerifiedEmailAccuracy() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5 p-5"
+                className="group rounded-xl border border-line bg-surface p-5"
               >
-                <summary className="cursor-pointer font-medium text-gray-100 list-none flex justify-between gap-4">
+                <summary className="cursor-pointer font-medium text-ink list-none flex justify-between gap-4">
                   {f.q}
-                  <span className="text-purple-300 group-open:rotate-45 transition">+</span>
+                  <span className="text-accent group-open:rotate-45 transition">+</span>
                 </summary>
-                <p className="mt-3 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="mt-3 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -349,19 +348,19 @@ export default function VerifiedEmailAccuracy() {
       </section>
 
       {/* CTA */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
           <h2 className="text-2xl sm:text-3xl font-semibold">
             Don&apos;t take our guarantee on trust. Test it.
           </h2>
-          <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
+          <p className="text-soft mt-4 max-w-2xl mx-auto">
             Tell us who you sell to. We build 10 verified leads to that brief
             for free. Call the numbers, run the emails through your own
             verifier, and judge for yourself.
           </p>
           <Link
             to="/SampleList"
-            className="inline-block mt-8 px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="inline-block mt-8 px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>

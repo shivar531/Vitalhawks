@@ -51,82 +51,81 @@ export default function SaaSDatabase() {
   useSeo({
     title: "SaaS Company Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of SaaS founders, sales and marketing leaders in the US, UK and UAE, human-verified with work emails. 100% accuracy guarantee. From ₹24 a lead.",
+      "Direct mobile numbers of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, human-verified with work emails. 100% accuracy guarantee. From ₹24 a lead.",
     path: "/saas-companies-database",
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           SaaS &amp; Software Company Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
           SaaS company database,
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             built to your ICP.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-purple-400/30 bg-purple-500/5 p-5">
-          <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-2">Short answer</p>
-          <p className="text-gray-300 leading-relaxed">
-            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into the US, UK and UAE. Every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
+        <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-line bg-tint p-5">
+          <p className="text-sm text-accent mb-2">Short answer</p>
+          <p className="text-soft leading-relaxed">
+            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
           </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
-          <Link to="/Pricing" className="text-sm text-purple-300 underline underline-offset-4">
+          <Link to="/Pricing" className="text-sm text-accent underline underline-offset-4">
             See pricing
           </Link>
         </div>
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why SaaS decision-makers are hard to pin down
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It sounds like SaaS teams are flat, fast and full of stakeholders, and the person who signs is not always the person who evaluates.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">The most saturated inbox in B2B</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">The most saturated inbox in B2B</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 SaaS leaders get pitched by everyone selling to SaaS. Generic email lists land in a sea of identical outreach — a direct mobile is how you break through.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">Buying is a committee</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">Buying is a committee</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Founder, Head of Sales, RevOps, the champion who'll actually use it — SaaS deals touch several people. We build multi-stakeholder lists, not just one name per company.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">Titles move with the round</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">Titles move with the round</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 A "growth lead" at seed becomes a "VP Marketing" after Series A. Stale databases point at roles that have already changed — which is why every contact of ours is checked before delivery.
               </p>
             </div>
@@ -135,32 +134,32 @@ export default function SaaSDatabase() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">SaaS roles we cover</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Founders, co-founders and CEOs</li>
-                <li>→ VPs and Heads of Sales</li>
-                <li>→ VPs and Heads of Marketing / Demand Gen</li>
-                <li>→ Heads of Growth and RevOps</li>
-                <li>→ CTOs, VP Engineering and product leaders</li>
-                <li>→ Customer success and partnerships heads</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">SaaS roles we cover</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Founders, co-founders and CEOs</li>
+                <li className="tick">VPs and Heads of Sales</li>
+                <li className="tick">VPs and Heads of Marketing / Demand Gen</li>
+                <li className="tick">Heads of Growth and RevOps</li>
+                <li className="tick">CTOs, VP Engineering and product leaders</li>
+                <li className="tick">Customer success and partnerships heads</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">SaaS categories we cover</h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Vertical and horizontal SaaS</li>
-                <li>→ Fintech, insurtech and payments SaaS</li>
-                <li>→ Martech, sales tech and RevOps tools</li>
-                <li>→ Developer tools and infrastructure</li>
-                <li>→ HR tech, ed-tech and D2C enablement</li>
-                <li>→ Early-stage to growth-stage, nationwide</li>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">SaaS categories we cover</h3>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Vertical and horizontal SaaS</li>
+                <li className="tick">Fintech, insurtech and payments SaaS</li>
+                <li className="tick">Martech, sales tech and RevOps tools</li>
+                <li className="tick">Developer tools and infrastructure</li>
+                <li className="tick">HR tech, ed-tech and D2C enablement</li>
+                <li className="tick">Early-stage to growth-stage, nationwide</li>
               </ul>
             </div>
           </div>
@@ -168,13 +167,13 @@ export default function SaaSDatabase() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">Built for scale</p>
+          <p className="text-sm text-accent mb-4">Built for scale</p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -183,38 +182,38 @@ export default function SaaSDatabase() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — every wrong number replaced free</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
-              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
+              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">verified, every batch</p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">verified, every batch</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
-              <details key={f.q} className="group rounded-xl border border-white/10 bg-white/5">
+              <details key={f.q} className="group rounded-xl border border-line bg-surface">
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -222,36 +221,35 @@ export default function SaaSDatabase() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">Related lists</h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
-            <li><Link to="/sales-head-database" className="text-purple-300 hover:underline">Sales head contact database</Link></li>
-            <li><Link to="/it-company-database" className="text-purple-300 hover:underline">IT company database</Link></li>
-            <li><Link to="/cio-database" className="text-purple-300 hover:underline">CIO contact database</Link></li>
-            <li><Link to="/cybersecurity-companies-database" className="text-purple-300 hover:underline">Cybersecurity company database</Link></li>
-            <li><Link to="/apollo-alternative" className="text-purple-300 hover:underline">Apollo alternative</Link></li>
-            <li><Link to="/Pricing" className="text-purple-300 hover:underline">Pricing: from ₹24 a lead</Link></li>
+            <li><Link to="/sales-head-database" className="text-accent hover:underline">Sales head contact database</Link></li>
+            <li><Link to="/it-company-database" className="text-accent hover:underline">IT company database</Link></li>
+            <li><Link to="/cio-database" className="text-accent hover:underline">CIO contact database</Link></li>
+            <li><Link to="/cybersecurity-companies-database" className="text-accent hover:underline">Cybersecurity company database</Link></li>
+            <li><Link to="/apollo-alternative" className="text-accent hover:underline">Apollo alternative</Link></li>
+            <li><Link to="/Pricing" className="text-accent hover:underline">Pricing: from ₹24 a lead</Link></li>
           </ul>
         </div>
       </section>
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 SaaS decision-makers from your own target first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>

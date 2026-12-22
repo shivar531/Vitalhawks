@@ -108,7 +108,7 @@ export default function ColdCallingMobileRules() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in the US, UK and UAE, with work emails alongside, human-verified. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in India, the US, UK and UAE, with work emails alongside, human-verified. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
