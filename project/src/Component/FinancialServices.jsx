@@ -6,7 +6,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "How much does a financial services contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. No seats, no annual contract — you pay for the list and keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no annual contract — you pay for the list and keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -18,11 +18,11 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "How fast is delivery?",
-    a: "Within 48 hours of your brief for most lists. You tell us the roles, geography, and company profile — we deliver a clean, ready-to-use file.",
+    a: "Up to 2,000 fresh contacts delivered a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every list is researched fresh for your order. You tell us the roles, geography, and company profile — we deliver a clean, ready-to-use file.",
   },
   {
     q: "Do you provide direct mobile numbers, or just emails?",
@@ -48,9 +48,9 @@ export default function FinancialServices() {
   // FAQPage schema is rendered inline below (so it is in the prerendered HTML),
   // so faqs are not passed to useSeo to avoid a duplicate.
   useSeo({
-    title: "Financial Services Contact Database | Verified Direct Mobiles at $1.25",
+    title: "Financial Services Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of CFOs, founders and finance leaders at lenders, fintechs and insurers in the US, UK and UAE, hand-verified with work emails. $1.25 a lead, 10 free.",
+      "Direct mobile numbers of CFOs, founders and finance leaders at lenders, fintechs and insurers in the US, UK and UAE, human-verified with work emails. From ₹24 a lead, 10 free.",
     path: "/financial-services",
   });
 
@@ -81,7 +81,7 @@ export default function FinancialServices() {
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
           How much of your finance pipeline is stuck because you can't get past the front desk? Direct mobile numbers and verified work emails of CFOs, founders, and
           finance leaders — at lenders, fintechs, asset managers, insurers, and advisory
-          firms. Verified by hand, delivered in 48 hours.
+          firms. Researched fresh, human-verified, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-500/30 bg-purple-500/10 px-5 py-4 text-left">
@@ -89,7 +89,7 @@ export default function FinancialServices() {
             Short answer
           </p>
           <p className="text-gray-200 text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom financial services contact lists around the direct mobile numbers of decision-makers, for sales teams selling into the US, UK and UAE. You choose the roles and firm types; every mobile number and work email is checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan,
+            VitalHawks builds custom financial services contact lists around the direct mobile numbers of decision-makers, for sales teams selling into the US, UK and UAE. You choose the roles and firm types; every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
             and you can get 10 verified leads free first to test.
           </p>
         </div>
@@ -166,7 +166,7 @@ export default function FinancialServices() {
           <p className="text-gray-400 max-w-2xl mb-8 leading-relaxed">
             In a single combined finance &amp; M&amp;A advisory project, our team
             processed over 4,500 contacts — de-duplicated at the person level,
-            filtered for role relevance, and verified by hand before delivery.
+            filtered for role relevance, and human-verified before delivery.
             We know where finance decision-makers sit, how their titles map
             across lenders, fintechs, and advisory firms, and how to build a list
             your team can call the same day.
@@ -180,14 +180,14 @@ export default function FinancialServices() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
               <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48h</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">Up to 2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">100%</p>
@@ -220,7 +220,7 @@ export default function FinancialServices() {
               </p>
               <h3 className="font-semibold mb-2">We build and verify</h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Our team researches and verifies every contact by hand — direct
+                Our team researches and human-verifies every contact — direct
                 mobile and work email, checked before it reaches you.
               </p>
             </div>
@@ -232,7 +232,7 @@ export default function FinancialServices() {
                 Your team starts closing
               </h3>
               <p className="text-gray-400 text-sm leading-relaxed">
-                A clean, verified list within 48 hours — ready to plug into your
+                Up to 2,000 fresh, verified contacts a day — ready to plug into your
                 CRM or outreach tool the same day.
               </p>
             </div>
@@ -305,7 +305,7 @@ export default function FinancialServices() {
               Would it be a bad idea to see 10 finance leaders from your own target first?
             </h2>
             <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything. $1.25 per lead after that.
+              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything. From ₹24 a lead after that.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

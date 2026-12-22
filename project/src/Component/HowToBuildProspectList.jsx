@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "How long does it take to build a prospect list yourself?",
-    a: "It depends on how narrow your target is and how much checking you do. Finding the right person at each company and verifying their mobile and email by hand is the slow part, which is why many teams buy a finished list or a database instead.",
+    a: "It depends on how narrow your target is and how much checking you do. Finding the right person at each company and verifying their mobile and email manually is the slow part, which is why many teams buy a finished list or a database instead.",
   },
   {
     q: "Should I build my own list or buy one?",
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "Can VitalHawks build the list for me?",
-    a: "Yes. VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails, to your roles, industry and country. It costs $1.25 per lead on the 3,000-lead plan, and you can test 10 free leads first.",
+    a: "Yes. VitalHawks builds custom lists around direct mobile numbers of decision-makers, with verified work emails, to your roles, industry and country. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function HowToBuildProspectList() {
             rows: [
               ["Who does the work", "You or your reps", "Your reps search and export", "Built for you to your brief"],
               ["How you pay", "Your team's time", "Seats or credits, often yearly", "Per lead"],
-              ["Who checks the data", "You", "You, usually with a verifier", "Checked by hand before delivery"],
+              ["Who checks the data", "You", "You, usually with a verifier", "Human-verified before delivery"],
               ["Best for", "Tiny, very specific targets", "Large teams in many markets", "Small teams and new-market tests"],
             ],
           },

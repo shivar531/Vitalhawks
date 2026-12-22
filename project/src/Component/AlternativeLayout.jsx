@@ -31,7 +31,7 @@ const ALL_ALTERNATIVES = [
 const SHARED_FAQS = [
   {
     q: "How much does VitalHawks cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, priced in USD. Each lead is built around the person's direct mobile number, with their work email alongside. There are no seats, credits or subscription, and you only pay for the list you ask for.",
+    a: "$0.40 per verified lead (down to $0.36 on 10,000 leads). Each lead is built around the person's direct mobile number, with their work email alongside. There are no seats, credits or subscription, and you only pay for the list you ask for.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -56,7 +56,7 @@ export default function AlternativeLayout({ data }) {
     {
       label: "Price",
       them: data.themPrice || `Subscription - see ${data.competitor}'s pricing page for current plans`,
-      us: "$1.25 per verified lead with direct mobile (3,000-lead plan, USD)",
+      us: "$0.40 per verified lead with direct mobile (down to $0.36 on 10,000 leads)",
     },
   ];
 
@@ -92,7 +92,7 @@ export default function AlternativeLayout({ data }) {
           {data.competitor} alternative
           <br />
           <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            with hand-verified direct mobiles
+            with human-verified direct mobiles
           </span>
         </h1>
 
@@ -118,7 +118,7 @@ export default function AlternativeLayout({ data }) {
           </h2>
           <p className="text-gray-300 text-lg leading-relaxed">
             {data.shortAnswer ||
-              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact by hand, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $1.25 per verified lead on the 3,000-lead plan, with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
+              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and human-verifies every contact, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
           </p>
         </div>
       </section>
@@ -154,9 +154,9 @@ export default function AlternativeLayout({ data }) {
               <p className="text-gray-300 leading-relaxed mb-4">{data.pricing.perContact}</p>
             )}
             <p className="text-gray-300 leading-relaxed mb-4">
-              With VitalHawks there are no seats or credits: $1.25 per lead on
-              the 3,000-lead plan, with the direct mobile number and work email
-              included and checked by hand.
+              With VitalHawks there are no seats or credits: $0.40 per verified
+              lead (down to $0.36 on 10,000 leads), with the direct mobile number and work email
+              included and human-verified.
             </p>
             <p className="text-xs text-gray-500 leading-relaxed">
               Checked on {data.competitor}'s own{" "}
@@ -208,11 +208,11 @@ export default function AlternativeLayout({ data }) {
               </p>
               <ul className="text-gray-300 text-sm leading-relaxed space-y-3">
                 <li>→ You brief us once — roles, industry, geography</li>
-                <li>→ Our team builds and verifies the list by hand</li>
+                <li>→ Our team builds and human-verifies the list</li>
                 <li>→ You pay per verified contact, not per subscription</li>
                 <li>→ Direct mobile numbers first, work emails alongside</li>
                 <li>→ Wrong mobile numbers replaced free; US mobiles checked against the Do Not Call list</li>
-                <li>→ Brief us once, list in your inbox within 48 hours</li>
+                <li>→ Up to 2,000 fresh contacts delivered a day, researched for your order</li>
               </ul>
             </div>
           </div>
@@ -328,7 +328,7 @@ export default function AlternativeLayout({ data }) {
               <p className="text-gray-400 text-sm leading-relaxed">
                 Well-known tech companies are covered by everyone. Manufacturers,
                 hospitals and regional firms are where database
-                coverage thins — and where we research by hand.
+                coverage thins — and where our researchers dig in.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -389,7 +389,7 @@ export default function AlternativeLayout({ data }) {
           <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
             A leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
-            clean data. We delivered 500–600 hand-verified contacts every
+            clean data. We delivered 500–600 human-verified contacts every
             working day for three consecutive weeks — no drop in accuracy from
             day one to day twenty-one.
           </p>
@@ -400,12 +400,12 @@ export default function AlternativeLayout({ data }) {
               <p className="text-xs text-gray-500 mt-1">verified contacts per day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">accuracy at delivery — wrong mobiles replaced free</p>
+              <p className="text-2xl font-semibold text-purple-300">100%</p>
+              <p className="text-xs text-gray-500 mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">48 hours</p>
-              <p className="text-xs text-gray-500 mt-1">brief to delivery</p>
+              <p className="text-2xl font-semibold text-purple-300">2,000</p>
+              <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
               <p className="text-2xl font-semibold text-purple-300">No</p>

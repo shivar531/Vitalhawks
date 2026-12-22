@@ -4,9 +4,9 @@ import AlternativeLayout from "./AlternativeLayout";
 const data = {
   competitor: "Clearbit",
   path: "/clearbit-alternative",
-  title: "Clearbit Alternative | Verified Direct Mobiles at $1.25 a Lead",
+  title: "Clearbit Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Clearbit alternative: direct mobile numbers of decision-makers, hand-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Clearbit alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Do you need to enrich the records you already have, or find new decision-makers you don't have yet? Clearbit is excellent at the first. If you need net-new decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
@@ -18,9 +18,9 @@ const data = {
     { label: "Who builds the list", them: "Your team, via enrichment and filters", us: "Our research team, from your brief" },
     { label: "Pricing model", them: "Platform subscription, often enterprise-tier", us: "Per verified contact - no subscription, no seats" },
     { label: "Net-new contacts", them: "Best when you already have records to enrich", us: "We source net-new decision-makers from scratch" },
-    { label: "Accuracy guarantee", them: "See Clearbit/HubSpot current terms", us: "95% at delivery - wrong mobile numbers replaced free" },
-    { label: "Verification", them: "Automated enrichment at scale", us: "Checked by a person before every delivery" },
-    { label: "Direct mobiles", them: "Strong firmographics; direct mobiles thinner", us: "Direct mobile on every contact, hand-verified" },
+    { label: "Accuracy guarantee", them: "See Clearbit/HubSpot current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
+    { label: "Verification", them: "Automated enrichment at scale", us: "Human-verified before every delivery" },
+    { label: "Direct mobiles", them: "Strong firmographics; direct mobiles thinner", us: "Direct mobile on every contact, human-verified" },
     { label: "Best suited to", them: "Enriching and routing inbound at scale, in-house", us: "Verified lists with direct mobiles, done for you" },
   ],
   tableNote:
@@ -33,19 +33,19 @@ const data = {
     },
     {
       q: "How is your data different from Clearbit's?",
-      a: "Clearbit enriches records at scale through automation, mostly to power workflows on data you already have. Our lists are researched on our own platform and verified by hand for each brief, focused on net-new decision-makers and direct mobile numbers. Different model, different strengths.",
+      a: "Clearbit enriches records at scale through automation, mostly to power workflows on data you already have. Our lists are researched on our own platform and human-verified for each brief, focused on net-new decision-makers and direct mobile numbers. Different model, different strengths.",
     },
     {
       q: "Do I need a subscription?",
-      a: "No. There's no subscription, no seats, and no credits. You pay per verified contact on the list you asked for.",
+      a: "No. There's no subscription, no seats, and no credits. You pay per verified contact on the list you asked for: $0.40 a lead, down to $0.36 on 10,000 leads.",
     },
     {
       q: "What if the data is wrong?",
-      a: "We guarantee 95% accuracy at delivery. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+      a: "Every list comes with a 100% accuracy guarantee: on paid plans, any direct mobile number that turns out to be wrong is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
     },
     {
       q: "How fast is delivery?",
-      a: "Send us your brief and your list is in your inbox within 48 hours. We sustain 500–600 verified contacts a day when you need volume.",
+      a: "We deliver up to 2,000 fresh contacts a day, researched for your order rather than pulled from an old database: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };
