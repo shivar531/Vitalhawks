@@ -79,7 +79,6 @@ export default function CXODatabaseIndia() {
         { name: "Company database India", path: "/company-database-india" },
         { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
         { name: "Business email list", path: "/business-email-list" },
-        { name: "India's data law and B2B contacts", path: "/dpdp-act-b2b-data" },
       ]}
     />
   );
