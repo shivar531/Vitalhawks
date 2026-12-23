@@ -84,8 +84,8 @@ const PROTECTION = [
 
 const HOME_FAQS = [
   {
-    q: "What does VitalHawks sell?",
-    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, human-verified.",
+    q: "What does VitalHawks provide?",
+    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, human-verified.",
   },
   {
     q: "Which markets do you cover?",

@@ -11,7 +11,7 @@ export default function BusinessEmailList() {
       path="/business-email-list"
       eyebrow="Business email list"
       h1="Business email list, with a mobile number beside every name"
-      shortAnswer="A business email list has the work email addresses of people at companies you want to reach. VitalHawks builds one around your buyers: named people, not info@ addresses, with a work email checked by a person and a direct mobile number next to it. India contacts cost ₹29 per lead, down to ₹24 on 10,000, with both the email and the mobile included."
+      shortAnswer="VitalHawks provides business email lists of named decision-makers, not general info@ addresses. Every contact comes with a verified work email and a direct mobile number, so your team can write first and then call. Prices start at ₹29 per lead for contacts in India and go down to ₹24 on 10,000 leads."
       offerLine="Not sure it would work for your market?"
       sections={[
         {

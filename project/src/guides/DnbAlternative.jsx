@@ -13,7 +13,7 @@ export default function DnbAlternative() {
       path="/dun-and-bradstreet-alternative"
       eyebrow="Dun & Bradstreet alternative"
       h1="Dun & Bradstreet alternative for reaching decision-makers in India"
-      shortAnswer="Dun & Bradstreet is strong on company facts: credit reports, D-U-N-S numbers, ownership and a very large company database called D&B Hoovers. If what you need is the direct mobile number of the person to call, VitalHawks may suit you better. We build the list for your brief, a person checks each contact, and India leads cost ₹29 each, down to ₹24 on 10,000."
+      shortAnswer="Dun & Bradstreet is known for company information, such as credit reports, D-U-N-S numbers and the D&B Hoovers database. VitalHawks provides something different: the verified mobile number and work email of the person you need to speak to. Prices start at ₹29 per lead for contacts in India and go down to ₹24 on 10,000 leads."
       offerLine="Not sure it would work for your market?"
       sections={[
         {

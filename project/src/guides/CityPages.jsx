@@ -13,7 +13,7 @@ export function DatabaseProviderBangalore() {
       path="/database-provider-bangalore"
       eyebrow="Database provider in Bangalore"
       h1="B2B database provider for Bangalore"
-      shortAnswer="VitalHawks builds B2B contact lists for companies in Bangalore: founders, CTOs, HR heads, plant heads and other decision-makers, each with a direct mobile number and work email checked by a person. You choose the industry, company size and area. It costs ₹29 per lead, down to ₹24 on 10,000, and the first 10 are free."
+      shortAnswer="VitalHawks provides verified contact details of decision-makers at companies in Bangalore, including founders, CTOs, HR heads and plant heads. You choose the industry, company size and area, and we share their direct mobile numbers and work emails. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads. Your first 10 leads are free."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -76,7 +76,7 @@ export function DatabaseProviderDelhiNCR() {
       path="/database-provider-delhi-ncr"
       eyebrow="Database provider in Delhi NCR"
       h1="B2B database provider for Delhi, Gurgaon and Noida"
-      shortAnswer="VitalHawks is a B2B database provider based in Gurugram. We build contact lists of decision-makers across Delhi, Gurgaon, Noida, Faridabad and Ghaziabad, each with a direct mobile number and work email checked by a person. It costs ₹29 per lead, down to ₹24 on 10,000 leads, and you can call 10 of them free first."
+      shortAnswer="VitalHawks is a B2B database provider based in Gurugram. We provide verified direct mobile numbers and work emails of decision-makers across Delhi, Gurgaon, Noida, Faridabad and Ghaziabad. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads. Your first 10 leads are free."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -140,7 +140,7 @@ export function DatabaseProviderMumbai() {
       path="/database-provider-mumbai"
       eyebrow="Database provider in Mumbai"
       h1="B2B database provider for Mumbai, Thane and Navi Mumbai"
-      shortAnswer="VitalHawks builds B2B contact lists for Mumbai, Thane and Navi Mumbai: finance heads, marketing heads, owners and other decision-makers, each with a direct mobile number and work email checked by a person. You choose the industry, size and area. It costs ₹29 per lead, down to ₹24 on 10,000 leads, with 10 free to test."
+      shortAnswer="VitalHawks provides verified contact details of decision-makers in Mumbai, Thane and Navi Mumbai, including finance heads, marketing heads and business owners. You choose the industry, company size and area, and we share their direct mobile numbers and work emails. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads. Your first 10 leads are free."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
