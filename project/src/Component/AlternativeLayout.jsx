@@ -56,6 +56,13 @@ export default function AlternativeLayout({ data }) {
   const table = [
     ...data.table,
     {
+      label: "What you keep",
+      them:
+        data.themKeep ||
+        `Depends on ${data.competitor}'s terms - check what happens to exported data if you cancel`,
+      us: "The verified file is yours - no seats, no renewal to keep access",
+    },
+    {
       label: "Price",
       them: data.themPrice || `Subscription - see ${data.competitor}'s pricing page for current plans`,
       us: "$0.40 per verified lead with direct mobile (down to $0.36 on 10,000 leads)",
