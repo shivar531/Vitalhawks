@@ -11,7 +11,7 @@
 // You should not need to edit this file. Edit seo-pages.mjs instead.
 // ---------------------------------------------------------------------------
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { SITE_URL, DEFAULT_OG_IMAGE, pages } from './seo-pages.mjs'
@@ -55,6 +55,37 @@ async function quietly(fn) {
     console.error = error
     console.warn = warn
   }
+}
+
+// --- preload hints -----------------------------------------------------------
+// Without these the browser learns which file a page needs only after the main
+// script has run. Listing them in the HTML lets everything download at once.
+const manifestPath = join(distDir, '.vite', 'manifest.json')
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+const appSource = readFileSync(join(__dirname, '..', 'src', 'App.jsx'), 'utf8')
+const fileByComponent = Object.fromEntries(
+  [...appSource.matchAll(/const (\w+) = lazy\(\(\) => import\('\.\/([^']+)'\)/g)].map((m) => [m[1], m[2]])
+)
+const componentByPath = Object.fromEntries(
+  [...appSource.matchAll(/<Route path="([^"]+)" element=\{<(\w+) \/>\}/g)].map((m) => [m[1], m[2]])
+)
+const mainFont = Object.values(manifest).find((e) => /mona-sans-latin-wdth-normal/.test(e.file || ''))?.file
+
+function preloadTags(page) {
+  const source = fileByComponent[componentByPath[page.path]]
+  const key = Object.keys(manifest).find((k) => k === `src/${source}` || k === `src/${source}.jsx`)
+  const files = new Set()
+  const add = (k) => {
+    const entry = manifest[k]
+    if (!entry || entry.isEntry || files.has(entry.file)) return
+    files.add(entry.file)
+    ;(entry.imports || []).forEach(add)
+  }
+  if (key) add(key)
+  else if (Object.keys(manifest).length) console.warn(`[seo] no preload found for ${page.path}`)
+  const tags = [...files].map((f) => `    <link rel="modulepreload" crossorigin href="/${f}" />`)
+  if (mainFont) tags.unshift(`    <link rel="preload" as="font" type="font/woff2" crossorigin href="/${mainFont}" />`)
+  return tags.length ? tags.join('\n') + '\n' : ''
 }
 
 async function fullBody(page) {
@@ -127,8 +158,8 @@ ${robots}
 }
 
 // --- crawlable body ----------------------------------------------------------
-// The React app mounts into <div id="root"> with createRoot, which replaces
-// whatever is inside it. So we put real text + plain <a href> links in there:
+// Fallback, used only if the full render fails. The React app then replaces
+// whatever is inside <div id="root">. So we put real text + plain <a href> links in there:
 // Google (and anyone without JS) sees the page heading, its description and
 // links to every other page, and visitors get the full React page a moment later.
 
@@ -184,7 +215,7 @@ async function writePage(page, indexable) {
   const full = await fullBody(page)
   const body = full || buildBody(page, indexable)
   const html = stripExistingMeta(template)
-    .replace(/<\/head>/i, `${buildHead(page)}  </head>`)
+    .replace(/<\/head>/i, `${buildHead(page)}${preloadTags(page)}  </head>`)
     .replace(/<div id="root"><\/div>/i, () => body)
 
   const outDir =
@@ -284,6 +315,7 @@ function write404(indexable) {
   writeFileSync(join(distDir, '404.html'), html, 'utf8')
 }
 
+rmSync(join(distDir, '.vite'), { recursive: true, force: true })
 writeSitemap(indexable)
 writeRobots()
 write404(indexable)

@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 import { NavLink, useLocation } from "react-router-dom";
 // import logo from "./photos/finalewhite.png";
-import logo from "./photos/finalewhite_1.png";
+import logo from "./photos/finalewhite_1.webp";
 
 // "Services" opens a choice between the services. Route strings must
 // match seo-pages.mjs and App.jsx exactly.

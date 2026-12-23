@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "./photos/finalewhite_1.png";
+import logo from "./photos/finalewhite_1.webp";
 
 // Route strings must match seo-pages.mjs EXACTLY, including capitalisation.
 const mainLinks = [
