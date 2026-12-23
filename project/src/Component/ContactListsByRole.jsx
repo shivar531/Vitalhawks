@@ -81,6 +81,7 @@ export default function ContactListsByRole() {
           paras: ["If you start from the market rather than the title, browse by industry."],
           links: [
             { name: "Financial services", path: "/financial-services" },
+            { name: "Law firms", path: "/law-firm-database" },
             { name: "SaaS companies", path: "/saas-companies-database" },
             { name: "IT companies", path: "/it-company-database" },
             { name: "Manufacturing", path: "/manufacturing-database" },

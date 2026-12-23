@@ -23,6 +23,7 @@ const Pharmaceutical = lazy(() => import('./Component/Pharmaceutical.jsx'));
 const Healthcare = lazy(() => import('./Component/Healthcare.jsx'));
 const ITCompanies = lazy(() => import('./Component/ITCompanies.jsx'));
 const RealEstate = lazy(() => import('./Component/RealEstate.jsx'));
+const LawFirmDatabase = lazy(() => import('./Component/LawFirmDatabase.jsx'));
 const SaaSDatabase = lazy(() => import('./Component/SaaSDatabase.jsx'));
 const CybersecurityDatabase = lazy(() => import('./Component/CybersecurityDatabase.jsx'));
 const LogisticsDatabase = lazy(() => import('./Component/LogisticsDatabase.jsx'));
@@ -106,6 +107,7 @@ export function AppShell() {
             <Route path="/about" element={<About />} />
             <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/financial-services" element={<FinancialServices />} />
+            <Route path="/law-firm-database" element={<LawFirmDatabase />} />
             <Route path="/insurance-contact-data" element={<BusinessInsurance />} />
             <Route path="/manufacturing-database" element={<Manufacturing />} />
             <Route path="/pharmaceutical-database" element={<Pharmaceutical />} />
