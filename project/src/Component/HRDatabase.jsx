@@ -273,6 +273,7 @@ export default function HRDatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
           { name: "CEO database", path: "/ceo-database" },
           { name: "COO database", path: "/coo-database" },
           { name: "CFO database", path: "/cfo-database" },

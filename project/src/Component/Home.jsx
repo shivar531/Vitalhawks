@@ -118,6 +118,10 @@ const HOME_FAQ_SCHEMA = {
 const KEY_LINKS = [
   { name: "Pricing", path: "/Pricing" },
   { name: "Get 10 free leads", path: "/SampleList" },
+  { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
+  { name: "CXO database India", path: "/cxo-database-india" },
+  { name: "Company database India", path: "/company-database-india" },
+  { name: "B2B calling data", path: "/b2b-calling-data" },
   { name: "B2B mobile number lists", path: "/b2b-mobile-number-list" },
   { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
   { name: "Lead generation and appointment setting", path: "/lead-generation" },
@@ -126,6 +130,7 @@ const KEY_LINKS = [
   { name: "CEO database", path: "/ceo-database" },
   { name: "B2B data for the UK", path: "/b2b-data-uk" },
   { name: "B2B data for the UAE", path: "/b2b-data-uae" },
+  { name: "Dun & Bradstreet alternative", path: "/dun-and-bradstreet-alternative" },
   { name: "Apollo alternative", path: "/apollo-alternative" },
   { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
   { name: "Lusha alternative", path: "/lusha-alternative" },

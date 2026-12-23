@@ -260,6 +260,7 @@ export default function CMODatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
           { name: "Sales head database", path: "/sales-head-database" },
           { name: "CEO database", path: "/ceo-database" },
           { name: "SaaS company database", path: "/saas-companies-database" },

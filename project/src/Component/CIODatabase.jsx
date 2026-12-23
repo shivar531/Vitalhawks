@@ -273,6 +273,7 @@ export default function CIODatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
           { name: "IT services company database", path: "/it-company-database" },
           { name: "SaaS company database", path: "/saas-companies-database" },
           { name: "Cybersecurity company database", path: "/cybersecurity-companies-database" },

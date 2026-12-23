@@ -9,6 +9,8 @@ import useSeo from "../utils/useSeo";
  * the structural difference: they sell software, we deliver a list.
  */
 const ALL_ALTERNATIVES = [
+  { name: "Dun & Bradstreet", path: "/dun-and-bradstreet-alternative" },
+  { name: "Denave", path: "/denave-alternative" },
   { name: "Apollo", path: "/apollo-alternative" },
   { name: "ZoomInfo", path: "/zoominfo-alternative" },
   { name: "Lusha", path: "/lusha-alternative" },
