@@ -28,7 +28,6 @@ const seoSections = [
       { name: "Database provider Bangalore", path: "/database-provider-bangalore" },
       { name: "Database provider Delhi NCR", path: "/database-provider-delhi-ncr" },
       { name: "Database provider Mumbai", path: "/database-provider-mumbai" },
-      { name: "DPDP Act and B2B data", path: "/dpdp-act-b2b-data" },
     ],
   },
   {

@@ -80,7 +80,6 @@ const DatabaseProviderDelhiNCR = lazy(() => import('./guides/CityPages.jsx').the
 const DatabaseProviderMumbai = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderMumbai })));
 const DnbAlternative = lazy(() => import('./guides/DnbAlternative.jsx'));
 const DenaveAlternative = lazy(() => import('./guides/DenaveAlternative.jsx'));
-const DpdpB2BData = lazy(() => import('./guides/DpdpB2BData.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -168,7 +167,6 @@ export function AppShell() {
             <Route path="/database-provider-mumbai" element={<DatabaseProviderMumbai />} />
             <Route path="/dun-and-bradstreet-alternative" element={<DnbAlternative />} />
             <Route path="/denave-alternative" element={<DenaveAlternative />} />
-            <Route path="/dpdp-act-b2b-data" element={<DpdpB2BData />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
