@@ -35,6 +35,7 @@ const seoSections = [
     links: [
       { name: "Financial services", path: "/financial-services" },
       { name: "Insurance", path: "/insurance-contact-data" },
+      { name: "Business insurance leads", path: "/business-insurance-leads" },
       { name: "Manufacturing", path: "/manufacturing-database" },
       { name: "Pharmaceutical", path: "/pharmaceutical-database" },
       { name: "Healthcare", path: "/healthcare-database" },

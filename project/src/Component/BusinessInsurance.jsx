@@ -286,6 +286,7 @@ export default function BusinessInsurance() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "Business insurance leads", path: "/business-insurance-leads" },
           { name: "Financial services contacts", path: "/financial-services" },
           { name: "CFO database", path: "/cfo-database" },
           { name: "CEO database", path: "/ceo-database" },

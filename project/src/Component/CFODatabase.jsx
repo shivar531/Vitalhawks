@@ -278,6 +278,7 @@ export default function CFODatabase() {
           { name: "CEO database", path: "/ceo-database" },
           { name: "COO database", path: "/coo-database" },
           { name: "Insurance contact data", path: "/insurance-contact-data" },
+          { name: "Business insurance leads", path: "/business-insurance-leads" },
           { name: "Pricing", path: "/Pricing" },
         ]}
       />

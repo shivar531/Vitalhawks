@@ -141,6 +141,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/business-insurance-leads',
+    lastmod: '2026-12-23',
+    title: 'Business Insurance Leads India, CFO & HR Mobiles | VitalHawks',
+    description:
+      'Selling group health, cyber or liability cover? Get direct mobiles and emails of the CFOs, HR heads and founders who decide. First 10 free, then from ₹24 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
     path: '/manufacturing-database',
     lastmod: '2026-12-22',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
