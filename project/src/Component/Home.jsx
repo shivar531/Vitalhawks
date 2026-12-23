@@ -4,19 +4,19 @@ import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
-import hindustan from "./photos/hindustan-trim.png";
-import jio from "./photos/jiologo.png";
-import moneyview from "./photos/moneyviewlogo.png";
-import redington from "./photos/redingtonlogo.png";
-import anton from "./photos/anton-clean.png";
-import gallabox from "./photos/gallaboxlogo.png";
-import cordiso from "./photos/cordisologo.png";
-import pre6 from "./photos/pre6logo.png";
-import prokraya from "./photos/prokrayalogo.png";
-import cloudcache from "./photos/cloudcachelogo.png";
-import finfinity from "./photos/finfinity-trim.png";
-import dronacharya from "./photos/dronacharya-trim.png";
-import returnofidea from "./photos/returnofidea-trim.png";
+import hindustan from "./photos/hindustan-trim.webp";
+import jio from "./photos/jiologo.webp";
+import moneyview from "./photos/moneyviewlogo.webp";
+import redington from "./photos/redingtonlogo.webp";
+import anton from "./photos/anton-clean.webp";
+import gallabox from "./photos/gallaboxlogo.webp";
+import cordiso from "./photos/cordisologo.webp";
+import pre6 from "./photos/pre6logo.webp";
+import prokraya from "./photos/prokrayalogo.webp";
+import cloudcache from "./photos/cloudcachelogo.webp";
+import finfinity from "./photos/finfinity-trim.webp";
+import dronacharya from "./photos/dronacharya-trim.webp";
+import returnofidea from "./photos/returnofidea-trim.webp";
 
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
