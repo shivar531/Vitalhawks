@@ -69,6 +69,7 @@ const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies
 const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
 const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
 const ColdCallingMobileRules = lazy(() => import('./Component/ColdCallingMobileRules.jsx'));
+const B2BTelemarketingData = lazy(() => import('./Component/B2BTelemarketingData.jsx'));
 const DatabaseProviderIndia = lazy(() => import('./guides/DatabaseProviderIndia.jsx'));
 const CompanyDatabaseIndia = lazy(() => import('./guides/CompanyDatabaseIndia.jsx'));
 const CXODatabaseIndia = lazy(() => import('./guides/CXODatabaseIndia.jsx'));
@@ -156,6 +157,7 @@ export function AppShell() {
             <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
             <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />
             <Route path="/b2b-cold-calling-mobile-rules" element={<ColdCallingMobileRules />} />
+            <Route path="/b2b-telemarketing-data" element={<B2BTelemarketingData />} />
             <Route path="/b2b-database-provider-india" element={<DatabaseProviderIndia />} />
             <Route path="/company-database-india" element={<CompanyDatabaseIndia />} />
             <Route path="/cxo-database-india" element={<CXODatabaseIndia />} />

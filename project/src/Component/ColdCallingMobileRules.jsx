@@ -120,6 +120,7 @@ export default function ColdCallingMobileRules() {
       ctaHeading="Would it be a bad idea to call 10 of them first?"
       ctaText="Tell us who you sell to. We build 10 verified leads to that brief for free, each with a direct mobile number and a work email, with US mobiles scrubbed against the Do Not Call Registry."
       related={[
+        { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
         { name: "Direct dial vs mobile numbers", path: "/direct-dial-vs-mobile" },
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Verified email accuracy", path: "/verified-email-accuracy" },

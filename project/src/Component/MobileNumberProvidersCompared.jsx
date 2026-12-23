@@ -112,6 +112,7 @@ export default function MobileNumberProvidersCompared() {
       ctaHeading="Would it be a bad idea to call 10 of them first?"
       ctaText="Tell us who you sell to. We'll build 10 verified leads with direct mobiles for free, so you can call them yourself before you decide anything."
       related={[
+        { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
         { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
