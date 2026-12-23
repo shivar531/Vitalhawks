@@ -1,30 +1,85 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
-import Popupform from "./Popupform";
-import { FiPhoneOff, FiLock, FiGlobe, FiShield, FiFileText } from "react-icons/fi";
+import ListPreview from "./ListPreview";
+import CurrencyToggle from "./CurrencyToggle";
+import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
-const delivered = [
-  { roles: "CEOs & Managing Directors", volume: "100,000+" },
-  { roles: "Marketing Heads & CMOs", volume: "80,000+" },
-  { roles: "Founders & Co-founders", volume: "50,102" },
-  { roles: "HR Heads & CHROs", volume: "50,000+" },
-  { roles: "Sales Heads & VPs of Sales", volume: "45,000+" },
-  { roles: "CFOs & Finance Heads", volume: "31,123" },
-  { roles: "COOs & Operations Heads", volume: "30,000+" },
-  { roles: "CTOs & Tech Leaders", volume: "22,345" },
+import hindustan from "./photos/hindustan-trim.png";
+import jio from "./photos/jiologo.png";
+import moneyview from "./photos/moneyviewlogo.png";
+import redington from "./photos/redingtonlogo.png";
+import anton from "./photos/anton-clean.png";
+import gallabox from "./photos/gallaboxlogo.png";
+import cordiso from "./photos/cordisologo.png";
+import pre6 from "./photos/pre6logo.png";
+import prokraya from "./photos/prokrayalogo.png";
+import cloudcache from "./photos/cloudcachelogo.png";
+import finfinity from "./photos/finfinity-trim.png";
+import dronacharya from "./photos/dronacharya-trim.png";
+import returnofidea from "./photos/returnofidea-trim.png";
+
+const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
+
+const LOGOS = [
+  { name: "Hindustan Times", img: hindustan },
+  { name: "Jio", img: jio, tall: true },
+  { name: "Moneyview", img: moneyview },
+  { name: "Anton Paar", img: anton },
+  { name: "Redington", img: redington },
+  { name: "Gallabox", img: gallabox },
+  { name: "Cordiso", img: cordiso },
+  { name: "Pre6", img: pre6 },
+  { name: "Prokraya", img: prokraya },
+  { name: "CloudCache Consulting", img: cloudcache, tall: true },
+  { name: "Finfinity", img: finfinity },
+  { name: "Dronacharya College", img: dronacharya },
+  { name: "Return of Idea", img: returnofidea, tall: true },
 ];
 
-const industries = [
-  "SaaS & Software",
-  "Financial Services",
-  "Enterprise IT",
-  "BFSI",
-  "Management Consulting",
-  "Cybersecurity",
-  "Healthcare IT",
-  "Manufacturing",
-  "Professional Services",
-  "Staffing & Recruiting",
+const STEPS = [
+  {
+    title: "You tell us who you sell to",
+    text: "The job titles, the industry, the company size and the cities. A 15-minute call covers it.",
+  },
+  {
+    title: "We find them and check them",
+    text: "Our team researches each person fresh for your order. A human checks every number and email before you see it.",
+  },
+  {
+    title: "Your team starts calling",
+    text: "The list arrives in batches, in a file that opens straight in your CRM. On bigger orders we deliver up to 2,000 new contacts a day.",
+  },
+];
+
+const DELIVERED = [
+  { role: "CEOs and managing directors", n: 100000, label: "100,000+" },
+  { role: "Marketing heads and CMOs", n: 80000, label: "80,000+" },
+  { role: "Founders and co-founders", n: 50102, label: "50,102" },
+  { role: "HR heads and CHROs", n: 50000, label: "50,000+" },
+  { role: "Sales heads and VPs of sales", n: 45000, label: "45,000+" },
+  { role: "CFOs and finance heads", n: 31123, label: "31,123" },
+  { role: "COOs and operations heads", n: 30000, label: "30,000+" },
+  { role: "CTOs and tech leaders", n: 22345, label: "22,345" },
+];
+
+const STORIES = [
+  {
+    title: "A B2B founder reached CFOs and CIOs in 24 hours",
+    text: "He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.",
+    facts: [["24 hours", "to deliver the list"], ["50%", "more responses"], ["30%", "more pipeline"]],
+  },
+  {
+    title: "A CFO list that paid for itself 8.4 times over",
+    text: "The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.",
+    facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue increase"]],
+  },
+];
+
+const PROTECTION = [
+  ["US numbers checked for Do Not Call", "We check every US mobile against the National Do Not Call Registry."],
+  ["Business sources only", "We use public business information. Nothing is scraped."],
+  ["Opt-outs respected", "If someone asks to be removed, we delete them. This follows CCPA."],
+  ["Aligned with GDPR", "For contacts in the UK and EU. We sign a data processing agreement if you need one."],
 ];
 
 const HOME_FAQS = [
@@ -34,7 +89,7 @@ const HOME_FAQS = [
   },
   {
     q: "Which markets do you cover?",
-    a: "Decision-makers in the US, the UK and the UAE.",
+    a: "Decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "How much does it cost?",
@@ -63,509 +118,237 @@ const HOME_FAQ_SCHEMA = {
 const KEY_LINKS = [
   { name: "Pricing", path: "/Pricing" },
   { name: "Get 10 free leads", path: "/SampleList" },
+  { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
+  { name: "CXO database India", path: "/cxo-database-india" },
+  { name: "Company database India", path: "/company-database-india" },
+  { name: "B2B calling data", path: "/b2b-calling-data" },
   { name: "B2B mobile number lists", path: "/b2b-mobile-number-list" },
   { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
-  { name: "Lead generation & appointment setting", path: "/lead-generation" },
+  { name: "Lead generation and appointment setting", path: "/lead-generation" },
   { name: "Industries we cover", path: "/Industries" },
   { name: "CFO database", path: "/cfo-database" },
   { name: "CEO database", path: "/ceo-database" },
   { name: "B2B data for the UK", path: "/b2b-data-uk" },
   { name: "B2B data for the UAE", path: "/b2b-data-uae" },
+  { name: "Dun & Bradstreet alternative", path: "/dun-and-bradstreet-alternative" },
   { name: "Apollo alternative", path: "/apollo-alternative" },
   { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
   { name: "Lusha alternative", path: "/lusha-alternative" },
 ];
 
-export default function Hero() {
-  const [open, setOpen] = useState(false);
+function CallLink({ children, className = "btn" }) {
   return (
-    <>
-      {/*  HERO SECTION  */}
-      <section className="relative bg-[#050507] text-white overflow-hidden">
-        {/* Background Glow */}
+    <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={className}>
+      {children}
+    </a>
+  );
+}
 
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+export default function Home() {
+  const [currency, setCurrency] = useCurrency();
 
-        {/* HERO */}
-
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-10 text-center relative z-10">
-          {/* Top Badge */}
-
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full border border-white/10 bg-white/5 text-sm text-gray-300">
-            <span className="w-2 h-2 rounded-full bg-purple-500"></span>
-            Verified decision-maker data · Built for revenue teams
-          </div>
-
-          {/* Heading */}
-
-          <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight">
-            How much of your team's week
-            <br />
-            <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-              goes into finding who to call?
-            </span>
+  return (
+    <main className="bg-page text-ink overflow-x-clip">
+      {/* Top of the page */}
+      <section className="on-plum bg-plum">
+        <div className="wrap pt-32 sm:pt-36 pb-48 sm:pb-56">
+          <h1 className="max-w-[23ch] text-[2.6rem] sm:text-6xl lg:text-[5rem] !leading-[1.02]">
+            What if your team only had to make the call?
           </h1>
-
-          {/* Description */}
-
-          <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-            It sounds like your reps are good at selling and are stuck doing
-            research instead. We build verified lists of direct mobile numbers
-            and emails around the exact people you sell to, and deliver up to 2,000 fresh contacts a day, so those hours go back into real conversations.
-          </p>
-
-          <p className="mt-4 text-gray-300 max-w-2xl mx-auto text-base leading-relaxed">
-            VitalHawks builds custom, human-verified B2B lead lists for sales
-            teams selling into the US, UK and UAE. Every lead has a direct
-            mobile number and a verified work email, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.
-          </p>
-
-          {/* Buttons */}
-
-          <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <div className="p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
-              {/* BUTTON */}
-
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">See if we're a fit</a>
-
-              <p className="mt-4 text-sm text-gray-500">
-                If we're not the right fit, we'll tell you.
-              </p>
-
-              <p className="mt-3 text-sm">
-                <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
-                  Or get 10 free verified leads first
-                </Link>
-              </p>
-
-              {/* MODAL */}
-
-              <Popupform isOpen={open} onClose={() => setOpen(false)} />
-            </div>
-          </div>
-        </div>
-
-        {/* STATS (tight attached) */}
-
-        <div className="border-t border-white/10">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 md:grid-cols-3 gap-5 sm:p-4 sm:p-6 lg:p-8 text-center">
-            <div>
-              <h2 className="text-4xl font-semibold">
-                80<span className="text-purple-500">hrs</span>
-              </h2>
-
-              <p className="text-gray-500 mt-2 text-sm">
-                Saved per month per team
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-4xl font-semibold">350+</h2>
-
-              <p className="text-gray-500 mt-2 text-sm">
-                B2B revenue teams served
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-4xl font-semibold">2,000</h2>
-
-              <p className="text-gray-500 mt-2 text-sm">
-                Fresh contacts delivered a day
-              </p>
+          <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+            <p className="max-w-[34em] text-lg sm:text-xl leading-relaxed text-soft">
+              Tell us who you sell to. We find those decision-makers and send you
+              their direct mobile numbers and work emails, each one checked by a person.
+            </p>
+            <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
+              <CallLink>Book a 15-minute call</CallLink>
+              <Link to="/Pricing" className="btn-quiet">See prices</Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* DATA PROTECTION / TRUST BADGES */}
-      <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12">
-        <div className="max-w-7xl mx-auto">
-          <p className="text-center text-xs tracking-[0.25em] text-emerald-400 mb-6">
-            DATA PROTECTION &amp; COMPLIANCE
+      <section className="wrap -mt-36 sm:-mt-40 relative" aria-label="Example list">
+        <ListPreview />
+      </section>
+
+      {/* Clients */}
+      <section className="wrap pt-16 sm:pt-20">
+        <p className="text-soft">
+          350+ sales and marketing teams have used our lists, including
+        </p>
+        <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 items-center gap-x-8 gap-y-6">
+          {LOGOS.map((l) => (
+            <li key={l.name} className="flex h-14 items-center">
+              <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* The problem */}
+      <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-2 lg:gap-20">
+        <div>
+          <h2 className="text-3xl sm:text-5xl">How much of your team's week goes into finding who to call?</h2>
+          <p className="mt-6 text-lg leading-relaxed text-soft max-w-[34em]">
+            It sounds like you hired good salespeople, and they are spending their
+            mornings on LinkedIn, copying names into a sheet and dialling numbers
+            that reach reception. What would they do with those hours back?
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
-            {[
-              { icon: <FiPhoneOff />, t: "DNC-Scrubbed", d: "US National Do Not Call Registry" },
-              { icon: <FiLock />, t: "CCPA", d: "Opt-out & deletion requests honored" },
-              { icon: <FiGlobe />, t: "GDPR-Aligned", d: "For EU & UK contacts" },
-              { icon: <FiShield />, t: "Public Sources Only", d: "Business data — nothing scraped" },
-              { icon: <FiFileText />, t: "DPA Available", d: "Data Processing Agreement on request" },
-            ].map((b, i) => (
-              <div
-                key={i}
-                className="flex flex-col items-center text-center gap-2 p-4 rounded-2xl border border-emerald-500/20 bg-emerald-500/[0.04]"
-              >
-                <span className="w-10 h-10 flex items-center justify-center rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
-                  {b.icon}
+        </div>
+        <figure className="lg:pt-2">
+          <blockquote className="text-xl sm:text-2xl leading-snug font-medium">
+            “Moving prospect research off our SDR team is one of the best things
+            we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
+          </blockquote>
+          <figcaption className="mt-5 text-soft">Sales head, IT company</figcaption>
+          <div className="mt-8 space-y-3" aria-hidden="true">
+            {[["Before", 60, "bg-line"], ["After", 104, "bg-call"]].map(([k, v, c]) => (
+              <div key={k} className="grid grid-cols-[4rem_1fr] items-center gap-3 text-sm">
+                <span className="text-soft">{k}</span>
+                <span className="flex items-center gap-3">
+                  <span className={`h-7 rounded-sm ${c}`} style={{ width: `${(v / 104) * 78}%` }} />
+                  <span className="font-semibold whitespace-nowrap">{v} demos</span>
                 </span>
-                <p className="text-sm font-medium text-gray-100">{b.t}</p>
-                <p className="text-xs text-gray-500 leading-snug">{b.d}</p>
               </div>
             ))}
           </div>
-          <p className="text-center text-xs text-gray-500 mt-4">
-            Details in our{" "}
-            <Link to="/Privacy" className="text-gray-300 underline underline-offset-2 hover:text-white">
-              Privacy Policy
-            </Link>
-            .
+        </figure>
+      </section>
+
+      {/* How it works */}
+      <section className="bg-surface">
+        <div className="wrap py-20 sm:py-28">
+          <h2 className="text-3xl sm:text-5xl max-w-[16ch]">You describe them. We find them.</h2>
+          <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-12">
+            {STEPS.map((s, i) => (
+              <li key={s.title} className="border-t-2 border-ink pt-5">
+                <span className="text-soft">Step {i + 1}</span>
+                <h3 className="mt-3 text-xl sm:text-2xl leading-snug">{s.title}</h3>
+                <p className="mt-3 text-soft leading-relaxed">{s.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Delivered */}
+      <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-[2fr_3fr] lg:gap-20">
+        <div>
+          <h2 className="text-3xl sm:text-5xl">400,000+ verified contacts in the last 12 months</h2>
+          <p className="mt-6 text-lg leading-relaxed text-soft">
+            Most clients ask for the person who signs, so that is where we go
+            deepest. Need a role that isn't here? Ask us, and we'll tell you
+            honestly whether we can find them.
           </p>
+          <CallLink className="btn-quiet mt-4">Ask about a role</CallLink>
         </div>
+        <ul className="space-y-5">
+          {DELIVERED.map((d) => (
+            <li key={d.role}>
+              <div className="flex justify-between gap-4">
+                <span>{d.role}</span>
+                <span className="font-semibold">{d.label}</span>
+              </div>
+              <div className="mt-2 h-2 bg-tint rounded-sm">
+                <div className="h-2 bg-accent rounded-sm" style={{ width: `${d.n / 1000}%` }} />
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto">
-          {/* DELIVERED SO FAR */}
-          <div className="mb-8 lg:mb-12 lg:mb-20">
-            <p className="text-xs tracking-[0.3em] text-purple-400 mb-4">
-              DELIVERED IN THE LAST 12 MONTHS
-            </p>
-
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-3">
-              400,000+ verified decision-makers delivered
-            </h2>
-
-            <h3 className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10">
-              Verified decision-maker contacts, built role by role.
-            </h3>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {delivered.map((d, i) => (
-                <div
-                  key={i}
-                  className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-white/20 transition duration-300"
-                >
-                  <p className="text-4xl font-light text-white mb-2">
-                    {d.volume}
-                  </p>
-                  <p className="text-sm text-gray-200">{d.roles}</p>
-                </div>
-              ))}
-
-              {/* NEXT COULD BE YOURS */}
-              <a
-                href="https://calendly.com/shiva-vitalhawks/15min"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex flex-col justify-center p-6 rounded-2xl bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 hover:border-purple-500/50 transition duration-300"
-              >
-                <p className="text-2xl font-light text-white mb-2">
-                  Who do you need to reach?
-                </p>
-                <p className="text-sm text-gray-300 mb-5">
-                  Tell us the role and the market, and we'll tell you honestly
-                  whether we can find them.
-                </p>
-                <span className="inline-flex items-center gap-2 text-sm text-purple-300">
-                  Talk it through
-                  <span className="group-hover:translate-x-1 transition">
-                    →
-                  </span>
-                </span>
-              </a>
-            </div>
-
-            <p className="text-sm text-gray-500 mt-6">
-              Every contact is human-verified. 100% accuracy guarantee — every wrong mobile number replaced free.
+      {/* Guarantee and prices */}
+      <section className="on-plum bg-plum">
+        <div className="wrap py-20 sm:py-28 grid gap-14 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <h2 className="text-3xl sm:text-5xl">If a number is wrong, we replace it free</h2>
+            <p className="mt-6 text-lg leading-relaxed text-soft max-w-[32em]">
+              That is our 100% accuracy guarantee. Tell us about any wrong mobile
+              number on a paid list and you get a new one within 48 hours. You only
+              pay for numbers that work.
             </p>
           </div>
-
-          {/* INDUSTRIES */}
-          <div className="mb-8 lg:mb-12 lg:mb-20">
-            <p className="text-xs tracking-[0.3em] text-purple-400 mb-4">
-              INDUSTRIES WE SERVE
-            </p>
-
-            <h3 className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10">
-              If you sell into one of these sectors, you've probably felt how
-              hard it is to reach the person who actually signs.
-            </h3>
-
-            {/* Logos Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:p-6">
-              {industries.map((industry, i) => (
-                <div
-                  key={i}
-                  className="flex items-center justify-center min-h-16 rounded-xl px-3 py-3 text-center 
-                bg-white/5 border border-white/10 text-gray-500 
-                hover:text-white hover:border-white/20 transition duration-300"
-                >
-                  {industry}
-                </div>
-              ))}
+          <div>
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <h3 className="text-xl">Price per lead, mobile and email included</h3>
+              <CurrencyToggle currency={currency} setCurrency={setCurrency} />
             </div>
-          </div>
-
-          {/* Divider */}
-          <div className="border-t border-white/10 mb-8 lg:mb-12 lg:mb-20"></div>
-
-          {/* TESTIMONIALS */}
-          <section className="bg-[#050507] text-white px-6 ">
-            <div className="max-w-7xl mx-auto">
-              {/* Header */}
-
-              <div className="mb-8 lg:mb-14">
-                <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">
-                  Testimonials
-                </p>
-
-                <h2 className="text-3xl sm:text-4xl md:text-4xl sm:text-5xl font-semibold mb-4">
-                  What our clients say
-                </h2>
-
-                <p className="text-gray-400 max-w-xl">
-                  What happened when their reps stopped researching and started
-                  talking to the right people.
-                </p>
-              </div>
-
-              {/* Cards */}
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:p-4 sm:p-6 lg:p-8">
-                {/* Card 1 */}
-
-                <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-5 sm:p-4 sm:p-6 lg:p-8 backdrop-blur-xl">
-                  <div className="text-purple-500 text-3xl mb-6">“</div>
-
-                  <p className="text-gray-400 leading-relaxed mb-8">
-                    As a founder of a mid-sized B2B services company, I needed
-                    direct access to HR heads, CIOs, and operations leaders.
-                    VitalHawks delivered a curated list in one day. Our reply
-                    rates jumped — and so did our pipeline.
-                  </p>
-
-                  <div className="flex items-end justify-between mb-6">
-                    <h3 className="text-4xl sm:text-5xl font-semibold text-emerald-400">
-                      52.3%
-                    </h3>
-
-                    <span className="text-gray-500 text-sm">
-                      outreach success rate
-                    </span>
-                  </div>
-
-                  <div className="border-t border-white/10 pt-4 flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-sm">
-                      RK
-                    </div>
-
-                    <div>
-                      <p className="text-sm">Rahul K.</p>
-
-                      <p className="text-xs text-gray-500">
-                        Founder, B2B Services Company
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Card 2 */}
-
-                <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-5 sm:p-4 sm:p-6 lg:p-8 backdrop-blur-xl">
-                  <div className="text-purple-500 text-3xl mb-6">“</div>
-
-                  <p className="text-gray-400 leading-relaxed mb-8">
-                    As Head of Marketing at a financial services firm, I needed
-                    a precise list of CFOs and co-founders. Within 48 hours I
-                    had a tailored, verified list. We went from cold outreach to
-                    booked meetings — 41.9% more of them.
-                  </p>
-
-                  <div className="flex items-end justify-between mb-6">
-                    <h3 className="text-4xl sm:text-5xl font-semibold text-emerald-400">
-                      41.9%
-                    </h3>
-
-                    <span className="text-gray-500 text-sm">
-                      meetings booked
-                    </span>
-                  </div>
-
-                  <div className="border-t border-white/10 pt-4 flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-sm">
-                      SM
-                    </div>
-
-                    <div>
-                      <p className="text-sm">Sarah M.</p>
-
-                      <p className="text-xs text-gray-500">
-                        Head of Marketing, Financial Services
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* CTA */}
-              <div className="mt-4 flex justify-center">
-                <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-300 hover:bg-purple-500/20 transition">Would it be a bad idea to see if this could work for you?</a>
-
-                <Popupform isOpen={open} onClose={() => setOpen(false)} />
-              </div>
-            </div>
-          </section>
-        </div>
-      </section>
-
-      <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
-        <div className="max-w-7xl mx-auto">
-          {/* Header */}
-
-          <div className="mb-6 lg:mb-10">
-            <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-3">
-              Case Studies
-            </p>
-
-            <h2 className="text-3xl sm:text-4xl md:text-4xl sm:text-5xl font-semibold mb-3">
-              Real outcomes from our clients
-            </h2>
-
-            <p className="text-gray-400 max-w-xl">
-              Both teams had a good offer and the wrong people on their list.
-              Does that sound familiar?
-            </p>
-          </div>
-
-          {/* Cards */}
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:p-6">
-            {/* Card 1 */}
-
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
-              <p className="text-xs text-gray-500 tracking-widest mb-4">
-                CASE STUDY 01
-              </p>
-
-              <h3 className="text-xl font-semibold mb-3 leading-snug">
-                How a B2B founder cut through the noise and reached the C-suite
-                in 24 hours
-              </h3>
-
-              <p className="text-gray-400 text-sm leading-relaxed mb-5">
-                A mid-sized B2B services founder was burning time on generic
-                outreach with no access to real decision-makers. VitalHawks
-                built a targeted list of CFOs, CIOs, and HR leads — delivered in
-                24 hours.
-              </p>
-
-              {/* Stats */}
-
-              <div className="flex flex-wrap gap-3 mb-5">
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">50%</p>
-
-                  <p className="text-xs text-gray-500">Response rate lift</p>
-                </div>
-
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">30%</p>
-
-                  <p className="text-xs text-gray-500">Pipeline growth</p>
-                </div>
-
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">24h</p>
-
-                  <p className="text-xs text-gray-500">List delivered</p>
-                </div>
-              </div>
-
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">In a similar spot? Let's talk</a>
-            </div>
-
-            {/* Card 2 */}
-
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
-              <p className="text-xs text-gray-500 tracking-widest mb-4">
-                CASE STUDY 02
-              </p>
-
-              <h3 className="text-xl font-semibold mb-3 leading-snug">
-                The CFO list that paid for itself 8.4 times over
-              </h3>
-
-              <p className="text-gray-400 text-sm leading-relaxed mb-5">
-                The Head of Marketing at a financial services company needed
-                exact CFO and co-founder contacts to fuel a high-stakes outbound
-                campaign. VitalHawks delivered a verified list within 48 hours.
-              </p>
-
-              {/* Stats */}
-
-              <div className="flex flex-wrap gap-3 mb-5">
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">8.4x</p>
-
-                  <p className="text-xs text-gray-500">Revenue increase</p>
-                </div>
-
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">48h</p>
-
-                  <p className="text-xs text-gray-500">Turnaround time</p>
-                </div>
-
-                <div className="px-4 py-3 rounded-xl bg-white/5 border border-white/10">
-                  <p className="text-lg font-semibold text-purple-300">100%</p>
-
-                  <p className="text-xs text-gray-500">Verified contacts</p>
-                </div>
-              </div>
-
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="text-sm px-4 py-2 rounded-lg border border-white/10 hover:bg-white/5 transition text-gray-300">Is this where your team is stuck?</a>
-            </div>
+            <table className="mt-5 w-full text-left">
+              <thead className="text-sm text-soft">
+                <tr>
+                  <th className="py-3 font-medium">Leads</th>
+                  <th className="py-3 font-medium">India</th>
+                  <th className="py-3 font-medium">International</th>
+                </tr>
+              </thead>
+              <tbody className="tabular-nums">
+                {PACKS.map((p) => (
+                  <tr key={p.name} className="border-t border-line">
+                    <td className="py-4 text-soft">{p.leads.toLocaleString("en-IN")}</td>
+                    <td className="py-4 text-2xl sm:text-3xl font-semibold">{formatPrice(currency, p.inr.india)}</td>
+                    <td className="py-4 text-2xl sm:text-3xl font-semibold">{formatPrice(currency, p.inr.international)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <Link to="/Pricing" className="btn-quiet mt-4">See what each pack includes</Link>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#050507] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
-        <div className="max-w-7xl mx-auto">
-          <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-4 sm:p-6 md:p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 sm:p-6 overflow-hidden">
-            {/* Glow */}
+      {/* Stories */}
+      <section className="wrap py-20 sm:py-28">
+        <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
+        <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-16">
+          {STORIES.map((s) => (
+            <article key={s.title} className="flex flex-col">
+              <h3 className="text-2xl leading-snug">{s.title}</h3>
+              <p className="mt-4 text-soft leading-relaxed">{s.text}</p>
+              <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-5 border-t border-line pt-6">
+                {s.facts.map(([n, l]) => (
+                  <div key={l} className="flex flex-col-reverse">
+                    <dt className="text-sm text-soft">{l}</dt>
+                    <dd className="text-2xl font-semibold">{n}</dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
+        <Link to="/testimonials" className="btn-quiet mt-10">Read what clients say</Link>
+      </section>
 
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
-
-            {/* LEFT */}
-
-            <div className="relative z-10 max-w-xl">
-              <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-                What would change if your reps only called the right people?
-              </h2>
-
-              <p className="mt-2 text-gray-400 text-base leading-relaxed">
-                Book a call. You tell us who you sell to and what's getting
-                in the way, and we'll tell you honestly whether we can help.
-              </p>
-            </div>
-
-            {/* RIGHT */}
-
-            <div className="relative z-10 mt-4 flex justify-center">
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Would it hurt to find out?</a>
-            </div>
+      {/* Data protection */}
+      <section className="bg-surface">
+        <div className="wrap py-20 grid gap-10 lg:grid-cols-[2fr_3fr] lg:gap-20">
+          <div>
+            <h2 className="text-3xl sm:text-4xl">Data your legal team can say yes to</h2>
+            <Link to="/Privacy" className="btn-quiet mt-4">Read our privacy policy</Link>
           </div>
-
-          {/* MODAL (keep OUTSIDE button area) */}
-
-          <Popupform isOpen={open} onClose={() => setOpen(false)} />
+          <dl className="grid gap-8 sm:grid-cols-2">
+            {PROTECTION.map(([t, d]) => (
+              <div key={t}>
+                <dt className="font-semibold">{t}</dt>
+                <dd className="mt-1.5 text-soft leading-relaxed">{d}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
-      {/* FAQ + key pages */}
-      <section className="bg-[#050507] text-white border-t border-white/10">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <h2 className="text-2xl md:text-3xl font-light text-gray-200 mb-6">
-            Common questions
-          </h2>
-          <div className="divide-y divide-white/10 border-t border-white/10">
+      {/* Questions */}
+      <section className="wrap py-20 sm:py-28 grid gap-10 lg:grid-cols-[2fr_3fr] lg:gap-20">
+        <h2 className="text-3xl sm:text-5xl">Questions people ask us</h2>
+        <div>
+          <div className="divide-y divide-line border-y border-line">
             {HOME_FAQS.map((f) => (
-              <details key={f.q} className="py-4">
-                <summary className="cursor-pointer text-base text-gray-200 list-none">
+              <details key={f.q} className="group">
+                <summary className="flex min-h-[64px] cursor-pointer list-none items-center justify-between gap-6 py-4 text-lg font-medium">
                   {f.q}
+                  <span aria-hidden="true" className="text-2xl font-normal text-mute transition-transform group-open:rotate-45">+</span>
                 </summary>
-                <p className="mt-3 text-sm text-gray-400 leading-relaxed">{f.a}</p>
+                <p className="pb-6 max-w-[38em] text-soft leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -573,23 +356,30 @@ export default function Hero() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_FAQ_SCHEMA) }}
           />
-
-          <p className="mt-12 text-xs tracking-[0.2em] text-purple-400 uppercase mb-4">
-            Popular pages
-          </p>
-          <div className="flex flex-wrap gap-2">
+          <h3 className="mt-14">Popular pages</h3>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-soft">
             {KEY_LINKS.map((l) => (
-              <Link
-                key={l.path}
-                to={l.path}
-                className="px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 hover:text-white hover:border-purple-500/40 transition"
-              >
-                {l.name}
-              </Link>
+              <li key={l.path}>
+                <Link to={l.path} className="underline decoration-line underline-offset-4 hover:text-ink hover:decoration-current">{l.name}</Link>
+              </li>
             ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Close */}
+      <section className="on-plum bg-plum">
+        <div className="wrap py-20 sm:py-28">
+          <h2 className="max-w-[17ch] text-4xl sm:text-6xl">Who would you call first if you had their number?</h2>
+          <p className="mt-6 max-w-[34em] text-lg text-soft leading-relaxed">
+            Tell us on a short call. If we can find them, we'll show you how. If we can't, we'll say so.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
+            <CallLink>Book a 15-minute call</CallLink>
+            <Link to="/SampleList" className="btn-quiet">Get 10 free leads</Link>
           </div>
         </div>
       </section>
-    </>
+    </main>
   );
 }

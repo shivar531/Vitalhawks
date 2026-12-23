@@ -7,7 +7,7 @@ export default function CurrencyToggle({ currency, setCurrency, className = "" }
     <div
       role="group"
       aria-label="Show prices in"
-      className={`inline-flex items-center rounded-full border border-white/10 bg-white/5 p-1 text-sm ${className}`}
+      className={`inline-flex items-center rounded-full border border-line bg-surface p-1 text-sm ${className}`}
     >
       {CURRENCIES.map((c) => (
         <button
@@ -17,8 +17,8 @@ export default function CurrencyToggle({ currency, setCurrency, className = "" }
           aria-pressed={currency === c}
           className={`px-4 py-1.5 rounded-full transition ${
             currency === c
-              ? "bg-gradient-to-r from-purple-500 to-indigo-500 text-white"
-              : "text-gray-400 hover:text-white"
+              ? "bg-call hover:bg-call-deep text-white"
+              : "text-soft hover:text-white"
           }`}
         >
           {c === "INR" ? "₹ INR" : "$ USD"}
