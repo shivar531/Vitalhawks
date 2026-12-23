@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How much does a manufacturing contact list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. It is a one-off purchase: no seats, no subscription, and you keep the file.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
   },
   {
     q: "Can I test the data before paying?",
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: "How fast can we get a list?",
-    a: "Send us your brief and your custom-built, verified list is in your inbox within 48 hours — typically 500–600 verified contacts per day of delivery, sustained across multi-week projects when you need volume.",
+    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
   },
   {
     q: "How accurate is the data?",
-    a: "We guarantee 95% accuracy at delivery. Every contact is researched and checked by hand, not exported from a stale database. On paid plans, any direct mobile number that turns out to be wrong is replaced free. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -59,49 +59,47 @@ const related = [
 
 export default function Manufacturing() {
   useSeo({
-    title: "Manufacturing Database | Direct Mobiles of Plant Heads at $1.25",
+    title: "Manufacturing Database | Direct Mobiles of Plant Heads",
     description:
-      "Direct mobile numbers of plant, operations and quality heads at US, UK and UAE manufacturers, hand-verified with work emails. 10 free leads, then $1.25 a lead.",
+      "Direct mobile numbers of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
     path: "/manufacturing-database",
   });
 
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
           Manufacturing
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Manufacturing database for US, UK & UAE,
+          Manufacturing database for India, US, UK & UAE,
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             built to your ICP.
           </span>
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How many plant heads on your current list can you actually reach on the phone? Direct mobile numbers and verified work emails of plant heads,
           operations directors, and quality and engineering leaders at
-          industrial manufacturers. Verified by hand, in your inbox by the next
+          industrial manufacturers. Human-verified, in your inbox by the next
           morning.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
-          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
-          <p className="text-gray-300 text-sm leading-relaxed">
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
+          <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
+          <p className="text-soft text-sm leading-relaxed">
             VitalHawks builds custom lists of manufacturing decision-makers
             (plant, operations, quality and engineering heads, and owners), led
-            by their direct mobile numbers, for sales teams selling into the US,
-            UK and UAE. Every mobile number and work email is checked by hand,
-            with 95% accuracy at delivery. Wrong mobile numbers are replaced
+            by their direct mobile numbers, for sales teams selling into India, the US,
+            UK and UAE. Every mobile number and work email is human-verified,
+            with a 100% accuracy guarantee: every wrong number is replaced
             free on paid plans, and US mobiles are checked against the National
-            Do Not Call Registry. It costs $1.25 per verified lead on the
-            3,000-lead plan, and you can get 10 verified leads built to your
+            Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to your
             brief for free first.
           </p>
         </div>
@@ -109,13 +107,13 @@ export default function Manufacturing() {
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>
           <Link
             to="/Pricing"
-            className="px-6 py-3 rounded-lg border border-white/20 text-sm font-medium text-gray-200 hover:bg-white/5 transition"
+            className="px-6 py-3 rounded-lg border border-line text-sm font-medium text-ink hover:bg-surface transition"
           >
             See pricing
           </Link>
@@ -123,44 +121,44 @@ export default function Manufacturing() {
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
             Why manufacturing is hard to reach
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It sounds like the people who decide in manufacturing are the hardest to find in any database, and the easiest to reach once you have the right number.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Technical leaders aren't online
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 Plant and quality heads spend their day on the shop floor, not on a
                 profile page. Databases built by scraping the internet simply
                 don't have them.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Switchboards, not people
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 Most manufacturing listings give you a factory board line and a
                 generic inbox. Neither reaches the person who signs off on your
                 product.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Beyond the big hubs
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-soft text-sm leading-relaxed">
                 Manufacturing sits in industrial belts and smaller
                 cities. Coverage in global tools thins out fast outside the
-                big hubs — that's where we research by hand.
+                big hubs — that's where our researchers dig in.
               </p>
             </div>
           </div>
@@ -168,46 +166,46 @@ export default function Manufacturing() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Who we help you reach
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Decision-maker roles
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Plant heads and production heads</li>
-                <li>→ Operations directors and VPs of manufacturing</li>
-                <li>→ Quality heads, QA and QC managers</li>
-                <li>→ R&amp;D, engineering and product development heads</li>
-                <li>→ Maintenance and EHS heads</li>
-                <li>→ Founders and managing directors</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Plant heads and production heads</li>
+                <li className="tick">Operations directors and VPs of manufacturing</li>
+                <li className="tick">Quality heads, QA and QC managers</li>
+                <li className="tick">R&amp;D, engineering and product development heads</li>
+                <li className="tick">Maintenance and EHS heads</li>
+                <li className="tick">Founders and managing directors</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Sub-sectors we know
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Industrial machinery and equipment</li>
-                <li>→ Electrical equipment and electronics</li>
-                <li>→ Automotive components, metals and fabrication</li>
-                <li>→ Plastics, polymers and packaging</li>
-                <li>→ Chemicals and specialty chemicals</li>
-                <li>→ Textiles, FMCG and food processing</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Industrial machinery and equipment</li>
+                <li className="tick">Electrical equipment and electronics</li>
+                <li className="tick">Automotive components, metals and fabrication</li>
+                <li className="tick">Plastics, polymers and packaging</li>
+                <li className="tick">Chemicals and specialty chemicals</li>
+                <li className="tick">Textiles, FMCG and food processing</li>
               </ul>
-              <p className="mt-4 text-gray-500 text-xs leading-relaxed">
+              <p className="mt-4 text-mute text-xs leading-relaxed">
                 Selling to drug makers? See the{" "}
-                <Link to="/pharmaceutical-database" className="text-purple-300 underline">
+                <Link to="/pharmaceutical-database" className="text-accent underline">
                   pharmaceutical database
                 </Link>
                 . Selling to buying teams? See the{" "}
-                <Link to="/procurement-head-database" className="text-purple-300 underline">
+                <Link to="/procurement-head-database" className="text-accent underline">
                   procurement head database
                 </Link>
                 .
@@ -218,17 +216,17 @@ export default function Manufacturing() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">
+          <p className="text-sm text-accent mb-4">
             Built for scale
           </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 hand-verified contacts
+            continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of plant heads or sustained delivery across an entire
@@ -236,29 +234,29 @@ export default function Manufacturing() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">
-                verified contacts per day
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">
+                a day for a marketplace, 3 weeks straight
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">95%</p>
-              <p className="text-xs text-gray-500 mt-1">
-                accuracy at delivery — wrong mobiles replaced free
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">
-                48 hours
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">
+                Up to 2,000
               </p>
-              <p className="text-xs text-gray-500 mt-1">
-                brief to delivery
+              <p className="text-xs text-mute mt-1">
+                fresh contacts delivered a day
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">
                 verified, every batch
               </p>
             </div>
@@ -267,7 +265,7 @@ export default function Manufacturing() {
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Common questions
@@ -276,15 +274,15 @@ export default function Manufacturing() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">
                     +
                   </span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">
                   {f.a}
                 </p>
               </details>
@@ -298,7 +296,7 @@ export default function Manufacturing() {
       </section>
 
       {/* Related lists */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
             Related lists
@@ -308,7 +306,7 @@ export default function Manufacturing() {
               <Link
                 key={r.to}
                 to={r.to}
-                className="px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-400/50 transition"
+                className="px-4 py-2 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
               >
                 {r.label}
               </Link>
@@ -319,20 +317,19 @@ export default function Manufacturing() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
               Would it be a bad idea to see 10 plant heads from your own target list first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
+            <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>

@@ -70,6 +70,17 @@ const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumbe
 const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
 const ColdCallingMobileRules = lazy(() => import('./Component/ColdCallingMobileRules.jsx'));
 const B2BTelemarketingData = lazy(() => import('./Component/B2BTelemarketingData.jsx'));
+const DatabaseProviderIndia = lazy(() => import('./guides/DatabaseProviderIndia.jsx'));
+const CompanyDatabaseIndia = lazy(() => import('./guides/CompanyDatabaseIndia.jsx'));
+const CXODatabaseIndia = lazy(() => import('./guides/CXODatabaseIndia.jsx'));
+const CallingData = lazy(() => import('./guides/CallingData.jsx'));
+const BusinessEmailList = lazy(() => import('./guides/BusinessEmailList.jsx'));
+const DatabaseProviderBangalore = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderBangalore })));
+const DatabaseProviderDelhiNCR = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderDelhiNCR })));
+const DatabaseProviderMumbai = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderMumbai })));
+const DnbAlternative = lazy(() => import('./guides/DnbAlternative.jsx'));
+const DenaveAlternative = lazy(() => import('./guides/DenaveAlternative.jsx'));
+const DpdpB2BData = lazy(() => import('./guides/DpdpB2BData.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -147,6 +158,17 @@ export function AppShell() {
             <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />
             <Route path="/b2b-cold-calling-mobile-rules" element={<ColdCallingMobileRules />} />
             <Route path="/b2b-telemarketing-data" element={<B2BTelemarketingData />} />
+            <Route path="/b2b-database-provider-india" element={<DatabaseProviderIndia />} />
+            <Route path="/company-database-india" element={<CompanyDatabaseIndia />} />
+            <Route path="/cxo-database-india" element={<CXODatabaseIndia />} />
+            <Route path="/b2b-calling-data" element={<CallingData />} />
+            <Route path="/business-email-list" element={<BusinessEmailList />} />
+            <Route path="/database-provider-bangalore" element={<DatabaseProviderBangalore />} />
+            <Route path="/database-provider-delhi-ncr" element={<DatabaseProviderDelhiNCR />} />
+            <Route path="/database-provider-mumbai" element={<DatabaseProviderMumbai />} />
+            <Route path="/dun-and-bradstreet-alternative" element={<DnbAlternative />} />
+            <Route path="/denave-alternative" element={<DenaveAlternative />} />
+            <Route path="/dpdp-act-b2b-data" element={<DpdpB2BData />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

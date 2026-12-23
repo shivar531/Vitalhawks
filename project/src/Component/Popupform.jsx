@@ -99,19 +99,19 @@ export default function Popupform({ isOpen, onClose }) {
   };
 
   return (
-    <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 overflow-y-auto">
+    <div className="fixed inset-0 bg-black/50 z-50 overflow-y-auto">
       <div className="min-h-screen flex items-center justify-center  px-4">
-        <div className="w-full max-w-lg bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5 relative shadow-[0_0_40px_rgba(124,58,237,0.15)]">
+        <div className="w-full max-w-lg bg-page border border-line rounded-2xl p-5 relative ">
           <button
             onClick={onClose}
-            className="absolute right-4 top-4 text-gray-400 hover:text-white"
+            className="absolute right-4 top-4 text-soft hover:text-ink"
           >
             <X size={18} />
           </button>
 
-          <h2 className="text-xl font-semibold text-white mb-1">Book a call</h2>
+          <h2 className="text-xl font-semibold text-ink mb-1">Book a call</h2>
 
-          <p className="text-gray-400 text-xs mb-5 leading-relaxed">
+          <p className="text-soft text-xs mb-5 leading-relaxed">
             Two questions, one call. We'll have your verified list ready before
             you hang up.
           </p>
@@ -149,7 +149,7 @@ export default function Popupform({ isOpen, onClose }) {
             />
 
             <div>
-              <label className="text-[11px] text-gray-400 uppercase tracking-wide mb-1 block">
+              <label className="text-sm text-soft mb-1 block">
                 Plan Interested In
               </label>
 
@@ -157,35 +157,35 @@ export default function Popupform({ isOpen, onClose }) {
                 name="plan"
                 value={formData.plan}
                 onChange={handleChange}
-                className="w-full px-3 py-2 text-sm rounded-lg bg-[#11111a] border border-white/10 text-white outline-none focus:border-purple-500"
+                className="w-full px-3 py-2 text-sm rounded-lg bg-surface border border-line text-ink outline-none focus:border-accent"
               >
                 <option value="">Select a plan</option>
-                <option value="Starter — 3,000 leads · $3,750">
-                  Starter — 3,000 leads · $3,750
+                <option value="India — 1,000 leads · ₹29,000 (₹29/lead)">
+                  India — 1,000 leads · ₹29,000 (₹29/lead)
                 </option>
-                <option value="Growth — 5,000 leads · $6,000">
-                  Growth — 5,000 leads · $6,000
+                <option value="India — 5,000 leads · ₹1,30,000 (₹26/lead)">
+                  India — 5,000 leads · ₹1,30,000 (₹26/lead)
                 </option>
-                <option value="Advanced — 7,000 leads · $8,050">
-                  Advanced — 7,000 leads · $8,050
+                <option value="India — 10,000 leads · ₹2,40,000 (₹24/lead)">
+                  India — 10,000 leads · ₹2,40,000 (₹24/lead)
                 </option>
-                <option value="Pro — 10,000 leads · $11,000">
-                  Pro — 10,000 leads · $11,000
+                <option value="International — ₹36/lead (about $0.40)">
+                  International — ₹36/lead (about $0.40)
                 </option>
-                <option value="Scale — 15,000 leads · $15,750">
-                  Scale — 15,000 leads · $15,750
+                <option value="International — 5,000 leads · ₹34/lead (about $0.38)">
+                  International — 5,000 leads · ₹34/lead (about $0.38)
                 </option>
-                <option value="Enterprise — 20,000 leads · $20,000">
-                  Enterprise — 20,000 leads · $20,000
+                <option value="International — 10,000 leads · ₹32/lead (about $0.36)">
+                  International — 10,000 leads · ₹32/lead (about $0.36)
                 </option>
-                <option value="Custom — 20,000+ leads">
-                  Custom — 20,000+ leads
+                <option value="Custom — 10,000+ leads">
+                  Custom — 10,000+ leads
                 </option>
                 <option value="Not sure yet">Not sure yet</option>
               </select>
 
               {errors.plan && (
-                <p className="text-red-400 text-xs mt-1">{errors.plan}</p>
+                <p className="text-bad text-xs mt-1">{errors.plan}</p>
               )}
             </div>
 
@@ -199,7 +199,7 @@ export default function Popupform({ isOpen, onClose }) {
             />
 
             <div>
-              <label className="text-[11px] text-gray-400 uppercase tracking-wide mb-1 block">
+              <label className="text-sm text-soft mb-1 block">
                 Anything Else?
               </label>
 
@@ -209,7 +209,7 @@ export default function Popupform({ isOpen, onClose }) {
                 onChange={handleChange}
                 rows="3"
                 placeholder="Industry, geography, ideal list size..."
-                className="w-full px-3 py-2 text-sm rounded-lg bg-white/10 border border-white/10 text-white placeholder-gray-400 outline-none focus:border-purple-500 resize-none"
+                className="w-full px-3 py-2 text-sm rounded-lg bg-surface border border-line text-ink placeholder-mute outline-none focus:border-accent resize-none"
               />
             </div>
 
@@ -217,7 +217,7 @@ export default function Popupform({ isOpen, onClose }) {
               <button
                 type="button"
                 onClick={onClose}
-                className="px-4 py-2 text-sm rounded-lg border border-white/10 text-gray-400 hover:bg-white/10"
+                className="px-4 py-2 text-sm rounded-lg border border-line text-soft hover:bg-surface"
               >
                 Cancel
               </button>
@@ -225,7 +225,7 @@ export default function Popupform({ isOpen, onClose }) {
               <button
                 type="submit"
                 disabled={loading}
-                className="flex-1 py-2 text-sm rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white disabled:opacity-60 disabled:cursor-not-allowed"
+                className="flex-1 py-2 text-sm rounded-lg bg-call hover:bg-call-deep text-white disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {loading ? "Submitting..." : "Submit request"}
               </button>
@@ -248,7 +248,7 @@ function Input({
 }) {
   return (
     <div>
-      <label className="text-[11px] text-gray-400 uppercase tracking-wide mb-1 block">
+      <label className="text-sm text-soft mb-1 block">
         {label}
       </label>
 
@@ -258,10 +258,10 @@ function Input({
         value={value}
         onChange={onChange}
         placeholder={placeholder}
-        className={`w-full px-3 py-2 text-sm rounded-lg bg-white/10 text-white placeholder-gray-400 outline-none focus:border-purple-500 border ${error ? "border-red-500/60" : "border-white/10"}`}
+        className={`w-full px-3 py-2 text-sm rounded-lg bg-surface text-ink placeholder-mute outline-none focus:border-accent border ${error ? "border-bad" : "border-line"}`}
       />
 
-      {error && <p className="text-red-400 text-xs mt-1">{error}</p>}
+      {error && <p className="text-bad text-xs mt-1">{error}</p>}
     </div>
   );
 }

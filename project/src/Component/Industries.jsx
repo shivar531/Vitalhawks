@@ -34,19 +34,19 @@ const BROWSE_ROLES = [
 const FAQS = [
   {
     q: "What does VitalHawks deliver?",
-    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, checked by hand.",
+    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, human-verified.",
   },
   {
     q: "Which countries do you cover?",
-    a: "We build lists of decision-makers in the US, the UK and the UAE.",
+    a: "We build lists of decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "How accurate is the data?",
-    a: "Lists are 95% accurate at delivery, and every wrong mobile number is replaced free on paid plans.",
+    a: "Every list comes with a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans.",
   },
   {
     q: "How much does it cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, with the direct mobile and work email included.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, with the direct mobile and work email included.",
   },
   {
     q: "Can I test it first?",
@@ -68,7 +68,7 @@ export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
     description:
-      "See how VitalHawks builds verified B2B contact lists — hand-researched, human-verified direct mobiles and work emails, delivered within 48 hours.",
+      "See how VitalHawks builds verified B2B contact lists — human-researched, human-verified direct mobiles and work emails, up to 2,000 a day.",
     path: "/Industries",
   });
 
@@ -78,22 +78,19 @@ export default function HowItWorks() {
 
 
 {/* HERO SECTION  */}
-<section className="relative bg-[#050507] text-white px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-8 overflow-hidden">
+<section className="on-plum hero-band relative bg-page text-ink px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-8 overflow-hidden">
 
 
       
 
 {/* Subtle Glow */}
 
-<div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.12),transparent_60%)]"></div>
 
 <div className="max-w-5xl mx-auto text-center relative z-10">
 
   {/* Top Badge */}
 
-  <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full border border-white/10 bg-white/5 text-sm text-gray-300">
-
-    <span className="w-2 h-2 rounded-full bg-purple-500"></span>
+  <div className="mb-6 text-sm text-soft">
 
     Built for sales, SDR & marketing teams
 
@@ -105,7 +102,7 @@ export default function HowItWorks() {
 
     How{" "}
 
-    <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+    <span className="">
 
       VitalHawks
 
@@ -117,22 +114,21 @@ export default function HowItWorks() {
 
   {/* Description */}
 
-  <p className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
+  <p className="text-soft text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
 
     Where does your team's week go: finding people, or talking to them?
 
-    No scraping. No databases. Every list is hand-researched, human-verified,
+    No scraping. No databases. Every list is human-researched, human-verified,
 
-    and delivered within 48 hours — so your team starts outreach immediately.
+    with up to 2,000 fresh contacts delivered a day — so your team starts outreach immediately.
 
   </p>
 
-  <p className="mt-5 text-gray-300 text-base leading-relaxed max-w-3xl mx-auto">
+  <p className="mt-5 text-soft text-base leading-relaxed max-w-3xl mx-auto">
     Short answer: you tell us the roles, industries and countries you sell to
-    (US, UK or UAE). We build the list by hand, with a direct mobile number and
-    a verified work email for each decision-maker, at $1.25 per lead on the
-    3,000-lead plan. You can{" "}
-    <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+    (India, US, UK or UAE). We build the list for you, human-verified, with a direct mobile number and
+    a verified work email for each decision-maker, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You can{" "}
+    <Link to="/SampleList" className="text-accent underline underline-offset-4 hover:text-ink">
       test 10 free verified leads
     </Link>{" "}
     first.
@@ -143,7 +139,7 @@ export default function HowItWorks() {
       <Link
         key={i.path}
         to={i.path}
-        className="px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 hover:text-white hover:border-purple-500/40 transition"
+        className="px-3 py-1.5 rounded-full border border-line bg-surface text-xs text-soft hover:text-ink hover:border-line transition"
       >
         {i.name}
       </Link>
@@ -154,7 +150,7 @@ export default function HowItWorks() {
 
 </section>
 
-<section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+<section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
 
 <div className="max-w-7xl mx-auto">
 
@@ -162,7 +158,7 @@ export default function HowItWorks() {
 
   <div className="mb-6 lg:mb-10">
 
-    <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-3">
+    <p className="text-sm text-accent mb-3">
 
       How it works
 
@@ -174,7 +170,7 @@ export default function HowItWorks() {
 
     </h2>
 
-    <p className="text-gray-400 max-w-2xl">
+    <p className="text-soft max-w-2xl">
 
       Every list includes verified direct mobile numbers and work emails —
 
@@ -192,19 +188,19 @@ export default function HowItWorks() {
 
     {/* STEP 1 */}
 
-    <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+    <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
       
 
-      <p className="text-xs text-gray-500 tracking-widest mb-4">
+      <p className="text-xs text-mute mb-4">
 
-        STEP 01
+        Step 01
 
       </p>
 
-      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-        <FiSliders className="text-purple-400 text-lg" />
+        <FiSliders className="text-accent text-lg" />
 
       </div>
 
@@ -214,7 +210,7 @@ export default function HowItWorks() {
 
       </h3>
 
-      <p className="text-gray-400 text-sm leading-relaxed mb-4">
+      <p className="text-soft text-sm leading-relaxed mb-4">
 
         Share your target roles, industry, geography, and company size.
 
@@ -224,7 +220,7 @@ export default function HowItWorks() {
 
       </p>
 
-      <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
+      <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
 
         Takes 5 minutes
 
@@ -234,19 +230,19 @@ export default function HowItWorks() {
 
     {/* STEP 2 */}
 
-    <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+    <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
       
 
-      <p className="text-xs text-gray-500 tracking-widest mb-4">
+      <p className="text-xs text-mute mb-4">
 
-        STEP 02
+        Step 02
 
       </p>
 
-      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-        <FiCheckCircle className="text-purple-400 text-lg" />
+        <FiCheckCircle className="text-accent text-lg" />
 
       </div>
 
@@ -256,17 +252,17 @@ export default function HowItWorks() {
 
       </h3>
 
-      <p className="text-gray-400 text-sm leading-relaxed mb-4">
+      <p className="text-soft text-sm leading-relaxed mb-4">
 
-        Our team manually researches and verifies every mobile number and
+        Our team manually researches and human-verifies every mobile number and
 
-        email address by hand. No bots, no bulk scraping — every contact is
+        email address. No bots, no bulk scraping — every contact is
 
         checked before it reaches you.
 
       </p>
 
-      <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
+      <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
 
         Human-verified mobile + email
 
@@ -276,19 +272,19 @@ export default function HowItWorks() {
 
     {/* STEP 3 */}
 
-    <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+    <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
       
 
-      <p className="text-xs text-gray-500 tracking-widest mb-4">
+      <p className="text-xs text-mute mb-4">
 
-        STEP 03
+        Step 03
 
       </p>
 
-      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+      <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-        <FiArrowRight className="text-purple-400 text-lg" />
+        <FiArrowRight className="text-accent text-lg" />
 
       </div>
 
@@ -298,17 +294,17 @@ export default function HowItWorks() {
 
       </h3>
 
-      <p className="text-gray-400 text-sm leading-relaxed mb-4">
+      <p className="text-soft text-sm leading-relaxed mb-4">
 
-        You receive a clean, verified list within 48 hours — direct mobile
+        You receive a clean, verified list, up to 2,000 fresh contacts a day — direct mobile
 
         numbers and work emails, ready to plug into your CRM or outreach tool.
 
       </p>
 
-      <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
+      <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
 
-        Delivered within 48h
+        Up to 2,000 contacts a day
 
       </span>
 
@@ -323,40 +319,40 @@ export default function HowItWorks() {
 
 
 {/* SAMPLE DATA */}
-    <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
+    <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4">
-          SAMPLE DATA
+        <p className="text-sm text-accent mb-4">
+          Sample data
         </p>
 
-        <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light mb-6">
+        <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
           See exactly what you'll receive
         </h2>
 
-        <p className="text-gray-400 text-base sm:text-lg mb-8 lg:mb-12 max-w-2xl">
+        <p className="text-soft text-base sm:text-lg mb-8 lg:mb-12 max-w-2xl">
           Every list includes name, title, company, verified email, and LinkedIn — clean and ready to use.
         </p>
 
         {/* Table Container */}
-        <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md overflow-hidden">
+        <div className="rounded-2xl border border-line bg-surface overflow-hidden">
 
           {/* Top Bar */}
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 px-4 sm:px-6 py-4 border-b border-white/10">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 px-4 sm:px-6 py-4 border-b border-line">
   <div className="flex items-center gap-3 min-w-0">
     <div className="flex gap-2 shrink-0">
       <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-red-400 rounded-full"></span>
       <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-yellow-400 rounded-full"></span>
-      <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-green-400 rounded-full"></span>
+      <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 bg-ok rounded-full"></span>
     </div>
 
-    <span className="text-xs sm:text-sm text-gray-400 truncate">
+    <span className="text-xs sm:text-sm text-soft truncate">
       sample_list_cfo_fintech.csv
     </span>
   </div>
 
-  <span className="w-fit text-[11px] sm:text-xs px-3 sm:px-4 py-1 rounded-full bg-green-500/10 text-green-400 border border-green-500/20 whitespace-nowrap">
+  <span className="w-fit text-sm sm:text-xs px-3 sm:px-4 py-1 rounded-full bg-tint text-ok border border-line whitespace-nowrap">
     10 verified contacts
   </span>
 </div>
@@ -365,7 +361,7 @@ export default function HowItWorks() {
           <div className="overflow-x-auto">
             <table className="w-full min-w-[760px] text-left text-sm">
               
-              <thead className="text-gray-500 border-b border-white/10">
+              <thead className="text-mute border-b border-line">
                 <tr>
                   <th className="px-6 py-4">NAME</th>
                   <th className="px-6 py-4">TITLE</th>
@@ -376,41 +372,41 @@ export default function HowItWorks() {
                 </tr>
               </thead>
 
-              <tbody className="text-gray-300">
+              <tbody className="text-soft">
 
                 {/* Row 1 */}
-                <tr className="border-b border-white/5">
+                <tr className="border-b border-line">
                   <td className="px-6 py-4">James Whitfield</td>
                   <td className="px-6 py-4">CFO</td>
                   <td className="px-6 py-4">Meridian Capital</td>
                   <td className="px-6 py-4">j.whitfield@meridiancap.com</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
-                  <td className="px-6 py-4 text-green-400">● Verified</td>
+                  <td className="px-6 py-4 text-accent cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 text-ok">● Verified</td>
                 </tr>
 
                 {/* Row 2 */}
-                <tr className="border-b border-white/5">
+                <tr className="border-b border-line">
                   <td className="px-6 py-4">Priya Nair</td>
                   <td className="px-6 py-4">Co-founder & CFO</td>
                   <td className="px-6 py-4">Stackr Finance</td>
                   <td className="px-6 py-4">priya@stackrfinance.io</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
-                  <td className="px-6 py-4 text-green-400">● Verified</td>
+                  <td className="px-6 py-4 text-accent cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 text-ok">● Verified</td>
                 </tr>
 
                 {/* Row 3 */}
-                <tr className="border-b border-white/5">
+                <tr className="border-b border-line">
                   <td className="px-6 py-4">Marcus Chen</td>
                   <td className="px-6 py-4">Chief Financial Officer</td>
                   <td className="px-6 py-4">Vortex Payments</td>
                   <td className="px-6 py-4">m.chen@vortexpay.com</td>
-                  <td className="px-6 py-4 text-purple-400 cursor-pointer">View profile</td>
-                  <td className="px-6 py-4 text-green-400">● Verified</td>
+                  <td className="px-6 py-4 text-accent cursor-pointer">View profile</td>
+                  <td className="px-6 py-4 text-ok">● Verified</td>
                 </tr>
 
                 {/* Blurred Rows */}
                 {[1,2].map((_, i) => (
-                  <tr key={i} className="border-b border-white/5 opacity-40 blur-[2px]">
+                  <tr key={i} className="border-b border-line opacity-40 blur-[2px]">
                     <td className="px-6 py-4">████████</td>
                     <td className="px-6 py-4">████████</td>
                     <td className="px-6 py-4">████████</td>
@@ -426,13 +422,13 @@ export default function HowItWorks() {
 
           {/* Bottom CTA */}
           <div className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-6">
-            <p className="text-gray-500 text-sm">
+            <p className="text-mute text-sm">
               Remaining 7 contacts unlocked after request
             </p>
 
             <Link
   to="/Contact"
-  className="px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-medium hover:scale-105 transition inline-block"
+  className="px-6 py-3 rounded-xl bg-call hover:bg-call-deep text-white font-medium transition inline-block"
 >
   Get full sample list
 </Link>
@@ -444,11 +440,10 @@ export default function HowItWorks() {
 
 
 {/* CTA BUTTON  */}
-<section className="relative bg-[#050507] px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28 overflow-hidden">
+<section className="relative bg-page px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28 overflow-hidden">
 
       {/* Background Glow */}
 
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,rgba(120,80,255,0.12),transparent_50%),radial-gradient(circle_at_80%_70%,rgba(99,102,241,0.10),transparent_50%)]"></div>
 
       <div className="relative max-w-7xl mx-auto">
 
@@ -458,19 +453,19 @@ export default function HowItWorks() {
 
           <div>
 
-            <p className="text-xs tracking-[0.35em] text-purple-400 mb-5">
+            <p className="text-sm text-accent mb-5">
 
-              GET STARTED
+              Get started
 
             </p>
 
-            <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white leading-tight mb-5">
+            <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-ink leading-tight mb-5">
 
               Stop searching.
 
               <br />
 
-              <span className="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+              <span className="">
 
                 Start closing.
 
@@ -478,7 +473,7 @@ export default function HowItWorks() {
 
             </h2>
 
-            <p className="text-gray-400 text-base sm:text-lg max-w-xl">
+            <p className="text-soft text-base sm:text-lg max-w-xl">
 
               We build highly targeted, human-verified lead lists tailored to your exact ICP —
 
@@ -494,13 +489,13 @@ export default function HowItWorks() {
 
             {/* Gradient Border */}
 
-            <div className="p-[1px] rounded-2xl bg-gradient-to-br from-white/10 via-purple-500/20 to-indigo-500/20 group-hover:from-purple-500/40 group-hover:to-indigo-500/40 transition duration-500">
+            <div className="rounded-2xl">
 
               {/* Glass Card */}
 
-              <div className="rounded-2xl bg-[#0b0b12]/80 backdrop-blur-xl p-5 sm:p-4 sm:p-6 lg:p-8 md:p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
+              <div className="rounded-2xl bg-surface p-5 sm:p-4 sm:p-6 lg:p-8 md:p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
 
-                <h3 className="text-lg text-gray-200 mb-5">
+                <h3 className="text-lg text-ink mb-5">
 
                   Get your custom list
 
@@ -508,13 +503,13 @@ export default function HowItWorks() {
 
                 {/* CTA BUTTON */}
 
-                <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-5 py-2 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-[1.03] transition">Book a call</a>
+                <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-5 py-2 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium  transition">Book a call</a>
 
                 {/* TRUST TEXT */}
 
-                <p className="text-xs text-gray-500 mt-5">
+                <p className="text-xs text-mute mt-5">
 
-                  Delivered within 48 hours • 100% human-verified
+                  Up to 2,000 fresh contacts a day • 100% human-verified
 
                 </p>
 
@@ -541,7 +536,7 @@ export default function HowItWorks() {
     </section>
 
 
-<section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+<section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
 
       <div className="max-w-7xl mx-auto">
 
@@ -549,7 +544,7 @@ export default function HowItWorks() {
 
         <div className="mb-6 lg:mb-10">
 
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-3">
+          <p className="text-sm text-accent mb-3">
 
             Why VitalHawks
 
@@ -561,7 +556,7 @@ export default function HowItWorks() {
 
           </h2>
 
-          <p className="text-gray-400 max-w-3xl">
+          <p className="text-soft max-w-3xl">
 
             Most providers hand you an email and call it done. We go further —
 
@@ -579,13 +574,13 @@ export default function HowItWorks() {
 
           {/* Card 1 */}
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
             
 
-            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-              <FiShield className="text-purple-400" />
+              <FiShield className="text-accent" />
 
             </div>
 
@@ -595,7 +590,7 @@ export default function HowItWorks() {
 
             </h3>
 
-            <p className="text-gray-400 text-sm mb-4 leading-relaxed">
+            <p className="text-soft text-sm mb-4 leading-relaxed">
 
               Most data providers give you a work email and leave you to figure
 
@@ -605,21 +600,21 @@ export default function HowItWorks() {
 
             </p>
 
-            <p className="text-xs text-gray-500 mb-3">
+            <p className="text-xs text-mute mb-3">
 
-              VITALHAWKS VS OTHERS
+              VITALHAWKS vs others
 
             </p>
 
             <div className="flex gap-2 flex-wrap">
 
-              <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+              <span className="px-3 py-1 text-xs rounded-full bg-tint border border-line text-ok">
 
                 ● Verified mobile + email
 
               </span>
 
-              <span className="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10 text-gray-500 line-through">
+              <span className="px-3 py-1 text-xs rounded-full bg-surface border border-line text-mute line-through">
 
                 Email-only contact lists
 
@@ -631,13 +626,13 @@ export default function HowItWorks() {
 
           {/* Card 2 */}
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
             
 
-            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-              <FiCheckCircle className="text-purple-400" />
+              <FiCheckCircle className="text-accent" />
 
             </div>
 
@@ -647,7 +642,7 @@ export default function HowItWorks() {
 
             </h3>
 
-            <p className="text-gray-400 text-sm mb-4 leading-relaxed">
+            <p className="text-soft text-sm mb-4 leading-relaxed">
 
               Every mobile number and email address is manually checked by our
 
@@ -657,21 +652,21 @@ export default function HowItWorks() {
 
             </p>
 
-            <p className="text-xs text-gray-500 mb-3">
+            <p className="text-xs text-mute mb-3">
 
-              VITALHAWKS VS OTHERS
+              VITALHAWKS vs others
 
             </p>
 
             <div className="flex gap-2 flex-wrap">
 
-              <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+              <span className="px-3 py-1 text-xs rounded-full bg-tint border border-line text-ok">
 
                 ● 100% human-verified
 
               </span>
 
-              <span className="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10 text-gray-500 line-through">
+              <span className="px-3 py-1 text-xs rounded-full bg-surface border border-line text-mute line-through">
 
                 Auto-scraped databases
 
@@ -683,47 +678,47 @@ export default function HowItWorks() {
 
           {/* Card 3 */}
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
             
 
-            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-              <FiClock className="text-purple-400" />
+              <FiClock className="text-accent" />
 
             </div>
 
             <h3 className="text-lg font-semibold mb-2">
 
-              Ready within 48 hours
+              Up to 2,000 contacts a day
 
             </h3>
 
-            <p className="text-gray-400 text-sm mb-4 leading-relaxed">
+            <p className="text-soft text-sm mb-4 leading-relaxed">
 
               Most data providers charge extra for speed or make you wait days.
 
               We deliver complete lists — mobile numbers, emails, LinkedIn —
 
-              within 48 hours as standard.
+              researched fresh, up to 2,000 contacts a day as standard.
 
             </p>
 
-            <p className="text-xs text-gray-500 mb-3">
+            <p className="text-xs text-mute mb-3">
 
-              VITALHAWKS VS OTHERS
+              VITALHAWKS vs others
 
             </p>
 
             <div className="flex gap-2 flex-wrap">
 
-              <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+              <span className="px-3 py-1 text-xs rounded-full bg-tint border border-line text-ok">
 
-                ● 48h standard delivery
+                ● 2,000 fresh contacts a day
 
               </span>
 
-              <span className="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10 text-gray-500 line-through">
+              <span className="px-3 py-1 text-xs rounded-full bg-surface border border-line text-mute line-through">
 
                 5–10 day wait times
 
@@ -735,13 +730,13 @@ export default function HowItWorks() {
 
           {/* Card 4 */}
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-4 sm:p-6 backdrop-blur-xl">
+          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6 ">
 
             
 
-            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 mb-5">
+            <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line mb-5">
 
-              <FiBarChart2 className="text-purple-400" />
+              <FiBarChart2 className="text-accent" />
 
             </div>
 
@@ -751,7 +746,7 @@ export default function HowItWorks() {
 
             </h3>
 
-            <p className="text-gray-400 text-sm mb-4 leading-relaxed">
+            <p className="text-soft text-sm mb-4 leading-relaxed">
 
               Our clients average a 40–52% improvement in outreach success rates.
 
@@ -759,21 +754,21 @@ export default function HowItWorks() {
 
             </p>
 
-            <p className="text-xs text-gray-500 mb-3">
+            <p className="text-xs text-mute mb-3">
 
-              VITALHAWKS VS OTHERS
+              VITALHAWKS vs others
 
             </p>
 
             <div className="flex gap-2 flex-wrap">
 
-              <span className="px-3 py-1 text-xs rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+              <span className="px-3 py-1 text-xs rounded-full bg-tint border border-line text-ok">
 
                 ● Avg. 40–52% better results
 
               </span>
 
-              <span className="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10 text-gray-500 line-through">
+              <span className="px-3 py-1 text-xs rounded-full bg-surface border border-line text-mute line-through">
 
                 No outcome accountability
 
@@ -789,27 +784,26 @@ export default function HowItWorks() {
 
     </section>
 
-    <section className="bg-[#050507] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+    <section className="bg-page px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
 
 <div className="max-w-7xl mx-auto">
 
-  <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-4 sm:p-6 md:p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 sm:p-6 overflow-hidden">
+  <div className="relative rounded-2xl border border-line on-plum bg-plum p-4 sm:p-6 md:p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 sm:p-6 overflow-hidden">
 
     {/* Glow */}
 
-    <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
 
     {/* LEFT */}
 
     <div className="relative z-10 max-w-xl">
 
-      <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
+      <h2 className="text-2xl md:text-4xl text-ink leading-tight">
 
         Would it be a bad idea to see 10 of the right people first?
 
       </h2>
 
-      <p className="mt-2 text-gray-400 text-base leading-relaxed">
+      <p className="mt-2 text-soft text-base leading-relaxed">
 
         Two questions, one call. Your list is ready before you hang up.
 
@@ -821,7 +815,7 @@ export default function HowItWorks() {
 
     <div className="relative z-10 mt-4 flex justify-center">
 
-      <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Book a call</a>
+      <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition">Book a call</a>
 
     </div>
 
@@ -842,18 +836,18 @@ export default function HowItWorks() {
 </section>
 
       {/* Browse by industry and role */}
-      <section className="relative z-10 bg-[#050507] border-t border-white/10">
+      <section className="relative z-10 bg-page border-t border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <h2 className="text-2xl md:text-3xl font-light text-gray-200">
+          <h2 className="text-2xl md:text-3xl text-ink">
             Pick your industry, pick your role
           </h2>
-          <p className="mt-3 text-gray-400 text-base leading-relaxed max-w-2xl">
+          <p className="mt-3 text-soft text-base leading-relaxed max-w-2xl">
             Each one shows what data we hold, and you can ask for a sample from
             any of them.
           </p>
 
           <div className="mt-10">
-            <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-4">
+            <p className="text-sm text-accent mb-4">
               By industry
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -861,7 +855,7 @@ export default function HowItWorks() {
                 <Link
                   key={i.path}
                   to={i.path}
-                  className="block px-4 py-3 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-500/40 transition"
+                  className="block px-4 py-3 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
                 >
                   {i.name}
                 </Link>
@@ -870,7 +864,7 @@ export default function HowItWorks() {
           </div>
 
           <div className="mt-10">
-            <p className="text-xs tracking-[0.2em] text-purple-400 uppercase mb-4">
+            <p className="text-sm text-accent mb-4">
               By role
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -878,7 +872,7 @@ export default function HowItWorks() {
                 <Link
                   key={r.path}
                   to={r.path}
-                  className="block px-4 py-3 rounded-lg border border-white/10 bg-white/5 text-sm text-gray-300 hover:text-white hover:border-purple-500/40 transition"
+                  className="block px-4 py-3 rounded-lg border border-line bg-surface text-sm text-soft hover:text-ink hover:border-line transition"
                 >
                   {r.name}
                 </Link>
@@ -889,18 +883,18 @@ export default function HowItWorks() {
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 bg-[#050507] border-t border-white/10">
+      <section className="relative z-10 bg-page border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <h2 className="text-2xl md:text-3xl font-light text-gray-200 mb-6">
+          <h2 className="text-2xl md:text-3xl text-ink mb-6">
             Common questions
           </h2>
-          <div className="divide-y divide-white/10 border-t border-white/10">
+          <div className="divide-y divide-line border-t border-line">
             {FAQS.map((f) => (
               <details key={f.q} className="py-4 group">
-                <summary className="cursor-pointer text-base text-gray-200 list-none">
+                <summary className="cursor-pointer text-base text-ink list-none">
                   {f.q}
                 </summary>
-                <p className="mt-3 text-sm text-gray-400 leading-relaxed">{f.a}</p>
+                <p className="mt-3 text-sm text-soft leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>

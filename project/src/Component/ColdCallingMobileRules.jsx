@@ -16,7 +16,7 @@ const FR_URL = "https://www.federalregister.gov/documents/2026/10/26/2026-21821/
 const faqs = [
   {
     q: "Is it legal to cold call a business decision-maker's cell phone in the US?",
-    a: "In general, a live call that a person dials by hand to sell to a business is allowed. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice, and on texts sent that way, which need the person's prior consent. Many decision-makers use one mobile for work and personal life, so treat a mobile on the National Do Not Call Registry as personal. This is general information, not legal advice.",
+    a: "In general, a live call that a person dials manually to sell to a business is allowed. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice, and on texts sent that way, which need the person's prior consent. Many decision-makers use one mobile for work and personal life, so treat a mobile on the National Do Not Call Registry as personal. This is general information, not legal advice.",
   },
   {
     q: "Does the National Do Not Call Registry apply to B2B calls?",
@@ -51,7 +51,7 @@ export default function ColdCallingMobileRules() {
       eyebrow="US calling rules"
       h1="Can you cold call a decision-maker's mobile in the US?"
       h1Accent="The B2B rules in plain words, updated for November 2026"
-      shortAnswer="In general, yes, if a person dials the call by hand and talks live. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice (AI voices and voicemail drops included) and on texts sent that way: those need the person's prior consent. Most sales calls to businesses are exempt from the National Do Not Call rules, but a mobile is often personal too, so skip mobiles on the Registry and honor every request to stop. This is general information, not legal advice."
+      shortAnswer="In general, yes, if a person dials the call manually and talks live. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice (AI voices and voicemail drops included) and on texts sent that way: those need the person's prior consent. Most sales calls to businesses are exempt from the National Do Not Call rules, but a mobile is often personal too, so skip mobiles on the Registry and honor every request to stop. This is general information, not legal advice."
       offerLine="General information, not legal advice. Checked on 12 December 2026."
       sections={[
         {
@@ -108,7 +108,7 @@ export default function ColdCallingMobileRules() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in the US, UK and UAE, with work emails alongside, checked by hand. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs $1.25 per verified lead on the 3,000-lead plan, and you can test 10 free leads first.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in India, the US, UK and UAE, with work emails alongside, human-verified. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

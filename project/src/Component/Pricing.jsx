@@ -3,18 +3,28 @@
 
 import React, { useState } from "react";
 import useSeo from "../utils/useSeo";
-import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard } from "react-icons/fi";
+import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard, FiTrendingUp, FiTarget, FiUsers } from "react-icons/fi";
 import Plan from "./Plan";
 import { Link } from "react-router-dom";
 import Popupform from "./Popupform";
 import RelatedGuides from "./RelatedGuides";
+import CurrencyToggle from "./CurrencyToggle";
+import { PACKS, PRICE_INR, formatPrice, useCurrency } from "../utils/pricing";
 export default function Pricing() {
   useSeo({
-    title: "Pricing | Verified B2B Contact Data | VitalHawks",
+    title: "Pricing: ₹29 per Lead with Mobile + Email | VitalHawks",
     description:
-      "Simple pricing for verified B2B contact data — $1.25 per verified lead, direct mobile and work email included. 95% accurate at delivery, every wrong mobile number replaced free.",
+      "₹29 per lead for India contacts, down to ₹24 on 10,000 leads; ₹36 for international contacts. Each lead has a direct mobile and work email. Try 10 free leads.",
     path: "/Pricing",
   });
+
+  const [currency, setCurrency] = useCurrency();
+  const india = formatPrice(currency, PRICE_INR.india);
+  const intl = formatPrice(currency, PRICE_INR.international);
+  const top = PACKS[PACKS.length - 1];
+  const indiaLow = formatPrice(currency, top.inr.india);
+  const intlLow = formatPrice(currency, top.inr.international);
+  const topLeads = top.leads.toLocaleString("en-US");
 
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -22,11 +32,11 @@ export default function Pricing() {
   const faqs = [
     {
       q: "What is your accuracy guarantee?",
-      a: "Your list is 95% accurate at delivery. On top of that, every wrong mobile number is replaced free — no questions asked. Free replacement applies to mobile numbers."
+      a: "100% accuracy guarantee: every number on your list is human-verified before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
     },
     {
       q: "How do I claim a replacement?",
-      a: "Simply flag the wrong mobile numbers and send them back. We verify and replace them within 48 hours."
+      a: "Simply flag the wrong numbers and send them back. We verify and replace them within 48 hours."
     },
     {
       q: "Can I test before paying?",
@@ -38,19 +48,19 @@ export default function Pricing() {
     },
     {
       q: "How long does delivery take?",
-      a: "Delivered within 48 hours as standard. Need it faster? Add rush delivery and get your list within 12 hours."
+      a: "We deliver up to 2,000 freshly researched contacts a day. A 1,000-lead pack arrives within a day, 5,000 leads in about 3 days and 10,000 leads in about 5 days. Every contact is researched for your order, not pulled from an old database."
     },
     {
       q: "Can I filter by role, industry, or location?",
       a: "Yes — you define your exact target and we build the list accordingly."
     },
     {
-      q: "What is the launch offer?",
-      a: "Our first 20 US customers get 20% off any plan — $1.00 per lead instead of $1.25 on the Starter plan. All prices are in USD with no taxes added."
+      q: "How much does a lead cost?",
+      a: `${india} per verified lead for contacts in India and ${intl} per lead for international contacts. Bigger packs cost less per lead, down to ${indiaLow} (India) and ${intlLow} (international) on ${topLeads} leads. Every lead includes a direct mobile number and a work email. You can view prices in Indian rupees or US dollars.`
     },
     {
       q: "How do I pay?",
-      a: "Start with a free sample list. Once you're happy, we send an invoice in USD and payment is 100% upfront by bank transfer or card. Your list is delivered within 48 hours of payment."
+      a: "Start with a free sample list. Once you're happy, we send an invoice in INR or USD and payment is 100% upfront by bank transfer or card. Delivery starts as soon as payment is in, at up to 2,000 fresh contacts a day."
     },
     {
       q: "Is your data compliant?",
@@ -60,6 +70,7 @@ export default function Pricing() {
 
   const schemaQuestions = [
     "What is your accuracy guarantee?",
+    "How much does a lead cost?",
     "Can I test before paying?",
     "What's included in every lead?",
     "Can I filter by role, industry, or location?",
@@ -80,21 +91,18 @@ export default function Pricing() {
     <>
 
     {/* HERO SECTION */}
-    <section className="relative bg-[#050507] text-white px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-8 overflow-hidden">
+    <section className="on-plum hero-band relative bg-page text-ink px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-8 overflow-hidden">
 
       
 
 {/* Glow */}
 
-<div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.12),transparent_60%)]"></div>
 
 <div className="max-w-4xl mx-auto text-center relative z-10">
 
   {/* Badge */}
 
-  <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full border border-white/10 bg-white/5 text-sm text-gray-300">
-
-    <span className="w-2 h-2 rounded-full bg-purple-500"></span>
+  <div className="mb-6 text-sm text-soft">
 
     Transparent pricing · No hidden fees
 
@@ -108,7 +116,7 @@ export default function Pricing() {
 
     <br />
 
-    <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+    <span className="">
 
       actually connects cost?
 
@@ -118,13 +126,14 @@ export default function Pricing() {
 
   {/* Description */}
 
-  <p className="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-6 lg:mb-10">
+  <p className="text-soft text-base sm:text-lg max-w-2xl mx-auto mb-6 lg:mb-10">
 
     Have you worked out what your last data tool really cost per number
 
-    that reached the right person? Here it is $1.25 per verified lead on the
-
-    3,000-lead plan, with a direct mobile number and work email included. No
+    that reached the right person? Here it is {india} per verified lead for
+    contacts in India and {intl} for international contacts, with a direct
+    mobile number and work email included, and down to {indiaLow} a lead on{" "}
+    {topLeads} leads. No
 
     subscriptions, no surprises. Test 10 free verified leads before you pay
 
@@ -144,25 +153,25 @@ export default function Pricing() {
 
       rel="noopener noreferrer"
 
-      className="group inline-flex items-center gap-3 px-6 py-3.5 rounded-2xl border border-purple-500/30 bg-purple-500/10 backdrop-blur-xl hover:bg-purple-500/20 hover:border-purple-500/50 transition"
+      className="group inline-flex items-center gap-3 px-6 py-3.5 rounded-2xl border border-line bg-tint hover:bg-tint hover:border-line transition"
 
     >
 
-      <span className="w-10 h-10 flex items-center justify-center rounded-xl bg-purple-500/20 border border-purple-500/30 shrink-0">
+      <span className="w-10 h-10 flex items-center justify-center rounded-xl bg-tint border border-line shrink-0">
 
-        <FiVideo className="text-purple-300" />
+        <FiVideo className="text-accent" />
 
       </span>
 
       <span className="text-left">
 
-        <span className="block text-[11px] tracking-[0.2em] text-purple-300">
+        <span className="block text-sm text-accent">
 
-          NOT SURE WHICH PLAN?
+          Not sure what you need?
 
         </span>
 
-        <span className="block text-sm sm:text-base text-gray-100">
+        <span className="block text-sm sm:text-base text-ink">
 
           Book a call and we'll size it for you
 
@@ -170,9 +179,17 @@ export default function Pricing() {
 
       </span>
 
-      <span className="text-purple-300 group-hover:translate-x-1 transition">→</span>
+      <span className="text-accent group-hover:translate-x-1 transition">→</span>
 
     </a>
+
+  </div>
+
+  {/* Currency switch */}
+
+  <div className="flex justify-center mb-6">
+
+    <CurrencyToggle currency={currency} setCurrency={setCurrency} />
 
   </div>
 
@@ -182,43 +199,44 @@ export default function Pricing() {
 
     {/* Price */}
 
-    <div className="px-8 py-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] backdrop-blur-xl">
+    <div className="grid grid-cols-2 divide-x divide-line rounded-2xl border border-line bg-surface text-left">
 
-      <h3 className="text-4xl font-semibold">
-
-        $1.25{" "}
-
-        <span className="text-sm text-gray-400 font-normal">
-
-          per verified lead
-
-        </span>
-
-      </h3>
+      {[
+        { price: india, label: "India" },
+        { price: intl, label: "International" },
+      ].map((p) => (
+        <div key={p.label} className="px-6 sm:px-8 py-5">
+          <p className="text-xs text-soft mb-1">{p.label}</p>
+          <h3 className="text-3xl sm:text-4xl font-semibold">
+            {p.price}{" "}
+            <span className="text-sm text-soft font-normal">per lead</span>
+          </h3>
+        </div>
+      ))}
 
     </div>
 
     {/* Guarantee */}
 
-    <div className="flex items-center gap-3 px-6 py-5 rounded-2xl border border-emerald-500/20 bg-emerald-500/10 backdrop-blur-xl">
+    <div className="flex items-center gap-3 px-6 py-5 rounded-2xl border border-line bg-tint ">
 
-      <div className="w-10 h-10 flex items-center justify-center rounded-full bg-emerald-500/20">
+      <div className="w-10 h-10 flex items-center justify-center rounded-full bg-tint">
 
-        <FiShield className="text-emerald-400" />
+        <FiShield className="text-ok" />
 
       </div>
 
       <div className="text-left">
 
-        <p className="text-emerald-400 font-medium">
+        <p className="text-ok font-medium">
 
-          95% accurate at delivery
+          100% accuracy guarantee
 
         </p>
 
-        <p className="text-xs text-gray-400">
+        <p className="text-xs text-soft">
 
-          Every wrong mobile number replaced free
+          Every wrong number replaced free
 
         </p>
 
@@ -230,9 +248,9 @@ export default function Pricing() {
 
   {/* Footer Note */}
 
-  <p className="text-xs text-gray-500">
+  <p className="text-xs text-mute">
 
-    Mobile number + email included · Launch offer: $1.00/lead for our first 20 US customers
+    Mobile number + email included in every lead · Prices shown in {currency === "INR" ? "Indian rupees" : "US dollars"}
 
   </p>
 
@@ -245,7 +263,7 @@ export default function Pricing() {
       <Plan />
     </div>
 
-    <section className="bg-[#050507] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14 text-white">
+    <section className="bg-page px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14 text-ink">
   <div className="max-w-7xl mx-auto">
 
     {/* GUARANTEE + ENTERPRISE WRAPPER */}
@@ -255,54 +273,54 @@ export default function Pricing() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 items-center">
 
         <div>
-          <p className="text-xs tracking-[0.25em] text-emerald-400 mb-4">
-            GUARANTEE
+          <p className="text-xs text-ok mb-4">
+            Guarantee
           </p>
 
-          <h2 className="text-2xl sm:text-3xl md:text-5xl font-light mb-4">
-            95% accurate. Every wrong mobile replaced free.
+          <h2 className="text-2xl sm:text-3xl md:text-5xl mb-4">
+            100% accuracy guarantee. Every wrong number replaced free.
           </h2>
 
-          <p className="text-gray-400 text-base max-w-lg">
-            Your list is 95% accurate at delivery. Find a wrong mobile number? We replace it — every single one.
+          <p className="text-soft text-base max-w-lg">
+            Every number is human-verified before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
           </p>
         </div>
 
         <div className="md:text-right">
-          <p className="text-6xl sm:text-[80px] md:text-[100px] font-light leading-none">
-            95%
+          <p className="text-6xl sm:text-[80px] md:text-[100px] leading-none">
+            100%
           </p>
-          <p className="text-gray-500 text-sm mt-2">
-            Verified accuracy rate
+          <p className="text-mute text-sm mt-2">
+            Accuracy guarantee
           </p>
         </div>
 
       </div>
 
       {/* Divider (subtle, tight) */}
-      <div className="border-t border-white/10"></div>
+      <div className="border-t border-line"></div>
 
       {/* ENTERPRISE */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 items-center">
 
         <div>
-          <p className="text-xs tracking-[0.25em] text-purple-400 mb-4">
-            ENTERPRISE
+          <p className="text-sm text-accent mb-4">
+            Enterprise
           </p>
 
-          <h3 className="text-2xl sm:text-3xl md:text-5xl font-light mb-4">
-            Need more than 20,000 leads?
+          <h3 className="text-2xl sm:text-3xl md:text-5xl mb-4">
+            Need a large or recurring list?
           </h3>
 
-          <p className="text-gray-400 text-base mb-6">
+          <p className="text-soft text-base mb-6">
             We handle large-scale custom data builds tailored to your needs.
           </p>
 
           <div className="flex flex-wrap gap-2">
-            {["25,000+", "Multi-industry", "Global", "Recurring"].map((tag, i) => (
+            {["Large volumes", "Multi-industry", "India + international", "Recurring"].map((tag, i) => (
               <span
                 key={i}
-                className="text-xs px-3 py-1.5 border border-white/10 rounded-full text-gray-300"
+                className="text-xs px-3 py-1.5 border border-line rounded-full text-soft"
               >
                 {tag}
               </span>
@@ -313,7 +331,7 @@ export default function Pricing() {
         <div className="md:text-right">
           <Link
             to="/Contact"
-            className="px-8 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white hover:opacity-90 transition inline-block"
+            className="px-8 py-3 rounded-xl bg-call hover:bg-call-deep text-white hover:opacity-90 transition inline-block"
           >
             Talk to us
           </Link>
@@ -322,37 +340,37 @@ export default function Pricing() {
       </div>
 
       {/* Divider */}
-      <div className="border-t border-white/10"></div>
+      <div className="border-t border-line"></div>
 
       {/* Two ways to start */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:p-5 sm:p-6 lg:p-8 lg:p-10">
 
         <Link
           to="/Plan"
-          className="block rounded-2xl border border-white/10 bg-white/5 p-6 lg:p-8 hover:border-purple-500/40 transition"
+          className="block rounded-2xl border border-line bg-surface p-6 lg:p-8 hover:border-line transition"
         >
-          <p className="text-xs tracking-[0.25em] text-purple-400 mb-3">
-            PLANS &amp; PACKAGES
+          <p className="text-sm text-accent mb-3">
+            Packs
           </p>
-          <h3 className="text-xl sm:text-2xl font-light mb-2 text-gray-200">
-            Pick a package that fits your volume
+          <h3 className="text-xl sm:text-2xl mb-2 text-ink">
+            See the packs and prices
           </h3>
-          <p className="text-gray-400 text-sm leading-relaxed">
-            One-off lists, or ongoing monthly delivery of verified contacts.
+          <p className="text-soft text-sm leading-relaxed">
+            Packs of 1,000, 5,000 or 10,000 leads. The bigger the pack, the less each lead costs.
           </p>
         </Link>
 
         <Link
           to="/SampleList"
-          className="block rounded-2xl border border-purple-500/20 bg-purple-500/5 p-6 lg:p-8 hover:border-purple-500/50 transition"
+          className="block rounded-2xl border border-line bg-tint p-6 lg:p-8 hover:border-line transition"
         >
-          <p className="text-xs tracking-[0.25em] text-purple-400 mb-3">
-            FREE SAMPLE LIST
+          <p className="text-sm text-accent mb-3">
+            Free sample list
           </p>
-          <h3 className="text-xl sm:text-2xl font-light mb-2 text-gray-200">
+          <h3 className="text-xl sm:text-2xl mb-2 text-ink">
             Not ready to buy? Take a sample first
           </h3>
-          <p className="text-gray-400 text-sm leading-relaxed">
+          <p className="text-soft text-sm leading-relaxed">
             Check the mobile numbers and emails yourself before you spend
             anything.
           </p>
@@ -366,86 +384,92 @@ export default function Pricing() {
 </section>
 
     {/* ADD-ONS */}
-    <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+    <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
       <div className="max-w-7xl mx-auto">
         <div className="mb-8 lg:mb-12">
-          <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">ADD-ONS</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">Make your list work harder</h2>
-          <p className="text-gray-400 max-w-2xl">What's included free, and optional extras you can add to any plan.</p>
+          <p className="text-sm text-accent mb-4">Add-ons</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl mb-4">Make your list work harder</h2>
+          <p className="text-soft max-w-2xl">What's included free, and optional extras you can add to any plan.</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            { icon: <FiZap />, name: "Rush delivery", price: "+$0.15", unit: "per lead", desc: "Your list delivered within 12 hours instead of 48." },
+            { icon: <FiZap />, name: "Daily delivery", price: "2,000", unit: "fresh contacts / day", desc: "Contacts are researched fresh for your order and delivered as they are ready." },
             { icon: <FiDatabase />, name: "Company data", price: "Free", unit: "included", desc: "Company size, revenue range and tech stack for every contact." },
             { icon: <FiUpload />, name: "CRM-ready file", price: "Free", unit: "included", desc: "Excel and CSV, ready to import straight into HubSpot, Salesforce, Pipedrive or Zoho." },
-            { icon: <FiRefreshCw />, name: "Monthly re-verification", price: "$0.25", unit: "per lead / month", desc: "We re-check your list every month and replace contacts who've moved on." },
+            { icon: <FiRefreshCw />, name: "Monthly re-verification", price: "On request", unit: "", desc: "We re-check your list every month and replace contacts who've moved on." },
           ].map((a, i) => (
-            <div key={i} className="rounded-2xl border border-white/10 bg-[#0b0b12] p-6">
-              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-purple-500/15 text-purple-300 mb-5">{a.icon}</div>
-              <p className="text-gray-200 font-medium mb-1">{a.name}</p>
-              <p className="text-2xl font-light text-white">
-                {a.price} <span className="text-xs text-gray-500">{a.unit}</span>
+            <div key={i} className="rounded-2xl border border-line bg-surface p-6">
+              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-tint text-accent mb-5">{a.icon}</div>
+              <p className="text-ink font-medium mb-1">{a.name}</p>
+              <p className="text-2xl text-ink">
+                {a.price} <span className="text-xs text-mute">{a.unit}</span>
               </p>
-              <p className="text-gray-400 text-sm mt-3 leading-relaxed">{a.desc}</p>
+              <p className="text-soft text-sm mt-3 leading-relaxed">{a.desc}</p>
             </div>
           ))}
         </div>
       </div>
     </section>
 
-    {/* COMPARISON */}
-    <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
-      <div className="max-w-5xl mx-auto">
+    {/* OUTSOURCED MODEL */}
+    <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-8 lg:mb-12 text-center">
-          <p className="text-xs tracking-[0.35em] text-purple-400 mb-4">HOW WE COMPARE</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-4">The only guarantee on mobile numbers</h2>
-          <p className="text-gray-400 max-w-2xl mx-auto">See what you actually pay for a mobile number that works.</p>
+          <p className="text-sm text-accent mb-4">An outsourced model</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl mb-4">
+            A data tool gives you a database.
+            <br className="hidden md:block" /> We give your team its time back.
+          </h2>
+          <p className="text-soft max-w-3xl mx-auto">
+            With a data tool, your team still does the backend work: searching,
+            checking, cleaning and sorting before anyone picks up the phone.
+            VitalHawks works as your outsourced research team. We do all of that,
+            so the people responsible for revenue and lead generation spend their
+            time on conversations, not on building lists.
+          </p>
         </div>
 
-        <div className="overflow-x-auto rounded-2xl border border-white/10">
-          <table className="w-full min-w-[640px] text-sm text-left">
-            <thead className="bg-white/5 text-gray-400">
-              <tr>
-                <th className="px-5 py-4 font-normal"></th>
-                <th className="px-5 py-4 font-normal">Price</th>
-                <th className="px-5 py-4 font-normal">Contract</th>
-                <th className="px-5 py-4 font-normal">Mobile guarantee</th>
-                <th className="px-5 py-4 font-normal">List built for you</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-white/10 text-gray-300">
-              {[
-                { name: "ZoomInfo", price: "From ~$15,000 / year", contract: "Annual only", guarantee: false, built: false },
-                { name: "Apollo", price: "~$3 per mobile", contract: "Monthly seats", guarantee: false, built: false },
-                { name: "Lusha", price: "~$1 per contact", contract: "Monthly seats", guarantee: false, built: false },
-                { name: "VitalHawks", price: "$1.25 per lead", contract: "None — pay per list", guarantee: true, built: true, us: true },
-              ].map((r, i) => (
-                <tr key={i} className={r.us ? "bg-purple-500/10 text-white" : ""}>
-                  <td className={`px-5 py-4 ${r.us ? "font-medium text-purple-300" : ""}`}>{r.name}</td>
-                  <td className="px-5 py-4">{r.price}</td>
-                  <td className="px-5 py-4">{r.contract}</td>
-                  <td className="px-5 py-4">{r.guarantee ? <FiCheck className="text-green-400" /> : <FiX className="text-gray-600" />}</td>
-                  <td className="px-5 py-4">{r.built ? <FiCheck className="text-green-400" /> : <FiX className="text-gray-600" />}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {[
+            {
+              icon: <FiTrendingUp />,
+              who: "Sales reps",
+              t: "Spend the day selling",
+              d: "Reps start with a scored, ready-to-dial list instead of hours of searching and checking contacts.",
+            },
+            {
+              icon: <FiTarget />,
+              who: "SDR and lead-generation teams",
+              t: "Dial, don't dig",
+              d: "Your team works the list. Finding, verifying and formatting the contacts is our job.",
+            },
+            {
+              icon: <FiUsers />,
+              who: "Founders and sales leaders",
+              t: "Nothing to manage",
+              d: "No seats, credits or data clean-up to oversee. You send a brief and get a finished list.",
+            },
+          ].map((c) => (
+            <div key={c.who} className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-tint text-accent mb-5">{c.icon}</div>
+              <p className="text-xs text-mute mb-2">{c.who}</p>
+              <h3 className="text-xl sm:text-2xl text-ink mb-3">{c.t}</h3>
+              <p className="text-soft text-sm leading-relaxed">{c.d}</p>
+            </div>
+          ))}
         </div>
-        <p className="text-xs text-gray-500 mt-4 text-center">
-          Competitor pricing based on publicly available information, November 2026. Prices may vary by plan.
-        </p>
       </div>
     </section>
 
     {/* COMPLIANCE + PAYMENT */}
-    <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+    <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5">
 
-        <div className="rounded-2xl border border-white/10 bg-[#0b0b12] p-6 lg:p-8">
-          <p className="text-xs tracking-[0.25em] text-emerald-400 mb-4">COMPLIANCE</p>
-          <h3 className="text-2xl sm:text-3xl font-light mb-6">Data you can use with confidence</h3>
-          <ul className="space-y-4 text-sm text-gray-300">
+        <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+          <p className="text-xs text-ok mb-4">Compliance</p>
+          <h3 className="text-2xl sm:text-3xl mb-6">Data you can use with confidence</h3>
+          <ul className="space-y-4 text-sm text-soft">
             {[
               { icon: <FiPhoneOff />, t: "DNC-scrubbed mobiles", d: "US numbers checked against the National Do Not Call Registry." },
               { icon: <FiLock />, t: "CCPA opt-outs honored", d: "Anyone who asks to be removed is deleted from our data." },
@@ -454,26 +478,26 @@ export default function Pricing() {
               { icon: <FiFileText />, t: "DPA on request", d: "We'll sign a Data Processing Agreement with your team." },
             ].map((c, i) => (
               <li key={i} className="flex gap-3">
-                <span className="text-emerald-400 mt-0.5">{c.icon}</span>
-                <span><span className="text-gray-100">{c.t}</span><span className="block text-gray-500">{c.d}</span></span>
+                <span className="text-ok mt-0.5">{c.icon}</span>
+                <span><span className="text-ink">{c.t}</span><span className="block text-mute">{c.d}</span></span>
               </li>
             ))}
           </ul>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-[#0b0b12] p-6 lg:p-8">
-          <p className="text-xs tracking-[0.25em] text-purple-400 mb-4">PAYMENT</p>
-          <h3 className="text-2xl sm:text-3xl font-light mb-6">Simple, upfront billing</h3>
-          <ul className="space-y-4 text-sm text-gray-300">
+        <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+          <p className="text-sm text-accent mb-4">Payment</p>
+          <h3 className="text-2xl sm:text-3xl mb-6">Simple, upfront billing</h3>
+          <ul className="space-y-4 text-sm text-soft">
             {[
               { icon: <FiCheck />, t: "Free sample first", d: "Check the data yourself before you pay anything." },
-              { icon: <FiFileText />, t: "Invoiced in USD", d: "No taxes added, no hidden fees." },
-              { icon: <FiCreditCard />, t: "Bank transfer or card", d: "100% upfront. List delivered within 48 hours of payment." },
+              { icon: <FiFileText />, t: "Invoiced in INR or USD", d: "No hidden fees." },
+              { icon: <FiCreditCard />, t: "Bank transfer or card", d: "100% upfront. Delivery starts as soon as payment is in." },
               { icon: <FiX />, t: "No contracts, no seats", d: "Pay per list. Come back whenever you need more." },
             ].map((c, i) => (
               <li key={i} className="flex gap-3">
-                <span className="text-purple-300 mt-0.5">{c.icon}</span>
-                <span><span className="text-gray-100">{c.t}</span><span className="block text-gray-500">{c.d}</span></span>
+                <span className="text-accent mt-0.5">{c.icon}</span>
+                <span><span className="text-ink">{c.t}</span><span className="block text-mute">{c.d}</span></span>
               </li>
             ))}
           </ul>
@@ -483,19 +507,19 @@ export default function Pricing() {
     </section>
 
     {/* FAQ */}
-    <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+    <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
   <div className="max-w-4xl mx-auto">
 
     <div className="mb-6 lg:mb-10 text-center">
-      <p className="text-xs tracking-[0.4em] text-purple-400 mb-3">
+      <p className="text-sm text-accent mb-3">
         FAQ
       </p>
-      <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light">
+      <h2 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl ">
         Common questions
       </h2>
     </div>
 
-    <div className="border-t border-white/10 divide-y divide-white/10">
+    <div className="border-t border-line divide-y divide-line">
 
       {faqs.map((item, i) => (
         <div key={i}>
@@ -503,12 +527,12 @@ export default function Pricing() {
             onClick={() => setActive(active === i ? null : i)}
             className="w-full flex justify-between py-4 text-left"
           >
-            <span className="text-base text-gray-200">{item.q}</span>
+            <span className="text-base text-ink">{item.q}</span>
             {active === i ? <FiMinus /> : <FiPlus />}
           </button>
 
           <div className={`${active === i ? "max-h-40 pb-4" : "max-h-0"} overflow-hidden transition-all duration-500`}>
-            <p className="text-gray-400 text-sm">{item.a}</p>
+            <p className="text-soft text-sm">{item.a}</p>
           </div>
         </div>
       ))}
@@ -521,14 +545,14 @@ export default function Pricing() {
     />
 
     {/* CTA */}
-    <div className="mt-10 flex flex-col md:flex-row justify-between gap-4 border border-white/10 rounded-2xl px-4 sm:px-6 lg:px-8 py-6">
+    <div className="mt-10 flex flex-col md:flex-row justify-between gap-4 border border-line rounded-2xl px-4 sm:px-6 lg:px-8 py-6">
 
       <div>
-        <h3 className="text-xl font-light mb-2">
-          Not sure which plan fits?
+        <h3 className="text-xl mb-2">
+          Not sure what you need?
         </h3>
-        <p className="text-gray-400 text-sm">
-          Would you be against a 15-minute call? Tell us who you sell to and we'll say honestly which plan makes sense, or whether we're the wrong fit.
+        <p className="text-soft text-sm">
+          Would you be against a 15-minute call? Tell us who you sell to and we'll say honestly what makes sense, or whether we're the wrong fit.
         </p>
       </div>
 
@@ -536,7 +560,7 @@ export default function Pricing() {
             <div className="p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
               {/* BUTTON */}
 
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition">Book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition">Book a call</a>
 
               {/* MODAL */}
 

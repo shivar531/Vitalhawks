@@ -13,11 +13,11 @@ const faqs = [
   },
   {
     q: "What does each contact include?",
-    a: "The decision-maker's direct mobile number and a verified work email, with their name, job title and company, checked by hand before delivery.",
+    a: "The decision-maker's direct mobile number and a verified work email, with their name, job title and company, human-verified before delivery.",
   },
   {
     q: "Which countries can I target?",
-    a: "Decision-makers in the US, the UK and the UAE.",
+    a: "Decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "Can I mix roles and industries in one list?",
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "How much does a role-based list cost?",
-    a: "$1.25 per verified lead on the 3,000-lead plan, whatever the role. You can test 10 free leads first.",
+    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, whatever the role, down to ₹24 a lead on bigger packs. You can test 10 free leads first.",
   },
   {
     q: "My role is not listed here. Can you still build it?",
@@ -51,7 +51,7 @@ export default function ContactListsByRole() {
       eyebrow="Contact lists by role"
       h1="B2B contact lists by job title,"
       h1Accent="with direct mobile numbers"
-      shortAnswer="Pick the job titles that sign off on what you sell, and VitalHawks builds a list of those decision-makers at companies that match your target, each with a direct mobile number and a verified work email, checked by hand. Below are the roles buyers ask for most; any other title can be built to order."
+      shortAnswer="Pick the job titles that sign off on what you sell, and VitalHawks builds a list of those decision-makers at companies that match your target, each with a direct mobile number and a verified work email, human-verified. Below are the roles buyers ask for most; any other title can be built to order."
       sections={[
         {
           h2: "Does this sound familiar?",

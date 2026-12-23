@@ -8,7 +8,7 @@ export default function ContactPage() {
   useSeo({
     title: "Contact VitalHawks | Get a Verified Sample List",
     description:
-      "Tell us who you need to reach and get a verified B2B contact list within 48 hours. Email info@vitalhawks.com or book a call.",
+      "Tell us who you need to reach and get verified B2B contacts, up to 2,000 fresh a day. Email info@vitalhawks.com or book a call.",
     path: "/Contact",
   });
 
@@ -127,33 +127,32 @@ export default function ContactPage() {
 
   return (
     <>
-      <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-48 pb-16 sm:pb-24 lg:pb-28">
+      <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-48 pb-16 sm:pb-24 lg:pb-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 lg:gap-16">
           {/* LEFT SIDE */}
           <div>
-            <p className="text-xs tracking-[0.3em] text-purple-400 mb-4">
-              CONTACT
+            <p className="text-sm text-accent mb-4">
+              Contact
             </p>
 
-            <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-6">
+            <h1 className="text-3xl sm:text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight mb-6">
               Let's get your <br />
               team{" "}
-              <span className="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+              <span className="">
                 selling.
               </span>
             </h1>
 
-            <p className="text-gray-400 text-base sm:text-lg mb-6 lg:mb-10 max-w-md">
+            <p className="text-soft text-base sm:text-lg mb-6 lg:mb-10 max-w-md">
               What's getting in the way of reaching the people you sell to?
               Tell us who you need to reach. We'll build a verified list of
-              direct mobile numbers and emails — delivered within 48 hours.
+              direct mobile numbers and emails — up to 2,000 fresh contacts delivered a day.
             </p>
 
-            <p className="text-gray-300 text-base mb-6 lg:mb-10 max-w-md">
-              VitalHawks builds custom, hand-verified B2B lead lists for teams
-              selling into the US, UK and UAE, at $1.25 per lead on the
-              3,000-lead plan. Not ready to order? Start with{" "}
-              <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+            <p className="text-soft text-base mb-6 lg:mb-10 max-w-md">
+              VitalHawks builds custom, human-verified B2B lead lists for teams
+              selling into India, the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Not ready to order? Start with{" "}
+              <Link to="/SampleList" className="text-accent underline underline-offset-4 hover:text-ink">
                 10 free verified leads
               </Link>
               .
@@ -164,62 +163,62 @@ export default function ContactPage() {
               href="https://calendly.com/shiva-vitalhawks/15min"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-4 sm:p-6 rounded-2xl bg-purple-500/10 border border-purple-500/30 mb-6 hover:bg-purple-500/20 transition"
+              className="flex items-center justify-between p-4 sm:p-6 rounded-2xl bg-tint border border-line mb-6 hover:bg-tint transition"
             >
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/20 border border-purple-500/30">
-                  <FiVideo className="text-purple-300" />
+                <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line">
+                  <FiVideo className="text-accent" />
                 </div>
                 <div>
-                  <p className="text-xs text-purple-300">BOOK A CALL</p>
-                  <p className="text-gray-100">Pick a time that suits you</p>
+                  <p className="text-sm text-accent">Book a call</p>
+                  <p className="text-ink">Pick a time that suits you</p>
                 </div>
               </div>
-              <span className="text-purple-300">→</span>
+              <span className="text-accent">→</span>
             </a>
 
             {/* EMAIL CARD */}
-            <div className="flex items-center justify-between p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 mb-6">
+            <div className="flex items-center justify-between p-4 sm:p-6 rounded-2xl bg-surface border border-line mb-6">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20">
-                  <FiMail className="text-purple-400" />
+                <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-tint border border-line">
+                  <FiMail className="text-accent" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-500">EMAIL US</p>
-                  <p className="text-gray-200">info@vitalhawks.com</p>
+                  <p className="text-xs text-mute">Email us</p>
+                  <p className="text-ink">info@vitalhawks.com</p>
                 </div>
               </div>
-              <span className="text-gray-500">→</span>
+              <span className="text-mute">→</span>
             </div>
 
             {/* STATS */}
             <div className="grid grid-cols-3 gap-4">
               {[
                 { value: "<4h", label: "Avg response" },
-                { value: "48h", label: "Delivery time" },
-                { value: "95%", label: "Accuracy" },
+                { value: "2,000", label: "Fresh contacts a day" },
+                { value: "100%", label: "Accuracy guarantee" },
               ].map((item, i) => (
                 <div
                   key={i}
-                  className="p-4 rounded-xl bg-white/5 border border-white/10 text-center"
+                  className="p-4 rounded-xl bg-surface border border-line text-center"
                 >
-                  <p className="text-xl text-white">{item.value}</p>
-                  <p className="text-xs text-gray-400">{item.label}</p>
+                  <p className="text-xl text-ink">{item.value}</p>
+                  <p className="text-xs text-soft">{item.label}</p>
                 </div>
               ))}
             </div>
           </div>
 
           {/* RIGHT SIDE FORM */}
-          <div className="p-5 sm:p-4 sm:p-6 lg:p-8 rounded-3xl bg-[#0b0b12] border border-white/10">
-            <h3 className="text-2xl font-light mb-2">Send us a message</h3>
-            <p className="text-gray-400 mb-8 text-sm">
+          <div className="p-5 sm:p-4 sm:p-6 lg:p-8 rounded-3xl bg-surface border border-line">
+            <h3 className="text-2xl mb-2">Send us a message</h3>
+            <p className="text-soft mb-8 text-sm">
               Just your email is required — share as much or as little as you
               like, and we'll get back within a few hours.
             </p>
 
             {Object.keys(errors).length > 0 && (
-              <div className="mb-4 rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+              <div className="mb-4 rounded-xl border border-bad bg-tint px-4 py-3 text-sm text-bad">
                 Please fill in the highlighted fields below, then hit Send.
               </div>
             )}
@@ -233,10 +232,10 @@ export default function ContactPage() {
                     value={formData.name}
                     placeholder="Full name"
                     onChange={handleChange}
-                    className={`w-full p-3 rounded-xl bg-white/5 text-white outline-none border ${errors.name ? "border-red-500/60" : "border-white/10"}`}
+                    className={`w-full p-3 rounded-xl bg-surface text-ink outline-none border ${errors.name ? "border-bad" : "border-line"}`}
                   />
                   {errors.name && (
-                    <p className="text-red-400 text-xs mt-1">{errors.name}</p>
+                    <p className="text-bad text-xs mt-1">{errors.name}</p>
                   )}
                 </div>
 
@@ -247,10 +246,10 @@ export default function ContactPage() {
                     value={formData.email}
                     placeholder="Work email"
                     onChange={handleChange}
-                    className={`w-full p-3 rounded-xl bg-white/5 text-white outline-none border ${errors.email ? "border-red-500/60" : "border-white/10"}`}
+                    className={`w-full p-3 rounded-xl bg-surface text-ink outline-none border ${errors.email ? "border-bad" : "border-line"}`}
                   />
                   {errors.email && (
-                    <p className="text-red-400 text-xs mt-1">{errors.email}</p>
+                    <p className="text-bad text-xs mt-1">{errors.email}</p>
                   )}
                 </div>
               </div>
@@ -263,10 +262,10 @@ export default function ContactPage() {
                     value={formData.company}
                     placeholder="Company"
                     onChange={handleChange}
-                    className={`w-full p-3 rounded-xl bg-white/5 text-white outline-none border ${errors.company ? "border-red-500/60" : "border-white/10"}`}
+                    className={`w-full p-3 rounded-xl bg-surface text-ink outline-none border ${errors.company ? "border-bad" : "border-line"}`}
                   />
                   {errors.company && (
-                    <p className="text-red-400 text-xs mt-1">
+                    <p className="text-bad text-xs mt-1">
                       {errors.company}
                     </p>
                   )}
@@ -278,7 +277,7 @@ export default function ContactPage() {
                   value={formData.role}
                   placeholder="Your role"
                   onChange={handleChange}
-                  className="w-full p-3 rounded-xl bg-white/5 border border-white/10 text-white outline-none"
+                  className="w-full p-3 rounded-xl bg-surface border border-line text-ink outline-none"
                 />
               </div>
 
@@ -287,7 +286,7 @@ export default function ContactPage() {
                   name="need"
                   value={formData.need}
                   onChange={handleChange}
-                  className={`w-full p-3 rounded-xl bg-[#11111a] text-gray-300 outline-none border ${errors.need ? "border-red-500/60" : "border-white/10"}`}
+                  className={`w-full p-3 rounded-xl bg-surface text-soft outline-none border ${errors.need ? "border-bad" : "border-line"}`}
                 >
                   <option value="">What do you need?</option>
                   <option value="Verified contact list - mobile + email">
@@ -307,7 +306,7 @@ export default function ContactPage() {
                   </option>
                 </select>
                 {errors.need && (
-                  <p className="text-red-400 text-xs mt-1">{errors.need}</p>
+                  <p className="text-bad text-xs mt-1">{errors.need}</p>
                 )}
               </div>
 
@@ -318,10 +317,10 @@ export default function ContactPage() {
                   value={formData.target}
                   placeholder="Target roles & industry"
                   onChange={handleChange}
-                  className={`w-full p-3 rounded-xl bg-white/5 text-white outline-none border ${errors.target ? "border-red-500/60" : "border-white/10"}`}
+                  className={`w-full p-3 rounded-xl bg-surface text-ink outline-none border ${errors.target ? "border-bad" : "border-line"}`}
                 />
                 {errors.target && (
-                  <p className="text-red-400 text-xs mt-1">{errors.target}</p>
+                  <p className="text-bad text-xs mt-1">{errors.target}</p>
                 )}
               </div>
 
@@ -330,34 +329,25 @@ export default function ContactPage() {
                   name="size"
                   value={formData.size}
                   onChange={handleChange}
-                  className={`w-full p-3 rounded-xl bg-[#11111a] text-gray-300 outline-none border ${errors.size ? "border-red-500/60" : "border-white/10"}`}
+                  className={`w-full p-3 rounded-xl bg-surface text-soft outline-none border ${errors.size ? "border-bad" : "border-line"}`}
                 >
                   <option value="">List size needed</option>
-                  <option value="Starter — 3,000 leads · $3,750">
-                    Starter — 3,000 leads · $3,750
+                  <option value="1,000 leads · ₹29/lead India, ₹36 international">
+                    1,000 leads · ₹29/lead India, ₹36 international
                   </option>
-                  <option value="Growth — 5,000 leads · $6,000">
-                    Growth — 5,000 leads · $6,000
+                  <option value="5,000 leads · ₹26/lead India, ₹34 international">
+                    5,000 leads · ₹26/lead India, ₹34 international
                   </option>
-                  <option value="Advanced — 7,000 leads · $8,050">
-                    Advanced — 7,000 leads · $8,050
+                  <option value="10,000 leads · ₹24/lead India, ₹32 international">
+                    10,000 leads · ₹24/lead India, ₹32 international
                   </option>
-                  <option value="Pro — 10,000 leads · $11,000">
-                    Pro — 10,000 leads · $11,000
-                  </option>
-                  <option value="Scale — 15,000 leads · $15,750">
-                    Scale — 15,000 leads · $15,750
-                  </option>
-                  <option value="Enterprise — 20,000 leads · $20,000">
-                    Enterprise — 20,000 leads · $20,000
-                  </option>
-                  <option value="Custom — 20,000+ leads">
-                    Custom — 20,000+ leads
+                  <option value="Custom — 10,000+ leads">
+                    Custom — 10,000+ leads
                   </option>
                   <option value="Not sure yet">Not sure yet</option>
                 </select>
                 {errors.size && (
-                  <p className="text-red-400 text-xs mt-1">{errors.size}</p>
+                  <p className="text-bad text-xs mt-1">{errors.size}</p>
                 )}
               </div>
 
@@ -368,17 +358,17 @@ export default function ContactPage() {
                   rows="4"
                   placeholder="Anything else?"
                   onChange={handleChange}
-                  className={`w-full p-3 rounded-xl bg-white/5 text-white outline-none resize-none border ${errors.message ? "border-red-500/60" : "border-white/10"}`}
+                  className={`w-full p-3 rounded-xl bg-surface text-ink outline-none resize-none border ${errors.message ? "border-bad" : "border-line"}`}
                 />
                 {errors.message && (
-                  <p className="text-red-400 text-xs mt-1">{errors.message}</p>
+                  <p className="text-bad text-xs mt-1">{errors.message}</p>
                 )}
               </div>
 
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-medium disabled:opacity-60 disabled:cursor-not-allowed"
+                className="w-full py-3 rounded-xl bg-call hover:bg-call-deep text-white font-medium disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {loading ? "Sending..." : "Send message"}
               </button>
@@ -387,90 +377,90 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="bg-[#050507] text-white px-6 pt-10 ">
+      <section className="bg-page text-ink px-6 pt-10 ">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-2">
-            WHAT HAPPENS NEXT
+          <p className="text-sm text-accent mb-2">
+            What happens next
           </p>
 
-          <h2 className="text-2xl sm:text-3xl md:text-5xl font-light mb-8">
+          <h2 className="text-2xl sm:text-3xl md:text-5xl mb-8">
             From message to verified list in 3 steps
           </h2>
 
           {/* Steps */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {/* STEP 1 */}
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md">
-              <p className="text-xs tracking-widest text-gray-500 mb-3">
-                STEP 01
+            <div className="p-5 rounded-2xl bg-surface border border-line ">
+              <p className="text-xs text-mute mb-3">
+                Step 01
               </p>
 
-              <h3 className="text-lg font-medium text-gray-200 mb-2">
+              <h3 className="text-lg font-medium text-ink mb-2">
                 We review your brief
               </h3>
 
-              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+              <p className="text-soft text-sm leading-relaxed mb-3">
                 As soon as your message comes in, our team reviews your target
                 roles, industry, and geography.
               </p>
 
-              <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
+              <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
                 Within a few hours
               </span>
             </div>
 
             {/* STEP 2 */}
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md">
-              <p className="text-xs tracking-widest text-gray-500 mb-3">
-                STEP 02
+            <div className="p-5 rounded-2xl bg-surface border border-line ">
+              <p className="text-xs text-mute mb-3">
+                Step 02
               </p>
 
-              <h3 className="text-lg font-medium text-gray-200 mb-2">
+              <h3 className="text-lg font-medium text-ink mb-2">
                 We build and verify your list
               </h3>
 
-              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+              <p className="text-soft text-sm leading-relaxed mb-3">
                 Our team researches and verifies every contact before it reaches
                 you.
               </p>
 
-              <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
-                Within 48 hours
+              <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
+                Up to 2,000 contacts a day
               </span>
             </div>
 
             {/* STEP 3 */}
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md">
-              <p className="text-xs tracking-widest text-gray-500 mb-3">
-                STEP 03
+            <div className="p-5 rounded-2xl bg-surface border border-line ">
+              <p className="text-xs text-mute mb-3">
+                Step 03
               </p>
 
-              <h3 className="text-lg font-medium text-gray-200 mb-2">
+              <h3 className="text-lg font-medium text-ink mb-2">
                 Your team starts closing
               </h3>
 
-              <p className="text-gray-400 text-sm leading-relaxed mb-3">
+              <p className="text-soft text-sm leading-relaxed mb-3">
                 You receive a clean, verified list ready to use immediately.
               </p>
 
-              <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300">
+              <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
                 Same day as delivery
               </span>
             </div>
           </div>
 
           {/* Divider */}
-          <div className="border-t border-white/10 mt-8"></div>
+          <div className="border-t border-line mt-8"></div>
         </div>
       </section>
 
-      <section className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
+      <section className="bg-page text-ink px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-4">FAQ</p>
+          <p className="text-sm text-accent mb-4">FAQ</p>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-light mb-6 lg:mb-10 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl mb-6 lg:mb-10 lg:mb-16">
             Common questions
           </h2>
 
@@ -478,18 +468,18 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-8 lg:mb-12 lg:mb-20">
             {/* LEFT */}
             <div>
-              <h3 className="text-gray-200 font-medium mb-2">
+              <h3 className="text-ink font-medium mb-2">
                 How quickly will you respond?
               </h3>
-              <p className="text-gray-400 mb-8">
+              <p className="text-soft mb-8">
                 We respond within a few hours — usually the same day. For urgent
                 requests, book a call and we’ll pick it up right away.
               </p>
 
-              <h3 className="text-gray-200 font-medium mb-2">
+              <h3 className="text-ink font-medium mb-2">
                 What information do you need from me?
               </h3>
-              <p className="text-gray-400">
+              <p className="text-soft">
                 The more specific the better — roles, industry, geography,
                 company size, and list size. Even a rough brief works to get
                 started.
@@ -498,18 +488,18 @@ export default function ContactPage() {
 
             {/* RIGHT */}
             <div>
-              <h3 className="text-gray-200 font-medium mb-2">
+              <h3 className="text-ink font-medium mb-2">
                 Can I just ask a question before committing?
               </h3>
-              <p className="text-gray-400 mb-8">
+              <p className="text-soft mb-8">
                 Absolutely. Use the form, email, or book a call. There is no
                 obligation.
               </p>
 
-              <h3 className="text-gray-200 font-medium mb-2">
+              <h3 className="text-ink font-medium mb-2">
                 Can I get a sample before I order?
               </h3>
-              <p className="text-gray-400">
+              <p className="text-soft">
                 Yes — request it and we’ll send a free sample of verified
                 contacts so you can check quality first.
               </p>
@@ -517,17 +507,17 @@ export default function ContactPage() {
           </div>
 
           {/* Divider */}
-          <div className="border-t border-white/10 mb-6 lg:mb-10 lg:mb-16"></div>
+          <div className="border-t border-line mb-6 lg:mb-10 lg:mb-16"></div>
 
           {/* BOOK A CALL CTA */}
-          <div className="flex flex-col md:flex-row items-center justify-between gap-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 rounded-3xl border border-white/10 bg-[#0b0b12] px-10 md:px-16 py-12 md:py-14">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10 rounded-3xl border border-line bg-surface px-10 md:px-16 py-12 md:py-14">
             {/* Left */}
             <div className="max-w-xl">
-              <h3 className="text-2xl md:text-3xl font-light text-gray-200 mb-4">
+              <h3 className="text-2xl md:text-3xl text-ink mb-4">
                 Not ready to fill a form?
               </h3>
 
-              <p className="text-gray-400 leading-relaxed">
+              <p className="text-soft leading-relaxed">
                 Book a call. Tell us who you need to reach and we’ll take it
                 from there. No forms, no friction, and a verified list on its
                 way.
@@ -541,7 +531,7 @@ export default function ContactPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="px-10 py-4 rounded-xl bg-purple-500 text-white text-lg font-medium hover:scale-[1.03] transition">
+                <button className="px-10 py-4 rounded-xl bg-accent text-white text-lg font-medium  transition">
                   Book a call
                 </button>
               </a>

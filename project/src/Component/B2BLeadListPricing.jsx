@@ -10,7 +10,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, checked by hand, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How much does a B2B lead list cost?",
-    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom hand-verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs $1.25 per verified lead on the 3,000-lead plan.",
+    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom human-verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on 10,000 India leads.",
   },
   {
     q: "Why is a verified lead more expensive than a bulk list contact?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "What does VitalHawks charge?",
-    a: "$1.25 per verified lead on the 3,000-lead plan. Each list is built to your criteria (industry, company size, country, job titles) for the US, UK or UAE, and every direct mobile number and work email is checked by hand, with 95% accuracy at delivery. No seats and no annual contract.",
+    a: "India contacts: ₹29 per lead for 1,000 leads, ₹26 for 5,000 and ₹24 for 10,000. International contacts (US, UK, UAE, Saudi and anywhere outside India): ₹36 per lead (about $0.40), ₹34 (about $0.38) for 5,000 and ₹32 (about $0.36) for 10,000. Each list is built to your criteria (industry, company size, country, job titles), every direct mobile number and work email is human-verified, and it comes with a 100% accuracy guarantee: every wrong number replaced free. No seats and no annual contract.",
   },
   {
     q: "Can I test the data before paying?",
@@ -82,11 +82,29 @@ const models = [
     fits: "Small one-off lists",
   },
   {
-    model: "Custom hand-verified list (VitalHawks)",
-    pay: "$1.25 per verified lead (3,000-lead plan)",
-    verify: "Every direct mobile and work email checked by hand before delivery",
+    model: "Custom human-verified list (VitalHawks)",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
+    verify: "Every direct mobile and work email human-verified before delivery",
     own: "The file, no seats or contract",
     fits: "One market done well, ready to send",
+  },
+];
+
+const packs = [
+  {
+    pack: "1,000 leads",
+    india: "₹29 a lead (₹29,000)",
+    intl: "₹36 a lead (about $0.40)",
+  },
+  {
+    pack: "5,000 leads",
+    india: "₹26 a lead (₹1,30,000, save ₹15,000)",
+    intl: "₹34 a lead (about $0.38)",
+  },
+  {
+    pack: "10,000 leads",
+    india: "₹24 a lead (₹2,40,000, save ₹50,000)",
+    intl: "₹32 a lead (about $0.36)",
   },
 ];
 
@@ -103,52 +121,50 @@ export default function B2BLeadListPricing() {
   useSeo({
     title: "B2B Lead List Pricing: What a Verified Direct Mobile Costs | VitalHawks",
     description:
-      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: $1.25 per lead with a hand-verified direct mobile and work email. 10 free.",
+      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: from ₹24 a lead with a human-verified direct mobile and work email. 10 free.",
     path: "/b2b-lead-list-pricing",
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero + short answer */}
-      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase text-center">
+      <section className="on-plum hero-band relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <p className="text-sm text-accent mb-4 text-center">
           B2B lead list pricing
         </p>
         <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
           How much does a B2B lead list cost?
         </h1>
-        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+        <p className="mt-6 text-soft max-w-3xl mx-auto text-lg leading-relaxed text-center">
           Is the price per lead the number that matters, or the price per lead that actually connects?
         </p>
 
-        <div className="mt-8 rounded-2xl border border-purple-500/30 bg-white/[0.03] p-6 sm:p-8">
-          <p className="text-sm uppercase tracking-widest text-purple-300 mb-3">
+        <div className="mt-8 rounded-2xl border border-line bg-surface p-6 sm:p-8">
+          <p className="text-sm text-accent mb-3">
             Short answer
           </p>
-          <p className="text-lg text-gray-200 leading-relaxed">
+          <p className="text-lg text-ink leading-relaxed">
             A B2B lead list can cost anything from a few cents per contact for a
             bulk download to several dollars per contact once you add seats,
             credits and clean-up. What matters is the cost per contact you can
             actually send to. At VitalHawks, a custom list built to your criteria
-            for the US, UK or UAE costs <strong>$1.25 per verified lead</strong>{" "}
-            on the 3,000-lead plan. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all checked by hand, with 95% accuracy at delivery. Wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
+            costs <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong> such as the US, UK or UAE, down to ₹24 a lead on bigger packs. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all human-verified, with a 100% accuracy guarantee: every wrong number replaced free. Up to 2,000 fresh contacts are delivered a day, and US mobiles are checked against the National Do Not Call Registry.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <Link
               to="/SampleList"
-              className="inline-block text-center px-6 py-3 rounded-full bg-gradient-to-r from-purple-500 to-indigo-600 font-medium"
+              className="inline-block text-center px-6 py-3 rounded-full bg-call hover:bg-call-deep font-medium"
             >
               Get 10 free verified leads
             </Link>
             <Link
               to="/Pricing"
-              className="inline-block text-center px-6 py-3 rounded-full border border-white/20 text-gray-200"
+              className="inline-block text-center px-6 py-3 rounded-full border border-line text-ink"
             >
               See full pricing
             </Link>
@@ -161,13 +177,13 @@ export default function B2BLeadListPricing() {
         <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
           The five ways B2B lead lists are priced
         </h2>
-        <p className="text-gray-400 mb-8 max-w-3xl">
+        <p className="text-soft mb-8 max-w-3xl">
           Most price comparisons mix up ad cost-per-lead with list prices. These
           are the models you will meet when you buy contact data for outbound.
         </p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10">
+        <div className="overflow-x-auto rounded-2xl border border-line">
           <table className="w-full text-left text-sm">
-            <thead className="bg-white/5 text-gray-300">
+            <thead className="bg-surface text-soft">
               <tr>
                 <th className="p-4">Pricing model</th>
                 <th className="p-4">What you pay for</th>
@@ -178,8 +194,8 @@ export default function B2BLeadListPricing() {
             </thead>
             <tbody>
               {models.map((m) => (
-                <tr key={m.model} className="border-t border-white/10 text-gray-300">
-                  <td className="p-4 font-medium text-white">{m.model}</td>
+                <tr key={m.model} className="border-t border-line text-soft">
+                  <td className="p-4 font-medium text-ink">{m.model}</td>
                   <td className="p-4">{m.pay}</td>
                   <td className="p-4">{m.verify}</td>
                   <td className="p-4">{m.own}</td>
@@ -196,15 +212,15 @@ export default function B2BLeadListPricing() {
         <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
           Work out the real cost with your own numbers
         </h2>
-        <p className="text-gray-300 leading-relaxed mb-4">
+        <p className="text-soft leading-relaxed mb-4">
           The sticker price per contact is only half the story. Use this simple
           sum for any list you are considering:
         </p>
-        <div className="rounded-2xl bg-white/[0.03] border border-white/10 p-6 font-mono text-sm text-purple-200 mb-4">
+        <div className="rounded-2xl bg-surface border border-line p-6 font-mono text-sm text-accent mb-4">
           Real cost per usable contact = (list price + seats + your clean-up
           time) ÷ contacts that do not bounce
         </div>
-        <p className="text-gray-300 leading-relaxed">
+        <p className="text-soft leading-relaxed">
           Then carry it one step further. If you know your own reply and
           meeting rates, divide again to get your cost per meeting. A cheap list
           with many dead emails can cost more per meeting than a verified one,
@@ -221,44 +237,81 @@ export default function B2BLeadListPricing() {
         </h2>
         <ul className="space-y-3">
           {hiddenCosts.map((c) => (
-            <li key={c} className="flex gap-3 text-gray-300">
-              <span className="text-purple-400">•</span>
+            <li key={c} className="flex gap-3 text-soft">
+              <span className="text-accent">•</span>
               <span>{c}</span>
             </li>
           ))}
         </ul>
-        <p className="text-gray-400 mt-6">
+        <p className="text-soft mt-6">
           Comparing against a specific tool? See our{" "}
-          <Link to="/apollo-alternative" className="text-purple-300 underline">
+          <Link to="/apollo-alternative" className="text-accent underline">
             Apollo
           </Link>
           ,{" "}
-          <Link to="/zoominfo-alternative" className="text-purple-300 underline">
+          <Link to="/zoominfo-alternative" className="text-accent underline">
             ZoomInfo
           </Link>{" "}
           and{" "}
-          <Link to="/lusha-alternative" className="text-purple-300 underline">
+          <Link to="/lusha-alternative" className="text-accent underline">
             Lusha
           </Link>{" "}
           alternative pages, or read how a{" "}
-          <Link to="/done-for-you-lead-lists" className="text-purple-300 underline">
+          <Link to="/done-for-you-lead-lists" className="text-accent underline">
             done-for-you lead list
           </Link>{" "}
           works.
         </p>
       </section>
 
-      {/* What $1.25 covers */}
+      {/* VitalHawks pack ladder */}
       <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          What $1.25 per lead covers at VitalHawks
+          VitalHawks prices per lead, by pack size
         </h2>
-        <ul className="space-y-3 text-gray-300">
+        <p className="text-soft leading-relaxed mb-6">
+          Every lead is a direct mobile number plus a verified work email. You
+          pay one price per lead, set by where the contacts are and how many you
+          order.
+        </p>
+        <div className="overflow-x-auto rounded-2xl border border-line">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-surface text-soft">
+              <tr>
+                <th className="p-4">Pack</th>
+                <th className="p-4">India contacts</th>
+                <th className="p-4">International contacts</th>
+              </tr>
+            </thead>
+            <tbody>
+              {packs.map((p) => (
+                <tr key={p.pack} className="border-t border-line text-soft">
+                  <td className="p-4 font-medium text-ink">{p.pack}</td>
+                  <td className="p-4">{p.india}</td>
+                  <td className="p-4">{p.intl}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-soft text-sm mt-4">
+          International means the US, UK, UAE, Saudi Arabia and anywhere outside
+          India. Dollar figures use ₹90 = $1.
+        </p>
+      </section>
+
+      {/* What the price covers */}
+      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
+          What the per-lead price covers at VitalHawks
+        </h2>
+        <ul className="space-y-3 text-soft">
           <li>• A list built from scratch to your industry, company size, country and job titles</li>
-          <li>• Buyers in the US, UK or UAE</li>
-          <li>• Every direct mobile and work email checked by hand before delivery, 95% accuracy at delivery</li>
+          <li>• Buyers in India, the US, UK or UAE</li>
+          <li>• Every direct mobile and work email human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free</li>
           <li>• No seats, no credits, no annual contract; you keep the file</li>
-          <li>• 3,000-lead plan, with 10 free verified leads first so you can judge the data</li>
+          <li>• Up to 2,000 fresh contacts delivered a day, researched for your order, not pulled from an old database</li>
+          <li>• 10 free verified leads first so you can judge the data</li>
         </ul>
       </section>
 
@@ -271,12 +324,12 @@ export default function B2BLeadListPricing() {
           {faqs.map((f) => (
             <details
               key={f.q}
-              className="group rounded-xl border border-white/10 bg-white/[0.03] p-5"
+              className="group rounded-xl border border-line bg-surface p-5"
             >
-              <summary className="cursor-pointer font-medium text-white list-none">
+              <summary className="cursor-pointer font-medium text-ink list-none">
                 {f.q}
               </summary>
-              <p className="mt-3 text-gray-300 leading-relaxed">{f.a}</p>
+              <p className="mt-3 text-soft leading-relaxed">{f.a}</p>
             </details>
           ))}
         </div>
@@ -287,13 +340,13 @@ export default function B2BLeadListPricing() {
         <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
           Would it be a bad idea to test the data before you pay anything?
         </h2>
-        <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
+        <p className="text-soft mb-8 max-w-2xl mx-auto">
           Tell us who you sell to. We build 10 verified leads to your criteria
           for free. Check them with your own verifier and decide for yourself.
         </p>
         <Link
           to="/SampleList"
-          className="inline-block px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-indigo-600 font-medium"
+          className="inline-block px-8 py-4 rounded-full bg-call hover:bg-call-deep font-medium"
         >
           Get 10 free verified leads
         </Link>
