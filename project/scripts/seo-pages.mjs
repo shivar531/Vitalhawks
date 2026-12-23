@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/cognism-pricing',
+    lastmod: '2026-12-18',
+    title: "Cognism Pricing 2026: Credits, Mobiles | VitalHawks",
+    description:
+      "Cognism publishes no price: quotes depend on package, seats and credits. What drives the cost, and how to compare it with $1.25-a-lead direct mobile lists.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
