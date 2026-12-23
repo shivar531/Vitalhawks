@@ -1,3 +1,4 @@
+import RelatedGuides from "./RelatedGuides";
 import React from "react";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -310,6 +311,15 @@ export default function CEODatabase() {
           </div>
         </div>
       </section>
+      <RelatedGuides
+        heading="Related lists"
+        links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
+          { name: "Company database India", path: "/company-database-india" },
+          { name: "CFO database", path: "/cfo-database" },
+          { name: "Pricing", path: "/Pricing" },
+        ]}
+      />
     </div>
   );
 }
