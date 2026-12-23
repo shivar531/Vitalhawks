@@ -684,13 +684,4 @@ export const pages = [
     priority: '0.9',
     changefreq: 'monthly',
   },
-  {
-    path: '/dpdp-act-b2b-data',
-    lastmod: '2026-12-22',
-    title: 'DPDP Act and B2B Contact Data, Explained | VitalHawks',
-    description:
-      'Does India\'s DPDP Act cover business contacts? The dates, the public-data rule and what to ask any data provider, in plain language with sources.',
-    priority: '0.9',
-    changefreq: 'monthly',
-  },
 ]

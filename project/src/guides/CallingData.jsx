@@ -75,7 +75,6 @@ export default function CallingData() {
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
         { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
-        { name: "India's data law and B2B contacts", path: "/dpdp-act-b2b-data" },
       ]}
     />
   );

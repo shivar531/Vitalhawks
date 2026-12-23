@@ -60,7 +60,6 @@ export default function BusinessEmailList() {
         { q: "Can I buy emails without mobile numbers?", a: "Yes, tell us if you only need emails. The standard price includes both." },
         { q: "Are the emails checked?", a: "Yes. A person checks each work email before delivery. People do change jobs, so use the list soon after you get it." },
         { q: "Does the free replacement cover emails?", a: "The free replacement on paid plans covers wrong mobile numbers. If you see a pattern of emails failing, tell us and we'll look into it." },
-        { q: "Is it legal to email business contacts in India?", a: "India's data protection law covers business contacts too, and its main duties start in May 2027. Our plain-language guide explains what that means and what to ask any provider." },
         PRICE_FAQ,
         SPEED_FAQ,
         SAMPLE_FAQ,
@@ -68,7 +67,6 @@ export default function BusinessEmailList() {
       ctaHeading="Would it help to see 10 real ones first?"
       ctaText="Tell us who you want to write to. We build 10 leads, free, each with a work email and a direct mobile, so you can test both."
       related={[
-        { name: "India's data law and B2B contacts", path: "/dpdp-act-b2b-data" },
         { name: "Our 100% accuracy guarantee", path: "/verified-email-accuracy" },
         { name: "Company database India", path: "/company-database-india" },
         { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
