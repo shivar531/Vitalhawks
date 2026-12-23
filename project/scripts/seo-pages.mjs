@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/apollo-pricing',
+    lastmod: '2026-12-17',
+    title: "Apollo Pricing 2026: Plans, Credits, Mobiles | VitalHawks",
+    description:
+      "Apollo plans start at $49 a user a month and a mobile uses up to 9 credits. What that buys per year, and when a ~$0.40-a-lead list with verified mobiles fits.",
+    priority: '0.8',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
