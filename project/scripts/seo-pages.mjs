@@ -336,6 +336,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/fiverr-lead-list-vs-data-provider',
+    lastmod: '2026-12-13',
+    title: "Fiverr Lead List vs Data Provider: Which Fits? | VitalHawks",
+    description:
+      "Buying a B2B lead list on Fiverr or from a data provider? Where the data comes from, mobiles, verification, replacements, and how to compare free samples.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/direct-dial-vs-mobile',
     lastmod: '2026-12-12',
     title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",

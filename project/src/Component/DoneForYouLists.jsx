@@ -306,6 +306,7 @@ export default function DoneForYouLists() {
         links={[
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+          { name: "Fiverr lead list vs data provider", path: "/fiverr-lead-list-vs-data-provider" },
           { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
           { name: "Lead generation & appointment setting", path: "/lead-generation" },

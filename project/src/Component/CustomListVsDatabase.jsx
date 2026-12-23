@@ -337,6 +337,7 @@ export default function CustomListVsDatabase() {
           { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
+          { name: "Fiverr lead list vs data provider", path: "/fiverr-lead-list-vs-data-provider" },
           { name: "What a 100% accuracy guarantee means", path: "/verified-email-accuracy" },
         ]}
       />
