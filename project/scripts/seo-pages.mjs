@@ -87,7 +87,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'About VitalHawks | Founded by Shiva Rathi, Gurugram',
     description:
-      'Why Shiva Rathi started VitalHawks in Gurugram: human-verified direct mobile numbers and work emails of decision-makers for sales teams in India, the US, UK and UAE.',
+      'Why Shiva Rathi started VitalHawks in Gurugram: human-verified direct mobiles and work emails of decision-makers for sales teams in India, the US, UK and UAE.',
     priority: '0.6',
     changefreq: 'monthly',
   },
@@ -127,7 +127,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Financial Services Contacts, Direct Mobiles | VitalHawks',
     description:
-      'Direct mobiles of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
+      'Direct mobiles of CFOs and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -154,7 +154,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobile numbers of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, human-verified with work emails. 10 free leads, then from ₹24.',
+      'Direct mobiles of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, human-verified with work emails. 10 free leads, then from ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -163,7 +163,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Pharma Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobiles of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, human-verified with work emails. 10 free leads, then from ₹24.',
+      'Direct mobiles of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma firms, human-verified with work emails. 10 free, then from ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -172,7 +172,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Healthcare Contacts, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
+      'Direct mobiles of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -181,7 +181,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
-      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
+      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -221,7 +221,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'CEO Database, Direct Mobiles of CEOs | VitalHawks',
     description:
-      'Direct mobile numbers of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
+      'Direct mobiles of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free. From ₹24.',
     priority: '1.0',
     changefreq: 'monthly',
   },
@@ -266,7 +266,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Sales Head Database, VP Sales & CRO Mobiles | VitalHawks',
     description:
-      'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
+      'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead, 10 free leads.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -286,7 +286,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Buy a Custom B2B Lead List, Mobiles from ₹24 | VitalHawks',
     description:
-      "Buy a B2B lead list built around human-verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B lead list built around human-verified direct mobiles of decision-makers, with work emails. Wrong mobiles replaced free. Try 10 free leads.",
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -358,7 +358,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
-      "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
+      "Build a B2B prospect list that reaches decision-makers: define the target, find the right people, get direct mobiles and work emails, verify before you call.",
     priority: '0.7',
     changefreq: 'monthly',
   },
@@ -505,7 +505,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Kaspr Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'A done-for-you Kaspr alternative for B2B sales teams — a full human-verified list of decision-maker mobiles and emails, no per-profile LinkedIn reveals or credits.',
+      'A done-for-you Kaspr alternative: a full human-verified list of decision-maker mobiles and emails, with no per-profile LinkedIn reveals or credits.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -525,7 +525,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'SaaS Company Database, Direct Mobiles | VitalHawks',
     description:
-      'Direct mobiles of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free. From ₹24.',
+      'Direct mobiles of SaaS founders, sales and marketing heads in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free. From ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -543,7 +543,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Logistics Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
-      'Direct mobiles of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. From ₹24.',
+      'Direct mobiles of operations and supply chain heads at Indian, US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. From ₹24.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -552,7 +552,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Ecommerce & D2C Brands Database, Mobiles | VitalHawks',
     description:
-      'Direct mobiles of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, human-verified with work emails. From ₹24 a lead, 10 free.',
+      'Direct mobiles of founders and ecommerce and growth heads at Indian, US, UK and UAE online and D2C brands, human-verified with work emails. From ₹24, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -590,7 +590,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Adapt.io Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'A done-for-you Adapt.io alternative — human-verified direct mobiles and work emails as a finished list, no credits or extensions to run. 100% accuracy guarantee.',
+      'A done-for-you Adapt.io alternative: human-verified direct mobiles and work emails as a finished list, no credits or extensions. 100% accuracy guarantee.',
     priority: '0.9',
     changefreq: 'monthly',
   },
