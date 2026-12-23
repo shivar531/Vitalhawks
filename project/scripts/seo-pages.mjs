@@ -440,7 +440,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'ZoomInfo Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'ZoomInfo sells yearly packages paid in credits. VitalHawks delivers human-verified mobiles and emails at $0.40 a lead, no contract, 100% accuracy guarantee.',
+      'ZoomInfo offers yearly packages paid in credits. VitalHawks delivers human-verified mobiles and emails at $0.40 a lead, no contract, 100% accuracy guarantee.',
     priority: '0.9',
     changefreq: 'monthly',
   },

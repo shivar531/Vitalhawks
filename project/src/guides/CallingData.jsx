@@ -13,7 +13,7 @@ export default function CallingData() {
       path="/b2b-calling-data"
       eyebrow="B2B calling data"
       h1="B2B calling data for teams that sell by phone"
-      shortAnswer="Calling data is a list of people and phone numbers for your sales team to call. VitalHawks supplies B2B calling data only: decision-makers at companies, each with a direct mobile number checked by a person, plus the work email, job title, company and city. India contacts cost ₹29 each, down to ₹24 on 10,000. India numbers are checked against the DND list before you get them. We don't sell consumer numbers."
+      shortAnswer="VitalHawks provides B2B calling data: the direct mobile numbers of decision-makers, along with their work email, job title, company and city. Our team verifies every number and checks India numbers against the DND list before delivery. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads. We provide business contacts only, not consumer numbers."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -60,7 +60,7 @@ export default function CallingData() {
         },
       ]}
       faqs={[
-        { q: "Do you sell calling data for loans, credit cards or insurance to individuals?", a: "No. We only supply business contacts: decision-makers at companies, for teams that sell to companies." },
+        { q: "Do you provide calling data for loans, credit cards or insurance to individuals?", a: "No. We provide business contacts only, for teams whose customers are other companies." },
         { q: "Is B2B exempt from the Do Not Disturb rules?", a: "Don't assume so. The rules cover promotional calls and we know of no general exemption for B2B. Speak to your telecom provider about registration before you start." },
         { q: "Are your India numbers checked against the DND list?", a: "Yes. We check them before delivery. If you call from the same list weeks later, check it again, because people can register at any time." },
         { q: "Can I get calling data for one city, like Gurgaon or Pune?", a: "Yes. Tell us the city, the industry and the job titles. We build the list for that brief." },

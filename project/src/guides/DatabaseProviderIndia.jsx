@@ -12,7 +12,7 @@ export default function DatabaseProviderIndia() {
       path="/b2b-database-provider-india"
       eyebrow="B2B database provider in India"
       h1="Choosing a B2B database provider in India"
-      shortAnswer="A B2B database provider sells you the contact details of people at companies you want to sell to. In India you will meet three kinds: sellers of ready-made Excel files, software you search yourself, and teams that build a list for your brief. VitalHawks is the third kind. You tell us the job titles, industry and cities, and we send direct mobile numbers and work emails, each checked by a person, from ₹24 to ₹29 per lead."
+      shortAnswer="VitalHawks is a B2B database provider in India. We provide verified mobile numbers and work emails of the decision-makers you want to reach. Tell us the job titles, industries and cities you need, and our team prepares a fresh list for you. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -44,10 +44,10 @@ export default function DatabaseProviderIndia() {
           steps: [
             { title: "Is it a direct mobile or an office line?", text: "Ask to see the column. Many files mix both under the word phone." },
             { title: "When was this contact last checked, and by whom?", text: "A date and a person mean something. The word verified alone does not." },
-            { title: "What accuracy do you promise in writing?", text: "Ask every seller. On their own sites, checked on 22 December 2026, 99DataCD states 75 to 85% and 77Data states 70 to 80%." },
+            { title: "What accuracy do you promise in writing?", text: "Ask every provider. On their own sites, checked on 22 December 2026, 99DataCD states 75 to 85% and 77Data states 70 to 80%." },
             { title: "What do I get when a number is wrong?", text: "A replacement, a refund or nothing. Get the answer before you pay." },
             { title: "Can I test it on my own market?", text: "A sample of someone else's buyers tells you nothing about yours." },
-            { title: "Has the same file been sold to others?", text: "If it has, your buyers have already had those calls." },
+            { title: "Do other companies have the same file?", text: "If they do, your buyers have already received those calls." },
           ],
         },
         {

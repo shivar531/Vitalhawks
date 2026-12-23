@@ -12,7 +12,7 @@ export default function DenaveAlternative() {
       path="/denave-alternative"
       eyebrow="Denave alternative"
       h1="Denave alternative for B2B contact data"
-      shortAnswer="Denave is a large sales services company from Noida. It offers B2B data along with telesales, field sales, marketing and training. If you want one partner to run all of that, Denave may fit. If you only need a contact list your own team can call, VitalHawks is a simpler option: direct mobile numbers and work emails for your brief, checked by a person, at a price you can see, from ₹24 to ₹29 per India lead."
+      shortAnswer="Denave provides B2B data along with telesales, field sales, marketing and training. It can be a good fit if you want one partner to manage all of these. If your own team makes the calls and only needs reliable contacts, VitalHawks provides verified mobile numbers and work emails at a clear price, starting at ₹29 per lead for India."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
