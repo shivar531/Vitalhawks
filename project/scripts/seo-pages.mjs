@@ -390,6 +390,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/is-buying-a-lead-list-worth-it',
+    lastmod: '2026-12-22',
+    title: "Is Buying a B2B Lead List Worth It? | VitalHawks",
+    description:
+      "When a bought B2B lead list pays off and when it doesn't, buy vs build vs custom, and 5 checks for any sample. Human-verified mobiles, 10 free leads.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/sales-navigator-email-list',
     lastmod: '2026-12-22',
     title: "Sales Navigator Leads with Direct Mobiles | VitalHawks",

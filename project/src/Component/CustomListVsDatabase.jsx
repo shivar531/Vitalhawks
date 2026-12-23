@@ -336,6 +336,7 @@ export default function CustomListVsDatabase() {
         links={[
           { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
+          { name: "Is buying a lead list worth it?", path: "/is-buying-a-lead-list-worth-it" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
           { name: "What a 100% accuracy guarantee means", path: "/verified-email-accuracy" },
         ]}

@@ -67,6 +67,7 @@ const seoSections = [
       { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
       { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
+      { name: "Is buying a lead list worth it?", path: "/is-buying-a-lead-list-worth-it" },
       { name: "Our 100% accuracy guarantee", path: "/verified-email-accuracy" },
       { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },
       { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
