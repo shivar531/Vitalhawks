@@ -9,6 +9,8 @@ import useSeo from "../utils/useSeo";
  * the structural difference: they sell software, we deliver a list.
  */
 const ALL_ALTERNATIVES = [
+  { name: "Dun & Bradstreet", path: "/dun-and-bradstreet-alternative" },
+  { name: "Denave", path: "/denave-alternative" },
   { name: "Apollo", path: "/apollo-alternative" },
   { name: "ZoomInfo", path: "/zoominfo-alternative" },
   { name: "Lusha", path: "/lusha-alternative" },
@@ -181,9 +183,9 @@ export default function AlternativeLayout({ data }) {
             The difference isn't features. It's who does the work.
           </h2>
           <p className="text-soft max-w-2xl mb-10">
-            {data.competitor} sells you access to a database and a set of
+            {data.competitor} gives you access to a database and a set of
             filters. You search, you filter, you spend credits, you export, you
-            clean, you check what bounced. VitalHawks sells you the finished
+            clean, you check what bounced. VitalHawks provides the finished
             list.
           </p>
 

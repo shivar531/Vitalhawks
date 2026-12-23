@@ -14,7 +14,8 @@ const features = [
   "Direct mobile number per lead",
   "Work email per lead",
   "Custom role, industry and location filter",
-  "Lead scoring based on your business, with buying-intent signals",
+  "Lead scoring based on your business",
+  "Buying-intent signals, so you know who to call first",
   "CRM-ready CSV, easy to upload to HubSpot, Salesforce, Zoho and more",
 ];
 
@@ -34,8 +35,12 @@ const backendWork = [
     us: "Only decision-makers who match your brief make the list",
   },
   {
-    diy: "Work out which leads to call first",
-    us: "Leads scored for your business, with buying-intent signals",
+    diy: "Work out which leads fit your business",
+    us: "Leads scored for your business",
+  },
+  {
+    diy: "Guess who might be ready to buy",
+    us: "Buying-intent signals, so you know who to call first",
   },
   {
     diy: "Clean and reformat the file before it goes into your CRM",

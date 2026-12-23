@@ -141,6 +141,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/business-insurance-leads',
+    lastmod: '2026-12-23',
+    title: 'Business Insurance Leads India, CFO & HR Mobiles | VitalHawks',
+    description:
+      'Selling group health, cyber or liability cover? Get direct mobiles and emails of the CFOs, HR heads and founders who decide. First 10 free, then from ₹24 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
     path: '/manufacturing-database',
     lastmod: '2026-12-22',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
@@ -449,7 +458,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'ZoomInfo Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'ZoomInfo sells yearly packages paid in credits. VitalHawks delivers human-verified mobiles and emails at $0.40 a lead, no contract, 100% accuracy guarantee.',
+      'ZoomInfo offers yearly packages paid in credits. VitalHawks delivers human-verified mobiles and emails at $0.40 a lead, no contract, 100% accuracy guarantee.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -600,6 +609,96 @@ export const pages = [
     title: 'Clay Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
       'Used Clay just to build a prospect list? VitalHawks builds it around human-verified direct mobiles and work emails. Wrong mobiles replaced free. $0.40 a lead.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-database-provider-india',
+    lastmod: '2026-12-22',
+    title: 'B2B Database Provider in India, from ₹24 a Lead | VitalHawks',
+    description:
+      'B2B database provider in India. Direct mobile numbers and work emails of decision-makers, built for your brief and checked by a person. 10 leads free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/company-database-india',
+    lastmod: '2026-12-22',
+    title: 'Company Database India with Decision-Makers | VitalHawks',
+    description:
+      'Indian companies by industry, size and city, with the decision-maker at each one. Direct mobile and work email included. ₹29 a lead, 10 free to test.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/cxo-database-india',
+    lastmod: '2026-12-22',
+    title: 'CXO Database India: CEO, CFO & CTO Mobiles | VitalHawks',
+    description:
+      'CXO database for India: CEOs, MDs, founders, CFOs, CTOs, CMOs and CHROs with direct mobiles and work emails, checked by a person. Call 10 free first.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/b2b-calling-data',
+    lastmod: '2026-12-22',
+    title: 'B2B Calling Data with Direct Mobiles, India | VitalHawks',
+    description:
+      'B2B calling data for sales teams: decision-makers with direct mobile numbers, from ₹24 each. Checked against the DND list. Wrong numbers replaced free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/business-email-list',
+    lastmod: '2026-12-22',
+    title: 'Business Email List with Mobile Numbers | VitalHawks',
+    description:
+      'Business email list of named decision-makers, not info@ addresses. Work email checked by a person, with a direct mobile beside each. Try 10 leads free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/database-provider-bangalore',
+    lastmod: '2026-12-22',
+    title: 'Database Provider in Bangalore, B2B Contacts | VitalHawks',
+    description:
+      'B2B database provider for Bangalore. Founders, CTOs, HR and plant heads from Whitefield to Peenya, with direct mobiles and work emails. 10 leads free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/database-provider-delhi-ncr',
+    lastmod: '2026-12-22',
+    title: 'Database Provider in Delhi, Gurgaon & Noida | VitalHawks',
+    description:
+      'B2B database provider based in Gurugram. Decision-makers across Delhi, Gurgaon, Noida and Faridabad, with direct mobiles and work emails. 10 leads free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/database-provider-mumbai',
+    lastmod: '2026-12-22',
+    title: 'Database Provider in Mumbai & Navi Mumbai | VitalHawks',
+    description:
+      'B2B database provider for Mumbai, Thane and Navi Mumbai. CFOs, CMOs, owners and plant heads with direct mobiles and work emails. 10 leads free.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/dun-and-bradstreet-alternative',
+    lastmod: '2026-12-22',
+    title: 'Dun & Bradstreet (D&B Hoovers) Alternative | VitalHawks',
+    description:
+      'D&B Hoovers or VitalHawks? See what each does well, what each costs and which fits a team that needs decision-makers\' direct mobile numbers in India.',
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: '/denave-alternative',
+    lastmod: '2026-12-22',
+    title: 'Denave Alternative for B2B Contact Data | VitalHawks',
+    description:
+      'Denave or VitalHawks? A fair comparison of services, stated accuracy and pricing for teams that want direct mobile numbers and a price they can see.',
     priority: '0.9',
     changefreq: 'monthly',
   },

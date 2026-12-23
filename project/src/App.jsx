@@ -18,6 +18,7 @@ const About = lazy(() => import('./Component/About.jsx'));
 const Testimonials = lazy(() => import('./Component/Testimonials.jsx'));
 const FinancialServices = lazy(() => import('./Component/FinancialServices.jsx'));
 const BusinessInsurance = lazy(() => import('./Component/BusinessInsurance.jsx'));
+const BusinessInsuranceLeads = lazy(() => import('./Component/BusinessInsuranceLeads.jsx'));
 const Manufacturing = lazy(() => import('./Component/Manufacturing.jsx'));
 const Pharmaceutical = lazy(() => import('./Component/Pharmaceutical.jsx'));
 const Healthcare = lazy(() => import('./Component/Healthcare.jsx'));
@@ -70,6 +71,16 @@ const LeadListsForAgencies = lazy(() => import('./Component/LeadListsForAgencies
 const MobileNumberProvidersCompared = lazy(() => import('./Component/MobileNumberProvidersCompared.jsx'));
 const B2BDataSaudiArabia = lazy(() => import('./Component/B2BDataSaudiArabia.jsx'));
 const ColdCallingMobileRules = lazy(() => import('./Component/ColdCallingMobileRules.jsx'));
+const DatabaseProviderIndia = lazy(() => import('./guides/DatabaseProviderIndia.jsx'));
+const CompanyDatabaseIndia = lazy(() => import('./guides/CompanyDatabaseIndia.jsx'));
+const CXODatabaseIndia = lazy(() => import('./guides/CXODatabaseIndia.jsx'));
+const CallingData = lazy(() => import('./guides/CallingData.jsx'));
+const BusinessEmailList = lazy(() => import('./guides/BusinessEmailList.jsx'));
+const DatabaseProviderBangalore = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderBangalore })));
+const DatabaseProviderDelhiNCR = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderDelhiNCR })));
+const DatabaseProviderMumbai = lazy(() => import('./guides/CityPages.jsx').then((m) => ({ default: m.DatabaseProviderMumbai })));
+const DnbAlternative = lazy(() => import('./guides/DnbAlternative.jsx'));
+const DenaveAlternative = lazy(() => import('./guides/DenaveAlternative.jsx'));
 const NotFound = lazy(() => import('./Component/NotFound.jsx'));
 
 // Everything inside the router. Used by the browser (App below) and by the
@@ -97,6 +108,7 @@ export function AppShell() {
             <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/financial-services" element={<FinancialServices />} />
             <Route path="/insurance-contact-data" element={<BusinessInsurance />} />
+            <Route path="/business-insurance-leads" element={<BusinessInsuranceLeads />} />
             <Route path="/manufacturing-database" element={<Manufacturing />} />
             <Route path="/pharmaceutical-database" element={<Pharmaceutical />} />
             <Route path="/healthcare-database" element={<Healthcare />} />
@@ -147,6 +159,16 @@ export function AppShell() {
             <Route path="/mobile-number-providers-compared" element={<MobileNumberProvidersCompared />} />
             <Route path="/b2b-data-saudi-arabia" element={<B2BDataSaudiArabia />} />
             <Route path="/b2b-cold-calling-mobile-rules" element={<ColdCallingMobileRules />} />
+            <Route path="/b2b-database-provider-india" element={<DatabaseProviderIndia />} />
+            <Route path="/company-database-india" element={<CompanyDatabaseIndia />} />
+            <Route path="/cxo-database-india" element={<CXODatabaseIndia />} />
+            <Route path="/b2b-calling-data" element={<CallingData />} />
+            <Route path="/business-email-list" element={<BusinessEmailList />} />
+            <Route path="/database-provider-bangalore" element={<DatabaseProviderBangalore />} />
+            <Route path="/database-provider-delhi-ncr" element={<DatabaseProviderDelhiNCR />} />
+            <Route path="/database-provider-mumbai" element={<DatabaseProviderMumbai />} />
+            <Route path="/dun-and-bradstreet-alternative" element={<DnbAlternative />} />
+            <Route path="/denave-alternative" element={<DenaveAlternative />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

@@ -18,10 +18,24 @@ const mainLinks = [
 
 const seoSections = [
   {
+    heading: "Data in India",
+    links: [
+      { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
+      { name: "Company database India", path: "/company-database-india" },
+      { name: "CXO database India", path: "/cxo-database-india" },
+      { name: "B2B calling data", path: "/b2b-calling-data" },
+      { name: "Business email list", path: "/business-email-list" },
+      { name: "Database provider Bangalore", path: "/database-provider-bangalore" },
+      { name: "Database provider Delhi NCR", path: "/database-provider-delhi-ncr" },
+      { name: "Database provider Mumbai", path: "/database-provider-mumbai" },
+    ],
+  },
+  {
     heading: "By industry",
     links: [
       { name: "Financial services", path: "/financial-services" },
       { name: "Insurance", path: "/insurance-contact-data" },
+      { name: "Business insurance leads", path: "/business-insurance-leads" },
       { name: "Manufacturing", path: "/manufacturing-database" },
       { name: "Pharmaceutical", path: "/pharmaceutical-database" },
       { name: "Healthcare", path: "/healthcare-database" },
@@ -72,6 +86,8 @@ const seoSections = [
   {
     heading: "Compare",
     links: [
+      { name: "Dun & Bradstreet alternative", path: "/dun-and-bradstreet-alternative" },
+      { name: "Denave alternative", path: "/denave-alternative" },
       { name: "Apollo.io alternative", path: "/apollo-alternative" },
       { name: "Lusha alternative", path: "/lusha-alternative" },
       { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
@@ -158,7 +174,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-8 border-t border-line grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="mt-10 pt-8 border-t border-line grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
           {seoSections.map((section) => (
             <div key={section.heading} className="">
               <h2 className={headingClass}>{section.heading}</h2>
