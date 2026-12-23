@@ -149,7 +149,7 @@ export default function CIODatabase() {
                 <li className="tick">Heads of Digital and Digital Transformation</li>
                 <li className="tick">CTOs and VPs of Technology</li>
                 <li className="tick">Infrastructure and cloud heads</li>
-                <li className="tick">Information security and CISO-level leaders</li>
+                <li className="tick">Information security leaders (for CISO-only lists, see the <Link to="/ciso-database" className="text-accent underline">CISO contact list</Link>)</li>
               </ul>
             </div>
 
@@ -277,6 +277,7 @@ export default function CIODatabase() {
           { name: "IT services company database", path: "/it-company-database" },
           { name: "SaaS company database", path: "/saas-companies-database" },
           { name: "Cybersecurity company database", path: "/cybersecurity-companies-database" },
+          { name: "CISO contact list", path: "/ciso-database" },
           { name: "CEO database", path: "/ceo-database" },
           { name: "Pricing", path: "/Pricing" },
         ]}
