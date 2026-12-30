@@ -32,6 +32,9 @@ const clientLogos = [
   { name: "Pre6", img: logoPre6 },
   { name: "CloudCache Consulting", img: logoCloudCache },
   { name: "Prokraya", img: logoProkraya },
+  { name: "Trident Techlabs" },
+  { name: "AuthBridge" },
+  { name: "AdwebTech" },
 ];
 
 const testimonials = [
