@@ -51,6 +51,9 @@ export default function Clients() {
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },
     { name: "Jify", logo: jiffy },
+    { name: "Trident Techlabs" },
+    { name: "AuthBridge" },
+    { name: "AdwebTech" },
   ];
 
   return (

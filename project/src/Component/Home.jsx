@@ -34,6 +34,9 @@ const LOGOS = [
   { name: "Finfinity", img: finfinity },
   { name: "Dronacharya College", img: dronacharya },
   { name: "Return of Idea", img: returnofidea, tall: true },
+  { name: "Trident Techlabs" },
+  { name: "AuthBridge" },
+  { name: "AdwebTech" },
 ];
 
 const STEPS = [
@@ -180,7 +183,11 @@ export default function Home() {
         <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 items-center gap-x-8 gap-y-6">
           {LOGOS.map((l) => (
             <li key={l.name} className="flex h-14 items-center">
-              <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
+              {l.img ? (
+                <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
+              ) : (
+                <span className="text-lg font-semibold leading-tight text-ink">{l.name}</span>
+              )}
             </li>
           ))}
         </ul>
