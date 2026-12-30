@@ -17,6 +17,9 @@ import logoCordiso from "./photos/cordisologo.webp";
 import logoPre6 from "./photos/pre6logo.webp";
 import logoCloudCache from "./photos/cloudcachelogo.webp";
 import logoProkraya from "./photos/prokrayalogo.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 export default function Clients() {
   useSeo({
@@ -51,9 +54,9 @@ export default function Clients() {
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },
     { name: "Jify", logo: jiffy },
-    { name: "Trident Techlabs" },
-    { name: "AuthBridge" },
-    { name: "AdwebTech" },
+    { name: "Trident Techlabs", img: trident },
+    { name: "AuthBridge", img: authbridge },
+    { name: "AdwebTech", img: adwebtech },
   ];
 
   return (
