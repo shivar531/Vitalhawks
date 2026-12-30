@@ -16,6 +16,9 @@ import logoCordiso from "./photos/cordisologo.webp";
 import logoPre6 from "./photos/pre6logo.webp";
 import logoCloudCache from "./photos/cloudcachelogo.webp";
 import logoProkraya from "./photos/prokrayalogo.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 const clientLogos = [
   { name: "Anton Paar", img: anton },
@@ -32,9 +35,9 @@ const clientLogos = [
   { name: "Pre6", img: logoPre6 },
   { name: "CloudCache Consulting", img: logoCloudCache },
   { name: "Prokraya", img: logoProkraya },
-  { name: "Trident Techlabs" },
-  { name: "AuthBridge" },
-  { name: "AdwebTech" },
+  { name: "Trident Techlabs", img: trident },
+  { name: "AuthBridge", img: authbridge },
+  { name: "AdwebTech", img: adwebtech },
 ];
 
 const testimonials = [

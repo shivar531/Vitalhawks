@@ -17,6 +17,9 @@ import cloudcache from "./photos/cloudcachelogo.webp";
 import finfinity from "./photos/finfinity-trim.webp";
 import dronacharya from "./photos/dronacharya-trim.webp";
 import returnofidea from "./photos/returnofidea-trim.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
@@ -34,9 +37,9 @@ const LOGOS = [
   { name: "Finfinity", img: finfinity },
   { name: "Dronacharya College", img: dronacharya },
   { name: "Return of Idea", img: returnofidea, tall: true },
-  { name: "Trident Techlabs" },
-  { name: "AuthBridge" },
-  { name: "AdwebTech" },
+  { name: "Trident Techlabs", img: trident, tall: true },
+  { name: "AuthBridge", img: authbridge },
+  { name: "AdwebTech", img: adwebtech, tall: true },
 ];
 
 const STEPS = [
