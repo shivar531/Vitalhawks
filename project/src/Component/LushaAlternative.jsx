@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "Can you handle large volumes?",
-      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Before that, we delivered 500–600 verified contacts every working day for three consecutive weeks for a leading marketplace.",
+      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

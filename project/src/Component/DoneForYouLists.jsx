@@ -217,10 +217,7 @@ export default function DoneForYouLists() {
             research, cross-checking and dead-number dialing quietly eats two to
             three hours. Across a team, that's the better part of a full-time
             role spent on admin instead of pipeline. Done-for-you lists hand that
-            time straight back — and when a leading marketplace needed
-            volume, we delivered 500–600 verified contacts every working day
-            for three straight weeks, with no drop in accuracy from day one to
-            day twenty-one.
+            time straight back.
           </p>
 
           <div className="flex flex-wrap gap-4">
