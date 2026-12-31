@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Can I get co-founders, directors and department heads at the same company?",
-    a: "Yes. Tell us which roles you want at each company: founder, co-founder, director, or the heads of sales, marketing, finance or HR. Each person comes with their own direct mobile number and is priced as one contact.",
+    a: "Yes, you decide. If you want one person per company, we build the list that way. If you want two, such as the founder and the co-founder, we do it that way.",
   },
   {
     q: "How do you check that the number is really the CEO's?",
