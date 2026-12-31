@@ -18,20 +18,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver COOs at 200+ employee manufacturers in Ohio, or ops heads at logistics firms in Texas, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Operations leaders live in execution, not their inbox — a direct line is how you actually reach them.",
+    q: "What if a company has no COO?",
+    a: "Many do not. Tell us the work your product touches, and we look for the operations director, plant head or delivery head who is responsible for it.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "Can I get operations heads of one type of company only?",
+    a: "Yes. You can ask for factories, logistics companies, hospitals, retail chains or service companies, and set the size and city as well.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "How many operations people can I get per company?",
+    a: "As many as you need. Some clients want only the COO. Others want the COO and the head of each site.",
   },
 ];
 
@@ -64,27 +60,18 @@ export default function COODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          COO database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
-        </h1>
+            COO and operations head database for India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How often does your list give you a COO who is never at a desk to read your email? Direct mobile numbers and verified work emails of COOs, operations directors, and operations heads across the companies you target — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
-        </p>
+            The person who keeps a company running is rarely sitting in front of an inbox. They do carry a phone.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of COOs, operations heads, VPs of Operations and plant and supply chain leaders, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              VitalHawks finds COOs, operations directors, plant heads and delivery heads, and gives your team their direct mobile numbers with work emails. The title changes from company to company, so our team looks for the person who does the job. ₹29 per contact in India, ₹36 abroad, 10 free to start.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -211,25 +198,6 @@ export default function COODatabase() {
         ]}
       />
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling COOs?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong numbers replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -256,6 +224,10 @@ export default function COODatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -265,8 +237,8 @@ export default function COODatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which operation could your team help first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us which operation you can improve. We will find 10 people who run one like it, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

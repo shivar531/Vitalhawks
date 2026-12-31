@@ -2,7 +2,6 @@ import React from "react";
 import Objections from "./Objections";
 import WhoDecides from "./WhoDecides";
 import WhenToCall from "./WhenToCall";
-import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -18,20 +17,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver CMOs at 200+ employee SaaS firms in Austin, or marketing heads at D2C brands in New York, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. With marketing leaders drowning in vendor email, a mobile number is often the only channel that gets a real response.",
+    q: "Can you find marketing heads who work with agencies?",
+    a: "We build the list by job title, industry, location and company size. Whether a company uses an agency is best asked on the call, and it makes a good opening question.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "Should I call the CMO or the marketing manager?",
+    a: "If you want a budget approved, call the CMO. If you sell something the team will use every day, the marketing manager often feels the need first and can take it to the CMO.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get only consumer brands, or only B2B companies?",
+    a: "Yes. Company type is one of the things we check, so tell us which kind you sell to and we leave the other out.",
   },
 ];
 
@@ -64,27 +59,18 @@ export default function CMODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CMO database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
-        </h1>
+            CMO database: marketing heads on their mobile, in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Is your outreach to marketing leaders disappearing without a reply? Direct mobile numbers and verified work emails of CMOs, marketing directors, and marketing heads across the companies you target — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
-        </p>
+            Marketing heads can delete an email in a second. A call at the right moment is harder to ignore.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of CMOs, marketing heads, VPs of Marketing and growth and brand leaders, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              Our team builds lists of CMOs, marketing directors, brand heads and growth heads, each with a direct mobile number and work email. You choose the industry, city and company size. Contacts in India cost ₹29 each, contacts abroad cost ₹36, and the first 10 are free.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -150,17 +136,6 @@ export default function CMODatabase() {
         </div>
       </section>
 
-      <FirstMinute
-        layout="columns"
-        title={"What do you ask a marketing head before you pitch?"}
-        intro={"Marketing heads write pitches for a living, so they notice one at once. A good question gets further."}
-        questions={[
-          ["“Which channel brings you the customers you want more of?”", "Start with what works. People enjoy talking about it."],
-          ["“What stops you from getting more of them?”", "Budget, team or agency: the real problem comes out here."],
-          ["“If that stays the same this year, what does it do to your target?”", "Now the problem has a number and a date."],
-        ]}
-      />
-
       <Objections
         title={"What do you say when a marketing head works with an agency?"}
         intro={"Most of them do. That does not close the door. It tells you what to ask about."}
@@ -184,25 +159,6 @@ export default function CMODatabase() {
           ["Company that works through an agency", "Call the marketing manager", "They manage the agency every week and know what is missing."],
         ]}
       />
-
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling marketing heads?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong numbers replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
@@ -267,6 +223,10 @@ export default function CMODatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -276,8 +236,8 @@ export default function CMODatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which brand's marketing head do you want to reach first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Name the kind of brand you sell to. We will send 10 marketing heads for you to call, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

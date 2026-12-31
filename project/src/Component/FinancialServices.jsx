@@ -9,32 +9,20 @@ import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
-    q: "How much does a financial services contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no annual contract — you pay for the list and keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Tell us the roles and firm types you sell to and we build 10 verified leads to your criteria for free. Check them with your own email verifier and decide for yourself.",
-  },
-  {
     q: "Which financial services roles can you find?",
     a: "CFOs, finance directors, founders and co-founders, managing directors, heads of treasury, compliance heads, and partners — across lenders, fintechs, asset managers, insurance firms, M&A advisories, and accounting firms. You define the roles; we build the list around them.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    q: "Can I get NBFCs without banks?",
+    a: "Yes. NBFCs, banks, fintechs and wealth firms are separate company types, and you can leave any of them out.",
   },
   {
-    q: "How fast is delivery?",
-    a: "Up to 2,000 fresh contacts delivered a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every list is researched fresh for your order. You tell us the roles, geography, and company profile — we deliver a clean, ready-to-use file.",
+    q: "Can I get credit heads and not CFOs?",
+    a: "Yes. Choose the exact job titles. We check that each person still holds the job before delivery.",
   },
   {
-    q: "Do you provide direct mobile numbers, or just emails?",
-    a: "Both. Direct mobile numbers plus verified work emails on every contact — so your team can call, email, and follow up by text from one list.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Yes — US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for details.",
+    q: "How is this different from the CFO list?",
+    a: "This list is about the industry: any decision-maker inside a finance company. The CFO list is about the role: finance leaders in every industry.",
   },
 ];
 
@@ -75,27 +63,20 @@ export default function FinancialServices() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          B2B contact data for
-          <br />
-          <span className="">
-            financial services sales teams.
-          </span>
-        </h1>
+            Finance industry contact data: lenders, NBFCs and fintechs in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many wrong numbers did your team call before it reached one finance leader? Direct mobile numbers and verified work emails of CFOs, founders, and
-          finance leaders — at lenders, fintechs, asset managers, insurers, and advisory
-          firms. Researched fresh, verified by our team, up to 2,000 contacts delivered a day.
-        </p>
+            A lender, a fintech and a wealth firm are all “finance”. They buy different things from different people.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint px-5 py-4 text-left">
           <p className="text-sm text-accent mb-2">
             Short answer
           </p>
           <p className="text-ink text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom financial services contact lists around the direct mobile numbers of decision-makers, for sales teams selling into India, the US, UK and UAE. You choose the roles and firm types; every mobile number and work email is verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
-            and you can get 10 verified leads free first to test.
-          </p>
+              Our team builds contact lists for companies that sell to the finance industry: business heads, credit heads, collections heads, CFOs and founders at lenders, NBFCs, fintechs and advisory firms. Direct mobile and work email included, from ₹29 in India and ₹36 abroad. Test 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -330,6 +311,10 @@ export default function FinancialServices() {
               </details>
             ))}
           </div>
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -339,8 +324,8 @@ export default function FinancialServices() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which finance leader do you want to reach first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything. From ₹24 a lead after that.
-            </p>
+                Tell us which finance companies you serve. We will find 10 decision-makers, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

@@ -8,14 +8,6 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "How much does a pharma contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Tell us the pharma companies and roles you want to reach and we build 10 verified leads to that exact brief for free. Dial the mobiles, check the emails with your own verifier and on LinkedIn, then decide.",
-  },
-  {
     q: "Which pharma roles can you reach?",
     a: "R&D and formulation heads, quality heads, QA/QC managers, regulatory affairs heads, plant and production heads, procurement heads, and founders or managing directors. We build to the roles you name — including technical decision-makers who rarely sit in generic databases.",
   },
@@ -24,20 +16,16 @@ const faqs = [
     a: "Formulations and generics, APIs and intermediates, contract manufacturers (CDMO/CMO), nutraceuticals, herbal and supplement manufacturing, plus pharma packaging and machinery suppliers — including plants well outside the major hubs.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Pharma R&D and quality leaders are easier to reach on a direct mobile number than by email.",
+    q: "Can I get API makers separately from formulation companies?",
+    a: "Yes. They buy different things, so we treat them as different company types and build a separate list for each.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can you find the QA head of one particular plant?",
+    a: "Yes. Tell us the company and the site. Our team looks for the person responsible at that plant and checks the job title before delivery.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and verified by our team, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Do you provide doctors' numbers?",
+    a: "No. This list is for people who work at pharma companies. We do not have a database of doctors.",
   },
 ];
 
@@ -81,33 +69,18 @@ export default function Pharmaceutical() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Pharmaceutical company database
-          <br />
-          <span className="">
-            for India, US, UK &amp; UAE.
-          </span>
-        </h1>
+            Pharma company database: R&amp;D, QA and plant heads in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Is your pharma pipeline stalling at the technical heads who never answer a cold email? Direct mobile numbers and verified work emails of R&amp;D heads,
-          QA and QC leaders, regulatory affairs heads, and plant leaders at
-          pharma companies. Verified by our team, in your inbox by the next
-          morning.
-        </p>
+            In pharma, a supplier is approved long before the first order. The call has to reach the person who does the approving.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of pharma decision-makers (R&amp;D
-            and formulation heads, QA/QC and regulatory heads, plant heads and
-            founders) at formulation, API, CDMO and nutraceutical companies,
-            led by their direct mobile numbers, for sales teams selling into
-            India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team, with a 100% accuracy guarantee: every wrong number is
-            replaced free on paid plans, and US mobiles are checked against the
-            National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to
-            your brief for free first.
-          </p>
+              VitalHawks provides mobile numbers and work emails of pharma decision-makers: R&amp;D, formulation, QA, QC, regulatory, plant and purchase heads. You can ask for formulation companies, API makers, contract manufacturers or nutraceutical brands. India ₹29 a contact, other countries ₹36, first 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -205,27 +178,6 @@ export default function Pharmaceutical() {
         ]}
       />
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling pharma companies?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -300,6 +252,10 @@ export default function Pharmaceutical() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -329,8 +285,8 @@ export default function Pharmaceutical() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which pharma company should know about you?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us what you sell to pharma companies. We will find 10 heads who approve it, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
