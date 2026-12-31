@@ -11,14 +11,6 @@ const faqs = [
     a: "Send us the companies you want. We find the founder, co-founder or director at each one, along with their direct mobile number.",
   },
   {
-    q: "How do I get a CEO's direct mobile number?",
-    a: "VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and our team verifies each one before delivery.",
-  },
-  {
-    q: "How much does a CEO or founder's mobile number cost?",
-    a: "₹29 per contact in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
     q: "Should I call the CEO or the founder?",
     a: "In a company run by its owner, the founder or managing director usually decides, whatever the title says. In a larger company with a hired CEO, the CEO sets direction and a department head often runs the purchase. Tell us the company size you sell to and we match the title to it.",
   },
@@ -27,28 +19,12 @@ const faqs = [
     a: "Yes, you decide. If you want one person per company, we build the list that way. If you want two, such as the founder and the co-founder, we do it that way.",
   },
   {
-    q: "How do you check that the number is really the CEO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What if a founder's number turns out to be wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+    q: "How much does a CEO or founder's mobile number cost?",
+    a: "A founder or CEO contact in India is ₹29. The price drops to ₹26 at 5,000 contacts and ₹24 at 10,000. You buy the file once and keep it, with no subscription.",
   },
   {
     q: "Can I get a founder list made for exactly what I need?",
     a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
-  },
-  {
-    q: "Do you provide CEO and founder numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get CEO and founder numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -261,10 +237,10 @@ export default function CEODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
+            Is your team waiting for a founder to reply?
           </h2>
           <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that founders will respond. But founders receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
+            Founders receive cold emails every day, and AI is increasing the number. The decision you want can take one conversation. Waiting for a reply can take months.
           </p>
           <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
             The best salespeople use all 3 channels: email, cold calls and LinkedIn.
@@ -276,7 +252,7 @@ export default function CEODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Send a short introduction about your company. Then call one hour later.
+                Write two lines about the result you bring. Then call one hour later.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -284,7 +260,7 @@ export default function CEODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Call the founder's mobile. Ask one good question, then let them talk.
+                Call the founder's mobile. Be direct, ask one question and listen.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -292,14 +268,25 @@ export default function CEODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Connect before you call. Now you are a face, not an unknown number.
+                Founders post about their plans. Read them, connect, then call.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Six points are verified by our team for every founder and CEO on your list."
+        texts={[
+          "A founder, CEO or managing director, not a department head.",
+          "Founder-led companies of the size you want, such as 50 to 200 employees.",
+          "Founders in the city, state or country you sell to.",
+          "Manufacturers, service firms or software companies, whichever you ask for.",
+          "Companies you already work with are left out when you tell us their names.",
+          "The direct mobile number and email reach the founder, not a general company line.",
+        ]}
+      />
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
@@ -373,6 +360,10 @@ export default function CEODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

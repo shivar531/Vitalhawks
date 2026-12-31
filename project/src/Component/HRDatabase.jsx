@@ -21,35 +21,11 @@ const faqs = [
   },
   {
     q: "How much does an HR contact cost?",
-    a: "₹29 per contact in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
-  },
-  {
-    q: "How do you check that the number is really the HR head's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What happens if a number is wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+    a: "1,000 HR contacts in India cost ₹29,000, which is ₹29 each. Larger orders go down to ₹24 each. The mobile number, email, designation and LinkedIn profile are all included.",
   },
   {
     q: "Can I get an HR list by city or industry?",
     a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, HR heads of IT companies in Bengaluru, or HR managers at manufacturers in Pune.",
-  },
-  {
-    q: "Does the HR list include emails as well as phone numbers?",
-    a: "Yes. Each contact is built around the direct mobile number, and the verified work email comes with it at no extra cost.",
-  },
-  {
-    q: "Do you provide HR numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get the numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -156,10 +132,10 @@ export default function HRDatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
+            Why do HR heads stop replying to emails?
           </h2>
           <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that HR heads will respond. But HR heads receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
+            Everyone writes to HR: job applicants, recruiters, trainers and software companies. AI helps all of them write more. Your email is waiting in the same inbox.
           </p>
           <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
             The best salespeople use all 3 channels: email, cold calls and LinkedIn.
@@ -171,7 +147,7 @@ export default function HRDatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Send a short introduction about your company. Then call one hour later.
+                Say which HR problem you solve in the first line. Then call one hour later.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -179,7 +155,7 @@ export default function HRDatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Call the HR head's mobile. Ask one good question, then let them talk.
+                Call the HR head's mobile. Ask what their team is working on this quarter.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -187,7 +163,7 @@ export default function HRDatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Connect before you call. Now you are a face, not an unknown number.
+                HR heads are already on LinkedIn to hire. Connect there first.
               </p>
             </div>
           </div>
@@ -201,10 +177,10 @@ export default function HRDatabase() {
             What happens if your competitor calls the HR head first?
           </h2>
           <p className="text-soft max-w-3xl text-lg leading-relaxed">
-            They sign the contract, and your team waits for the next budget. How many deals like that can your sales target take this year?
+            They choose one vendor for hiring, training or insurance, and the budget is gone for the year. How long can your sales target wait for the next one?
           </p>
           <p className="mt-5 text-ink font-medium max-w-3xl text-lg leading-relaxed">
-            We help you reach the HR head before your competitor does. Our team provides buying-intent leads, so you know which companies to call first.
+            Reach the HR head first. With our buying-intent leads, your team knows which companies to call today.
           </p>
         </div>
       </section>
@@ -219,25 +195,36 @@ export default function HRDatabase() {
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 1</p>
               <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
+              <p className="text-soft text-sm leading-relaxed">Choose the role: CHRO, HR head, HR manager, talent acquisition or training. Add the city, industry and employee size.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 2</p>
               <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our team researches each HR contact fresh for your order. We verify every mobile number and email before delivery.</p>
+              <p className="text-soft text-sm leading-relaxed">Our researchers find the right HR person at each company, and we verify the contact before you get it.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 3</p>
               <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
+              <p className="text-soft text-sm leading-relaxed">Your callers receive a CRM-ready file. We usually deliver 2,000 contacts in 24 hours.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <RegularDelivery who="HR heads" />
+      <RegularDelivery text="Companies hire, train and renew policies through the year. Our team can send you new HR contacts every week, every 2 weeks or every month, as per your requirements." />
 
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="People change roles in HR, so our team verifies six points on every contact."
+        texts={[
+          "An HR head or CHRO, or the exact HR role you choose.",
+          "Companies with enough employees to need what you sell.",
+          "HR teams in one city, such as Bengaluru, or across India.",
+          "IT companies, factories, hospitals or staffing firms, as you need.",
+          "Companies you already serve are left out when you send us the list.",
+          "The number and email reach that HR person, not a careers inbox.",
+        ]}
+      />
 
       {/* Client result, wording from the homepage */}
       <section className="relative z-10 border-t border-line">
@@ -376,6 +363,10 @@ export default function HRDatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

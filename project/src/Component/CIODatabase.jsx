@@ -21,35 +21,11 @@ const faqs = [
   },
   {
     q: "How much does a CIO's mobile number cost?",
-    a: "₹29 per contact in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
-  },
-  {
-    q: "How do you check that the number is really the CIO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What happens if a number is wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+    a: "IT leaders cost the same as every other role: ₹29 each in India for 1,000 contacts, ₹26 for 5,000 and ₹24 for 10,000. For the US, UK and UAE it starts at ₹36 (about $0.40).",
   },
   {
     q: "Can I get a CIO list made for exactly what I need?",
     a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, CIOs of manufacturers with 500 or more employees in Pune, or IT heads at hospitals in Delhi NCR.",
-  },
-  {
-    q: "Does the CIO list include emails as well as phone numbers?",
-    a: "Yes. Each contact is built around the direct mobile number, and the verified work email comes with it at no extra cost.",
-  },
-  {
-    q: "Do you provide CIO numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get the numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -156,10 +132,10 @@ export default function CIODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
+            How many vendors emailed your CIO this morning?
           </h2>
           <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that CIOs will respond. But CIOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
+            Software, cloud and security companies all write to the same person. AI has made it easy to send thousands more. If your team only sends email, it becomes one more message in that list.
           </p>
           <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
             The best salespeople use all 3 channels: email, cold calls and LinkedIn.
@@ -171,7 +147,7 @@ export default function CIODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Send a short introduction about your company. Then call one hour later.
+                Name the system you want to replace or improve. Then call one hour later.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -179,7 +155,7 @@ export default function CIODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Call the CIO's mobile. Ask one good question, then let them talk.
+                Call the CIO's mobile. Ask what is on the IT plan this year.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -187,7 +163,7 @@ export default function CIODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Connect before you call. Now you are a face, not an unknown number.
+                Connect before you call, so your name is already familiar.
               </p>
             </div>
           </div>
@@ -219,25 +195,36 @@ export default function CIODatabase() {
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 1</p>
               <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
+              <p className="text-soft text-sm leading-relaxed">You name the industries, cities and company sizes, and whether you need the CIO, CTO, CISO or IT head.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 2</p>
               <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our team researches each CIO fresh for your order. We verify every mobile number and email before delivery.</p>
+              <p className="text-soft text-sm leading-relaxed">We research each technology leader fresh for your order and verify the mobile number and email.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 3</p>
               <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
+              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Load the file in your CRM and start.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <RegularDelivery who="CIOs and IT heads" />
+      <RegularDelivery text="New IT projects start all year. Our team can deliver new CIOs and IT heads every week, every 2 weeks or every month, as per your requirements." />
 
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Before a technology contact reaches your team, ours has verified six things."
+        texts={[
+          "A CIO, CTO, CISO or IT head, not a support engineer.",
+          "Enterprises, mid-size companies or both, by exact employee count.",
+          "IT leaders in the cities you want to cover.",
+          "Companies that buy technology or companies that sell it, as you ask.",
+          "Current clients and partners stay off the list when you share their names.",
+          "Both the mobile and the work email belong to that IT leader.",
+        ]}
+      />
 
       {/* Client result, wording from the homepage */}
       <section className="relative z-10 border-t border-line">
@@ -376,6 +363,10 @@ export default function CIODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

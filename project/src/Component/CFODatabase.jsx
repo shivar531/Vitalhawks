@@ -19,14 +19,6 @@ const faqs = [
     a: "₹29 per CFO for contacts in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
   },
   {
-    q: "How do you check that the number is really the CFO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What happens if a number is wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
-  },
-  {
     q: "Should I call the CFO or the finance head first?",
     a: "It depends on who feels the problem you solve. For a decision about funding, large contracts or company-wide risk, start with the CFO. For day-to-day work such as payments, reporting or tax, the finance head or controller often knows the problem better and can bring the CFO in. In smaller companies the founder or MD may decide.",
   },
@@ -37,18 +29,6 @@ const faqs = [
   {
     q: "Does the CFO list include emails as well as phone numbers?",
     a: "Yes. Each contact is built around the CFO's direct mobile number, and their verified work email comes with it at no extra cost. Your team can call first and email after.",
-  },
-  {
-    q: "Do you provide CFO numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get the numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -231,7 +211,18 @@ export default function CFODatabase() {
         </div>
       </section>
 
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Our team verifies every finance contact on six points before you receive the list."
+        texts={[
+          "A CFO, finance director or finance head, not an accounts executive.",
+          "Only companies of the size you sell to, such as 200 to 500 employees.",
+          "Finance heads based in the cities you choose, such as Mumbai or Pune.",
+          "Product companies, service companies or both, whichever you need.",
+          "Your existing customers are removed when you share the list with us.",
+          "The mobile number and work email belong to that CFO.",
+        ]}
+      />
 
       {/* Client result, wording from the homepage */}
       <section className="relative z-10 border-t border-line">
@@ -370,6 +361,10 @@ export default function CFODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
