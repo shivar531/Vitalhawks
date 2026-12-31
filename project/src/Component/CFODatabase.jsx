@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "Can I get a CFO list made for exactly what I need?",
-    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
+    a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
   },
   {
     q: "Does the CFO list include emails as well as phone numbers?",

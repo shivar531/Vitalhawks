@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "Can I get a founder list made for exactly what I need?",
-    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
+    a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
   },
   {
     q: "Do you provide CEO and founder numbers outside India too?",
