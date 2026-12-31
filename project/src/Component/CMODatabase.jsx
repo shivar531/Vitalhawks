@@ -2,7 +2,6 @@ import React from "react";
 import Objections from "./Objections";
 import WhoDecides from "./WhoDecides";
 import WhenToCall from "./WhenToCall";
-import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -149,17 +148,6 @@ export default function CMODatabase() {
           </div>
         </div>
       </section>
-
-      <FirstMinute
-        layout="columns"
-        title={"What do you ask a marketing head before you pitch?"}
-        intro={"Marketing heads write pitches for a living, so they notice one at once. A good question gets further."}
-        questions={[
-          ["“Which channel brings you the customers you want more of?”", "Start with what works. People enjoy talking about it."],
-          ["“What stops you from getting more of them?”", "Budget, team or agency: the real problem comes out here."],
-          ["“If that stays the same this year, what does it do to your target?”", "Now the problem has a number and a date."],
-        ]}
-      />
 
       <Objections
         title={"What do you say when a marketing head works with an agency?"}
