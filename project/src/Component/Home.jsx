@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
@@ -170,6 +171,7 @@ export default function Home() {
       {/* Top of the page */}
       <section className="on-plum bg-plum">
         <div className="wrap pt-32 sm:pt-36 pb-48 sm:pb-56">
+          <div><SixLayerTag /></div>
           <h1 className="max-w-[23ch] text-[2.6rem] sm:text-6xl lg:text-[5rem] !leading-[1.02]">
             What if your team only had to make the call?
           </h1>

@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -92,6 +93,7 @@ export default function BuyB2BLeadList() {
 
       {/* Hero + direct answer */}
       <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">Custom B2B lead lists</p>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
           Buy a B2B lead list

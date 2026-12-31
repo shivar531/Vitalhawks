@@ -2,6 +2,7 @@
 
 
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard, FiTrendingUp, FiTarget, FiUsers } from "react-icons/fi";
 import Plan from "./Plan";
@@ -102,7 +103,8 @@ export default function Pricing() {
 
   {/* Badge */}
 
-  <div className="mb-6 text-sm text-soft">
+  <div><SixLayerTag /></div>
+        <div className="mb-6 text-sm text-soft">
 
     Transparent pricing · No hidden fees
 

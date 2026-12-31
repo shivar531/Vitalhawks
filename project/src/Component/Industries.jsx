@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { FiSliders, FiCheckCircle, FiArrowRight } from "react-icons/fi";
 import { FiShield, FiClock, FiBarChart2 } from "react-icons/fi";
@@ -90,7 +91,8 @@ export default function HowItWorks() {
 
   {/* Top Badge */}
 
-  <div className="mb-6 text-sm text-soft">
+  <div><SixLayerTag /></div>
+        <div className="mb-6 text-sm text-soft">
 
     Built for sales, SDR & marketing teams
 

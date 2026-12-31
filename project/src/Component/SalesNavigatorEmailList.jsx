@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -98,6 +99,7 @@ export default function SalesNavigatorEmailList() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           Sales Navigator + direct mobiles
         </p>

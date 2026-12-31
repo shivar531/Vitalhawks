@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 
@@ -85,6 +86,7 @@ export default function AlternativeLayout({ data }) {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           {data.competitor} Alternative
         </p>

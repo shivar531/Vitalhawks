@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import emailjs from "@emailjs/browser";
 
@@ -140,6 +141,7 @@ export default function SampleList() {
 
       <div className="max-w-3xl mx-auto w-full">
         {/* HEADER */}
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-6">
           Free sample: 10 verified leads
         </p>
