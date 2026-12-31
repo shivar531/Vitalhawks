@@ -323,6 +323,7 @@ export default function FinancialServices() {
           { name: "CFO database", path: "/cfo-database" },
           { name: "CEO database", path: "/ceo-database" },
           { name: "Insurance contact data", path: "/insurance-contact-data" },
+          { name: "Business insurance leads", path: "/business-insurance-leads" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
           { name: "Pricing", path: "/Pricing" },
         ]}

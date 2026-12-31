@@ -2,20 +2,23 @@ import React from "react";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 
-import logoFinfinity from "./photos/Finfinitylogo.png";
-import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoRedington from "./photos/redingtonlogo.png";
-import logoHindustan from "./photos/hindustan-trim.png";
-import anton from "./photos/anton-clean.png";
-import returnofidea from "./photos/returnofidea.jpg";
-import jiffy from "./photos/jiffy.png";
-import logoJio from "./photos/jiologo.png";
-import logoMoneyview from "./photos/moneyviewlogo.png";
-import logoGallabox from "./photos/gallaboxlogo.png";
-import logoCordiso from "./photos/cordisologo.png";
-import logoPre6 from "./photos/pre6logo.png";
-import logoCloudCache from "./photos/cloudcachelogo.png";
-import logoProkraya from "./photos/prokrayalogo.png";
+import logoFinfinity from "./photos/finfinity-trim.webp";
+import logoDronacharya from "./photos/dronacharya-trim.webp";
+import logoRedington from "./photos/redingtonlogo.webp";
+import logoHindustan from "./photos/hindustan-trim.webp";
+import anton from "./photos/anton-clean.webp";
+import returnofidea from "./photos/returnofidea-trim.webp";
+import jiffy from "./photos/jiffy.webp";
+import logoJio from "./photos/jiologo.webp";
+import logoMoneyview from "./photos/moneyviewlogo.webp";
+import logoGallabox from "./photos/gallaboxlogo.webp";
+import logoCordiso from "./photos/cordisologo.webp";
+import logoPre6 from "./photos/pre6logo.webp";
+import logoCloudCache from "./photos/cloudcachelogo.webp";
+import logoProkraya from "./photos/prokrayalogo.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 const clientLogos = [
   { name: "Anton Paar", img: anton },
@@ -32,6 +35,9 @@ const clientLogos = [
   { name: "Pre6", img: logoPre6 },
   { name: "CloudCache Consulting", img: logoCloudCache },
   { name: "Prokraya", img: logoProkraya },
+  { name: "Trident Techlabs", img: trident },
+  { name: "AuthBridge", img: authbridge },
+  { name: "AdwebTech", img: adwebtech },
 ];
 
 const testimonials = [
@@ -135,11 +141,12 @@ export default function Testimonials() {
             and education: 7+ industries, all backed by our 100% accuracy guarantee.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+          {/* Tiles grow to fill the last row, so no empty space is left at any count. */}
+          <div className="flex flex-wrap gap-4">
             {clientLogos.map((c) => (
               <div
                 key={c.name}
-                className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white border border-line opacity-80 hover:opacity-100 transition duration-300"
+                className="grow basis-[45%] sm:basis-[30%] lg:basis-[15%] min-w-0 flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white border border-line opacity-80 hover:opacity-100 transition duration-300"
               >
                 {c.img ? (
                   <img

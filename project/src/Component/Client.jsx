@@ -3,20 +3,23 @@ import useSeo from "../utils/useSeo";
 import { motion } from "framer-motion";
 
 // Client logos
-import logoFinfinity from "./photos/Finfinitylogo.png";
-import logoDronacharya from "./photos/Dronacharyalogo.png";
-import logoRedington from "./photos/redingtonlogo.png";
-import logoHindustan from "./photos/hindustan-trim.png";
-import anton from "./photos/anton-clean.png";
-import returnofidea from "./photos/returnofidea.jpg";
-import jiffy from "./photos/jiffy.png";
-import logoJio from "./photos/jiologo.png";
-import logoMoneyview from "./photos/moneyviewlogo.png";
-import logoGallabox from "./photos/gallaboxlogo.png";
-import logoCordiso from "./photos/cordisologo.png";
-import logoPre6 from "./photos/pre6logo.png";
-import logoCloudCache from "./photos/cloudcachelogo.png";
-import logoProkraya from "./photos/prokrayalogo.png";
+import logoFinfinity from "./photos/Finfinitylogo.webp";
+import logoDronacharya from "./photos/Dronacharyalogo.webp";
+import logoRedington from "./photos/redingtonlogo.webp";
+import logoHindustan from "./photos/hindustan-trim.webp";
+import anton from "./photos/anton-clean.webp";
+import returnofidea from "./photos/returnofidea.webp";
+import jiffy from "./photos/jiffy.webp";
+import logoJio from "./photos/jiologo.webp";
+import logoMoneyview from "./photos/moneyviewlogo.webp";
+import logoGallabox from "./photos/gallaboxlogo.webp";
+import logoCordiso from "./photos/cordisologo.webp";
+import logoPre6 from "./photos/pre6logo.webp";
+import logoCloudCache from "./photos/cloudcachelogo.webp";
+import logoProkraya from "./photos/prokrayalogo.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 export default function Clients() {
   useSeo({
@@ -51,6 +54,9 @@ export default function Clients() {
     { name: "Dronacharya College", logo: logoDronacharya },
     { name: "Return of Idea", logo: returnofidea },
     { name: "Jify", logo: jiffy },
+    { name: "Trident Techlabs", img: trident },
+    { name: "AuthBridge", img: authbridge },
+    { name: "AdwebTech", img: adwebtech },
   ];
 
   return (

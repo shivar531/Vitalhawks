@@ -2,38 +2,60 @@ import React from "react";
 import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
+import CountUp from "./CountUp";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
-import hindustan from "./photos/hindustan-trim.png";
-import jio from "./photos/jiologo.png";
-import moneyview from "./photos/moneyviewlogo.png";
-import redington from "./photos/redingtonlogo.png";
-import anton from "./photos/anton-clean.png";
-import gallabox from "./photos/gallaboxlogo.png";
-import cordiso from "./photos/cordisologo.png";
-import pre6 from "./photos/pre6logo.png";
-import prokraya from "./photos/prokrayalogo.png";
-import cloudcache from "./photos/cloudcachelogo.png";
-import finfinity from "./photos/finfinity-trim.png";
-import dronacharya from "./photos/dronacharya-trim.png";
-import returnofidea from "./photos/returnofidea-trim.png";
+import hindustan from "./photos/hindustan-trim.webp";
+import jio from "./photos/jiologo.webp";
+import moneyview from "./photos/moneyviewlogo.webp";
+import redington from "./photos/redingtonlogo.webp";
+import anton from "./photos/anton-clean.webp";
+import gallabox from "./photos/gallaboxlogo.webp";
+import cordiso from "./photos/cordisologo.webp";
+import pre6 from "./photos/pre6logo.webp";
+import prokraya from "./photos/prokrayalogo.webp";
+import cloudcache from "./photos/cloudcachelogo.webp";
+import finfinity from "./photos/finfinity-trim.webp";
+import dronacharya from "./photos/dronacharya-trim.webp";
+import returnofidea from "./photos/returnofidea-trim.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
-const LOGOS = [
-  { name: "Hindustan Times", img: hindustan },
-  { name: "Jio", img: jio, tall: true },
-  { name: "Moneyview", img: moneyview },
-  { name: "Anton Paar", img: anton },
-  { name: "Redington", img: redington },
-  { name: "Gallabox", img: gallabox },
-  { name: "Cordiso", img: cordiso },
-  { name: "Pre6", img: pre6 },
-  { name: "Prokraya", img: prokraya },
-  { name: "CloudCache Consulting", img: cloudcache, tall: true },
-  { name: "Finfinity", img: finfinity },
-  { name: "Dronacharya College", img: dronacharya },
-  { name: "Return of Idea", img: returnofidea, tall: true },
+// Two rows of eight on a computer, four rows of four on a tablet, pairs on a phone.
+// Narrow logos are spread out and both rows are about equally wide, so the rows fill
+// edge to edge. Adding a client? Keep each group at four, or rebalance the rows.
+const LOGO_ROWS = [
+  [
+    [
+      { name: "Hindustan Times", img: hindustan },
+      { name: "Jio", img: jio, tall: true },
+      { name: "Moneyview", img: moneyview },
+      { name: "Finfinity", img: finfinity },
+    ],
+    [
+      { name: "Redington", img: redington },
+      { name: "Anton Paar", img: anton },
+      { name: "Gallabox", img: gallabox },
+      { name: "Cordiso", img: cordiso },
+    ],
+  ],
+  [
+    [
+      { name: "Pre6", img: pre6 },
+      { name: "Trident Techlabs", img: trident, tall: true },
+      { name: "CloudCache Consulting", img: cloudcache, tall: true },
+      { name: "Prokraya", img: prokraya },
+    ],
+    [
+      { name: "AuthBridge", img: authbridge },
+      { name: "Return of Idea", img: returnofidea, tall: true },
+      { name: "Dronacharya College", img: dronacharya },
+      { name: "AdwebTech", img: adwebtech, tall: true },
+    ],
+  ],
 ];
 
 const STEPS = [
@@ -52,14 +74,14 @@ const STEPS = [
 ];
 
 const DELIVERED = [
-  { role: "CEOs and managing directors", n: 100000, label: "100,000+" },
-  { role: "Marketing heads and CMOs", n: 80000, label: "80,000+" },
-  { role: "Founders and co-founders", n: 50102, label: "50,102" },
-  { role: "HR heads and CHROs", n: 50000, label: "50,000+" },
-  { role: "Sales heads and VPs of sales", n: 45000, label: "45,000+" },
-  { role: "CFOs and finance heads", n: 31123, label: "31,123" },
-  { role: "COOs and operations heads", n: 30000, label: "30,000+" },
-  { role: "CTOs and tech leaders", n: 22345, label: "22,345" },
+  { role: "CEOs and managing directors", n: 100000 },
+  { role: "Founders and co-founders", n: 85000 },
+  { role: "CFOs and finance heads", n: 82000 },
+  { role: "CTOs, CIOs and tech leaders", n: 80000 },
+  { role: "Marketing heads and CMOs", n: 80000 },
+  { role: "HR heads and CHROs", n: 50000 },
+  { role: "Sales heads and VPs of sales", n: 45000 },
+  { role: "COOs and operations heads", n: 30000 },
 ];
 
 const STORIES = [
@@ -84,8 +106,8 @@ const PROTECTION = [
 
 const HOME_FAQS = [
   {
-    q: "What does VitalHawks sell?",
-    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, human-verified.",
+    q: "What does VitalHawks provide?",
+    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, human-verified.",
   },
   {
     q: "Which markets do you cover?",
@@ -118,6 +140,10 @@ const HOME_FAQ_SCHEMA = {
 const KEY_LINKS = [
   { name: "Pricing", path: "/Pricing" },
   { name: "Get 10 free leads", path: "/SampleList" },
+  { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
+  { name: "CXO database India", path: "/cxo-database-india" },
+  { name: "Company database India", path: "/company-database-india" },
+  { name: "B2B calling data", path: "/b2b-calling-data" },
   { name: "B2B mobile number lists", path: "/b2b-mobile-number-list" },
   { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
   { name: "Lead generation and appointment setting", path: "/lead-generation" },
@@ -126,6 +152,7 @@ const KEY_LINKS = [
   { name: "CEO database", path: "/ceo-database" },
   { name: "B2B data for the UK", path: "/b2b-data-uk" },
   { name: "B2B data for the UAE", path: "/b2b-data-uae" },
+  { name: "Dun & Bradstreet alternative", path: "/dun-and-bradstreet-alternative" },
   { name: "Apollo alternative", path: "/apollo-alternative" },
   { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
   { name: "Lusha alternative", path: "/lusha-alternative" },
@@ -172,13 +199,21 @@ export default function Home() {
         <p className="text-soft">
           350+ sales and marketing teams have used our lists, including
         </p>
-        <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 items-center gap-x-8 gap-y-6">
-          {LOGOS.map((l) => (
-            <li key={l.name} className="flex h-14 items-center">
-              <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
-            </li>
+        <div role="list" className="mt-8 space-y-6 lg:space-y-8">
+          {LOGO_ROWS.map((row, i) => (
+            <div key={i} role="presentation" className="space-y-6 lg:space-y-0 lg:flex lg:items-center lg:justify-between">
+              {row.map((group, k) => (
+                <div key={k} role="presentation" className="grid grid-cols-2 justify-items-center gap-y-6 sm:flex sm:items-center sm:justify-between lg:contents">
+                  {group.map((l) => (
+                    <div key={l.name} role="listitem" className="flex h-14 items-center">
+                      <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-[8.5rem] lg:max-w-[7rem] xl:max-w-[8.5rem] w-auto object-contain mix-blend-multiply`} />
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
       {/* The problem */}
@@ -243,7 +278,7 @@ export default function Home() {
             <li key={d.role}>
               <div className="flex justify-between gap-4">
                 <span>{d.role}</span>
-                <span className="font-semibold">{d.label}</span>
+                <span className="font-semibold"><CountUp to={d.n} suffix="+" /></span>
               </div>
               <div className="mt-2 h-2 bg-tint rounded-sm">
                 <div className="h-2 bg-accent rounded-sm" style={{ width: `${d.n / 1000}%` }} />

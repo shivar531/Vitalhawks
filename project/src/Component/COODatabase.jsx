@@ -246,6 +246,7 @@ export default function COODatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
           { name: "Manufacturing database", path: "/manufacturing-database" },
           { name: "Logistics database", path: "/logistics-database" },
           { name: "Procurement head database", path: "/procurement-head-database" },
