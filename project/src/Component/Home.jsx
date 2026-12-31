@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
+import CountUp from "./CountUp";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
 import hindustan from "./photos/hindustan-trim.webp";
@@ -58,14 +59,14 @@ const STEPS = [
 ];
 
 const DELIVERED = [
-  { role: "CEOs and managing directors", n: 100000, label: "100,000+" },
-  { role: "Marketing heads and CMOs", n: 80000, label: "80,000+" },
-  { role: "Founders and co-founders", n: 50102, label: "50,102" },
-  { role: "HR heads and CHROs", n: 50000, label: "50,000+" },
-  { role: "Sales heads and VPs of sales", n: 45000, label: "45,000+" },
-  { role: "CFOs and finance heads", n: 31123, label: "31,123" },
-  { role: "COOs and operations heads", n: 30000, label: "30,000+" },
-  { role: "CTOs and tech leaders", n: 22345, label: "22,345" },
+  { role: "CEOs and managing directors", n: 100000 },
+  { role: "Founders and co-founders", n: 85000 },
+  { role: "CFOs and finance heads", n: 82000 },
+  { role: "CTOs, CIOs and tech leaders", n: 80000 },
+  { role: "Marketing heads and CMOs", n: 80000 },
+  { role: "HR heads and CHROs", n: 50000 },
+  { role: "Sales heads and VPs of sales", n: 45000 },
+  { role: "COOs and operations heads", n: 30000 },
 ];
 
 const STORIES = [
@@ -258,7 +259,7 @@ export default function Home() {
             <li key={d.role}>
               <div className="flex justify-between gap-4">
                 <span>{d.role}</span>
-                <span className="font-semibold">{d.label}</span>
+                <span className="font-semibold"><CountUp to={d.n} suffix="+" /></span>
               </div>
               <div className="mt-2 h-2 bg-tint rounded-sm">
                 <div className="h-2 bg-accent rounded-sm" style={{ width: `${d.n / 1000}%` }} />

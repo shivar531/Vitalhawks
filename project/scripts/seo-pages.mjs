@@ -230,7 +230,7 @@ export const pages = [
     lastmod: '2026-12-12',
     title: 'CIO Database, Direct Mobiles of CIOs | VitalHawks',
     description:
-      'Verified CIO, CTO and technology head contacts — direct mobile numbers and work emails. Over 22,000 CTO contacts delivered in the last 12 months.',
+      'Verified CIO, CTO and technology head contacts — direct mobile numbers and work emails. Over 80,000 CTO and CIO contacts delivered in the last 12 months.',
     priority: '1.0',
     changefreq: 'monthly',
   },
