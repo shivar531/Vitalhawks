@@ -26,13 +26,16 @@ const data = {
   tableNote:
     "Apollo.io details reflect the vendor's publicly published plans and widely reported product behaviour. Apollo.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "July 2026",
-  themPrice: "From $49 per seat a month, billed yearly; 9 credits for a phone number with email",
+  themPrice: "Basic plan: $65 per seat if you pay monthly, or $49 a month if you pay for the year. Our team has also seen $56, $59 and $62 a month in different accounts. A phone number with email uses 9 credits",
   pricing: {
     sourceUrl: "https://www.apollo.io/pricing",
     checked: "31 December 2026",
     points: [
       "Email: 1 credit. Phone number: 8 credits. So a contact with both uses 9 credits.",
-      "Basic is $49 per seat a month with 30,000 credits. Professional is $79 per seat a month with 48,000 credits. Both prices are for yearly billing.",
+      "If you pay monthly: Basic is $65 per seat with 2,500 credits, and Professional is $99 per seat with 4,000 credits.",
+      "If you pay for the year: Basic is $49 per seat a month with 30,000 credits for the year, and Professional is $79 with 48,000.",
+      "The price can change from one account to another. In different Apollo accounts, our team has seen the monthly Basic plan at $56, $59 and $62.",
+      "At 9 credits for each contact, the 2,500 credits on monthly Basic give you about 277 contacts with both a phone number and an email.",
       "The same credits also pay for enriching your data and other features.",
       "Unused credits do not roll over. They expire at the end of each billing cycle.",
     ],
