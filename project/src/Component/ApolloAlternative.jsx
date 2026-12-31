@@ -8,7 +8,7 @@ const data = {
   description:
     "Apollo works well for email, but each mobile number uses 8 credits. VitalHawks delivers mobile numbers verified by our team at $0.40 a lead. Test 10 free.",
   heroSub:
-    "Is email your team's main engine, or is it the phone? Apollo is a strong choice for email campaigns. Mobile numbers are a different story: each one uses 8 credits, while an email uses 1. The more your team calls, the faster the bill climbs, and the searching, filtering and cleaning is still your team's job.",
+    "Is email your team's main engine, or is it the phone? Apollo is a strong choice for email campaigns. Mobile numbers are a different story. A keyword search can bring back companies that only mention your word, and every number you take uses 8 credits, while an email uses 1. Your team pays for the list first, and then cleans it.",
   fairPlay:
     "Apollo.io is one of the most popular sales platforms in the world, and deservedly so. It combines a very large contact database with sequencing and a dialer in a single subscription, publishes transparent self-serve pricing, and offers a free tier so teams can test before committing. For a team that wants database plus outreach on one bill, it's a sensible default.",
   stayIf:
@@ -40,6 +40,10 @@ const data = {
       "So a team that calls uses its credits 8 times faster than a team that only emails. Add the hours your team spends searching, filtering and cleaning, and you have the real cost of each number.",
   },
   faqs: [
+    {
+      q: "Why does a keyword search in Apollo bring back the wrong companies?",
+      a: "Apollo looks for your keyword in company descriptions and other text. Search for “logistics” and you can also get software firms, consultants and agencies that only sell to logistics companies. More filters help, but someone on your team still has to check the list. Our team checks the company type, job title, size and location before you receive a contact, so you do not pay for the wrong ones.",
+    },
     {
       q: "How accurate is Apollo's data compared with yours?",
       a: "Accuracy varies by market and by record, and any database goes stale as people change jobs. The fair test is to pull the same segment from Apollo and ask us for 10 free verified leads, then run both through the same email verifier and call the mobile numbers yourself.",
