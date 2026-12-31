@@ -10,7 +10,7 @@ export default function RegularDelivery({ who = "decision-makers" }) {
             We look for long-term partnerships
           </h2>
           <p className="text-soft max-w-3xl leading-relaxed">
-            Our team can deliver a new database every week, every 2 weeks or every month, made to your need, so you always have new {who} to call.
+            Our team can deliver a new database every week, every 2 weeks or every month, as per your requirements, so you always have new {who} to call.
           </p>
         </div>
         <a

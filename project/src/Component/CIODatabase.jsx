@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "Can I get a CIO list made for exactly what I need?",
-    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, CIOs of manufacturers with 500 or more employees in Pune, or IT heads at hospitals in Delhi NCR.",
+    a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, CIOs of manufacturers with 500 or more employees in Pune, or IT heads at hospitals in Delhi NCR.",
   },
   {
     q: "Does the CIO list include emails as well as phone numbers?",
