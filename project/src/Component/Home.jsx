@@ -86,11 +86,6 @@ const DELIVERED = [
 
 const STORIES = [
   {
-    title: "A B2B founder reached CFOs and CIOs in 24 hours",
-    text: "He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.",
-    facts: [["24 hours", "to deliver the list"], ["50%", "more responses"], ["30%", "more pipeline"]],
-  },
-  {
     title: "A CFO list that paid for itself 8.4 times over",
     text: "The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.",
     facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue increase"]],
@@ -328,9 +323,12 @@ export default function Home() {
       </section>
 
       {/* Stories */}
-      <section className="wrap py-20 sm:py-28">
-        <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
-        <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-16">
+      <section className="wrap py-20 sm:py-28 grid gap-12 md:grid-cols-2 md:gap-16">
+        <div>
+          <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
+          <Link to="/testimonials" className="btn-quiet mt-8">Read what clients say</Link>
+        </div>
+        <div className="grid gap-14">
           {STORIES.map((s) => (
             <article key={s.title} className="flex flex-col">
               <h3 className="text-2xl leading-snug">{s.title}</h3>
@@ -346,7 +344,6 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <Link to="/testimonials" className="btn-quiet mt-10">Read what clients say</Link>
       </section>
 
       {/* Data protection */}

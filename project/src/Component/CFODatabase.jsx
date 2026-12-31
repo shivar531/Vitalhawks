@@ -203,10 +203,10 @@ export default function CFODatabase() {
       {/* Client results, same wording as the homepage */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            They had a good offer and the wrong list
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:items-center">
+            <h2 className="text-3xl sm:text-4xl font-semibold">
+              They had a good offer and the wrong list
+            </h2>
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
               <h3 className="text-xl font-semibold mb-3">
                 A CFO list that paid for itself 8.4 times over
@@ -222,28 +222,6 @@ export default function CFODatabase() {
                 <div>
                   <p className="text-2xl font-semibold text-accent">8.4x</p>
                   <p className="text-xs text-mute mt-1">revenue increase</p>
-                </div>
-              </div>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
-              <h3 className="text-xl font-semibold mb-3">
-                A B2B founder reached CFOs and CIOs in 24 hours
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-8">
-                <div>
-                  <p className="text-2xl font-semibold text-accent">24 hours</p>
-                  <p className="text-xs text-mute mt-1">to deliver the list</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">50%</p>
-                  <p className="text-xs text-mute mt-1">more responses</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">30%</p>
-                  <p className="text-xs text-mute mt-1">more pipeline</p>
                 </div>
               </div>
             </div>
