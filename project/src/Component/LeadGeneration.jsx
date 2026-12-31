@@ -70,9 +70,9 @@ const faqSchema = {
 };
 
 const ctaClass =
-  "inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition";
+  "inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition";
 
-const Tick = () => <span className="text-purple-400">✓</span>;
+const Tick = () => <span className="text-accent">✓</span>;
 
 export default function LeadGeneration() {
   useSeo({
@@ -83,27 +83,26 @@ export default function LeadGeneration() {
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
-      <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">B2B lead generation &amp; appointment setting for US, UK and UAE</p>
+      <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12 text-center">
+        <p className="text-sm text-accent mb-4 ">B2B lead generation &amp; appointment setting for India, US, UK and UAE</p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight">
           Where would your business be if{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">the right meetings showed up every week?</span>
+          <span className="">the right meetings showed up every week?</span>
         </h1>
-        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed">
+        <p className="mt-6 text-soft max-w-3xl mx-auto text-lg leading-relaxed">
           We do lead generation for B2B companies in any industry. We start the conversations, book the meetings with
           your sales team and join each one to introduce the prospect, so they show up. Your team does what it does best:
           sell.
         </p>
-        <p className="mt-4 text-gray-400 max-w-3xl mx-auto text-base leading-relaxed">
+        <p className="mt-4 text-soft max-w-3xl mx-auto text-base leading-relaxed">
           In short, this is appointment setting done for you: we book meetings
           with B2B buyers who have a real need, send your team a short brief on
           each one, and join the call to introduce them. Want to check the
           quality of our data first?{" "}
-          <Link to="/SampleList" className="text-purple-300 underline underline-offset-4 hover:text-white">
+          <Link to="/SampleList" className="text-accent underline underline-offset-4 hover:text-ink">
             Get 10 free verified leads
           </Link>
           .
@@ -115,19 +114,19 @@ export default function LeadGeneration() {
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">Where you are today</p>
+          <p className="text-sm text-accent mb-3 ">Where you are today</p>
           <h2 className="text-3xl font-semibold mb-8">Be honest for a moment</h2>
           <ul className="space-y-4">
             {today.map((q) => (
-              <li key={q} className="flex gap-3 text-gray-300 text-lg leading-relaxed">
-                <span className="text-purple-400">?</span>
+              <li key={q} className="flex gap-3 text-soft text-lg leading-relaxed">
+                <span className="text-accent">?</span>
                 <span>{q}</span>
               </li>
             ))}
           </ul>
-          <p className="mt-8 text-gray-400 leading-relaxed">
+          <p className="mt-8 text-soft leading-relaxed">
             What has that cost you this year? The deals that went to a competitor who reached the buyer first. The months
             your best people spent chasing meetings instead of closing them. The Monday mornings that start with an empty
             calendar. It probably feels like growth depends on luck more than it should.
@@ -135,49 +134,49 @@ export default function LeadGeneration() {
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">Where you could be</p>
+          <p className="text-sm text-accent mb-3 ">Where you could be</p>
           <h2 className="text-3xl font-semibold mb-8">Now picture this</h2>
           <ul className="space-y-4">
             {future.map((t) => (
-              <li key={t} className="flex gap-3 text-gray-200 text-lg leading-relaxed">
+              <li key={t} className="flex gap-3 text-ink text-lg leading-relaxed">
                 <Tick />
                 <span>{t}</span>
               </li>
             ))}
           </ul>
-          <p className="mt-8 text-gray-400 leading-relaxed">
+          <p className="mt-8 text-soft leading-relaxed">
             Hiring, targets and growth stop being guesses, because you know where next month's sales are coming from.
           </p>
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-xs tracking-[0.3em] text-purple-400 mb-3 uppercase">The gap</p>
+          <p className="text-sm text-accent mb-3 ">The gap</p>
           <h2 className="text-3xl font-semibold mb-3">How we close it</h2>
-          <p className="text-gray-400 mb-8 max-w-3xl leading-relaxed">
+          <p className="text-soft mb-8 max-w-3xl leading-relaxed">
             The distance between those two pictures is rarely your product or your team. It is the work that happens
             before the first meeting, and that is the part we take off your plate.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-purple-500/30 bg-purple-500/10 p-6">
-              <h3 className="font-semibold mb-4 text-purple-300">What we do</h3>
+            <div className="rounded-2xl border border-line bg-tint p-6">
+              <h3 className="font-semibold mb-4 text-accent">What we do</h3>
               <ul className="space-y-3">
                 {ourPart.map((t) => (
-                  <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
+                  <li key={t} className="flex gap-3 text-soft text-sm leading-relaxed">
                     <Tick />
                     <span>{t}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-4 text-purple-300">What your team does</h3>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-4 text-accent">What your team does</h3>
               <ul className="space-y-3">
                 {yourPart.map((t) => (
-                  <li key={t} className="flex gap-3 text-gray-300 text-sm leading-relaxed">
+                  <li key={t} className="flex gap-3 text-soft text-sm leading-relaxed">
                     <Tick />
                     <span>{t}</span>
                   </li>
@@ -188,33 +187,33 @@ export default function LeadGeneration() {
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-8">How it works</h2>
           <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {steps.map((s, i) => (
-              <li key={s.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="font-semibold mb-2 text-purple-300">{i + 1}. {s.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{s.text}</p>
+              <li key={s.title} className="rounded-2xl border border-line bg-surface p-6">
+                <h3 className="font-semibold mb-2 text-accent">{i + 1}. {s.title}</h3>
+                <p className="text-soft text-sm leading-relaxed">{s.text}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-8">Common questions</h2>
           <div className="space-y-6">
             {faqs.map((f) => (
-              <div key={f.q} className="border-b border-white/10 pb-5">
+              <div key={f.q} className="border-b border-line pb-5">
                 <h3 className="text-lg mb-2">{f.q}</h3>
-                <p className="text-gray-400 leading-relaxed">{f.a}</p>
+                <p className="text-soft leading-relaxed">{f.a}</p>
               </div>
             ))}
           </div>
           <div className="mt-10 text-center">
-            <p className="text-gray-300 mb-5">
+            <p className="text-soft mb-5">
               Would it be a bad idea to find out how big that gap really is for your business?
             </p>
             <a href={CALL_URL} target="_blank" rel="noopener noreferrer" className={ctaClass}>

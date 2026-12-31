@@ -125,54 +125,53 @@ export default function CustomListVsDatabase() {
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero + short answer */}
-      <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase text-center">
+      <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <p className="text-sm text-accent mb-4 text-center">
           Buying guide
         </p>
         <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
           Custom lead list or B2B database subscription:{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             which one fits your team?
           </span>
         </h1>
-        <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed text-center">
+        <p className="mt-6 text-soft max-w-3xl mx-auto text-lg leading-relaxed text-center">
           Are you paying for database seats your team barely uses, just to build one list a quarter?
         </p>
 
-        <div className="mt-10 rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8">
-          <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-3">
+        <div className="mt-10 rounded-2xl border border-line bg-tint p-6 sm:p-8">
+          <p className="text-sm text-accent mb-3">
             Short answer
           </p>
-          <p className="text-gray-200 text-lg leading-relaxed">
+          <p className="text-ink text-lg leading-relaxed">
             Pick a database subscription (ZoomInfo, Apollo, Lusha, Cognism) if
             several reps prospect many markets every day and someone has time to
             search, export and re-verify. Pick a custom lead list if you are a
             small team selling into one clear market and want a finished,
             checked file without seats or an annual contract.
           </p>
-          <p className="text-gray-400 mt-4 leading-relaxed">
-            VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, for teams selling into the US, UK and UAE. Every mobile number and work email is human-verified, every list carries a 100% accuracy guarantee with wrong mobiles replaced free on paid plans, US mobiles are checked against the National Do Not Call Registry, and the price is
+          <p className="text-soft mt-4 leading-relaxed">
+            VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, every list carries a 100% accuracy guarantee with wrong mobiles replaced free on paid plans, US mobiles are checked against the National Do Not Call Registry, and the price is
             ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You can get 10 verified leads built to your
             criteria for free and judge them yourself.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               to="/SampleList"
-              className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
               Get 10 free verified leads
             </Link>
             <Link
               to="/Pricing"
-              className="px-6 py-3 rounded-lg border border-white/20 text-white text-sm font-medium hover:bg-white/5 transition"
+              className="px-6 py-3 rounded-lg border border-line text-ink text-sm font-medium hover:bg-surface transition"
             >
               See pricing
             </Link>
@@ -181,34 +180,34 @@ export default function CustomListVsDatabase() {
       </section>
 
       {/* Comparison table */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
             Side by side: subscription vs custom list
           </h2>
-          <p className="text-gray-400 mb-8 max-w-3xl">
+          <p className="text-soft mb-8 max-w-3xl">
             The real difference is not the data source. It is who does the
             work, how you pay, and what you keep.
           </p>
-          <div className="overflow-x-auto rounded-2xl border border-white/10">
+          <div className="overflow-x-auto rounded-2xl border border-line">
             <table className="w-full text-sm text-left">
-              <thead className="bg-white/5 text-gray-300">
+              <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"> </th>
                   <th className="p-4 font-medium">Database subscription</th>
-                  <th className="p-4 font-medium text-purple-300">
+                  <th className="p-4 font-medium text-accent">
                     Custom list (VitalHawks)
                   </th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map((r) => (
-                  <tr key={r.label} className="border-t border-white/10">
-                    <th scope="row" className="p-4 font-medium text-gray-200">
+                  <tr key={r.label} className="border-t border-line">
+                    <th scope="row" className="p-4 font-medium text-ink">
                       {r.label}
                     </th>
-                    <td className="p-4 text-gray-400">{r.db}</td>
-                    <td className="p-4 text-gray-200">{r.list}</td>
+                    <td className="p-4 text-soft">{r.db}</td>
+                    <td className="p-4 text-ink">{r.list}</td>
                   </tr>
                 ))}
               </tbody>
@@ -218,34 +217,34 @@ export default function CustomListVsDatabase() {
       </section>
 
       {/* Which fits */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8">
             Quick test: which one fits you?
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-4 text-gray-200">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-4 text-ink">
                 A database subscription fits if...
               </h3>
-              <ul className="text-gray-400 text-sm space-y-2">
+              <ul className="text-soft text-sm space-y-2">
                 {fitDb.map((t) => (
-                  <li key={t}>→ {t}</li>
+                  <li key={t} className="tick">{t}</li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-tint p-6">
+              <h3 className="font-semibold mb-4 text-accent">
                 A custom lead list fits if...
               </h3>
-              <ul className="text-gray-300 text-sm space-y-2">
+              <ul className="text-soft text-sm space-y-2">
                 {fitList.map((t) => (
-                  <li key={t}>→ {t}</li>
+                  <li key={t} className="tick">{t}</li>
                 ))}
               </ul>
             </div>
           </div>
-          <p className="text-gray-400 mt-8 leading-relaxed max-w-3xl">
+          <p className="text-soft mt-8 leading-relaxed max-w-3xl">
             I started VitalHawks after years around B2B contact data, watching
             good sales teams send to emails marked "verified" that still
             bounced. A burned domain costs far more than a clean list. Whichever
@@ -255,35 +254,35 @@ export default function CustomListVsDatabase() {
       </section>
 
       {/* Checklist */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
             Before you pay for either: a 6-point check
           </h2>
-          <ol className="list-decimal pl-6 text-gray-300 space-y-2">
+          <ol className="list-decimal pl-6 text-soft space-y-2">
             {checks.map((c) => (
               <li key={c}>{c}</li>
             ))}
           </ol>
-          <p className="text-gray-400 mt-6">
+          <p className="text-soft mt-6">
             Comparing specific tools? See{" "}
-            <Link to="/zoominfo-alternative" className="text-purple-300 underline">
+            <Link to="/zoominfo-alternative" className="text-accent underline">
               ZoomInfo alternative
             </Link>
             ,{" "}
-            <Link to="/apollo-alternative" className="text-purple-300 underline">
+            <Link to="/apollo-alternative" className="text-accent underline">
               Apollo alternative
             </Link>
             ,{" "}
-            <Link to="/lusha-alternative" className="text-purple-300 underline">
+            <Link to="/lusha-alternative" className="text-accent underline">
               Lusha alternative
             </Link>
             ,{" "}
-            <Link to="/cognism-alternative" className="text-purple-300 underline">
+            <Link to="/cognism-alternative" className="text-accent underline">
               Cognism alternative
             </Link>{" "}
             and{" "}
-            <Link to="/done-for-you-lead-lists" className="text-purple-300 underline">
+            <Link to="/done-for-you-lead-lists" className="text-accent underline">
               done-for-you lead lists
             </Link>
             .
@@ -292,7 +291,7 @@ export default function CustomListVsDatabase() {
       </section>
 
       {/* FAQ - answers always in the HTML */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8">
             Frequently asked questions
@@ -301,13 +300,13 @@ export default function CustomListVsDatabase() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5 p-5"
+                className="group rounded-xl border border-line bg-surface p-5"
               >
-                <summary className="cursor-pointer font-medium text-gray-100 list-none flex justify-between gap-4">
+                <summary className="cursor-pointer font-medium text-ink list-none flex justify-between gap-4">
                   {f.q}
-                  <span className="text-purple-300 group-open:rotate-45 transition">+</span>
+                  <span className="text-accent group-open:rotate-45 transition">+</span>
                 </summary>
-                <p className="mt-3 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="mt-3 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -315,19 +314,19 @@ export default function CustomListVsDatabase() {
       </section>
 
       {/* CTA */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
           <h2 className="text-2xl sm:text-3xl font-semibold">
             Not sure yet? Would it be a bad idea to test 10 leads before you decide?
           </h2>
-          <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
+          <p className="text-soft mt-4 max-w-2xl mx-auto">
             Tell us who you sell to. We build 10 verified leads to that brief
             for free. Check them with your own verifier, then judge for
             yourself.
           </p>
           <Link
             to="/SampleList"
-            className="inline-block mt-8 px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="inline-block mt-8 px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified leads
           </Link>

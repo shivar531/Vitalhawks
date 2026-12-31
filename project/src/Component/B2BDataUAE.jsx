@@ -71,30 +71,29 @@ export default function B2BDataUAE() {
   });
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
+    <div className="relative bg-page text-ink overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
 
       {/* Hero + short answer */}
-      <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase text-center">
+      <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14">
+        <p className="text-sm text-accent mb-4 text-center">
           UAE B2B data
         </p>
         <h1 className="text-4xl sm:text-5xl font-semibold leading-tight text-center">
           Custom B2B lead lists for{" "}
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
+          <span className="">
             Dubai, Abu Dhabi and the wider UAE
           </span>
         </h1>
 
-        <div className="mt-8 rounded-2xl border border-purple-500/30 bg-white/5 p-6">
-          <p className="text-sm uppercase tracking-[0.2em] text-purple-300 mb-2">
+        <div className="mt-8 rounded-2xl border border-line bg-surface p-6">
+          <p className="text-sm text-accent mb-2">
             Short answer
           </p>
-          <p className="text-gray-200 text-lg leading-relaxed">
+          <p className="text-ink text-lg leading-relaxed">
             VitalHawks builds B2B prospect lists for teams selling into the UAE.
             You tell us the industry, company size, emirate and job titles; we build the list from scratch around each decision-maker's direct mobile number and human-verify every mobile and work email, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first.
           </p>
@@ -103,48 +102,48 @@ export default function B2BDataUAE() {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free verified UAE leads
           </Link>
-          <Link to="/Pricing" className="text-sm text-purple-300 underline">
+          <Link to="/Pricing" className="text-sm text-accent underline">
             See pricing
           </Link>
         </div>
       </section>
 
       {/* Why UAE lists are hard */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-4">
             Why UAE prospect data is harder to get right
           </h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
+          <p className="text-soft leading-relaxed mb-4">
             Have you filtered a database for Dubai or Abu Dhabi decision-makers
             and got back a short list, half of it the same companies listed
             twice? It sounds like the data wasn't built with the UAE in mind.
           </p>
-          <p className="text-gray-400 leading-relaxed mb-4">
+          <p className="text-soft leading-relaxed mb-4">
             Most large B2B databases are built around the US and Europe. The UAE
             is usually one small region inside them, so filters return fewer
             people, titles are mixed, and the same company can appear under a
             mainland entity, a free-zone entity and a regional head office.
           </p>
-          <p className="text-gray-400 leading-relaxed">
+          <p className="text-soft leading-relaxed">
             Teams also move often in the UAE, so a mobile number or email that was right last year may be wrong now. That is why we build each list fresh for your
             brief and human-verify every direct mobile number and work email before you get it.
           </p>
-          <h3 className="text-xl font-semibold mt-8 mb-3 text-purple-300">
+          <h3 className="text-xl font-semibold mt-8 mb-3 text-accent">
             Why free-zone and SME contacts are hard to find
           </h3>
-          <p className="text-gray-400 leading-relaxed mb-4">
+          <p className="text-soft leading-relaxed mb-4">
             Many UAE companies are registered in one of the free zones, and
             many are small, owner-led firms. Big global databases tend to list
             the large groups well and these firms thinly, so the people you
             most want to reach, the owner or the general manager, are often
             the ones missing.
           </p>
-          <p className="text-gray-400 leading-relaxed">
+          <p className="text-soft leading-relaxed">
             A custom list starts from your brief instead: the emirate, the
             free zone if it matters, the company size and the titles. Then a
             person looks for each decision-maker and checks the direct mobile
@@ -154,27 +153,27 @@ export default function B2BDataUAE() {
       </section>
 
       {/* How it works */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-8">How it works</h2>
           <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <li className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">1. Tell us who you sell to</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <li className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">1. Tell us who you sell to</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 Industry, company size, emirate (Dubai, Abu Dhabi, Sharjah or
                 all of the UAE) and the job titles you want to reach.
               </p>
             </li>
-            <li className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">2. Test 10 free leads</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <li className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">2. Test 10 free leads</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 We build 10 verified leads to that brief. Check them with your
                 own verifier and against your CRM.
               </p>
             </li>
-            <li className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">3. Get the full list</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+            <li className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">3. Get the full list</h3>
+              <p className="text-soft text-sm leading-relaxed">
                 If the sample holds up, we build the full list at $0.40 per verified lead (down to $0.36 on 10,000 leads). The file is yours.
               </p>
             </li>
@@ -183,34 +182,34 @@ export default function B2BDataUAE() {
       </section>
 
       {/* Comparison */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-6">
             Database, bulk UAE list or a custom list?
           </h2>
           <div className="overflow-x-auto">
-            <table className="w-full text-sm text-left border border-white/10">
-              <thead className="bg-white/5">
+            <table className="w-full text-sm text-left border border-line">
+              <thead className="bg-surface">
                 <tr>
                   <th className="p-3"> </th>
                   <th className="p-3">Typical database subscription</th>
                   <th className="p-3">Ready-made bulk UAE list</th>
-                  <th className="p-3 text-purple-300">VitalHawks custom list</th>
+                  <th className="p-3 text-accent">VitalHawks custom list</th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map(([label, db, bulk, vh]) => (
-                  <tr key={label} className="border-t border-white/10">
-                    <th className="p-3 font-medium text-gray-200">{label}</th>
-                    <td className="p-3 text-gray-400">{db}</td>
-                    <td className="p-3 text-gray-400">{bulk}</td>
-                    <td className="p-3 text-gray-200">{vh}</td>
+                  <tr key={label} className="border-t border-line">
+                    <th className="p-3 font-medium text-ink">{label}</th>
+                    <td className="p-3 text-soft">{db}</td>
+                    <td className="p-3 text-soft">{bulk}</td>
+                    <td className="p-3 text-ink">{vh}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-gray-500 text-sm mt-4">
+          <p className="text-mute text-sm mt-4">
             Comparing specific tools? See our{" "}
             <Link to="/apollo-alternative" className="underline">Apollo</Link>,{" "}
             <Link to="/zoominfo-alternative" className="underline">ZoomInfo</Link> and{" "}
@@ -220,37 +219,37 @@ export default function B2BDataUAE() {
       </section>
 
       {/* Before you buy */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-6">
             What to check before you buy any UAE list
           </h2>
-          <ul className="text-gray-400 leading-relaxed space-y-3">
-            <li>→ Ask how and when the mobile numbers and emails were verified. "Verified" with no date means little.</li>
-            <li>→ Call a few of the sample mobile numbers yourself before paying.</li>
-            <li>→ Ask for a sample built to your own criteria, not a ready-made demo file.</li>
-            <li>→ Run the sample through your own email verifier before paying.</li>
-            <li>→ Check a few people on LinkedIn: are they still in that role, at that company, in the UAE?</li>
-            <li>→ Confirm you own the file, with no seat or renewal attached.</li>
+          <ul className="text-soft leading-relaxed space-y-3">
+            <li className="tick">Ask how and when the mobile numbers and emails were verified. "Verified" with no date means little.</li>
+            <li className="tick">Call a few of the sample mobile numbers yourself before paying.</li>
+            <li className="tick">Ask for a sample built to your own criteria, not a ready-made demo file.</li>
+            <li className="tick">Run the sample through your own email verifier before paying.</li>
+            <li className="tick">Check a few people on LinkedIn: are they still in that role, at that company, in the UAE?</li>
+            <li className="tick">Confirm you own the file, with no seat or renewal attached.</li>
           </ul>
         </div>
       </section>
 
       {/* FAQ - answers always in the HTML */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl font-semibold mb-8">Common questions</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="cursor-pointer list-none flex items-center justify-between px-5 py-4">
                   <h3 className="font-medium text-base">{f.q}</h3>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">+</span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</p>
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">{f.a}</p>
               </details>
             ))}
           </div>
@@ -259,12 +258,12 @@ export default function B2BDataUAE() {
 
       {/* CTA */}
       <section className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="rounded-2xl border border-line on-plum bg-plum p-6 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-xl">
-            <h2 className="text-2xl md:text-3xl font-light text-gray-200">
+            <h2 className="text-2xl md:text-3xl text-ink">
               Would it be a bad idea to test it on your own UAE market first?
             </h2>
-            <p className="mt-2 text-gray-400">
+            <p className="mt-2 text-soft">
               Tell us who you sell to in Dubai, Abu Dhabi or anywhere in the
               UAE. We'll build 10 verified leads for free, so you can call them
               and judge the data before you pay anything.
@@ -272,7 +271,7 @@ export default function B2BDataUAE() {
           </div>
           <Link
             to="/SampleList"
-            className="shrink-0 px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="shrink-0 px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
             Get 10 free leads
           </Link>

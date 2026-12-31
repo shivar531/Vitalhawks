@@ -5,28 +5,48 @@ import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
-    q: "Which CFO-level roles can you reach?",
-    a: "CFOs, finance directors, VPs of Finance, finance heads, controllers, treasury and FP&A heads, and founders or MDs who own the finance decision. You define the seniority; we build to it.",
+    q: "How do I get a CFO's direct mobile number?",
+    a: "You can ask the switchboard, look it up in a data tool, or have a list built for you. The switchboard rarely gives it out, and many tools label any work phone as 'direct'. VitalHawks finds the direct mobile numbers of the CFOs at the companies you choose, and a person checks each one before you get it.",
   },
   {
-    q: "Can you filter CFOs by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver CFOs at 200+ employee manufacturers in Ohio, or fintech finance heads in New York, or whatever your target is.",
+    q: "How do I find the CFO of a company?",
+    a: "Check the leadership page on the company website, its annual report if it is listed, or LinkedIn. That gives you the name. It rarely gives you a number you can call, and smaller companies often have a finance head instead of a CFO. Send us the companies you want and we find the right finance decision-maker and their direct mobile number.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. With CFOs especially, a mobile number is the only reliable way past the EA and the filtered inbox.",
+    q: "How much does a CFO's mobile number cost?",
+    a: "₹29 per CFO for contacts in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "How do you check that the number is really the CFO's?",
+    a: "A person checks each contact before delivery: that the CFO is still in the role, and that the mobile number belongs to them. US mobile numbers are also checked against the National Do Not Call Registry.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
+    q: "What happens if a number is wrong?",
+    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+  },
+  {
+    q: "Should I call the CFO or the finance head first?",
+    a: "It depends on who feels the problem you solve. For a decision about funding, large contracts or company-wide risk, start with the CFO. For day-to-day work such as payments, reporting or tax, the finance head or controller often knows the problem better and can bring the CFO in. In smaller companies the founder or MD may decide.",
+  },
+  {
+    q: "Can I choose CFOs by industry, company size and city?",
+    a: "Yes. You tell us the industry, company size, location and exact titles, and we build the list to that. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
+  },
+  {
+    q: "Does the CFO list include emails as well as phone numbers?",
+    a: "Yes. Each contact is built around the CFO's direct mobile number, and their verified work email comes with it at no extra cost. Your team can call first and email after.",
+  },
+  {
+    q: "Do you provide CFO numbers outside India too?",
+    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same person-checked direct mobile numbers. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
+  },
+  {
+    q: "How fast can I get the numbers?",
+    a: "1,000 contacts within a day, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -40,92 +60,180 @@ const faqSchema = {
   })),
 };
 
+// Prices match the Pricing page. INR only, so Google reads one clear currency.
+const offer = (name, price) => ({
+  "@type": "Offer",
+  name,
+  price,
+  priceCurrency: "INR",
+  url: "https://www.vitalhawks.com/cfo-database",
+});
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "CFO direct mobile numbers",
+  serviceType: "B2B contact data",
+  description:
+    "Direct mobile numbers of CFOs and finance heads, built to the buyer's industry, company size and location, and checked by a person before delivery.",
+  url: "https://www.vitalhawks.com/cfo-database",
+  provider: { "@type": "Organization", name: "VitalHawks", url: "https://www.vitalhawks.com/" },
+  areaServed: ["India", "United States", "United Kingdom", "United Arab Emirates"],
+  offers: [
+    offer("India CFO contact, 1,000 pack, price per contact", "29"),
+    offer("India CFO contact, 5,000 pack, price per contact", "26"),
+    offer("India CFO contact, 10,000 pack, price per contact", "24"),
+    offer("International CFO contact, 1,000 pack, price per contact", "36"),
+    offer("International CFO contact, 5,000 pack, price per contact", "34"),
+    offer("International CFO contact, 10,000 pack, price per contact", "32"),
+  ],
+};
+
+const included = [
+  ["Direct mobile number", "The CFO's own mobile, not a desk line or switchboard"],
+  ["Name and exact title", "CFO, Finance Director, VP Finance or Finance Head, as you asked for"],
+  ["Company", "Name, industry, size and city"],
+  ["LinkedIn profile", "So your team can see who they are calling"],
+  ["Work email", "Comes with every contact, for the follow-up after your call"],
+];
+
+const prices = [
+  ["1,000 contacts", "₹29 each", "₹36 each (about $0.40)"],
+  ["5,000 contacts", "₹26 each", "₹34 each (about $0.38)"],
+  ["10,000 contacts", "₹24 each", "₹32 each (about $0.36)"],
+];
+
 export default function CFODatabase() {
   useSeo({
-    title: "CFO Database | Verified CFO Contacts | VitalHawks",
+    title: "CFO Database India: Direct Mobile Numbers | VitalHawks",
     description:
-      "Verified CFO contact lists — direct mobile numbers and work emails of CFOs and finance heads you target. 100% accuracy guarantee, 2,000 fresh contacts a day.",
+      "CFO contact list for India with direct mobile numbers, each checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free to test.",
     path: "/cfo-database",
   });
 
 
   return (
-    <div className="relative bg-[#050507] text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.15),transparent_60%)]"></div>
+    <div className="relative bg-page text-ink overflow-hidden">
 
       {/* Hero */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
-          CFO Contacts
+      <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <p className="text-sm text-accent mb-4 ">
+          CFO mobile numbers
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CFO database,
-          <br />
-          <span className="bg-gradient-to-r from-purple-400 to-indigo-500 text-transparent bg-clip-text">
-            for US, UK & UAE, built to your ICP.
-          </span>
+          CFO database for India, with direct mobile numbers
         </h1>
 
-        <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          How many CFOs did your team actually get on the phone last month? Direct mobile numbers and verified work emails of CFOs, finance directors, and finance heads across the companies you target — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
+          How many CFOs did your team actually speak to last month? When every call ends at the switchboard, the pitch never gets heard. Give your team the CFO's own mobile number instead.
         </p>
 
-        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
-          <p className="text-sm font-semibold text-purple-300 mb-1">Short answer</p>
-          <p className="text-gray-300 text-sm leading-relaxed">
-            VitalHawks builds custom lists of CFOs, finance directors, VPs of Finance, controllers and treasury and FP&A heads, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into the US, UK and UAE. Every mobile number and work email is
-            human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
+        <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
+          <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
+          <p className="text-soft text-base leading-relaxed">
+            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads across India, and also in the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
           <Link
             to="/SampleList"
-            className="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+            className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
-            Get 10 free verified leads
+            Get 10 free CFO mobile numbers
           </Link>
+        </div>
+        <p className="mt-6 text-soft text-sm">
+          <span className="font-semibold text-ink">82,000+</span> CFO and finance head contacts delivered in the last 12 months
+        </p>
+      </section>
+
+      {/* What you get + price */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
+              What is in your CFO contact list
+            </h2>
+            <div className="rounded-2xl border border-line overflow-hidden">
+              <table className="w-full text-left text-sm">
+                <tbody>
+                  {included.map(([item, note], i) => (
+                    <tr key={item} className={i ? "border-t border-line" : "bg-tint"}>
+                      <th scope="row" className="p-4 font-semibold align-top w-2/5">{item}</th>
+                      <td className="p-4 text-soft">{note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
+              What a CFO mobile number costs
+            </h2>
+            <div className="rounded-2xl border border-line overflow-hidden">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-tint">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Order size</th>
+                    <th scope="col" className="p-4 font-semibold">India</th>
+                    <th scope="col" className="p-4 font-semibold">Outside India</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {prices.map(([pack, india, intl]) => (
+                    <tr key={pack} className="border-t border-line text-soft">
+                      <th scope="row" className="p-4 font-medium text-ink">{pack}</th>
+                      <td className="p-4">{india}</td>
+                      <td className="p-4">{intl}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-soft text-sm leading-relaxed">
+              No seats, no credits, no annual contract. See the{" "}
+              <Link to="/Pricing" className="text-accent underline">full pricing</Link>.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* The gap */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Why CFOs are the hardest contacts to get
+            Why is a CFO so hard to get on the phone?
           </h2>
-          <p className="text-gray-400 max-w-2xl mb-10">
+          <p className="text-soft max-w-2xl mb-10">
             It seems like every CFO you want sits behind an EA, a filter and a switchboard. Most lists hand you the switchboard.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Gatekept by design
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
-                A CFO's calendar and inbox are protected by an EA and a filter. A board line gets you a receptionist; a generic inbox gets you nothing.
+              <p className="text-soft text-sm leading-relaxed">
+                An EA protects the CFO's calendar, and the board line gets you a receptionist. Their own mobile is the number that reaches them.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 Wrong person, wrong title
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
-                Finance titles vary wildly — CFO, Finance Head, VP Finance, Controller. Generic databases mix them up and you pitch the wrong seniority.
+              <p className="text-soft text-sm leading-relaxed">
+                CFO, Finance Head, VP Finance, Controller: the titles vary by company. Generic databases mix them up, and your team pitches the wrong person.
               </p>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 className="font-semibold mb-2 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
                 They move often
               </h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
-                Finance leadership rotates. A list built six months ago is calling people who left — which is exactly why every contact of ours is checked before delivery.
+              <p className="text-soft text-sm leading-relaxed">
+                Finance leaders change jobs. An old list has your team calling people who left, so we check that each CFO is still in the role before delivery.
               </p>
             </div>
           </div>
@@ -133,38 +241,38 @@ export default function CFODatabase() {
       </section>
 
       {/* Roles + sub-verticals */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Who we help you reach
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Finance roles we cover
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ CFOs and Chief Financial Officers</li>
-                <li>→ Finance directors and VPs of Finance</li>
-                <li>→ Finance heads and controllers</li>
-                <li>→ Treasury and FP&A heads</li>
-                <li>→ Founders and MDs who own the finance call</li>
-                <li>→ Company secretaries and compliance heads</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">CFOs and Chief Financial Officers</li>
+                <li className="tick">Finance directors and VPs of Finance</li>
+                <li className="tick">Finance heads and controllers</li>
+                <li className="tick">Treasury and FP&A heads</li>
+                <li className="tick">Founders and MDs who own the finance call</li>
+                <li className="tick">Company secretaries and compliance heads</li>
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/5 to-white/[0.02] p-6 lg:p-8">
-              <h3 className="font-semibold mb-4 text-purple-300">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="font-semibold mb-4 text-accent">
                 Where we find them
               </h3>
-              <ul className="text-gray-400 text-sm leading-relaxed space-y-2">
-                <li>→ Manufacturing and industrial companies</li>
-                <li>→ IT services, SaaS and technology</li>
-                <li>→ Lenders, fintechs and financial services</li>
-                <li>→ Healthcare and pharma</li>
-                <li>→ Real estate and infrastructure</li>
-                <li>→ Mid-sized companies beyond the major cities</li>
+              <ul className="text-soft text-sm leading-relaxed space-y-2">
+                <li className="tick">Manufacturing and industrial companies</li>
+                <li className="tick">IT services, SaaS and technology</li>
+                <li className="tick">Lenders, fintechs and financial services</li>
+                <li className="tick">Healthcare and pharma</li>
+                <li className="tick">Real estate and infrastructure</li>
+                <li className="tick">Mid-sized companies beyond the major cities</li>
               </ul>
             </div>
           </div>
@@ -172,15 +280,15 @@ export default function CFODatabase() {
       </section>
 
       {/* Proof */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">
+          <p className="text-sm text-accent mb-4">
             Built for scale
           </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+            Built for volume: up to 2,000 fresh contacts a day.
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
             continuously, at volume, we delivered 500–600 human-verified contacts
             every working day for three consecutive weeks — with no drop in
@@ -189,29 +297,29 @@ export default function CFODatabase() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">500–600</p>
-              <p className="text-xs text-gray-500 mt-1">
-                verified contacts per day
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">500–600</p>
+              <p className="text-xs text-mute mt-1">
+                a day for a marketplace, 3 weeks straight
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">100%</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
                 accuracy guarantee — wrong numbers replaced free
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">
                 2,000
               </p>
-              <p className="text-xs text-gray-500 mt-1">
+              <p className="text-xs text-mute mt-1">
                 fresh contacts delivered a day
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">Human</p>
-              <p className="text-xs text-gray-500 mt-1">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">Human</p>
+              <p className="text-xs text-mute mt-1">
                 verified, every batch
               </p>
             </div>
@@ -220,7 +328,7 @@ export default function CFODatabase() {
       </section>
 
       {/* FAQ */}
-      <section className="relative z-10 border-t border-white/10">
+      <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
             Common questions
@@ -229,15 +337,15 @@ export default function CFODatabase() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-xl border border-white/10 bg-white/5"
+                className="group rounded-xl border border-line bg-surface"
               >
                 <summary className="w-full flex items-center justify-between text-left px-5 py-4 cursor-pointer list-none">
                   <span className="font-medium">{f.q}</span>
-                  <span className="text-purple-400 text-xl shrink-0 ml-4 group-open:rotate-45 transition">
+                  <span className="text-accent text-xl shrink-0 ml-4 group-open:rotate-45 transition">
                     +
                   </span>
                 </summary>
-                <p className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">
+                <p className="px-5 pb-5 text-soft text-sm leading-relaxed">
                   {f.a}
                 </p>
               </details>
@@ -247,27 +355,30 @@ export default function CFODatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+          />
         </div>
       </section>
 
       {/* CTA */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#0b0b12] to-[#0a0a10] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(120,80,255,0.12),transparent_60%)]"></div>
+        <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl font-light text-gray-200 leading-tight">
-              Would it be a bad idea to see 10 CFOs from your own target list first?
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
+              Would it be a bad idea to call 10 CFOs from your own target list first?
             </h2>
-            <p className="mt-2 text-gray-400 text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
+            <p className="mt-2 text-soft text-base leading-relaxed">
+              Tell us who you sell to. We send 10 CFO mobile numbers for free, so your team can call them and judge for themselves before you pay anything.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
               to="/SampleList"
-              className="inline-block px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-sm font-medium shadow-md hover:scale-105 transition"
+              className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
-              Get 10 free verified leads
+              Get 10 free CFO mobile numbers
             </Link>
           </div>
         </div>
@@ -275,10 +386,13 @@ export default function CFODatabase() {
       <RelatedGuides
         heading="Related lists"
         links={[
+          { name: "CXO database India", path: "/cxo-database-india" },
           { name: "Financial services contacts", path: "/financial-services" },
           { name: "CEO database", path: "/ceo-database" },
           { name: "COO database", path: "/coo-database" },
           { name: "Insurance contact data", path: "/insurance-contact-data" },
+          { name: "Business insurance leads", path: "/business-insurance-leads" },
+          { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
           { name: "Pricing", path: "/Pricing" },
         ]}
       />

@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "How much does a verified direct mobile cost with VitalHawks?",
-    a: "$0.40 per verified lead, down to $0.36 on 10,000 leads, with the direct mobile number and work email included. There are no seats or credits, and you can test 10 free verified leads first.",
+    a: "₹29 per verified lead for India contacts and ₹36 (about $0.40) for international contacts, less on bigger packs, with the direct mobile number and work email included. There are no seats or credits, and you can test 10 free verified leads first.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "Which countries do you cover?",
-    a: "VitalHawks builds custom lists for sales teams selling into the US, UK and UAE.",
+    a: "VitalHawks builds custom lists for sales teams selling into India, the US, UK and UAE.",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function MobileNumberProvidersCompared() {
               ["Kaspr", "Per user, from $49 a month", "Capped at 100 phone credits a month on Starter, 200 on Business", "Your team looks people up"],
               ["UpLead", "From $74 a month billed yearly, 170 credits", "1 credit unlocks a contact, phone included", "Your team searches the database"],
               ["RocketReach", "From $33 a month billed yearly", "Only on + Phone plans, from $75 a month billed yearly", "Your team runs each lookup"],
-              ["VitalHawks", "$0.40 per lead, down to $0.36 on 10,000", "A direct mobile on every lead, human-verified", "We build the list to your brief"],
+              ["VitalHawks", "₹29 per lead for India, ₹36 (about $0.40) international", "A direct mobile on every lead, human-verified", "We build the list to your brief"],
             ],
           },
           paras: [
@@ -99,7 +99,7 @@ export default function MobileNumberProvidersCompared() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into India, the US, UK and UAE. Each mobile is human-verified before delivery, and wrong mobiles are replaced free on paid plans.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

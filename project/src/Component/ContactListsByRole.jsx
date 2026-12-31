@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Which countries can I target?",
-    a: "Decision-makers in the US, the UK and the UAE.",
+    a: "Decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "Can I mix roles and industries in one list?",

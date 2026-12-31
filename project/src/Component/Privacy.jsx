@@ -50,12 +50,11 @@ export default function Privacy() {
   });
 
   return (
-    <section className="relative bg-[#050507] text-white min-h-screen overflow-hidden">
+    <section className="relative bg-page text-ink min-h-screen overflow-hidden">
       {/* Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(124,58,237,0.12),transparent_60%)]"></div>
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 pb-20">
-        <p className="text-xs tracking-[0.3em] text-purple-400 mb-4 uppercase">
+        <p className="text-sm text-accent mb-4 ">
           Legal
         </p>
 
@@ -63,7 +62,7 @@ export default function Privacy() {
           Privacy Policy
         </h1>
 
-        <p className="text-gray-400 mb-12 max-w-2xl">
+        <p className="text-soft mb-12 max-w-2xl">
           How VitalHawks collects, uses, and protects personal data — for our
           website visitors, our clients, and the professionals in our datasets.
         </p>
@@ -74,16 +73,16 @@ export default function Privacy() {
               <h2 className="text-lg sm:text-xl font-semibold mb-3">
                 {s.title}
               </h2>
-              <p className="text-gray-400 leading-relaxed text-sm sm:text-base">
+              <p className="text-soft leading-relaxed text-sm sm:text-base">
                 {s.body}
               </p>
             </div>
           ))}
         </div>
 
-        <div className="mt-14 border-t border-white/10 pt-6 text-sm text-gray-500">
+        <div className="mt-14 border-t border-line pt-6 text-sm text-mute">
           Questions about this policy?{" "}
-          <Link to="/Contact" className="text-purple-400 hover:text-purple-300">
+          <Link to="/Contact" className="text-accent hover:text-accent">
             Contact us
           </Link>
           .
