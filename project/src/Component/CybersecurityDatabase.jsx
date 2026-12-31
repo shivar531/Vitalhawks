@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -94,6 +97,18 @@ export default function CybersecurityDatabase() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="rows"
+        title={"Who has the final word on security?"}
+        intro={"The CISO recommends. Others often have to agree. It helps to know them before the first meeting."}
+        cases={[
+          ["Bank or listed company", "Call the CISO", "Risk and audit teams will review what the CISO selects.", "/cio-database", "See our CIO and IT head database"],
+          ["Mid-sized company without a CISO", "Call the CIO or IT head", "Security is one of many things on their list, so make it simple."],
+          ["Software company", "Call the CTO", "Their customers ask for security proof before they sign."],
+          ["You sell to security vendors", "Call the founder, sales head or channel head", "They look for partners, customers and trained people.", "/sales-head-database", "See our sales head database"],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -106,9 +121,9 @@ export default function CybersecurityDatabase() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">Gatekept by design</h3>
+              <h3 className="font-semibold mb-2 text-accent">Private by habit</h3>
               <p className="text-soft text-sm leading-relaxed">
-                Security leaders guard their contact details more carefully than anyone. Scraped emails are often role aliases or dead ends — a verified direct line is worth ten guesses.
+                Security leaders guard their contact details more carefully than anyone. An email found online often goes to a shared inbox. A verified direct mobile number goes to one person.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -127,10 +142,34 @@ export default function CybersecurityDatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="list"
+        title={"How do you speak to someone trained to be suspicious?"}
+        intro={"Say who you are and why you are calling. Then ask, and leave the scare stories out."}
+        questions={[
+          ["“What would hurt your company the most to lose?”", "It starts with their business, not with your product."],
+          ["“Where do you still depend on a person noticing something?”", "This is often the gap that worries them."],
+          ["“If that person misses it, how long before you would know?”", "Let the silence do the work."],
+        ]}
+      />
+
+      <WhenToCall
+        layout="table"
+        title={"When will a CISO take your call?"}
+        intro={"Security budgets move after an event. Know which one, and you have a reason to call that is not fear."}
+        heads={["What is happening", "What the security team needs", "What your team can ask"]}
+        rows={[
+          ["A company in their industry was attacked", "An answer for the board.", "“Has your board asked if the same could happen to you?”"],
+          ["A certification or audit is due", "Proof that the controls work.", "“Which control is the hardest to show proof for?”"],
+          ["A new CISO has joined", "A clear view of what they have inherited.", "“What surprised you most in your first 90 days?”"],
+          ["A security tool is up for renewal", "A reason to keep it or replace it.", "“What does this tool still not catch?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Security roles and companies we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -163,9 +202,8 @@ export default function CybersecurityDatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling security leaders?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -183,7 +221,7 @@ export default function CybersecurityDatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Cybersecurity database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -213,9 +251,7 @@ export default function CybersecurityDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 security decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which security leader would you call today?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

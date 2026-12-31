@@ -1,4 +1,8 @@
 import React from "react";
+import Objections from "./Objections";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -109,6 +113,17 @@ export default function SalesHeadDatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="list"
+        title={"How do you sell to someone who sells for a living?"}
+        intro={"A sales head knows every opening line. Be direct, and ask what they would ask."}
+        questions={[
+          ["“How is the team doing against this quarter's number?”", "They look at it every day, so the answer comes quickly."],
+          ["“Where do you lose the deals you should have won?”", "A good sales head has an answer, and respects the question."],
+          ["“What does one more quarter like that mean for the team?”", "Say nothing more until they reply. They would do the same."],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -142,10 +157,35 @@ export default function SalesHeadDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"Where is your sales head in the quarter?"}
+        intro={"For a sales head, the week matters more than the month. The same call can be welcome in week two and a nuisance in week twelve."}
+        heads={["When you call", "What the sales head is doing", "What your team can ask"]}
+        rows={[
+          ["First two weeks", "Setting targets and dividing accounts.", "“What has to be different this quarter for the team to hit its number?”"],
+          ["Middle of the quarter", "Reviewing the pipeline, deal by deal.", "“At which stage do most deals get stuck?”"],
+          ["Last two weeks", "Closing. There is little time for anything else.", "“Shall we speak in the first week of the new quarter?”"],
+          ["Just after the quarter ends", "Explaining the result, good or bad.", "“What did the team run short of: leads, meetings or time?”"],
+        ]}
+      />
+
+      <Objections
+        title={"What do you say when a sales head tests you?"}
+        intro={"They train people to handle objections, so they will try a few on you. Stay relaxed and ask the next question."}
+        who="The sales head"
+        pairs={[
+          ["“Is this a cold call?”", "“It is. May I have thirty seconds, and then you decide?”"],
+          ["“We do our own prospecting.”", "“How many selling hours does that take from the team every week?”"],
+          ["“My team has enough leads.”", "“How many of them would your best salesperson choose to call?”"],
+          ["“Send me a deck.”", "“I will. If your own team heard that on a call, what would you want them to ask next?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Sales leaders and industries we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -175,12 +215,23 @@ export default function SalesHeadDatabase() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="bars"
+        title={"Who decides on what a sales team buys?"}
+        intro={"A tool, a training programme and a list of contacts can each have a different buyer in the same company."}
+        cases={[
+          ["CRM or sales software", "Call the sales head and the sales operations manager", "One wants the result. The other has to make it work every day."],
+          ["Sales training", "Call the sales head, then the learning head", "The need comes from sales. The budget may sit with HR.", "/hr-director-database", "See our HR database"],
+          ["Leads, data or appointments", "Call the sales head or the head of business development", "They feel a slow month first."],
+          ["A company with no sales head", "Call the founder", "The founder is still the best salesperson there, and usually the busiest.", "/ceo-database", "See our CEO and founder database"],
+        ]}
+      />
+
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling sales heads?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -198,7 +249,7 @@ export default function SalesHeadDatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Sales head database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details key={f.q} className="group rounded-xl border border-line bg-surface">
@@ -240,9 +291,7 @@ export default function SalesHeadDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 sales leaders from your own target list first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which sales head would you call before this quarter ends?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

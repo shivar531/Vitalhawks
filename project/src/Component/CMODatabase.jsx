@@ -1,4 +1,8 @@
 import React from "react";
+import Objections from "./Objections";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -93,6 +97,20 @@ export default function CMODatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="table"
+        title={"When does a marketing head in India have time for you?"}
+        intro={"In India the marketing year leans towards the festive season. Call before the plan is final, not after the money is spent."}
+        heads={["When you call", "What marketing is working on", "What your team can ask"]}
+        rows={[
+          ["January to March", "Next year's budget. Banks and insurers also run their tax-saving campaigns.", "“What did you pay for this year that you would not pay for again?”"],
+          ["April to June", "A fresh budget, and the first plans for the festive season.", "“What has to work better this festive season than it did last time?”"],
+          ["July to September", "Festive campaigns are being finished and launched.", "“What is still not ready?”"],
+          ["October to December", "Campaigns are live, and then the results come in.", "“Which campaign brought customers, and which one only brought clicks?”"],
+        ]}
+        note={"Selling to marketing heads in the US or UK? Black Friday and Christmas shape their year in the same way."}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -132,12 +150,64 @@ export default function CMODatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="columns"
+        title={"What do you ask a marketing head before you pitch?"}
+        intro={"Marketing heads write pitches for a living, so they notice one at once. A good question gets further."}
+        questions={[
+          ["“Which channel brings you the customers you want more of?”", "Start with what works. People enjoy talking about it."],
+          ["“What stops you from getting more of them?”", "Budget, team or agency: the real problem comes out here."],
+          ["“If that stays the same this year, what does it do to your target?”", "Now the problem has a number and a date."],
+        ]}
+      />
+
+      <Objections
+        title={"What do you say when a marketing head works with an agency?"}
+        intro={"Most of them do. That does not close the door. It tells you what to ask about."}
+        who="The marketing head"
+        pairs={[
+          ["“Our agency handles this.”", "“What do you wish they would do without being asked?”"],
+          ["“We tried this, and it did not work.”", "“What were you hoping to see, and by when?”"],
+          ["“The budget is already planned.”", "“Which line in the plan are you least sure about?”"],
+          ["“Share your portfolio.”", "“I will. Which result would you like to see in it?”"],
+        ]}
+      />
+
+      <WhoDecides
+        layout="bars"
+        title={"Who controls the marketing budget?"}
+        intro={"The person who likes your idea and the person who pays for it are not always the same."}
+        cases={[
+          ["Consumer brand", "Call the CMO or the brand head", "The brand head often runs the campaign. The CMO approves the larger spending."],
+          ["B2B company", "Call the marketing head and the sales head", "Marketing is measured on leads, so the sales head has a say.", "/sales-head-database", "See our sales head database"],
+          ["Startup", "Call the head of growth or a co-founder", "Growth teams test quickly and drop quickly. Offer them a small first step.", "/ceo-database", "See our CEO and founder database"],
+          ["Company that works through an agency", "Call the marketing manager", "They manage the agency every week and know what is missing."],
+        ]}
+      />
+
+      {/* Proof */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling marketing heads?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
+
+          <div className="flex flex-wrap gap-4">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong numbers replaced free</p>
+            </div>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Marketing leaders and industries we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -171,30 +241,10 @@ export default function CMODatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong numbers replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">CMO database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -224,9 +274,7 @@ export default function CMODatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 CMOs from your own target list first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which brand's marketing head do you want to reach first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

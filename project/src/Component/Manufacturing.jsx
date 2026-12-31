@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -22,7 +25,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Plant and operations leaders spend their day on the shop floor, so they are reachable on mobile, not through a factory switchboard or a generic info@ inbox.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Plant and operations leaders spend their day on the shop floor, so a direct mobile number is the best way to reach them.",
   },
   {
     q: "How fast can we get a list?",
@@ -145,12 +148,10 @@ export default function Manufacturing() {
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h3 className="font-semibold mb-2 text-accent">
-                Switchboards, not people
+                The name is right, the number is not
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Most manufacturing listings give you a factory board line and a
-                generic inbox. Neither reaches the person who signs off on your
-                product.
+                Plant heads move between plants and companies. An old list keeps the name and gives your team a number that no longer reaches them.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -167,12 +168,35 @@ export default function Manufacturing() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="rows"
+        title={"Who decides in a factory?"}
+        intro={"The title depends on what is being bought, and on whether the owner still walks the shop floor."}
+        cases={[
+          ["Owner-run factory", "Call the managing director", "The owner often approves everything, from a machine to a chemical.", "/ceo-database", "See our CEO and founder database"],
+          ["Production machines and automation", "Call the plant head", "They ask for the machine. Finance and the director approve it.", "/coo-database", "See our COO database"],
+          ["Testing, inspection and certification", "Call the quality head", "They answer to the customer when a part is rejected."],
+          ["Company with several plants", "Call the operations head at head office", "One approval there can open every plant."],
+        ]}
+      />
+
+      <WhenToCall
+        layout="table"
+        title={"When is the right time to call a plant in India?"}
+        intro={"A plant has its own calendar: budgets, new projects, festive orders and the year-end push."}
+        heads={["When you call", "What the plant is busy with", "What your team can ask"]}
+        rows={[
+          ["January to March", "Year-end dispatches, and next year's equipment budget.", "“Which machine or line is on next year's budget?”"],
+          ["April to June", "The new budget opens, and projects begin.", "“What is the first project on this year's plan?”"],
+          ["July to September", "Production builds up for festive demand.", "“Which line is running at its limit?”"],
+          ["October to December", "Festive orders go out, and the plant reviews its year so far.", "“What stopped production most often this year?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Factory roles and sectors we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -217,12 +241,22 @@ export default function Manufacturing() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="band"
+        title={"What do you ask a plant head first?"}
+        intro={"Plant heads talk about output, downtime and rejection. Use the same words."}
+        questions={[
+          ["“Which line do you worry about most?”", "Start on the shop floor, not with your company."],
+          ["“How many hours did it stop last month?”", "Hours turn into a cost very quickly."],
+          ["“Which customer's order was late because of it?”", "A late order is remembered. It is also the reason to act now."],
+        ]}
+      />
+
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling plants?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -242,9 +276,7 @@ export default function Manufacturing() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Manufacturing database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -294,9 +326,7 @@ export default function Manufacturing() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 plant heads from your own target list first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which plant head do you want on the phone this week?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

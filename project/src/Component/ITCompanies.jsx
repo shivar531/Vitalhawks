@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -26,7 +29,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
+    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are full every morning.",
   },
   {
     q: "How fast can we get a list?",
@@ -123,6 +126,19 @@ export default function ITCompanies() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="cards"
+        title={"When does an IT services company start buying?"}
+        intro={"IT services firms spend when projects arrive, and when they stop arriving. Both are good times to call."}
+        heads={["What just happened", "What it puts pressure on", "What your team can ask"]}
+        rows={[
+          ["They won a large project", "People and tools are needed quickly.", "“Which skill is the hardest to find for this project?”"],
+          ["A client asked for lower rates", "Margin.", "“Where does margin get lost between the quote and the delivery?”"],
+          ["They opened an office in a new country", "Nobody there knows them yet.", "“Who is opening doors for you there today?”"],
+          ["Engineers are waiting for their next project", "Salaries continue while billing has stopped.", "“How many people are between projects this month?”"],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -167,12 +183,22 @@ export default function ITCompanies() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="rows"
+        title={"Who decides in an IT services company?"}
+        intro={"What you sell decides whether the answer is delivery, sales, HR or the founder."}
+        cases={[
+          ["Small IT firm", "Call the founder or CEO", "The founder still sells, delivers and approves.", "/ceo-database", "See our CEO and founder database"],
+          ["Staffing and contract engineers", "Call the delivery head, then the talent acquisition head", "Delivery knows the skill needed. Talent acquisition signs up the supplier.", "/hr-director-database", "See our HR database"],
+          ["Cloud, tools and licences", "Call the CTO or the practice head", "They choose what the engineers will work on.", "/cio-database", "See our CIO and IT head database"],
+          ["Leads and partnerships", "Call the sales head or the alliances head", "They are responsible for next quarter's projects.", "/sales-head-database", "See our sales head database"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Roles and IT companies we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -210,12 +236,22 @@ export default function ITCompanies() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="columns"
+        title={"How do you open a call with an IT services firm?"}
+        intro={"They sell to businesses too, so they recognise a script. Ask about their own clients."}
+        questions={[
+          ["“Where do most of your new projects come from today?”", "The answer is often referrals or existing clients."],
+          ["“What happens in the months when those slow down?”", "This is the question behind every quiet quarter."],
+          ["“How long can the team wait for the next project?”", "Now you are talking about time, and time is what they bill."],
+        ]}
+      />
+
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling IT companies?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -235,9 +271,7 @@ export default function ITCompanies() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">IT company database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -285,9 +319,7 @@ export default function ITCompanies() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 IT services decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which IT company is your next customer?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

@@ -1,4 +1,8 @@
 import React from "react";
+import Objections from "./Objections";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -15,7 +19,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Procurement heads sit behind plant switchboards and shared purchase inboxes — a direct mobile is the only way through.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Purchase teams often share one inbox, so a direct mobile number is the surest way to reach the head.",
   },
   {
     q: "How fast can we get a list?",
@@ -94,6 +98,42 @@ export default function ProcurementDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"At what stage should your team call procurement?"}
+        intro={"By the time a request for quotation reaches you, someone else may have helped to write it. The earlier you call, the less the talk is about price."}
+        heads={["Stage of the purchase", "What procurement is doing", "What your team can ask"]}
+        rows={[
+          ["Before the requirement is written", "Finding out what the plant or department needs.", "“What would you change about what you buy today?”"],
+          ["While quotes are being compared", "Putting price, delivery and terms side by side.", "“Apart from price, what will decide this?”"],
+          ["When a contract is up for renewal", "Choosing between the known supplier and a better one.", "“What would make you look at someone new this time?”"],
+          ["January to March in India", "Settling rate contracts for the new financial year.", "“Which rate contracts are you reviewing for April?”"],
+        ]}
+      />
+
+      <FirstMinute
+        layout="columns"
+        title={"What do you say to a procurement head who only asks for your price?"}
+        intro={"Give the price when it is time. First, find out what the current supplier is really costing them."}
+        questions={[
+          ["“What made you choose the supplier you have now?”", "It shows what they value besides price."],
+          ["“Where have they let you down since then?”", "Late deliveries and rejected lots never appear in a quote."],
+          ["“What does one late delivery cost your company?”", "Compare your price with that number, not with another quote."],
+        ]}
+      />
+
+      <WhoDecides
+        layout="rows"
+        title={"Does procurement choose, or only negotiate?"}
+        intro={"It depends on what you sell. Find out first, or you may discuss price with someone who cannot choose you."}
+        cases={[
+          ["Raw material and components", "Call the purchase head and the quality head", "Purchase agrees the price. Quality can stop the order."],
+          ["Machines and equipment", "Call the plant head first", "The plant writes the requirement. Procurement joins to negotiate.", "/coo-database", "See our COO database"],
+          ["Services and contracts", "Call the department that uses the service", "Procurement checks the terms once the department has chosen."],
+          ["Office supplies and travel", "Call the admin or purchase manager", "One person often looks after the whole category."],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -118,7 +158,7 @@ export default function ProcurementDatabase() {
                 Buried in the org chart
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Purchase heads rarely have a public profile or a listed number. They sit behind plant switchboards and generic purchase inboxes.
+                Purchase heads rarely have a public profile or a listed number. Most lists give a shared purchase inbox instead of a person.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -133,12 +173,43 @@ export default function ProcurementDatabase() {
         </div>
       </section>
 
+      <Objections
+        title={"How do you reply to “someone else is cheaper”?"}
+        intro={"Procurement will always ask about price. A good reply makes the comparison fair."}
+        who="Procurement"
+        pairs={[
+          ["“Someone else is cheaper.”", "“Is everything else the same, including delivery and rejections?”"],
+          ["“Send your best price.”", "“I will. What else are we being compared on?”"],
+          ["“You are not on our vendor list.”", "“What does a new vendor have to show to be added?”"],
+          ["“We have just signed a contract.”", "“Good to know. What would make you review it before it ends?”"],
+        ]}
+      />
+
+      {/* Proof */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling purchase heads?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
+
+          <div className="flex flex-wrap gap-4">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
+                accuracy guarantee — wrong numbers replaced free
+              </p>
+            </div>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Purchase leaders and industries we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -172,34 +243,10 @@ export default function ProcurementDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — wrong numbers replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Procurement database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -229,9 +276,7 @@ export default function ProcurementDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 procurement heads from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Whose vendor list do you want to be on?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
