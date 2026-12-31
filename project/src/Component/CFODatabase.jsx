@@ -124,8 +124,8 @@ export default function CFODatabase() {
           CFO database for India, with direct mobile numbers
         </h1>
 
-        <p className="mt-6 text-soft max-w-2xl mx-auto text-xl leading-relaxed">
-          Everyone emails the CFO. Be the one who calls.
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
+          Tell us which CFOs you want to reach. We find them and send you their direct mobile numbers and work emails, each one checked by a person.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
@@ -200,6 +200,57 @@ export default function CFODatabase() {
         </div>
       </section>
 
+      {/* Client results, same wording as the homepage */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
+            They had a good offer and the wrong list
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="text-xl font-semibold mb-3">
+                A CFO list that paid for itself 8.4 times over
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-8">
+                <div>
+                  <p className="text-2xl font-semibold text-accent">48 hours</p>
+                  <p className="text-xs text-mute mt-1">to deliver the list</p>
+                </div>
+                <div>
+                  <p className="text-2xl font-semibold text-accent">8.4x</p>
+                  <p className="text-xs text-mute mt-1">revenue increase</p>
+                </div>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="text-xl font-semibold mb-3">
+                A B2B founder reached CFOs and CIOs in 24 hours
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-8">
+                <div>
+                  <p className="text-2xl font-semibold text-accent">24 hours</p>
+                  <p className="text-xs text-mute mt-1">to deliver the list</p>
+                </div>
+                <div>
+                  <p className="text-2xl font-semibold text-accent">50%</p>
+                  <p className="text-xs text-mute mt-1">more responses</p>
+                </div>
+                <div>
+                  <p className="text-2xl font-semibold text-accent">30%</p>
+                  <p className="text-xs text-mute mt-1">more pipeline</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -219,7 +270,7 @@ export default function CFODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Put the business case in writing, with numbers the CFO can check.
+                Introduce your company and share the details in writing.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -227,7 +278,7 @@ export default function CFODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Call the CFO on their direct mobile number and hear what matters to them this quarter.
+                Speak to the CFO on their direct mobile number and understand their priorities.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -235,7 +286,7 @@ export default function CFODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Let the CFO see your name and your company before your call.
+                Send a connection request, so the CFO knows your name and your company.
               </p>
             </div>
           </div>
@@ -246,7 +297,7 @@ export default function CFODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The people who approve the budget
+            The person who signs is where we go deepest
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -330,10 +381,10 @@ export default function CFODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Call 10 CFOs before you pay us a rupee.
+              Who would you call first if you had their number?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us which companies or which industry you sell to. We will send you 10 CFO mobile numbers, free. Call them yourself, then decide.
+              Ask for 10 free CFO mobile numbers built to your target, check them yourself, then decide.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">

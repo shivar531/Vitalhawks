@@ -124,8 +124,8 @@ export default function CEODatabase() {
           CEO database for India, with founders' mobile numbers
         </h1>
 
-        <p className="mt-6 text-soft max-w-2xl mx-auto text-xl leading-relaxed">
-          Speak to the person who can say yes without asking anyone else.
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
+          Tell us which CEOs and founders you want to reach. We find them and send you their direct mobile numbers and work emails, each one checked by a person.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
@@ -207,14 +207,61 @@ export default function CEODatabase() {
         </div>
       </section>
 
+      {/* Client results, same wording as the homepage */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
+            They had a good offer and the wrong list
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="text-xl font-semibold mb-3">
+                Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                “Moving prospect research off our SDR team is one of the best things we've done.” Sales head, IT company
+              </p>
+              <div className="mt-6 flex flex-wrap gap-8">
+                <div>
+                  <p className="text-2xl font-semibold text-accent">60</p>
+                  <p className="text-xs text-mute mt-1">demos before</p>
+                </div>
+                <div>
+                  <p className="text-2xl font-semibold text-accent">104</p>
+                  <p className="text-xs text-mute mt-1">demos after</p>
+                </div>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
+              <h3 className="text-xl font-semibold mb-3">
+                A CFO list that paid for itself 8.4 times over
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-8">
+                <div>
+                  <p className="text-2xl font-semibold text-accent">48 hours</p>
+                  <p className="text-xs text-mute mt-1">to deliver the list</p>
+                </div>
+                <div>
+                  <p className="text-2xl font-semibold text-accent">8.4x</p>
+                  <p className="text-xs text-mute mt-1">revenue increase</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            In a founder-led company, one conversation decides.
+            Is your team depending on cold email alone?
           </h2>
           <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Founders receive cold emails every day, and AI is increasing the number. Another email joins the queue. A call starts a conversation with the person who makes the decision.
+            Sending emails feels productive, and it is easy to believe that founders will respond. But founders receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
           </p>
           <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
             The best salespeople use all 3 channels: email, cold calls and LinkedIn.
@@ -226,7 +273,7 @@ export default function CEODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Put your offer in writing, so the founder can forward it to the team.
+                Introduce your company and share the details in writing.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -234,7 +281,7 @@ export default function CEODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Call the founder on their direct mobile number and get an honest answer in minutes.
+                Speak to the founder on their direct mobile number and understand their priorities.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -242,7 +289,7 @@ export default function CEODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Let the founder see who you are before your call.
+                Send a connection request, so the founder knows your name and your company.
               </p>
             </div>
           </div>
@@ -253,7 +300,7 @@ export default function CEODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The people who can say yes
+            The person who signs is where we go deepest
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -337,10 +384,10 @@ export default function CEODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Call 10 founders before you pay us a rupee.
+              Who would you call first if you had their number?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us which companies or which industry you sell to. We will send you 10 CEO or founder mobile numbers, free. Call them yourself, then decide.
+              Ask for 10 free CEO or founder mobile numbers built to your target, check them yourself, then decide.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
