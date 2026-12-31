@@ -30,11 +30,15 @@ const faqs = [
   },
   {
     q: "Can I choose CFOs by industry, company size and city?",
-    a: "Yes. You tell us the industry, company size, location and exact titles, and we build the list to that. For example, CFOs of manufacturers with 200 or more employees in Pune, or finance heads at lenders in Mumbai.",
+    a: "Yes. You tell us the industry, company size, location and exact titles, and we build the list to that. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
   },
   {
     q: "Does the CFO list include emails as well as phone numbers?",
     a: "Yes. Each contact is built around the CFO's direct mobile number, and their verified work email comes with it at no extra cost. Your team can call first and email after.",
+  },
+  {
+    q: "Do you provide CFO numbers outside India too?",
+    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same person-checked direct mobile numbers. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
   },
   {
     q: "How fast can I get the numbers?",
@@ -42,7 +46,7 @@ const faqs = [
   },
   {
     q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -101,9 +105,9 @@ const prices = [
 
 export default function CFODatabase() {
   useSeo({
-    title: "CFO Database: Direct Mobile Numbers of CFOs | VitalHawks",
+    title: "CFO Database India: Direct Mobile Numbers | VitalHawks",
     description:
-      "CFO contact list with direct mobile numbers for India, the US and UK. Checked by a person, wrong numbers replaced free, work email included. 10 free to test.",
+      "CFO contact list for India with direct mobile numbers, each checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free to test.",
     path: "/cfo-database",
   });
 
@@ -118,7 +122,7 @@ export default function CFODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CFO database with direct mobile numbers
+          CFO database for India, with direct mobile numbers
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -128,7 +132,7 @@ export default function CFODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads in India, the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads across India, and also in the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
