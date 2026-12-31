@@ -5,6 +5,10 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
+    q: "How can I find the contact number of a founder or company director?",
+    a: "Company websites usually show one office number, and founder profiles rarely show a mobile. You can search name by name in a data tool, or send us the companies you want. We find the founder, co-founder or director at each one, along with their direct mobile number.",
+  },
+  {
     q: "How do I get a CEO's direct mobile number?",
     a: "The office line usually ends with reception or an assistant, and many data tools label any work phone as 'direct'. VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and a person checks each one before you get it.",
   },
@@ -15,6 +19,10 @@ const faqs = [
   {
     q: "Should I call the CEO or the founder?",
     a: "In a company run by its owner, the founder or managing director usually decides, whatever the title says. In a larger company with a hired CEO, the CEO sets direction and a department head often runs the purchase. Tell us the company size you sell to and we match the title to it.",
+  },
+  {
+    q: "Can I get co-founders, directors and department heads at the same company?",
+    a: "Yes. Tell us which roles you want at each company: founder, co-founder, director, or the heads of sales, marketing, finance or HR. Each person comes with their own direct mobile number and is priced as one contact.",
   },
   {
     q: "How do you check that the number is really the CEO's?",
@@ -93,9 +101,9 @@ const prices = [
 
 export default function CEODatabase() {
   useSeo({
-    title: "CEO Direct Mobile Numbers, 10 Free to Test | VitalHawks",
+    title: "CEO Database: CEO & Founder Mobile Numbers | VitalHawks",
     description:
-      "Reach CEOs and founders on their own mobile, not the office line. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free.",
+      "Direct contact numbers of CEOs, founders and directors in India, the US and UK. Checked by a person, wrong numbers replaced free. From ₹24, 10 free to test.",
     path: "/ceo-database",
   });
 
@@ -110,7 +118,7 @@ export default function CEODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Direct mobile numbers of CEOs and founders
+          CEO database with founders' direct mobile numbers
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -120,7 +128,7 @@ export default function CEODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks provides the direct mobile numbers of CEOs, founders and managing directors in India, the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks provides the direct contact numbers of CEOs, founders, co-founders and company directors in India, the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -149,7 +157,7 @@ export default function CEODatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What you get for each CEO
+              What contact details you get
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">

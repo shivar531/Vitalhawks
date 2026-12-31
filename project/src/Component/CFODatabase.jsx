@@ -9,6 +9,10 @@ const faqs = [
     a: "You can ask the switchboard, look it up in a data tool, or have a list built for you. The switchboard rarely gives it out, and many tools label any work phone as 'direct'. VitalHawks finds the direct mobile numbers of the CFOs at the companies you choose, and a person checks each one before you get it.",
   },
   {
+    q: "How do I find the CFO of a company?",
+    a: "Check the leadership page on the company website, its annual report if it is listed, or LinkedIn. That gives you the name. It rarely gives you a number you can call, and smaller companies often have a finance head instead of a CFO. Send us the companies you want and we find the right finance decision-maker and their direct mobile number.",
+  },
+  {
     q: "How much does a CFO's mobile number cost?",
     a: "₹29 per CFO for contacts in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
   },
@@ -27,6 +31,10 @@ const faqs = [
   {
     q: "Can I choose CFOs by industry, company size and city?",
     a: "Yes. You tell us the industry, company size, location and exact titles, and we build the list to that. For example, CFOs of manufacturers with 200 or more employees in Pune, or finance heads at lenders in Mumbai.",
+  },
+  {
+    q: "Does the CFO list include emails as well as phone numbers?",
+    a: "Yes. Each contact is built around the CFO's direct mobile number, and their verified work email comes with it at no extra cost. Your team can call first and email after.",
   },
   {
     q: "How fast can I get the numbers?",
@@ -93,9 +101,9 @@ const prices = [
 
 export default function CFODatabase() {
   useSeo({
-    title: "CFO Direct Mobile Numbers, 10 Free to Test | VitalHawks",
+    title: "CFO Database: Direct Mobile Numbers of CFOs | VitalHawks",
     description:
-      "Reach CFOs on their own mobile, not the switchboard. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free to test.",
+      "CFO contact list with direct mobile numbers for India, the US and UK. Checked by a person, wrong numbers replaced free, work email included. 10 free to test.",
     path: "/cfo-database",
   });
 
@@ -110,7 +118,7 @@ export default function CFODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Direct mobile numbers of CFOs and finance heads
+          CFO database with direct mobile numbers
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -120,7 +128,7 @@ export default function CFODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks provides the direct mobile numbers of CFOs, finance directors and finance heads in India, the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads in India, the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -142,7 +150,7 @@ export default function CFODatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What you get for each CFO
+              What is in your CFO contact list
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">

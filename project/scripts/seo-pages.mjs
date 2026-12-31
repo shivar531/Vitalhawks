@@ -210,18 +210,18 @@ export const pages = [
   {
     path: '/cfo-database',
     lastmod: '2026-12-31',
-    title: 'CFO Direct Mobile Numbers, 10 Free to Test | VitalHawks',
+    title: 'CFO Database: Direct Mobile Numbers of CFOs | VitalHawks',
     description:
-      'Reach CFOs on their own mobile, not the switchboard. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free to test.',
+      'CFO contact list with direct mobile numbers for India, the US and UK. Checked by a person, wrong numbers replaced free, work email included. 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
   {
     path: '/ceo-database',
     lastmod: '2026-12-31',
-    title: 'CEO Direct Mobile Numbers, 10 Free to Test | VitalHawks',
+    title: 'CEO Database: CEO & Founder Mobile Numbers | VitalHawks',
     description:
-      'Reach CEOs and founders on their own mobile, not the office line. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free.',
+      'Direct contact numbers of CEOs, founders and directors in India, the US and UK. Checked by a person, wrong numbers replaced free. From ₹24, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
