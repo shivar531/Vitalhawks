@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "How fast can I get the numbers?",
-    a: "1,000 contacts within a day, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
+    a: "2,000 contacts are ready in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -282,27 +282,9 @@ export default function CFODatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            We can deliver 2,000 contacts in a day
+          <h2 className="text-3xl sm:text-4xl font-semibold max-w-3xl">
+            2,000 contacts ready in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            How long does your team wait for a new list today? Tell us which CFOs you want to reach. We research them fresh, a person checks every mobile number, and your team starts calling.
-          </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="rounded-xl bg-surface border border-line px-6 py-5">
-              <p className="text-2xl font-semibold text-accent">1,000 contacts</p>
-              <p className="text-sm text-soft mt-1">ready within a day</p>
-            </div>
-            <div className="rounded-xl bg-surface border border-line px-6 py-5">
-              <p className="text-2xl font-semibold text-accent">5,000 contacts</p>
-              <p className="text-sm text-soft mt-1">ready in about 3 days</p>
-            </div>
-            <div className="rounded-xl bg-surface border border-line px-6 py-5">
-              <p className="text-2xl font-semibold text-accent">10,000 contacts</p>
-              <p className="text-sm text-soft mt-1">ready in about 5 days</p>
-            </div>
-          </div>
         </div>
       </section>
 
