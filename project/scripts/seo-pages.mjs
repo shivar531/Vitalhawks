@@ -209,19 +209,19 @@ export const pages = [
   // --- role / seniority pages ----------------------------------------------
   {
     path: '/cfo-database',
-    lastmod: '2026-12-22',
-    title: 'CFO Database, Direct Mobiles of CFOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CFO Database India: Direct Mobile Numbers | VitalHawks',
     description:
-      'Verified CFO and finance head contacts — direct mobile numbers and work emails, 100% accuracy guarantee. From ₹24 a lead, with 10 free leads to test first.',
+      'CFO contact list for India with direct mobile numbers, each checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
   {
     path: '/ceo-database',
-    lastmod: '2026-12-22',
-    title: 'CEO Database, Direct Mobiles of CEOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CEO Database India: Founder Mobile Numbers | VitalHawks',
     description:
-      'Direct mobile numbers of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
+      'Direct contact numbers of CEOs, founders and directors in India, checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free.',
     priority: '1.0',
     changefreq: 'monthly',
   },
