@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. Every contact is researched fresh and human-verified, not exported from a stale database.",
+    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. Every contact is researched fresh and verified by our team, not exported from a stale database.",
   },
   {
     q: "Can I cold call law firm mobiles in the US and UK?",
@@ -83,7 +83,7 @@ const compareRows = [
   {
     label: "Who checks it",
     bulk: "Usually nobody after export; the age of the data is often unknown",
-    custom: "Every mobile and work email human-verified before delivery",
+    custom: "Every mobile and work email verified by our team before delivery",
   },
   {
     label: "Filters",
@@ -124,7 +124,7 @@ export default function LawFirmDatabase() {
   useSeo({
     title: "Law Firm Database, Attorney Mobiles from ₹24 | VitalHawks",
     description:
-      "Direct mobiles of managing partners and firm administrators at US, UK and UAE law firms, human-verified with work emails. From ₹24 a lead, 10 free leads.",
+      "Direct mobiles of managing partners and firm administrators at US, UK and UAE law firms, verified by our team. From ₹24 a lead, 10 free leads.",
     path: "/law-firm-database",
   });
 
@@ -147,7 +147,7 @@ export default function LawFirmDatabase() {
         </h1>
 
         <p className="mt-6 text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of your calls to a law firm end at reception, and how many emails to a partner get read between billable hours? Direct mobile numbers and verified work emails of managing partners, firm administrators and practice heads, filtered by practice area, firm size and location. Researched fresh, human-verified, up to 2,000 contacts delivered a day.
+          How many of your calls to a law firm end at reception, and how many emails to a partner get read between billable hours? Direct mobile numbers and verified work emails of managing partners, firm administrators and practice heads, filtered by practice area, firm size and location. Researched fresh, verified by our team, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-purple-400/30 bg-purple-500/10 p-5 text-left">
@@ -157,7 +157,7 @@ export default function LawFirmDatabase() {
             (managing partners, firm administrators and COOs, practice group
             leaders, and the heads of IT, finance and marketing), led by their
             direct mobile numbers, for sales teams selling into the US, UK and
-            UAE. Every mobile number and work email is human-verified and
+            UAE. Every mobile number and work email is verified by our team and
             backed by a 100% accuracy guarantee: every wrong mobile number is
             replaced free within 48 hours on paid plans. It costs ₹29 per lead
             for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to your brief for
@@ -369,18 +369,9 @@ export default function LawFirmDatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm tracking-[0.2em] text-purple-400 uppercase mb-4">Built for scale</p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            500–600 verified contacts a day. Every day. For three weeks.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-gray-400 max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks, with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of law firms in one city or steady delivery across
-            the sector, the process is the same.
-          </p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
@@ -392,8 +383,8 @@ export default function LawFirmDatabase() {
               <p className="text-xs text-gray-500 mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-2xl font-semibold text-purple-300">From ₹24</p>
-              <p className="text-xs text-gray-500 mt-1">per verified lead</p>
+              <p className="text-2xl font-semibold text-purple-300">6 layers</p>
+              <p className="text-xs text-gray-500 mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>
