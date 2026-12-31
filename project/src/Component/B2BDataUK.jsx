@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -10,7 +11,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, verified by our team, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     q: "Where can I buy a verified B2B contact list for the UK?",
-    a: "You can subscribe to a B2B database and search it yourself, hire a freelancer, or have a list built to your criteria. VitalHawks builds custom UK lists: you tell us the industry, company size, region and job titles, we build the list from scratch and human-verify every direct mobile number and work email before delivery.",
+    a: "You can subscribe to a B2B database and search it yourself, hire a freelancer, or have a list built to your criteria. VitalHawks builds custom UK lists: you tell us the industry, company size, region and job titles, we build the list from scratch and verify every direct mobile number and work email before delivery.",
   },
   {
     q: "How much does a UK B2B lead list cost?",
@@ -34,7 +35,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every direct mobile number and work email is human-verified before it reaches you, and every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Emails decay over time as people change jobs, so we recommend using a list soon after delivery.",
+    a: "Every direct mobile number and work email is verified by our team before it reaches you, and every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Emails decay over time as people change jobs, so we recommend using a list soon after delivery.",
   },
   {
     q: "Can I target one UK region or city?",
@@ -63,8 +64,8 @@ const faqSchema = {
 const rows = [
   ["How you get the list", "Search and export it yourself", "Built for you to your criteria"],
   ["Pricing model", "Seats or credits, often an annual contract", "$0.40 per verified lead (down to $0.36 on 10,000 leads)"],
-  ["Direct mobile numbers", "Extra credits per phone reveal", "On every lead, human-verified"],
-  ["Who checks the data", "Automated checks", "Every direct mobile and work email human-verified"],
+  ["Direct mobile numbers", "Extra credits per phone reveal", "On every lead, verified by our team"],
+  ["Who checks the data", "Automated checks", "Every direct mobile and work email verified by our team"],
   ["UK focus", "The UK is one market inside a large database", "Built only for the UK market you name"],
   ["Test before paying", "Demo or limited trial credits", "10 free verified leads to your criteria"],
   ["What you keep", "Access usually ends with the subscription", "The file is yours"],
@@ -74,7 +75,7 @@ export default function B2BDataUK() {
   useSeo({
     title: "UK B2B Lead Lists, TPS/CTPS-Checked Mobiles | VitalHawks",
     description:
-      "Custom UK B2B lists built around human-verified direct mobile numbers of decision-makers, checked against TPS and CTPS, with work emails. $0.40 a lead, 10 free leads.",
+      "Custom UK B2B lists built around verified direct mobile numbers of decision-makers, checked against TPS and CTPS, with work emails. $0.40 a lead, 10 free leads.",
     path: "/b2b-data-uk",
   });
 
@@ -87,6 +88,7 @@ export default function B2BDataUK() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           UK B2B data
         </p>
@@ -103,7 +105,7 @@ export default function B2BDataUK() {
           </p>
           <p className="text-ink text-lg leading-relaxed">
             VitalHawks builds B2B prospect lists for teams selling into the UK.
-            You tell us the industry, company size, region and job titles; we build the list from scratch around each decision-maker's direct mobile number and human-verify every mobile and work email, backed by a 100% accuracy guarantee. UK mobiles are checked against TPS and CTPS before delivery, and every wrong mobile number is replaced free within 48 hours on paid plans. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or annual contract, and you can
+            You tell us the industry, company size, region and job titles; we build the list from scratch around each decision-maker's direct mobile number and verify every mobile and work email, backed by a 100% accuracy guarantee. UK mobiles are checked against TPS and CTPS before delivery, and every wrong mobile number is replaced free within 48 hours on paid plans. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or annual contract, and you can
             test 10 free verified leads first.
           </p>
         </div>
@@ -141,7 +143,7 @@ export default function B2BDataUK() {
           </p>
           <p className="text-soft leading-relaxed">
             A custom list gives you exactly the companies and roles you named,
-            human-verified before delivery, and you pay only for the leads
+            verified by our team before delivery, and you pay only for the leads
             you get. People change jobs often, so we build each list fresh for
             your brief instead of exporting old records.
           </p>

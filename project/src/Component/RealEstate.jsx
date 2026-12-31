@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -22,7 +23,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
+    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -54,6 +55,7 @@ export default function RealEstate() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Real Estate
         </p>
@@ -69,7 +71,7 @@ export default function RealEstate() {
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How much of your last real estate list was brokers and portals instead of builders? Direct mobile numbers and verified work emails of builders,
           developers, project heads, and procurement leaders — real developers
-          and EPC contractors, not brokers and portals. Researched fresh, human-verified,
+          and EPC contractors, not brokers and portals. Researched fresh, verified by our team,
           up to 2,000 contacts delivered a day.
         </p>
 
@@ -79,7 +81,7 @@ export default function RealEstate() {
             VitalHawks builds custom lists of real estate decision-makers (founders, MDs, heads of sales, marketing and projects) at developers, builders and brokerages, led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into India, the US, UK and UAE. Every mobile number and work email is
-            human-verified, with a 100% accuracy guarantee: every wrong
+            verified by our team, with a 100% accuracy guarantee: every wrong
             number is replaced free on paid plans, and US mobiles are checked
             against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
@@ -182,28 +184,11 @@ export default function RealEstate() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            Built for scale
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of project heads or sustained delivery across an
-            entire region, the process is the same.
-          </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">
-                a day for a marketplace, 3 weeks straight
-              </p>
-            </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
               <p className="text-xs text-mute mt-1">
@@ -211,18 +196,8 @@ export default function RealEstate() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">
-                Up to 2,000
-              </p>
-              <p className="text-xs text-mute mt-1">
-                fresh contacts delivered a day
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>

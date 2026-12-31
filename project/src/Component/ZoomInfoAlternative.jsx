@@ -6,7 +6,7 @@ const data = {
   path: "/zoominfo-alternative",
   title: "ZoomInfo Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you ZoomInfo alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are you paying for intent data and org charts when what your team really uses is the phone numbers? ZoomInfo is the enterprise standard, with the contract to match. If you mainly need accurate contacts, an annual enterprise contract may be more platform than you need.",
   fairPlay:

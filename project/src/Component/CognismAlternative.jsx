@@ -6,7 +6,7 @@ const data = {
   path: "/cognism-alternative",
   title: "Cognism Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Cognism alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Cognism alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Is your team running a data subscription when what you really want is a finished list? Cognism is a serious, compliance-first platform with strong phone-verified data. If you'd rather receive a verified list than operate a tool, a done-for-you service may fit better.",
   fairPlay:
@@ -19,9 +19,9 @@ const data = {
     { label: "Pricing model", them: "Annual per-seat subscription, quote-based", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "No free plan - demo and trial on request", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See Cognism's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Phone-verified at database scale", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Phone-verified at database scale", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant export, then your team refines it", us: "Up to 2,000 fresh contacts delivered a day" },
-    { label: "Direct mobiles", them: "Phone-verified data on a self-serve platform", us: "Direct mobile on every contact, human-verified per brief" },
+    { label: "Direct mobiles", them: "Phone-verified data on a self-serve platform", us: "Direct mobile on every contact, verified by our team per brief" },
   ],
   tableNote:
     "Cognism details reflect the vendor's publicly reported product and positioning. Pricing is quote-based - check their site or your rep for current terms, as plans change.",
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "How is your data different from Cognism's?",
-      a: "Cognism compiles and phone-verifies data at global scale, served through a self-serve platform. Our lists are researched per brief and human-verified, with a focus on the right decision-makers and direct mobile numbers. Different model, different strengths.",
+      a: "Cognism compiles and phone-verifies data at global scale, served through a self-serve platform. Our lists are researched per brief and verified by our team, with a focus on the right decision-makers and direct mobile numbers. Different model, different strengths.",
     },
     {
       q: "Do I need an annual contract?",

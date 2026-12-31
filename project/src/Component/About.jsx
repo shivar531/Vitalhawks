@@ -6,7 +6,7 @@ export default function About() {
   useSeo({
     title: "About VitalHawks | Founded by Shiva Rathi, Gurugram",
     description:
-      "Why Shiva Rathi started VitalHawks in Gurugram: human-verified direct mobile numbers and work emails of decision-makers for sales teams in India, the US, UK and UAE.",
+      "Why Shiva Rathi started VitalHawks in Gurugram: verified direct mobile numbers and work emails of decision-makers for sales teams in India, the US, UK and UAE.",
     path: "/about",
   });
 
@@ -16,8 +16,8 @@ export default function About() {
       desc: "Every list is built around the direct mobile numbers of decision-makers, with verified work emails alongside.",
     },
     {
-      title: "Human-verified",
-      desc: "Each contact is researched fresh and human-verified before delivery, backed by a 100% accuracy guarantee: every wrong number replaced free.",
+      title: "Verified by our team",
+      desc: "Each contact is researched fresh and verified by our team before delivery, backed by a 100% accuracy guarantee: every wrong number replaced free.",
     },
     {
       title: "Simple pricing",
@@ -45,7 +45,7 @@ export default function About() {
           >
             How much of your sales team's week goes into finding people to
             call, instead of calling them? VitalHawks builds custom B2B
-            prospect lists around human-verified direct mobile numbers of
+            prospect lists around verified direct mobile numbers of
             decision-makers, with work emails alongside, for sales teams in India, the
             US, UK and UAE. You can test 10 free verified leads for your own
             segment before you pay anything.
@@ -67,7 +67,7 @@ export default function About() {
           good sales teams dial numbers that went nowhere and send to emails
           marked &quot;verified&quot; that still bounced. Their reps and domains
           paid the price, not the data vendor. That is why every mobile number
-          and email on our lists is human-verified before it reaches you.
+          and email on our lists is verified by our team before delivery.
           <br />
           <br />
           If your reps spend their mornings researching prospects instead of

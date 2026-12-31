@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -29,7 +30,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and verified by our team, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -61,7 +62,7 @@ export default function LogisticsDatabase() {
   useSeo({
     title: "Logistics Database | Direct Mobiles of Ops & Supply Chain Heads",
     description:
-      "Direct mobile numbers of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
+      "Direct mobile numbers of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, verified by our team. 10 free leads, then from ₹24 a lead.",
     path: "/logistics-database",
   });
 
@@ -70,6 +71,7 @@ export default function LogisticsDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Logistics &amp; Supply Chain Contacts
         </p>
@@ -83,7 +85,7 @@ export default function LogisticsDatabase() {
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many logistics owners pick up a call from a number they don't know, and how many never see your email? Direct mobile numbers and verified work emails of founders, operations and supply chain leaders at logistics, 3PL, freight and warehousing companies — filtered by sub-sector, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
+          How many logistics owners pick up a call from a number they don't know, and how many never see your email? Direct mobile numbers and verified work emails of founders, operations and supply chain leaders at logistics, 3PL, freight and warehousing companies — filtered by sub-sector, size and geography. Researched fresh and verified by our team, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
@@ -94,7 +96,7 @@ export default function LogisticsDatabase() {
             and warehouse heads) at 3PL, freight, warehousing and last-mile
             companies, led by their direct mobile numbers, for sales teams
             selling into India, the US, UK and UAE. Every mobile number and work email
-            is human-verified, with a 100% accuracy guarantee: every wrong
+            is verified by our team, with a 100% accuracy guarantee: every wrong
             number is replaced free on paid plans, and US mobiles are checked
             against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
@@ -197,34 +199,18 @@ export default function LogisticsDatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">Built for scale</p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of logistics heads or sustained delivery across the sector, the process is the same.
-          </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
               <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>

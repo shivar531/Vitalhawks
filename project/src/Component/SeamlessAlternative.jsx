@@ -6,7 +6,7 @@ const data = {
   path: "/seamless-ai-alternative",
   title: "Seamless.AI Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Seamless.AI alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Seamless.AI alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "How much of your team's week goes into cleaning Seamless.AI results before anyone dials? Seamless gives you real-time, self-serve search with a free tier. If you'd rather skip the cleanup, a finished verified list may fit better.",
   fairPlay:
@@ -19,9 +19,9 @@ const data = {
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See Seamless.AI's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Algorithmic, verified at search time", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Algorithmic, verified at search time", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant results, then your team cleans them", us: "Up to 2,000 fresh contacts delivered a day" },
-    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, human-verified" },
+    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, verified by our team" },
   ],
   tableNote:
     "Seamless.AI details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
@@ -44,7 +44,7 @@ const data = {
     },
     {
       q: "How is your data different from Seamless.AI's?",
-      a: "Seamless.AI generates contacts on the fly from its database. Our lists are researched per brief and human-verified, focused on the right decision-makers and direct mobiles. You get a clean list instead of raw search output to sift.",
+      a: "Seamless.AI generates contacts on the fly from its database. Our lists are researched per brief and verified by our team, focused on the right decision-makers and direct mobiles. You get a clean list instead of raw search output to sift.",
     },
     {
       q: "Do I need credits?",
