@@ -428,10 +428,10 @@ export const pages = [
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Apollo.io Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'Apollo limits mobile reveals and leaves cleanup to you. VitalHawks delivers verified mobiles and work emails at $0.40 a lead, 100% accuracy guarantee.',
+      'Apollo works well for email, but a mobile number with email uses 9 credits. VitalHawks delivers both, verified by our team, at $0.40 a lead. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },

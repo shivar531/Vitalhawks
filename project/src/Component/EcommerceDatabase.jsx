@@ -245,16 +245,16 @@ export default function EcommerceDatabase() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="px-4 py-3 font-medium"></th>
-                  <th className="px-4 py-3 font-medium">Bulk ecommerce list</th>
                   <th className="px-4 py-3 font-medium text-accent">VitalHawks custom list</th>
+                  <th className="px-4 py-3 font-medium">Bulk ecommerce list</th>
                 </tr>
               </thead>
               <tbody>
                 {compareRows.map((r) => (
                   <tr key={r.label} className="border-t border-line align-top">
                     <td className="px-4 py-3 font-medium text-ink">{r.label}</td>
-                    <td className="px-4 py-3 text-soft">{r.bulk}</td>
                     <td className="px-4 py-3 text-soft">{r.custom}</td>
+                    <td className="px-4 py-3 text-soft">{r.bulk}</td>
                   </tr>
                 ))}
               </tbody>

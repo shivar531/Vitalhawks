@@ -83,12 +83,12 @@ export default function HowToBuildProspectList() {
         {
           h2: "Three ways to get it done",
           table: {
-            head: ["", "Build it yourself", "Database subscription", "Custom list (done for you)"],
+            head: ["", "Custom list (done for you)", "Build it yourself", "Database subscription"],
             rows: [
-              ["Who does the work", "You or your reps", "Your reps search and export", "Built for you to your brief"],
-              ["How you pay", "Your team's time", "Seats or credits, often yearly", "Per lead"],
-              ["Who checks the data", "You", "You, usually with a verifier", "Verified by our team before delivery"],
-              ["Best for", "Tiny, very specific targets", "Large teams in many markets", "Small teams and new-market tests"],
+              ["Who does the work", "Built for you to your brief", "You or your reps", "Your reps search and export"],
+              ["How you pay", "Per lead", "Your team's time", "Seats or credits, often yearly"],
+              ["Who checks the data", "Verified by our team before delivery", "You", "You, usually with a verifier"],
+              ["Best for", "Small teams and new-market tests", "Tiny, very specific targets", "Large teams in many markets"],
             ],
           },
           links: [

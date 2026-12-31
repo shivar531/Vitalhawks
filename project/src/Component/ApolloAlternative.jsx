@@ -6,9 +6,9 @@ const data = {
   path: "/apollo-alternative",
   title: "Apollo.io Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Apollo.io alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "Apollo works well for email, but a mobile number with email uses 9 credits. VitalHawks delivers both, verified by our team, at $0.40 a lead. Test 10 free.",
   heroSub:
-    "How many of the mobile numbers your SDRs pulled from Apollo last month actually reached the right person? Apollo is a strong all-in-one platform. If you need direct mobiles that connect, without burning credits and cleaning exports, a done-for-you list may fit better.",
+    "Is email your team's main engine, or is it the phone? Apollo is a strong choice for email campaigns. Mobile numbers are a different story. A keyword search can bring back companies that only mention your word, and every contact with a mobile number and email uses 9 credits, while an email alone uses 1. Your team pays for the list first, and then cleans it.",
   fairPlay:
     "Apollo.io is one of the most popular sales platforms in the world, and deservedly so. It combines a very large contact database with sequencing and a dialer in a single subscription, publishes transparent self-serve pricing, and offers a free tier so teams can test before committing. For a team that wants database plus outreach on one bill, it's a sensible default.",
   stayIf:
@@ -16,7 +16,7 @@ const data = {
   table: [
     { label: "What you buy", them: "Software subscription - database, sequencing and dialer", us: "A finished, verified contact list" },
     { label: "Who builds the list", them: "Your team, using filters and credits", us: "Our research team, from your brief" },
-    { label: "Pricing model", them: "Per-user subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
+    { label: "Pricing model", them: "Per-user subscription. 1 credit for an email, 9 for an email and phone number", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Yes - free plan available to test", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See Apollo.io's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
     { label: "Verification", them: "Platform-verified at database scale", us: "Verified by our team before every delivery" },
@@ -26,20 +26,24 @@ const data = {
   tableNote:
     "Apollo.io details reflect the vendor's publicly published plans and widely reported product behaviour. Apollo.io publishes transparent self-serve pricing - check their site for current figures, as plans change.",
   asOf: "July 2026",
-  themPrice: "Per-user plans with pooled credits; prices not listed on its pricing page",
+  themPrice: "From $49 per seat a month, billed yearly; 9 credits for a phone number with email",
   pricing: {
     sourceUrl: "https://www.apollo.io/pricing",
-    checked: "12 December 2026",
+    checked: "31 December 2026",
     points: [
-      "Apollo sells per-user plans: Free, Basic, Professional and Custom. Its pricing page does not list per-user prices.",
-      "Credits are Apollo's currency. Depending on the plan, they pay for emails, phone numbers and other features.",
-      "Credits are pooled across the team, granted at the start of each billing cycle, and do not roll over.",
-      "The pricing page does not say how many credits a mobile number costs; it points users to the credit settings in their account.",
+      "Email: 1 credit. Phone number: 8 credits. So a contact with both uses 9 credits.",
+      "Basic is $49 per seat a month with 30,000 credits. Professional is $79 per seat a month with 48,000 credits. Both prices are for yearly billing.",
+      "The same credits also pay for enriching your data and other features.",
+      "Unused credits do not roll over. They expire at the end of each billing cycle.",
     ],
     perContact:
-      "So the real cost of a mobile number depends on your plan and how your team spends its credit pool. Work it out from your own account before comparing.",
+      "So a team that calls and emails uses 9 credits for each contact, while a team that only emails uses 1. Add the hours your team spends searching, filtering and cleaning, and you have the real cost of each number.",
   },
   faqs: [
+    {
+      q: "Why does a keyword search in Apollo bring back the wrong companies?",
+      a: "Apollo looks for your keyword in company descriptions and other text. Search for “logistics” and you can also get software firms, consultants and agencies that only sell to logistics companies. More filters help, but someone on your team still has to check the list. Our team checks the company type, job title, size and location before you receive a contact, so you do not pay for the wrong ones.",
+    },
     {
       q: "How accurate is Apollo's data compared with yours?",
       a: "Accuracy varies by market and by record, and any database goes stale as people change jobs. The fair test is to pull the same segment from Apollo and ask us for 10 free verified leads, then run both through the same email verifier and call the mobile numbers yourself.",

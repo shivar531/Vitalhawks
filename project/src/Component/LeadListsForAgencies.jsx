@@ -82,14 +82,14 @@ export default function LeadListsForAgencies() {
         {
           h2: "Seat-based tool vs bulk list vs custom list",
           table: {
-            head: ["", "Seat-based database", "Bulk prebuilt list", "Custom list (VitalHawks)"],
+            head: ["", "Custom list (VitalHawks)", "Seat-based database", "Bulk prebuilt list"],
             rows: [
-              ["Built to each client's target", "Your team filters it", "No, one list for everyone", "Yes"],
-              ["Who checks the data", "Your team", "Usually nobody", "Verified by our team before delivery"],
-              ["How you pay", "Per seat or credit", "Per file", "Per lead"],
-              ["Mobile numbers", "Often limited by credits", "Rarely checked", "Built around direct mobiles"],
-              ["White-label delivery", "No", "Rarely", "Yes, on request"],
-              ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
+              ["Built to each client's target", "Yes", "Your team filters it", "No, one list for everyone"],
+              ["Who checks the data", "Verified by our team before delivery", "Your team", "Usually nobody"],
+              ["How you pay", "Per lead", "Per seat or credit", "Per file"],
+              ["Mobile numbers", "Built around direct mobiles", "Often limited by credits", "Rarely checked"],
+              ["White-label delivery", "Yes, on request", "No", "Rarely"],
+              ["Test first", "10 free leads to your brief", "Trial, if offered", "Rarely"],
             ],
           },
         },

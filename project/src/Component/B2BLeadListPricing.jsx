@@ -55,6 +55,13 @@ const faqSchema = {
 
 const models = [
   {
+    model: "Custom verified list (VitalHawks)",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
+    verify: "Every direct mobile and work email verified by our team before delivery",
+    own: "The file, no seats or contract",
+    fits: "One market done well, ready to send",
+  },
+  {
     model: "Per-seat data platform",
     pay: "A licence per user, often billed yearly",
     verify: "You re-check what you export",
@@ -81,13 +88,6 @@ const models = [
     verify: "Depends on the seller",
     own: "The file",
     fits: "Small one-off lists",
-  },
-  {
-    model: "Custom verified list (VitalHawks)",
-    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
-    verify: "Every direct mobile and work email verified by our team before delivery",
-    own: "The file, no seats or contract",
-    fits: "One market done well, ready to send",
   },
 ];
 

@@ -75,6 +75,12 @@ const numberTypes = [
 
 const options = [
   {
+    option: "Custom mobile list (VitalHawks)",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); no seats or contract",
+    check: "Every direct mobile and work email verified by our team before delivery",
+    fits: "One market done well, ready for your reps to dial",
+  },
+  {
     option: "Seat-based data platform",
     pay: "A licence per user plus credits for each phone reveal, often on an annual contract",
     check: "You test the numbers as you dial",
@@ -91,12 +97,6 @@ const options = [
     pay: "One price for thousands of rows",
     check: "Usually nobody; mixes mobiles, desk lines and switchboards",
     fits: "Cheap tests, if you can absorb wasted dials",
-  },
-  {
-    option: "Custom mobile list (VitalHawks)",
-    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); no seats or contract",
-    check: "Every direct mobile and work email verified by our team before delivery",
-    fits: "One market done well, ready for your reps to dial",
   },
 ];
 

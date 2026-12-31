@@ -163,18 +163,18 @@ export default function BuyB2BLeadList() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="px-4 py-3 font-medium"></th>
+                  <th className="px-4 py-3 font-medium text-accent">VitalHawks</th>
                   <th className="px-4 py-3 font-medium">Data platform</th>
                   <th className="px-4 py-3 font-medium">Freelancer gig</th>
-                  <th className="px-4 py-3 font-medium text-accent">VitalHawks</th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map((r) => (
                   <tr key={r.label} className="border-t border-line">
                     <td className="px-4 py-3 text-soft font-medium">{r.label}</td>
+                    <td className="px-4 py-3 text-ink">{r.vh}</td>
                     <td className="px-4 py-3 text-soft">{r.platform}</td>
                     <td className="px-4 py-3 text-soft">{r.gig}</td>
-                    <td className="px-4 py-3 text-ink">{r.vh}</td>
                   </tr>
                 ))}
               </tbody>
