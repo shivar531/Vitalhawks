@@ -227,7 +227,7 @@ export default function AlternativeLayout({ data }) {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            {data.competitor} vs VitalHawks
+            VitalHawks vs {data.competitor}
           </h2>
           <p className="text-soft max-w-2xl mb-8">
             A like-for-like look at how the two models work. These are
@@ -242,11 +242,11 @@ export default function AlternativeLayout({ data }) {
                   <th className="px-5 py-4 font-medium text-soft w-1/3">
                     &nbsp;
                   </th>
-                  <th className="px-5 py-4 font-medium text-soft">
-                    {data.competitor}
-                  </th>
                   <th className="px-5 py-4 font-medium text-accent">
                     VitalHawks
+                  </th>
+                  <th className="px-5 py-4 font-medium text-soft">
+                    {data.competitor}
                   </th>
                 </tr>
               </thead>
@@ -263,11 +263,11 @@ export default function AlternativeLayout({ data }) {
                     <td className="px-5 py-4 text-soft align-top">
                       {row.label}
                     </td>
-                    <td className="px-5 py-4 text-soft align-top">
-                      {row.them}
-                    </td>
                     <td className="px-5 py-4 text-ink align-top">
                       {row.us}
+                    </td>
+                    <td className="px-5 py-4 text-soft align-top">
+                      {row.them}
                     </td>
                   </tr>
                 ))}
@@ -356,15 +356,6 @@ export default function AlternativeLayout({ data }) {
           </h2>
 
           <div className="space-y-5">
-            <div className="rounded-xl border border-line bg-surface p-6">
-              <p className="font-medium mb-2 text-ink">
-                Stay with {data.competitor} if…
-              </p>
-              <p className="text-soft text-sm leading-relaxed">
-                {data.stayIf}
-              </p>
-            </div>
-
             <div className="rounded-xl border border-line bg-tint p-6">
               <p className="font-medium mb-2 text-accent">
                 Talk to us if…
@@ -374,6 +365,15 @@ export default function AlternativeLayout({ data }) {
                 actually connect, you'd rather brief someone than run searches
                 yourself, or you want a list you can start calling tomorrow
                 morning without cleaning it first.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-line bg-surface p-6">
+              <p className="font-medium mb-2 text-ink">
+                Stay with {data.competitor} if…
+              </p>
+              <p className="text-soft text-sm leading-relaxed">
+                {data.stayIf}
               </p>
             </div>
           </div>

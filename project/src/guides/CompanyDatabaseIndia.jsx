@@ -26,11 +26,11 @@ export default function CompanyDatabaseIndia() {
           table: {
             head: ["Source", "Good for", "What is missing"],
             rows: [
+              ["A custom list from VitalHawks", "The right companies with the right person in each", "Not a source for credit reports or filings"],
               ["Ministry of Corporate Affairs records", "Checking that a company is registered, and who its directors are", "Direct numbers for sales, marketing, HR or IT heads"],
               ["Company research sites such as Tofler", "Financials and filings", "People to call below director level"],
               ["Business directories", "Local shops and small firms", "Usually the general number, not a person"],
               ["Ready-made Excel files", "Many names at a low price", "Often unclear when it was last checked"],
-              ["A custom list from VitalHawks", "The right companies with the right person in each", "Not a source for credit reports or filings"],
             ],
           },
         },

@@ -196,10 +196,10 @@ export default function CustomListVsDatabase() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"> </th>
-                  <th className="p-4 font-medium">Database subscription</th>
                   <th className="p-4 font-medium text-accent">
                     Custom list (VitalHawks)
                   </th>
+                  <th className="p-4 font-medium">Database subscription</th>
                 </tr>
               </thead>
               <tbody>
@@ -208,8 +208,8 @@ export default function CustomListVsDatabase() {
                     <th scope="row" className="p-4 font-medium text-ink">
                       {r.label}
                     </th>
-                    <td className="p-4 text-soft">{r.db}</td>
                     <td className="p-4 text-ink">{r.list}</td>
+                    <td className="p-4 text-soft">{r.db}</td>
                   </tr>
                 ))}
               </tbody>

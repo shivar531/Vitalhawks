@@ -25,14 +25,14 @@ export default function DatabaseProviderIndia() {
         {
           h2: "The three kinds of provider, side by side",
           table: {
-            head: ["", "Ready-made files", "Search software", "A list built for you"],
+            head: ["", "A list built for you", "Ready-made files", "Search software"],
             rows: [
-              ["What you get", "A fixed Excel file by city or industry", "A login and credits", "A finished list for your brief"],
-              ["Who does the searching", "Nobody, you take what is in the file", "Your team", "The provider's team"],
-              ["How fresh it is", "Depends on when the file was made", "Depends on the tool's last update", "Researched after you order"],
-              ["How you pay", "Once per file", "Per user or per credit", "Per lead"],
-              ["Works well when", "You need many names at a low price", "Your team looks people up all day", "You want your team calling, not searching"],
-              ["Example", "99DataCD, 77Data", "Apollo, Lusha, D&B Hoovers", "VitalHawks"],
+              ["What you get", "A finished list for your brief", "A fixed Excel file by city or industry", "A login and credits"],
+              ["Who does the searching", "The provider's team", "Nobody, you take what is in the file", "Your team"],
+              ["How fresh it is", "Researched after you order", "Depends on when the file was made", "Depends on the tool's last update"],
+              ["How you pay", "Per lead", "Once per file", "Per user or per credit"],
+              ["Works well when", "You want your team calling, not searching", "You need many names at a low price", "Your team looks people up all day"],
+              ["Example", "VitalHawks", "99DataCD, 77Data", "Apollo, Lusha, D&B Hoovers"],
             ],
           },
           paras: [

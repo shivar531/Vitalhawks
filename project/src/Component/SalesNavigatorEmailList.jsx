@@ -225,11 +225,11 @@ export default function SalesNavigatorEmailList() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"></th>
-                  <th className="p-4 font-medium">
-                    Sales Navigator + email extension
-                  </th>
                   <th className="p-4 font-medium text-accent">
                     VitalHawks custom list
+                  </th>
+                  <th className="p-4 font-medium">
+                    Sales Navigator + email extension
                   </th>
                 </tr>
               </thead>
@@ -239,8 +239,8 @@ export default function SalesNavigatorEmailList() {
                     <th className="p-4 font-medium text-soft align-top">
                       {r.label}
                     </th>
-                    <td className="p-4 text-soft align-top">{r.ext}</td>
                     <td className="p-4 text-ink align-top">{r.list}</td>
+                    <td className="p-4 text-soft align-top">{r.ext}</td>
                   </tr>
                 ))}
               </tbody>

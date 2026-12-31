@@ -68,13 +68,13 @@ export default function B2BDataSaudiArabia() {
         {
           h2: "Database, bulk Saudi list or a custom list?",
           table: {
-            head: ["", "B2B database", "Ready-made bulk Saudi list", "Custom list (VitalHawks)"],
+            head: ["", "Custom list (VitalHawks)", "B2B database", "Ready-made bulk Saudi list"],
             rows: [
-              ["How you get it", "Search and export yourself", "One file sold to many buyers", "Built to your brief"],
-              ["Direct mobile numbers", "Extra credits per number", "Rarely checked", "On every lead, verified by our team"],
-              ["Who checks the data", "Automated checks", "Usually nobody", "A person, before delivery"],
-              ["How you pay", "Seats or credits, often yearly", "Per file", "$0.40 per lead, down to $0.36 on 10,000"],
-              ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
+              ["How you get it", "Built to your brief", "Search and export yourself", "One file sold to many buyers"],
+              ["Direct mobile numbers", "On every lead, verified by our team", "Extra credits per number", "Rarely checked"],
+              ["Who checks the data", "A person, before delivery", "Automated checks", "Usually nobody"],
+              ["How you pay", "$0.40 per lead, down to $0.36 on 10,000", "Seats or credits, often yearly", "Per file"],
+              ["Test first", "10 free leads to your brief", "Trial, if offered", "Rarely"],
             ],
           },
         },

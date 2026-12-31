@@ -208,10 +208,10 @@ export default function VerifiedEmailAccuracy() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"> </th>
-                  <th className="p-4 font-medium">Automated check only</th>
                   <th className="p-4 font-medium text-accent">
                     Verified by our team (VitalHawks)
                   </th>
+                  <th className="p-4 font-medium">Automated check only</th>
                 </tr>
               </thead>
               <tbody>
@@ -220,8 +220,8 @@ export default function VerifiedEmailAccuracy() {
                     <th scope="row" className="p-4 font-medium text-ink">
                       {r.label}
                     </th>
-                    <td className="p-4 text-soft">{r.auto}</td>
                     <td className="p-4 text-ink">{r.hand}</td>
+                    <td className="p-4 text-soft">{r.auto}</td>
                   </tr>
                 ))}
               </tbody>

@@ -194,18 +194,18 @@ export default function B2BDataUAE() {
               <thead className="bg-surface">
                 <tr>
                   <th className="p-3"> </th>
+                  <th className="p-3 text-accent">VitalHawks custom list</th>
                   <th className="p-3">Typical database subscription</th>
                   <th className="p-3">Ready-made bulk UAE list</th>
-                  <th className="p-3 text-accent">VitalHawks custom list</th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map(([label, db, bulk, vh]) => (
                   <tr key={label} className="border-t border-line">
                     <th className="p-3 font-medium text-ink">{label}</th>
+                    <td className="p-3 text-ink">{vh}</td>
                     <td className="p-3 text-soft">{db}</td>
                     <td className="p-3 text-soft">{bulk}</td>
-                    <td className="p-3 text-ink">{vh}</td>
                   </tr>
                 ))}
               </tbody>
