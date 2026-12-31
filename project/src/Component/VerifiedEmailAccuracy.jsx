@@ -8,7 +8,7 @@ import RelatedGuides from "./RelatedGuides";
 // "reasonable bounce rate from a paid data provider", "how to test a B2B email list",
 // "why do verified emails bounce".
 // Facts used only from the confirmed offer: mobile-number-focused custom lists built to
-// criteria (direct mobiles + work emails, confirmed by Shiva 11 Dec 2026), human-verified, 100% accuracy guarantee (every wrong number replaced free, within 48 hours;
+// criteria (direct mobiles + work emails, confirmed by Shiva 11 Dec 2026), verified by our team, 100% accuracy guarantee (every wrong number replaced free, within 48 hours;
 // updated 22 Dec 2026 - never claim the data itself is 100% correct), ₹29 per lead India / ₹36 (about $0.40)
 // international, 10 free verified leads first. Shiva confirmed 11 Dec 2026: wrong mobiles are
 // replaced free and US mobiles are scrubbed against the National Do Not Call Registry.
@@ -26,11 +26,11 @@ const LUSHA_URL = "https://www.lusha.com/blog/b2b-data-decay/";
 const faqs = [
   {
     q: "What does the 100% accuracy guarantee mean?",
-    a: "It means you only pay for numbers that work. Every contact is human-verified before delivery, so the direct mobile number and work email belong to the right person, at the right company, in the right role. If any number still turns out to be wrong, tell us and we replace it free within 48 hours. It is a guarantee backed by replacement, not a claim that no contact will ever be wrong, because people change jobs and data goes stale.",
+    a: "It means you only pay for numbers that work. Every contact is verified by our team before delivery, so the direct mobile number and work email belong to the right person, at the right company, in the right role. If any number still turns out to be wrong, tell us and we replace it free within 48 hours. It is a guarantee backed by replacement, not a claim that no contact will ever be wrong, because people change jobs and data goes stale.",
   },
   {
     q: "Do VitalHawks lists include mobile numbers?",
-    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside, so your reps can call first and email second. Every contact is human-verified before delivery.",
+    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside, so your reps can call first and email second. Every contact is verified by our team before delivery.",
   },
   {
     q: "What if a mobile number turns out to be wrong?",
@@ -41,8 +41,8 @@ const faqs = [
     a: "Yes. Every US mobile number is scrubbed against the National Do Not Call Registry before your list is delivered.",
   },
   {
-    q: "What is the difference between a 'verified' email and a human-verified one?",
-    a: "Many tools call an email 'verified' when an automated check says the mailbox accepts mail. That does not tell you whether the person still works there or holds the title you want. Human verification adds a person checking that the contact, the company and the role match your brief before the email goes on your list.",
+    q: "What is the difference between a 'verified' email and one verified by our team?",
+    a: "Many tools call an email 'verified' when an automated check says the mailbox accepts mail. That does not tell you whether the person still works there or holds the title you want. Our team also checks that the contact, the company and the role match your brief before the email goes on your list.",
   },
   {
     q: "What bounce rate should I expect from a bought B2B list?",
@@ -57,7 +57,7 @@ const faqs = [
     a: "Call five of the mobile numbers and see if the right person picks up, run the emails through your own verifier, send a small test batch from a warmed-up mailbox, check five contacts on LinkedIn for the right person and title, and note any bounces. Then compare the result with any other provider you are considering.",
   },
   {
-    q: "How much does a human-verified list cost?",
+    q: "How much does a verified list cost?",
     a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on bigger packs. There are no seats, credits or annual contract, and you keep the file.",
   },
 ];
@@ -81,7 +81,7 @@ const rows = [
   {
     label: "Mobile numbers",
     auto: "Format or carrier lookup only - says the number exists, not whose it is",
-    hand: "Direct mobile human-verified against the person on your brief",
+    hand: "Direct mobile verified by our team against the person on your brief",
   },
   {
     label: "Catches people who left",
@@ -158,7 +158,7 @@ export default function VerifiedEmailAccuracy() {
           </p>
           <p className="text-ink text-lg leading-relaxed">
             At VitalHawks, the 100% accuracy guarantee means every wrong number
-            is replaced free. Every contact is human-verified before it reaches
+            is replaced free. Every contact is verified by our team before it reaches
             you, so the direct mobile number and work email match the right
             person, company and title. Contact data still goes stale, because
             people change jobs, so no honest provider can say every contact is
@@ -190,11 +190,11 @@ export default function VerifiedEmailAccuracy() {
         </div>
       </section>
 
-      {/* Verified vs human-verified */}
+      {/* Verified vs verified by our team */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
-            &quot;Verified&quot; vs human-verified: not the same check
+            &quot;Verified&quot; by a tool and verified by our team are not the same
           </h2>
           <p className="text-soft mb-8 max-w-3xl">
             Most tools mark an email &quot;verified&quot; when a server says the
@@ -208,7 +208,7 @@ export default function VerifiedEmailAccuracy() {
                   <th className="p-4 font-medium"> </th>
                   <th className="p-4 font-medium">Automated check only</th>
                   <th className="p-4 font-medium text-accent">
-                    Human-verified (VitalHawks)
+                    Verified by our team (VitalHawks)
                   </th>
                 </tr>
               </thead>
@@ -230,7 +230,7 @@ export default function VerifiedEmailAccuracy() {
             good sales teams dial numbers that went nowhere and send to emails
             marked &quot;verified&quot; that still bounced. Their reps and domains
             paid the price, not the data vendor. That is why every mobile number
-            and email on our lists is human-verified before it reaches you.
+            and email on our lists is verified by our team before it reaches you.
           </p>
         </div>
       </section>

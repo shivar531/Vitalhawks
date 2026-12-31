@@ -52,7 +52,7 @@ export default function LeadListsForAgencies() {
           h2: "Does this sound like your agency?",
           paras: [
             "A new client signs. The campaign has to go live next week. Someone on your team spends three days pulling contacts out of a shared database, then another day checking them, and the first send still bounces more than you would like. Has that happened more than once?",
-            "It seems like the list is the part of the retainer nobody gets paid for. Your client judges you on meetings booked, not on how many hours went into the data. What would it change if every client's list arrived built to their target, human-verified, and ready to load?",
+            "It seems like the list is the part of the retainer nobody gets paid for. Your client judges you on meetings booked, not on how many hours went into the data. What would it change if every client's list arrived built to their target, verified by our team, and ready to load?",
           ],
         },
         {
@@ -74,7 +74,7 @@ export default function LeadListsForAgencies() {
           h2: "How it works with an agency",
           steps: [
             { title: "Send the client's target.", text: "Roles, industry, company size and country. One brief per client." },
-            { title: "We build and check the list.", text: "Each decision-maker comes with a direct mobile number and a work email, human-verified." },
+            { title: "We build and check the list.", text: "Each decision-maker comes with a direct mobile number and a work email, verified by our team." },
             { title: "You get one file per client.", text: "Excel or CSV, white-label if you ask, ready to load into your outreach tool or CRM." },
             { title: "Flag any wrong mobiles.", text: "On paid plans they are replaced free." },
           ],
@@ -85,7 +85,7 @@ export default function LeadListsForAgencies() {
             head: ["", "Seat-based database", "Bulk prebuilt list", "Custom list (VitalHawks)"],
             rows: [
               ["Built to each client's target", "Your team filters it", "No, one list for everyone", "Yes"],
-              ["Who checks the data", "Your team", "Usually nobody", "Human-verified before delivery"],
+              ["Who checks the data", "Your team", "Usually nobody", "Verified by our team before delivery"],
               ["How you pay", "Per seat or credit", "Per file", "Per lead"],
               ["Mobile numbers", "Often limited by credits", "Rarely checked", "Built around direct mobiles"],
               ["White-label delivery", "No", "Rarely", "Yes, on request"],

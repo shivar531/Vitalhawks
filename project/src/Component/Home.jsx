@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
 import CountUp from "./CountUp";
+import SixLayers from "./SixLayers";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
 import hindustan from "./photos/hindustan-trim.webp";
@@ -65,7 +66,7 @@ const STEPS = [
   },
   {
     title: "We find them and check them",
-    text: "Our team researches each person fresh for your order. A human checks every number and email before you see it.",
+    text: "Our team researches each person fresh for your order. We verify every number and email before delivery.",
   },
   {
     title: "Your team starts calling",
@@ -102,7 +103,7 @@ const PROTECTION = [
 const HOME_FAQS = [
   {
     q: "What does VitalHawks provide?",
-    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, human-verified.",
+    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, verified by our team.",
   },
   {
     q: "Which markets do you cover?",
@@ -175,7 +176,7 @@ export default function Home() {
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
             <p className="max-w-[34em] text-lg sm:text-xl leading-relaxed text-soft">
               Tell us who you sell to. We find those decision-makers and send you
-              their direct mobile numbers and work emails, each one checked by a person.
+              their direct mobile numbers and work emails, each one verified by our team.
             </p>
             <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
               <CallLink>Book a 15-minute call</CallLink>
@@ -256,6 +257,8 @@ export default function Home() {
           </ol>
         </div>
       </section>
+
+      <SixLayers section="on-plum bg-plum text-ink" wrap="wrap py-20 sm:py-28" />
 
       {/* Delivered */}
       <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-[2fr_3fr] lg:gap-20">

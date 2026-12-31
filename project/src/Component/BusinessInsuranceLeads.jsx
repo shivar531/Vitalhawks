@@ -33,7 +33,7 @@ const PRICES = [
 
 const INCLUDED = [
   "Direct mobile and work email of each decision-maker",
-  "Human-verified and researched fresh for your order",
+  "Researched fresh for your order and verified by our team",
   "Every wrong number replaced free within 48 hours on paid plans",
   "Up to 2,000 contacts delivered a day",
   "A CRM-ready CSV your team can upload and start calling",

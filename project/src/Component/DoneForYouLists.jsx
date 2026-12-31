@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "How is this different from a data tool like Apollo or Lusha?",
-    a: "Tools are self-serve — your reps still do the searching, exporting, and cleaning, and you pay per seat whether they use it or not. VitalHawks is done-for-you: a person builds and human-verifies your list to the brief, so your team never touches the research at all. See our Apollo alternative page for the full comparison.",
+    a: "Tools are self-serve — your reps still do the searching, exporting, and cleaning, and you pay per seat whether they use it or not. VitalHawks is done-for-you: our team builds and verifies your list to the brief, so your team never touches the research at all. See our Apollo alternative page for the full comparison.",
   },
   {
     q: "How fast can we get a list?",
@@ -90,7 +90,7 @@ export default function DoneForYouLists() {
           </p>
           <p className="text-soft text-sm leading-relaxed">
             A done-for-you lead list is a finished prospect file that a person
-            builds and verifies for you, instead of your reps searching a data tool. VitalHawks builds each list around the direct mobile numbers of the decision-makers you name, for teams selling into India, the US, UK and UAE, human-verifies every mobile number and work email and charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every list carries a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. You can test 10 verified leads built to your
+            builds and verifies for you, instead of your reps searching a data tool. VitalHawks builds each list around the direct mobile numbers of the decision-makers you name, for teams selling into India, the US, UK and UAE, verifies every mobile number and work email and charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every list carries a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. You can test 10 verified leads built to your
             brief for free before paying anything.
           </p>
         </div>
@@ -218,7 +218,7 @@ export default function DoneForYouLists() {
             three hours. Across a team, that's the better part of a full-time
             role spent on admin instead of pipeline. Done-for-you lists hand that
             time straight back — and when a leading marketplace needed
-            volume, we delivered 500–600 human-verified contacts every working day
+            volume, we delivered 500–600 verified contacts every working day
             for three straight weeks, with no drop in accuracy from day one to
             day twenty-one.
           </p>

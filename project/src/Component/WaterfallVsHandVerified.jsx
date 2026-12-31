@@ -16,20 +16,20 @@ const faqs = [
     a: "It mainly makes data more complete: more rows get a value. Whether that value is right depends on the provider that answered and on any checks run afterwards. A filled-in field is not the same as a verified one.",
   },
   {
-    q: "What does human-verified mean?",
-    a: "A person checks each contact before delivery: that the decision-maker is still in the role, and that the mobile number and work email belong to them. It is slower than an automated lookup and focuses on whether each row is right.",
+    q: "What does team-verified mean?",
+    a: "Our team verifies each contact before delivery: that the decision-maker is still in the role, and that the mobile number and work email belong to them. It is slower than an automated lookup and focuses on whether each row is right.",
   },
   {
     q: "Which is better for mobile numbers?",
-    a: "If you call from the list, what matters is how many numbers reach the right person. Automated lookups are fast and cheap per row; human checking is slower but aimed at getting each mobile right. Test a sample of either by calling it yourself.",
+    a: "If you call from the list, what matters is how many numbers reach the right person. Automated lookups are fast and cheap per row; checking by our team is slower but aimed at getting each mobile right. Test a sample of either by calling it yourself.",
   },
   {
     q: "Can I use both?",
-    a: "Yes. Some teams use waterfall enrichment to fill gaps in their CRM and buy a human-verified list when they open a new market or need a clean batch for a calling campaign.",
+    a: "Yes. Some teams use waterfall enrichment to fill gaps in their CRM and buy a verified list when they open a new market or need a clean batch for a calling campaign.",
   },
   {
     q: "How does VitalHawks verify its data?",
-    a: "Every direct mobile number and work email is human-verified before delivery, every list carries a 100% accuracy guarantee, and every wrong number is replaced free within 48 hours on paid plans. You can test 10 free leads first.",
+    a: "Every direct mobile number and work email is verified by our team before delivery, every list carries a 100% accuracy guarantee, and every wrong number is replaced free within 48 hours on paid plans. You can test 10 free leads first.",
   },
 ];
 
@@ -38,9 +38,9 @@ export default function WaterfallVsHandVerified() {
     <GuidePage
       path="/waterfall-enrichment-vs-hand-verified"
       eyebrow="Data quality explained"
-      h1="Waterfall enrichment vs human-verified data:"
+      h1="Waterfall enrichment vs team-verified data:"
       h1Accent="what each one gets you"
-      shortAnswer="Waterfall enrichment asks several data providers in a row until one returns a phone number or email, so it fills in more of your rows. Human verification has a person check that each decision-maker, mobile number and email is right. One is built for coverage, the other for correctness, so test a sample of either by calling and emailing it before you scale."
+      shortAnswer="Waterfall enrichment asks several data providers in a row until one returns a phone number or email, so it fills in more of your rows. With team verification, our team checks that each decision-maker, mobile number and email is right. One is built for coverage, the other for correctness, so test a sample of either by calling and emailing it before you scale."
       sections={[
         {
           h2: "Does this sound familiar?",
@@ -64,10 +64,10 @@ export default function WaterfallVsHandVerified() {
         {
           h2: "Side by side",
           table: {
-            head: ["", "Waterfall enrichment", "Human-verified list"],
+            head: ["", "Waterfall enrichment", "Verified list"],
             rows: [
               ["Main goal", "Fill in as many rows as possible", "Get each row right"],
-              ["Who checks", "Automated, if at all", "A person, before delivery"],
+              ["Who checks", "Automated, if at all", "Our team, before delivery"],
               ["Speed", "Fast, runs in minutes", "Slower, built to your brief"],
               ["You supply", "Your own list of people", "Just your target: roles, industry, country"],
               ["How you pay", "Usually credits per lookup", "Per lead delivered"],

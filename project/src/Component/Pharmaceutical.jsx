@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and verified by our team, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -61,7 +61,7 @@ export default function Pharmaceutical() {
   useSeo({
     title: "Pharma Database | Direct Mobiles of R&D, QA & Plant Heads",
     description:
-      "Direct mobile numbers of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
+      "Direct mobile numbers of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, verified by our team. 10 free leads, then from ₹24 a lead.",
     path: "/pharmaceutical-database",
   });
 
@@ -86,7 +86,7 @@ export default function Pharmaceutical() {
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           Is your pharma pipeline stalling at the technical heads who never answer a cold email? Direct mobile numbers and verified work emails of R&amp;D heads,
           QA and QC leaders, regulatory affairs heads, and plant leaders at
-          pharma companies. Human-verified, in your inbox by the next
+          pharma companies. Verified by our team, in your inbox by the next
           morning.
         </p>
 
@@ -98,7 +98,7 @@ export default function Pharmaceutical() {
             founders) at formulation, API, CDMO and nutraceutical companies,
             led by their direct mobile numbers, for sales teams selling into
             India, the US, UK and UAE. Every mobile number and work email is
-            human-verified, with a 100% accuracy guarantee: every wrong number is
+            verified by our team, with a 100% accuracy guarantee: every wrong number is
             replaced free on paid plans, and US mobiles are checked against the
             National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads built to
             your brief for free first.
@@ -227,7 +227,7 @@ export default function Pharmaceutical() {
           </h2>
           <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
+            continuously, at volume, we delivered 500–600 verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of R&amp;D heads or sustained delivery across the
@@ -256,10 +256,8 @@ export default function Pharmaceutical() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification</p>
             </div>
           </div>
         </div>

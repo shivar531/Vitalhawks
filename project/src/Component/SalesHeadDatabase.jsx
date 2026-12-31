@@ -62,7 +62,7 @@ export default function SalesHeadDatabase() {
   useSeo({
     title: "Sales Head Database | Direct Mobiles of VPs of Sales & CROs",
     description:
-      "Direct mobile numbers of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, human-verified with work emails. US mobiles DNC-checked. From ₹24 a lead.",
+      "Direct mobile numbers of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, verified by our team. US mobiles DNC-checked. From ₹24 a lead.",
     path: "/sales-head-database",
   });
 
@@ -84,13 +84,13 @@ export default function SalesHeadDatabase() {
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
+          What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm text-accent mb-2">Short answer</p>
           <p className="text-ink text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
+            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is verified by our team, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
           </p>
         </div>
 
@@ -182,7 +182,7 @@ export default function SalesHeadDatabase() {
           </h2>
           <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
+            continuously, at volume, we delivered 500–600 verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of sales leaders or sustained delivery across an entire industry, the process is the same.
@@ -202,8 +202,8 @@ export default function SalesHeadDatabase() {
               <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification</p>
             </div>
           </div>
         </div>

@@ -93,7 +93,7 @@ export default function AlternativeLayout({ data }) {
           {data.competitor} alternative
           <br />
           <span className="">
-            with human-verified direct mobiles
+            with verified direct mobiles
           </span>
         </h1>
 
@@ -119,7 +119,7 @@ export default function AlternativeLayout({ data }) {
           </h2>
           <p className="text-soft text-lg leading-relaxed">
             {data.shortAnswer ||
-              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and human-verifies every contact, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
+              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
           </p>
         </div>
       </section>
@@ -157,7 +157,7 @@ export default function AlternativeLayout({ data }) {
             <p className="text-soft leading-relaxed mb-4">
               With VitalHawks there are no seats or credits: $0.40 per verified
               lead (down to $0.36 on 10,000 leads), with the direct mobile number and work email
-              included and human-verified.
+              included and verified by our team.
             </p>
             <p className="text-xs text-mute leading-relaxed">
               Checked on {data.competitor}'s own{" "}
@@ -209,7 +209,7 @@ export default function AlternativeLayout({ data }) {
               </p>
               <ul className="text-soft text-sm leading-relaxed space-y-3">
                 <li className="tick">You brief us once — roles, industry, geography</li>
-                <li className="tick">Our team builds and human-verifies the list</li>
+                <li className="tick">Our team builds and verifies the list</li>
                 <li className="tick">You pay per verified contact, not per subscription</li>
                 <li className="tick">Direct mobile numbers first, work emails alongside</li>
                 <li className="tick">Wrong mobile numbers replaced free; US mobiles checked against the Do Not Call list</li>
@@ -390,7 +390,7 @@ export default function AlternativeLayout({ data }) {
           <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             Proof it holds up at scale: a leading marketplace needed verified contacts
             delivered continuously, at volume, without their team stopping to
-            clean data. We delivered 500–600 human-verified contacts every
+            clean data. We delivered 500–600 verified contacts every
             working day for three consecutive weeks — no drop in accuracy from
             day one to day twenty-one.
           </p>

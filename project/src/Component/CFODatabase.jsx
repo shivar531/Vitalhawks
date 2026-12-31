@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayers from "./SixLayers";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -18,7 +19,7 @@ const faqs = [
   },
   {
     q: "How do you check that the number is really the CFO's?",
-    a: "Our team verifies each contact before delivery: that the CFO is still in the role, and that the mobile number belongs to them. US mobile numbers are also checked against the National Do Not Call Registry.",
+    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
   },
   {
     q: "What happens if a number is wrong?",
@@ -265,6 +266,8 @@ export default function CFODatabase() {
           </div>
         </div>
       </section>
+
+      <SixLayers section="relative z-10 border-t border-line bg-surface" />
 
       {/* Client result, wording from the homepage */}
       <section className="relative z-10 border-t border-line">

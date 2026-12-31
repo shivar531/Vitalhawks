@@ -1,5 +1,6 @@
 import RelatedGuides from "./RelatedGuides";
 import React from "react";
+import SixLayers from "./SixLayers";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     q: "How do you check that the number is really the CEO's?",
-    a: "Our team verifies each contact before delivery: that the CEO or founder is still in the role, and that the mobile number belongs to them. US mobile numbers are also checked against the National Do Not Call Registry.",
+    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
   },
   {
     q: "What if a founder's number turns out to be wrong?",
@@ -295,6 +296,8 @@ export default function CEODatabase() {
           </div>
         </div>
       </section>
+
+      <SixLayers section="relative z-10 border-t border-line bg-surface" />
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">

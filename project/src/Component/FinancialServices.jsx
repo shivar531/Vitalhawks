@@ -50,7 +50,7 @@ export default function FinancialServices() {
   useSeo({
     title: "Financial Services Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead, 10 free.",
+      "Direct mobile numbers of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, verified by our team. From ₹24 a lead, 10 free.",
     path: "/financial-services",
   });
 
@@ -80,7 +80,7 @@ export default function FinancialServices() {
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How much of your finance pipeline is stuck because you can't get past the front desk? Direct mobile numbers and verified work emails of CFOs, founders, and
           finance leaders — at lenders, fintechs, asset managers, insurers, and advisory
-          firms. Researched fresh, human-verified, up to 2,000 contacts delivered a day.
+          firms. Researched fresh, verified by our team, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint px-5 py-4 text-left">
@@ -88,7 +88,7 @@ export default function FinancialServices() {
             Short answer
           </p>
           <p className="text-ink text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom financial services contact lists around the direct mobile numbers of decision-makers, for sales teams selling into India, the US, UK and UAE. You choose the roles and firm types; every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
+            VitalHawks builds custom financial services contact lists around the direct mobile numbers of decision-makers, for sales teams selling into India, the US, UK and UAE. You choose the roles and firm types; every mobile number and work email is verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts,
             and you can get 10 verified leads free first to test.
           </p>
         </div>
@@ -165,7 +165,7 @@ export default function FinancialServices() {
           <p className="text-soft max-w-2xl mb-8 leading-relaxed">
             In a single combined finance &amp; M&amp;A advisory project, our team
             processed over 4,500 contacts — de-duplicated at the person level,
-            filtered for role relevance, and human-verified before delivery.
+            filtered for role relevance, and verified by our team before delivery.
             We know where finance decision-makers sit, how their titles map
             across lenders, fintechs, and advisory firms, and how to build a list
             your team can call the same day.
@@ -190,7 +190,7 @@ export default function FinancialServices() {
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">human-verified</p>
+              <p className="text-xs text-mute mt-1">verified by our team</p>
             </div>
           </div>
         </div>
@@ -219,7 +219,7 @@ export default function FinancialServices() {
               </p>
               <h3 className="font-semibold mb-2">We build and verify</h3>
               <p className="text-soft text-sm leading-relaxed">
-                Our team researches and human-verifies every contact — direct
+                Our team researches and verifies every contact — direct
                 mobile and work email, checked before it reaches you.
               </p>
             </div>

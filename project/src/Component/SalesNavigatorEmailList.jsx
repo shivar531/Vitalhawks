@@ -6,7 +6,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, verified by our team, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How do I get a list with emails that matches my Sales Navigator search?",
-    a: "Write down the filters you already use - job titles, seniority, industry, company size and country (India, US, UK or UAE). Send those to VitalHawks. We build the list from scratch to the same criteria and human-verify every direct mobile number and work email before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
+    a: "Write down the filters you already use - job titles, seniority, industry, company size and country (India, US, UK or UAE). Send those to VitalHawks. We build the list from scratch to the same criteria and verify every direct mobile number and work email before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
   },
   {
     q: "How much does it cost?",
@@ -62,7 +62,7 @@ const rows = [
   {
     label: "Who verifies emails",
     ext: "The tool's automated check; you re-verify before sending",
-    list: "Human-verified before delivery, 100% accuracy guarantee (every wrong number replaced free)",
+    list: "Verified by our team before delivery, 100% accuracy guarantee (every wrong number replaced free)",
   },
   {
     label: "LinkedIn account risk",
@@ -85,7 +85,7 @@ export default function SalesNavigatorEmailList() {
   useSeo({
     title: "Sales Navigator Leads With Direct Mobiles & Emails | From ₹24",
     description:
-      "Sales Navigator shows no mobile numbers or work emails and has no export. Send us the same filters and get human-verified direct mobiles and emails from ₹24 a lead. 10 free.",
+      "Sales Navigator shows no mobile numbers or work emails and has no export. Send us the same filters and get verified direct mobiles and emails from ₹24 a lead. 10 free.",
     path: "/sales-navigator-email-list",
   });
 
@@ -119,7 +119,7 @@ export default function SalesNavigatorEmailList() {
           <p className="text-ink text-lg leading-relaxed">
             LinkedIn Sales Navigator does not show mobile numbers or work email addresses, and has no built-in way to export your lead lists. Instead of scraping it,
             send VitalHawks the same filters you use there - titles, industry,
-            company size and country - and we build that list for India, the US, UK or UAE around each person's direct mobile number, with their work email alongside, all human-verified, with a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
+            company size and country - and we build that list for India, the US, UK or UAE around each person's direct mobile number, with their work email alongside, all verified by our team, with a 100% accuracy guarantee: wrong mobile numbers are replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry.
             It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can
             get 10 free verified leads first.
           </p>
@@ -204,7 +204,7 @@ export default function SalesNavigatorEmailList() {
                 3. Get the full list and send from your own tool
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                If the sample holds up, we build the full list - every direct mobile number and work email human-verified before delivery. You load the file into
+                If the sample holds up, we build the full list - every direct mobile number and work email verified by our team before delivery. You load the file into
                 your email tool or CRM. Nothing runs on your LinkedIn account.
               </p>
             </li>

@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "What is in an IT services company list from VitalHawks?",
-    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in India, the US, UK and UAE. Every contact is built to your criteria and human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
+    a: "Direct mobile numbers of the decision-makers you name, with verified work emails alongside, at IT services firms, managed service providers (MSPs), system integrators and IT consulting companies in India, the US, UK and UAE. Every contact is built to your criteria and verified by our team before delivery, with a 100% accuracy guarantee: every wrong number replaced free.",
   },
   {
     q: "Which IT roles can you reach?",
@@ -65,7 +65,7 @@ export default function ITCompanies() {
   useSeo({
     title: "IT Services Company Database | Direct Mobiles",
     description:
-      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. Human-verified, from ₹24 a lead. Get 10 free leads.",
+      "Direct mobile numbers and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. Verified by our team, from ₹24 a lead. Get 10 free leads.",
     path: "/it-company-database",
   });
 
@@ -100,7 +100,7 @@ export default function ITCompanies() {
             VitalHawks builds custom lists of decision-makers at IT services
             firms, MSPs, system integrators and IT consultancies in India, the US, UK
             and UAE, led by their direct mobile numbers with verified work
-            emails alongside. Every contact is human-verified, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
+            emails alongside. Every contact is verified by our team, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
             judge them yourself.
           </p>
         </div>
@@ -219,7 +219,7 @@ export default function ITCompanies() {
           </h2>
           <p className="text-soft max-w-3xl mb-8 leading-relaxed">
             When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
+            continuously, at volume, we delivered 500–600 verified contacts
             every working day for three consecutive weeks — with no drop in
             accuracy from day one to day twenty-one. Whether you need one
             targeted list of CTOs or sustained delivery across the whole
@@ -248,10 +248,8 @@ export default function ITCompanies() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification</p>
             </div>
           </div>
         </div>
