@@ -71,7 +71,7 @@ const STEPS = [
   },
   {
     title: "Your team starts calling",
-    text: "The list arrives in batches, in a file that opens straight in your CRM. On bigger orders we deliver up to 2,000 new contacts a day.",
+    text: "The list arrives in a file that opens straight in your CRM. We usually deliver 2,000 contacts in 24 hours.",
   },
 ];
 
@@ -88,9 +88,9 @@ const DELIVERED = [
 
 const STORIES = [
   {
-    title: "A CFO list that paid for itself 8.4 times over",
+    title: "8.4 times revenue from one CFO list",
     text: "The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.",
-    facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue increase"]],
+    facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue"]],
   },
 ];
 
@@ -220,8 +220,7 @@ export default function Home() {
           <h2 className="text-3xl sm:text-5xl">How much of your team's week goes into finding who to call?</h2>
           <p className="mt-6 text-lg leading-relaxed text-soft max-w-[34em]">
             It sounds like you hired good salespeople, and they are spending their
-            mornings on LinkedIn, copying names into a sheet and dialling numbers
-            that reach reception. What would they do with those hours back?
+            mornings on LinkedIn, copying names into a sheet. What would they do with those hours back?
           </p>
         </div>
         <figure className="lg:pt-2">
