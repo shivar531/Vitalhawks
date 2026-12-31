@@ -265,7 +265,7 @@ export default function Home() {
       {/* Delivered */}
       <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-[2fr_3fr] lg:gap-20">
         <div>
-          <h2 className="text-3xl sm:text-5xl">400,000+ verified contacts in the last 12 months</h2>
+          <h2 className="text-3xl sm:text-5xl">550,000+ verified contacts in the last 12 months</h2>
           <p className="mt-6 text-lg leading-relaxed text-soft">
             Most clients ask for the person who signs, so that is where we go
             deepest. Need a role that isn't here? Ask us, and we'll tell you
