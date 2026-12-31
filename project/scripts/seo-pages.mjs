@@ -212,7 +212,7 @@ export const pages = [
     lastmod: '2026-12-31',
     title: 'CFO Database India: Direct Mobile Numbers | VitalHawks',
     description:
-      'CFO contact list for India with direct mobile numbers, each checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free to test.',
+      'CFO contact list for India with direct mobile numbers, each verified by our team. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
@@ -221,7 +221,7 @@ export const pages = [
     lastmod: '2026-12-31',
     title: 'CEO Database India: Founder Mobile Numbers | VitalHawks',
     description:
-      'Direct contact numbers of CEOs, founders and directors in India, checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free.',
+      'Direct contact numbers of CEOs, founders and directors in India, verified by our team. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free.',
     priority: '1.0',
     changefreq: 'monthly',
   },

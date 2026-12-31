@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "How do I get a CEO's direct mobile number?",
-    a: "VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and a person checks each one before you get it.",
+    a: "VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and our team verifies each one before delivery.",
   },
   {
     q: "How much does a CEO or founder's mobile number cost?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "How do you check that the number is really the CEO's?",
-    a: "A person checks each contact before delivery: that the CEO or founder is still in the role, and that the mobile number belongs to them. US mobile numbers are also checked against the National Do Not Call Registry.",
+    a: "Our team verifies each contact before delivery: that the CEO or founder is still in the role, and that the mobile number belongs to them. US mobile numbers are also checked against the National Do Not Call Registry.",
   },
   {
     q: "What if a founder's number turns out to be wrong?",
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: "Do you provide CEO and founder numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same person-checked direct mobile numbers. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
+    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
   },
   {
     q: "How fast can I get CEO and founder numbers?",
@@ -75,7 +75,7 @@ const serviceSchema = {
   name: "CEO and founder direct mobile numbers",
   serviceType: "B2B contact data",
   description:
-    "Direct mobile numbers of CEOs, founders and managing directors, built to the buyer's industry, company size and location, and checked by a person before delivery.",
+    "Direct mobile numbers of CEOs, founders and managing directors, built to the buyer's industry, company size and location, and verified by our team before delivery.",
   url: "https://www.vitalhawks.com/ceo-database",
   provider: { "@type": "Organization", name: "VitalHawks", url: "https://www.vitalhawks.com/" },
   areaServed: ["India", "United States", "United Kingdom", "United Arab Emirates"],
@@ -106,7 +106,7 @@ export default function CEODatabase() {
   useSeo({
     title: "CEO Database India: Founder Mobile Numbers | VitalHawks",
     description:
-      "Direct contact numbers of CEOs, founders and directors in India, checked by a person. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free.",
+      "Direct contact numbers of CEOs, founders and directors in India, verified by our team. US, UK and UAE too. Wrong numbers replaced free. From ₹24, 10 free.",
     path: "/ceo-database",
   });
 
@@ -125,13 +125,13 @@ export default function CEODatabase() {
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Tell us which CEOs and founders you want to reach. We find them and send you their direct mobile numbers and work emails, each one checked by a person.
+          Tell us which CEOs and founders you want to reach. We find them and send you their direct mobile numbers and work emails, each verified by our team.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks provides the direct contact numbers of CEOs, founders, co-founders and company directors across India, and also in the US, UK and UAE. Each number is checked by a person before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks provides the direct contact numbers of CEOs, founders, co-founders and company directors across India, and also in the US, UK and UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -273,7 +273,7 @@ export default function CEODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Keep it to three lines. Say why you picked their company.
+                Send a short introduction about your company. Then call one hour later.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
