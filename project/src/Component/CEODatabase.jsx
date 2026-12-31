@@ -289,46 +289,25 @@ export default function CEODatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            Built for scale
-          </p>
           <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+            We can deliver 2,000 contacts in a day
           </h2>
           <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of founders or sustained delivery across an entire market, the process is the same.
+            How long does your team wait for a new list today? Tell us which CEOs and founders you want to reach. We research them fresh, a person checks every mobile number, and your team starts calling.
           </p>
 
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">
-                a day for a marketplace, 3 weeks straight
-              </p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="rounded-xl bg-surface border border-line px-6 py-5">
+              <p className="text-2xl font-semibold text-accent">1,000 contacts</p>
+              <p className="text-sm text-soft mt-1">ready within a day</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — wrong mobiles replaced free
-              </p>
+            <div className="rounded-xl bg-surface border border-line px-6 py-5">
+              <p className="text-2xl font-semibold text-accent">5,000 contacts</p>
+              <p className="text-sm text-soft mt-1">ready in about 3 days</p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">
-                2,000
-              </p>
-              <p className="text-xs text-mute mt-1">
-                fresh contacts delivered a day
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
+            <div className="rounded-xl bg-surface border border-line px-6 py-5">
+              <p className="text-2xl font-semibold text-accent">10,000 contacts</p>
+              <p className="text-sm text-soft mt-1">ready in about 5 days</p>
             </div>
           </div>
         </div>
