@@ -212,7 +212,7 @@ export default function ITCompanies() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            2,000 contacts ready in 24 hours
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
 
           <div className="flex flex-wrap gap-4">

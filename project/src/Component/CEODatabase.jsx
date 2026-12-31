@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "How fast can I get CEO and founder numbers?",
-    a: "2,000 contacts are ready in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
+    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -342,7 +342,7 @@ export default function CEODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold max-w-3xl">
-            2,000 contacts ready in 24 hours
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
         </div>
       </section>

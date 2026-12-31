@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "How fast can I get the numbers?",
-    a: "2,000 contacts are ready in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
+    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -261,7 +261,7 @@ export default function CFODatabase() {
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 3</p>
               <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">2,000 contacts are ready in 24 hours, in a file that opens straight in your CRM.</p>
+              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
             </div>
           </div>
         </div>

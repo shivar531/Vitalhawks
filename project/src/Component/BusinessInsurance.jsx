@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Can you handle sustained, high-volume delivery?",
-    a: "Yes. 2,000 contacts are ready in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Our team verifies every contact on 6 layers before delivery.",
+    a: "Yes. We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Our team verifies every contact on 6 layers before delivery.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -100,7 +100,7 @@ export default function BusinessInsurance() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            2,000 contacts ready in 24 hours
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
 
           <div className="flex flex-wrap gap-4">
