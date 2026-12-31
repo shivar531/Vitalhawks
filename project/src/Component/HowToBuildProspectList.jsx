@@ -49,7 +49,7 @@ export default function HowToBuildProspectList() {
         {
           h2: "Does this sound familiar?",
           paras: [
-            "Your best rep spends Monday building a list, Tuesday cleaning it, and starts calling on Wednesday. By Friday, half the numbers turned out to be switchboards. How much selling time did that list cost?",
+            "Your best rep spends Monday building a list, Tuesday cleaning it, and starts calling on Wednesday. By Friday, half the numbers turned out to be wrong. How much selling time did that list cost?",
             "It seems like list-building is the work nobody budgets for. Here is how to do it well yourself, and how to tell when it is worth handing off.",
           ],
         },
@@ -59,7 +59,7 @@ export default function HowToBuildProspectList() {
             { title: "Write your ideal customer profile.", text: "Industry, company size, country, and the job titles that sign off on what you sell. The narrower it is, the better the list." },
             { title: "List the companies that fit.", text: "Use directories, LinkedIn company search, industry associations, event exhibitor lists and your own closed-won customers as a pattern." },
             { title: "Find the right person at each company.", text: "Usually one to three titles per account, for example the CFO and the financial controller. Check they are still in the role." },
-            { title: "Get their direct mobile number and work email.", text: "A direct mobile reaches the person; a switchboard reaches reception. A work email lets you follow up in writing." },
+            { title: "Get their direct mobile number and work email.", text: "A direct mobile number reaches the person, wherever they are working. A work email lets you follow up in writing." },
             { title: "Verify everything before it goes live.", text: "Run emails through a verifier, call a sample of mobiles, and spot-check names on LinkedIn. Fix or drop what fails." },
             { title: "Clean and load it.", text: "One row per person, consistent job titles, no duplicates, and a source and date column so you know how fresh each row is." },
             { title: "Refresh it.", text: "People change jobs, so contact data decays. Re-check older rows before each new campaign." },
@@ -102,7 +102,7 @@ export default function HowToBuildProspectList() {
           list: [
             "Buying a big generic list and filtering later, so most rows never fit.",
             "Trusting a 'verified' label without testing a sample yourself.",
-            "Calling switchboard numbers and calling it a phone list.",
+            "Counting phone numbers without checking who they belong to.",
             "Sending to unchecked emails and hurting your domain's reputation.",
             "Never re-checking the list, so it slowly goes stale.",
           ],

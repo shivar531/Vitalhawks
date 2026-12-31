@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -22,7 +25,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Pharma R&D and quality leaders are reachable on mobile, not through a plant switchboard or a generic info@ inbox.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Pharma R&D and quality leaders are easier to reach on a direct mobile number than by email.",
   },
   {
     q: "How fast can we get a list?",
@@ -123,6 +126,29 @@ export default function Pharmaceutical() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="bars"
+        title={"Who approves a new supplier in a pharma company?"}
+        intro={"Rarely one person. Start with the head whose work depends on what you sell."}
+        cases={[
+          ["Lab instruments and chemicals", "Call the R&D or QC head", "They use it every day and write the specification."],
+          ["Plant equipment and clean rooms", "Call the plant head or engineering head", "They install it, qualify it and keep it running.", "/coo-database", "See our COO database"],
+          ["Raw material and packaging", "Call the purchase head and the QA head", "Purchase can choose you. QA has to approve you.", "/procurement-head-database", "See our procurement head database"],
+          ["Software for quality or regulatory work", "Call the QA head or regulatory head", "IT will check it, but the need starts with them."],
+        ]}
+      />
+
+      <FirstMinute
+        layout="columns"
+        title={"How do you open a call with a QA or R&D head?"}
+        intro={"Technical heads trust precise questions. Show that you understand their work before you describe yours."}
+        questions={[
+          ["“How do you do this step today, and who signs it off?”", "One answer gives you both the process and the approver."],
+          ["“Where do you repeat work because a result or a document was not right?”", "Repeated work is time they cannot get back."],
+          ["“What does that do to your release or filing date?”", "Everyone above them is watching that date."],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -130,7 +156,7 @@ export default function Pharmaceutical() {
             Why pharma decision-makers are hard to reach
           </h2>
           <p className="text-soft max-w-2xl mb-10">
-            It seems like pharma buying decisions run through technical gatekeepers, and those are exactly the people missing from off-the-shelf databases.
+            Pharma buying decisions run through technical heads, and they are the people most often missing from ready-made databases.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -146,12 +172,10 @@ export default function Pharmaceutical() {
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h3 className="font-semibold mb-2 text-accent">
-                Switchboards, not people
+                One number for the whole plant
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Most pharma listings give you a plant board line and a generic
-                inbox. Neither reaches the person who qualifies your product or
-                signs the order.
+                Many pharma lists repeat one company number for every name. Your team needs the mobile number of the person who approves your product.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -168,12 +192,44 @@ export default function Pharmaceutical() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"When does a pharma company look for a new supplier?"}
+        intro={"Changing a supplier in pharma takes paperwork and approval, so it is done for a reason. These are the common ones."}
+        heads={["What is happening", "What it means for the technical team", "What your team can ask"]}
+        rows={[
+          ["An inspection or audit is coming", "Records, training and systems all have to stand up to questions.", "“Which part of the audit takes your team the longest to prepare?”"],
+          ["A new plant or line is being built", "Equipment has to be installed, tested and qualified.", "“What still has to be qualified before you can start?”"],
+          ["A product is moving from R&D to the plant", "A process that worked in the lab has to work at full scale.", "“Where does the handover from R&D slow down?”"],
+          ["An approved supplier is letting them down", "QA has to assess and approve the replacement.", "“What does a new supplier have to prove before you approve them?”"],
+        ]}
+      />
+
+      {/* Proof */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling pharma companies?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
+
+          <div className="flex flex-wrap gap-4">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
+                accuracy guarantee — every wrong number replaced free
+              </p>
+            </div>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Pharma roles and segments we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -218,34 +274,10 @@ export default function Pharmaceutical() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Pharma database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -295,9 +327,7 @@ export default function Pharmaceutical() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 pharma R&amp;D and quality heads first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which pharma company should know about you?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

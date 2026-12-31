@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -74,7 +77,7 @@ export default function SaaSDatabase() {
           SaaS company database,
           <br />
           <span className="">
-            built to your ICP.
+            for India, US, UK & UAE.
           </span>
         </h1>
 
@@ -135,10 +138,65 @@ export default function SaaSDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"What stage is the SaaS company at when you call?"}
+        intro={"Two SaaS companies of the same size can need opposite things. The stage tells you which conversation to have."}
+        heads={["Stage", "What the team is trying to prove", "What your team can ask"]}
+        rows={[
+          ["Just raised funding", "That the money turns into growth.", "“Which number has to move first?”"],
+          ["Hiring the first sales team", "That someone other than the founder can sell it.", "“What does a new salesperson need in the first month?”"],
+          ["Renewals are slipping", "That customers use the product and stay.", "“What do customers say when they cancel?”"],
+          ["Entering a new market", "That buyers there want it too.", "“What do you not know about that market yet?”"],
+        ]}
+      />
+
+      <WhoDecides
+        layout="rows"
+        title={"Who buys inside a SaaS company?"}
+        intro={"Teams in SaaS companies often choose their own tools. Call the team that has the problem."}
+        cases={[
+          ["Under 50 people", "Call a founder", "Founders approve most new spending at this size.", "/ceo-database", "See our CEO and founder database"],
+          ["Sales and marketing tools", "Call the head of growth or the revenue head", "They have a target, a budget and little patience.", "/cmo-database", "See our CMO database"],
+          ["Developer tools and cloud", "Call the CTO or the VP of engineering", "Engineers try it first. The CTO agrees the contract.", "/cio-database", "See our CIO and IT head database"],
+          ["Customer support and onboarding", "Call the head of customer success", "They see the cancellations before anyone else does."],
+        ]}
+      />
+
+      <FirstMinute
+        layout="band"
+        title={"What do you ask a SaaS founder first?"}
+        intro={"Talk about their customers before you talk about software."}
+        questions={[
+          ["“Who is your best customer, and how did you find them?”", "They will tell you who they really want to sell to."],
+          ["“Why are there not ten more like them yet?”", "The honest answer is the problem to solve."],
+          ["“How many months do you have to work that out?”", "Ask it gently. They ask themselves the same question."],
+        ]}
+      />
+
+      {/* Proof */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling SaaS companies?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
+
+          <div className="flex flex-wrap gap-4">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
+            </div>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">SaaS roles and categories we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -168,30 +226,10 @@ export default function SaaSDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">SaaS database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details key={f.q} className="group rounded-xl border border-line bg-surface">
@@ -225,9 +263,7 @@ export default function SaaSDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 SaaS decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which SaaS founder do you want to speak to?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

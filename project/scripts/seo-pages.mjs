@@ -124,7 +124,7 @@ export const pages = [
   // --- industry pages ------------------------------------------------------
   {
     path: '/financial-services',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Financial Services Contacts, Direct Mobiles | VitalHawks',
     description:
       'Direct mobiles of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, verified by our team. From ₹24 a lead.',
@@ -133,7 +133,7 @@ export const pages = [
   },
   {
     path: '/insurance-contact-data',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Insurance Contact Data, Direct Mobiles | VitalHawks',
     description:
       'Verified contact data for insurers, brokers and insurtech decision-makers. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 delivered a day.',
@@ -151,7 +151,7 @@ export const pages = [
   },
   {
     path: '/manufacturing-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobile numbers of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, verified by our team. 10 free leads, then from ₹24.',
@@ -160,7 +160,7 @@ export const pages = [
   },
   {
     path: '/pharmaceutical-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Pharma Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobiles of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, verified by our team. 10 free leads, then from ₹24.',
@@ -169,7 +169,7 @@ export const pages = [
   },
   {
     path: '/healthcare-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Healthcare Contacts, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, verified by our team. From ₹24 a lead.',
@@ -178,7 +178,7 @@ export const pages = [
   },
   {
     path: '/it-company-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
       'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
@@ -187,7 +187,7 @@ export const pages = [
   },
   {
     path: '/real-estate-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Real Estate Database, Direct Mobiles | VitalHawks',
     description:
       'Verified contacts of developers, builders and real estate decision-makers. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 delivered a day.',
@@ -245,7 +245,7 @@ export const pages = [
   },
   {
     path: '/procurement-head-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Procurement Head Database, Mobiles | VitalHawks',
     description:
       'Verified procurement head and purchase decision-maker contacts across enterprises. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 a day.',
@@ -254,7 +254,7 @@ export const pages = [
   },
   {
     path: '/cmo-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'CMO Database, Direct Mobiles of CMOs | VitalHawks',
     description:
       'Verified CMO and marketing head contacts — direct mobile numbers and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
@@ -263,7 +263,7 @@ export const pages = [
   },
   {
     path: '/sales-head-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Sales Head Database, VP Sales & CRO Mobiles | VitalHawks',
     description:
       'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, verified by our team. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
@@ -272,7 +272,7 @@ export const pages = [
   },
   {
     path: '/coo-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'COO Database, Direct Mobiles of COOs | VitalHawks',
     description:
       'Verified COO and operations head contacts — direct mobile numbers and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
@@ -301,7 +301,7 @@ export const pages = [
   },
   {
     path: '/b2b-data-saudi-arabia',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: "Saudi Arabia B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
       'Custom B2B lists for Riyadh, Jeddah and the rest of Saudi Arabia, built around verified direct mobiles of decision-makers, with work emails. $0.40 a lead.',
@@ -355,7 +355,7 @@ export const pages = [
   },
   {
     path: '/how-to-build-a-prospect-list',
-    lastmod: '2026-12-12',
+    lastmod: '2026-12-31',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
       "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
@@ -522,7 +522,7 @@ export const pages = [
   // --- industry pages (batch 2) --------------------------------------------
   {
     path: '/saas-companies-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'SaaS Company Database, Direct Mobiles | VitalHawks',
     description:
       'Direct mobiles of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, verified by our team. Wrong mobiles replaced free. From ₹24.',
@@ -531,7 +531,7 @@ export const pages = [
   },
   {
     path: '/cybersecurity-companies-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Cybersecurity Company Database, Mobiles | VitalHawks',
     description:
       'Verified direct mobiles and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 100% accuracy guarantee, 2,000 a day.',
@@ -540,7 +540,7 @@ export const pages = [
   },
   {
     path: '/logistics-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Logistics Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobiles of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, verified by our team. From ₹24.',
@@ -549,7 +549,7 @@ export const pages = [
   },
   {
     path: '/ecommerce-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Ecommerce & D2C Brands Database, Mobiles | VitalHawks',
     description:
       'Direct mobiles of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, verified by our team. From ₹24 a lead, 10 free.',

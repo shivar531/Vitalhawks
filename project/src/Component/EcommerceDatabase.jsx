@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -148,6 +151,19 @@ export default function EcommerceDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="cards"
+        title={"When is an online brand in India ready to talk?"}
+        intro={"Online sellers live from one sale season to the next. Call while there is still time to change something."}
+        heads={["When you call", "What the brand is busy with", "What your team can ask"]}
+        rows={[
+          ["January to March", "Clearing old stock and looking at the year's numbers.", "“What are you still paying to store?”"],
+          ["April to June", "Choosing products and suppliers for the festive season.", "“What sold out too early last season?”"],
+          ["July to September", "Stock, adverts and the website all have to be ready.", "“What would happen to your site if orders doubled in an hour?”"],
+          ["October to December", "Festive sales, deliveries and returns.", "“How many first-time buyers came back for a second order?”"],
+        ]}
+      />
+
       {/* Who to target */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -230,6 +246,29 @@ export default function EcommerceDatabase() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="bars"
+        title={"Who runs the store you want to sell to?"}
+        intro={"Behind a website there may be two people or two hundred. The size tells you who to call."}
+        cases={[
+          ["New D2C brand", "Call the founder", "The founder chooses everything, from the packaging to the payment gateway.", "/ceo-database", "See our CEO and founder database"],
+          ["Growing online brand", "Call the head of growth or the ecommerce head", "They are measured on orders and on the cost of each one.", "/cmo-database", "See our CMO database"],
+          ["Retail chain that also sells online", "Call the ecommerce head and the IT head", "The website has to work with the stores and the stock system.", "/cio-database", "See our CIO and IT head database"],
+          ["Marketplace seller", "Call the owner or the marketplace manager", "They think in margins, ratings and returns."],
+        ]}
+      />
+
+      <FirstMinute
+        layout="columns"
+        title={"What do you ask a D2C founder in the first minute?"}
+        intro={"Online sellers know their numbers. Start with one of them."}
+        questions={[
+          ["“What does it cost you to win one new customer today?”", "They check this number often, so it is easy to say."],
+          ["“Was it lower a year ago?”", "If it was, they have just told you the problem."],
+          ["“At what cost does that first order stop making money?”", "Now you both know how much room is left."],
+        ]}
+      />
+
       {/* Bulk vs custom */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -273,7 +312,7 @@ export default function EcommerceDatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Ecommerce database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -321,9 +360,7 @@ export default function EcommerceDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 ecommerce founders from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which online brand do you want to sell to first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

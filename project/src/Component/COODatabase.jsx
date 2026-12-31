@@ -1,4 +1,8 @@
 import React from "react";
+import Objections from "./Objections";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -93,6 +97,43 @@ export default function COODatabase() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="rows"
+        title={"Who runs operations when nobody is called COO?"}
+        intro={"Many companies have the job without the title. Look for the person who answers when the work stops."}
+        cases={[
+          ["Factory-led company", "Call the plant head or operations director", "They are responsible for output, people and cost on site."],
+          ["Service company", "Call the head of delivery", "They promise dates to customers and have to keep them."],
+          ["Retail or restaurant chain", "Call the head of operations, then the regional managers", "Head office chooses. The regions decide whether it works in the stores."],
+          ["Founder-run company", "Call the founder", "The founder is often the COO as well, and may be looking for a way out of that job.", "/ceo-database", "See our CEO and founder database"],
+        ]}
+      />
+
+      <WhenToCall
+        layout="cards"
+        title={"What makes a COO take a new supplier's call?"}
+        intro={"A COO changes something when the operation is about to change. These are the four moments to look for."}
+        heads={["What is happening", "Why it matters to them", "What your team can ask"]}
+        rows={[
+          ["A new site or warehouse is opening", "People, suppliers and systems must all be ready on the same day.", "“What could still delay the opening?”"],
+          ["Orders are growing faster than the team", "Quality and delivery times come under pressure.", "“What breaks first when volume goes up?”"],
+          ["The board wants lower costs", "Savings have to come without hurting the customer.", "“Which cost is the hardest to bring down without hurting service?”"],
+          ["A supplier or system is being replaced", "Daily work cannot stop during the change.", "“What worries you most about making the switch?”"],
+        ]}
+      />
+
+      <Objections
+        title={"What do you say when a COO is too busy to talk?"}
+        intro={"“Too busy” is often the most useful thing a COO can tell you. Ask what is taking the time."}
+        who="The COO"
+        pairs={[
+          ["“We are too busy right now.”", "“What is taking up most of the time?”"],
+          ["“Our current system works.”", "“Good. Where does your team still step in by hand?”"],
+          ["“We cannot afford any disruption.”", "“Agreed. What would a safe first step look like to you?”"],
+          ["“Talk to the site manager.”", "“I will. What would you want fixed at that site first?”"],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -129,7 +170,7 @@ export default function COODatabase() {
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Operations leaders and industries we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -159,12 +200,22 @@ export default function COODatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="band"
+        title={"How do you earn ten minutes with a COO?"}
+        intro={"A COO is usually in the middle of solving something. Ask about the work, in the words they use."}
+        questions={[
+          ["“Which part of the operation needs your attention every day?”", "That is where the problem is."],
+          ["“What does an hour of delay there cost you?”", "Operations run on time, so an hour is easy to put a cost on."],
+          ["“What happens there if your order volume doubles?”", "They have probably thought about it already. Let them say it aloud."],
+        ]}
+      />
+
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling COOs?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -182,7 +233,7 @@ export default function COODatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">COO database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -212,9 +263,7 @@ export default function COODatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 COOs from your own target list first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which operation could your team help first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -114,8 +117,7 @@ export default function RealEstate() {
                 Brokers drown out builders
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Generic real estate lists are 80% brokers, portals, and
-                consultants. We filter for companies that actually develop and
+                Most ready-made real estate lists are full of brokers, portals and consultants. We filter for companies that actually develop and
                 build.
               </p>
             </div>
@@ -142,12 +144,46 @@ export default function RealEstate() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"When should you call a builder in India?"}
+        intro={"Rain and festivals set the pace of construction. A builder's needs in August are not the same as in December."}
+        heads={["When you call", "What is happening on site", "What your team can ask"]}
+        rows={[
+          ["October to December", "The rain is over. Work speeds up, and new projects are launched around the festivals.", "“Which project has to move fastest now?”"],
+          ["January to March", "Sites are at full speed, and the financial year is closing.", "“Which material or contractor is holding up a site?”"],
+          ["April to June", "Teams finish as much as they can before the rain.", "“What must be done before the monsoon starts?”"],
+          ["July to September", "Rain slows the sites. There is time to plan and to buy.", "“What do you need in place before the next launch?”"],
+        ]}
+      />
+
+      <FirstMinute
+        layout="band"
+        title={"How do you start a call with a builder?"}
+        intro={"Builders think project by project. Ask about one site, not the whole company."}
+        questions={[
+          ["“Which project has the nearest handover date?”", "A date makes the conversation real."],
+          ["“What could still delay it?”", "Material, labour, approvals or a contractor. One of these may be where you can help."],
+          ["“What does each month of delay cost you?”", "Interest, penalties and unhappy buyers. Let them make the list."],
+        ]}
+      />
+
+      <WhoDecides
+        layout="bars"
+        title={"Who decides at a real estate company?"}
+        intro={"The sales office will answer you. The decision is usually made somewhere else."}
+        cases={[
+          ["Family-run builder", "Call the promoter or the director", "Large purchases often come to the family.", "/ceo-database", "See our CEO and founder database"],
+          ["Large developer", "Call the project head and the purchase head", "The project head sets the requirement. Purchase runs the comparison.", "/procurement-head-database", "See our procurement head database"],
+          ["EPC contractor", "Call the project manager or the procurement head", "They buy against a deadline, project by project."],
+          ["Design or interior products", "Call the architect and the design head", "If your product is in the drawing, it is hard to replace."],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Builders, developers and roles we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -184,9 +220,8 @@ export default function RealEstate() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling builders?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -206,9 +241,7 @@ export default function RealEstate() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Real estate database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -238,9 +271,7 @@ export default function RealEstate() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 builders and project heads from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which builder's next project do you want to be part of?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

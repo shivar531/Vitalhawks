@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -119,6 +122,29 @@ export default function LogisticsDatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="columns"
+        title={"What do you ask a logistics head who has two minutes?"}
+        intro={"Their phone rings all day. Keep the opening short, and ask about movement."}
+        questions={[
+          ["“Which route or customer gives your team the most trouble?”", "There is always one, and they will know it at once."],
+          ["“Is it vehicles, people or paperwork?”", "Three choices make it quick to answer."],
+          ["“What happens if that customer moves to another company?”", "A delayed truck is a bad day. A lost account is a bad year."],
+        ]}
+      />
+
+      <WhoDecides
+        layout="bars"
+        title={"Who do you call in a logistics company?"}
+        intro={"A fleet owner, a warehouse head and a freight forwarder have three different problems. So they have three different buyers."}
+        cases={[
+          ["Fleet owner", "Call the owner or the fleet manager", "Fuel, tyres, drivers and downtime are on their mind every day.", "/ceo-database", "See our CEO and founder database"],
+          ["Warehousing and 3PL company", "Call the operations head", "They answer for space, people and accuracy.", "/coo-database", "See our COO database"],
+          ["Freight forwarder", "Call the managing director or the branch head", "Branches often work like separate businesses."],
+          ["Ecommerce delivery company", "Call the head of supply chain or technology", "Software decides how fast a parcel moves, so both have a say."],
+        ]}
+      />
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -152,10 +178,23 @@ export default function LogisticsDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="table"
+        title={"When does a logistics company need help the most?"}
+        intro={"In India the year builds up to the festive rush. The help has to be arranged before the trucks are full."}
+        heads={["When you call", "What the operations team is doing", "What your team can ask"]}
+        rows={[
+          ["April to June", "Planning space, vehicles and routes for the year.", "“Which route or warehouse ran out of capacity last season?”"],
+          ["July to September", "Adding people, vehicles and space before the festive rush.", "“How many extra people will you need, and by when?”"],
+          ["October to December", "Peak shipping, and then the returns.", "“What went wrong most often in the peak weeks?”"],
+          ["January to March", "Year-end dispatches, and customer contracts for the new year.", "“Which customer contracts are up for renewal?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Logistics roles and company types we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -199,9 +238,8 @@ export default function LogisticsDatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling logistics companies?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
 
           <div className="flex flex-wrap gap-4">
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
@@ -219,7 +257,7 @@ export default function LogisticsDatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Logistics database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -267,9 +305,7 @@ export default function LogisticsDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 logistics decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which logistics company should your team call before the next peak?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>

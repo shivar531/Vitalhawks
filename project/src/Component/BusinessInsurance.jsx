@@ -1,4 +1,7 @@
 import React from "react";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
+import WhoDecides from "./WhoDecides";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -11,7 +14,7 @@ const faqs = [
   },
   {
     q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. In the insurance sector especially, decision-makers are mobile-first and rarely reachable through board lines or generic inboxes.",
+    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Insurance decision-makers spend much of the day in meetings and with partners, so a direct mobile number is the best way to reach them.",
   },
   {
     q: "How fast can we get a list?",
@@ -98,23 +101,72 @@ export default function BusinessInsurance() {
         </div>
       </section>
 
-      {/* Proof - sustained delivery */}
+      <WhoDecides
+        layout="rows"
+        title={"Who decides at an insurer, and who decides at a broker?"}
+        intro={"They sell the same policies, but they buy very differently."}
+        cases={[
+          ["Insurance company", "Call the head of the function you serve", "Claims, distribution and technology are run as separate departments."],
+          ["Insurance broker", "Call the principal officer or a director", "A smaller team, so the decision is closer to the person you call.", "/ceo-database", "See our CEO and founder database"],
+          ["Corporate agency or bank partner", "Call the insurance head at the bank", "They manage the insurer relationships and the sales target."],
+          ["InsurTech company", "Call a founder or the product head", "They compare you with building it themselves."],
+        ]}
+      />
+
+      <WhenToCall
+        layout="timeline"
+        title={"When are insurers and brokers in India open to a call?"}
+        intro={"Insurance has its own seasons. Match your call to the season, and you are talking about this month's problem."}
+        heads={["When you call", "What the insurance team is busy with", "What your team can ask"]}
+        rows={[
+          ["January to March", "The tax-saving months, when many people buy policies.", "“Which product has to sell before 31 March?”"],
+          ["April to June", "New targets, and many corporate policies up for renewal.", "“Which corporate clients are you worried about losing at renewal?”"],
+          ["July to September", "The monsoon brings more motor and health claims.", "“What slows a claim down in these months?”"],
+          ["October to December", "Festive vehicle sales, and preparing for the tax-saving months.", "“What has to be ready before January?”"],
+        ]}
+      />
+
+      {/* Why us */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
+            Why insurance teams work with us
           </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-xl font-semibold text-accent mb-2">
+                Mobile-first
+              </p>
+              <p className="text-soft text-sm leading-relaxed">
+                Every contact comes with a direct mobile number, so your team can speak to the person who decides.
               </p>
             </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-xl font-semibold text-accent mb-2">
+                Verified by our team
+              </p>
+              <p className="text-soft text-sm leading-relaxed">
+                Built on our own research platform and checked by our team
+                before delivery. Not a database export.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-xl font-semibold text-accent mb-2">
+                2,000 a day
+              </p>
+              <p className="text-soft text-sm leading-relaxed">
+                Every list is researched fresh for your order, up to 2,000 contacts
+                a day. 1,000 leads arrive within a day.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-xl font-semibold text-accent mb-2">
+                100% guarantee
+              </p>
+              <p className="text-soft text-sm leading-relaxed">
+                Every wrong number is replaced free within 48 hours. In writing,
+                on every order.
+              </p>
             </div>
           </div>
         </div>
@@ -123,11 +175,9 @@ export default function BusinessInsurance() {
       {/* Who we reach */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">Insurance roles and companies we cover</h2>
           <p className="text-soft max-w-2xl mb-10">
-            It seems like every insurer, broker and InsurTech you target sits behind a switchboard. Here is who we help you reach across the insurance value chain.
+            From distribution to claims, these are the people our team finds for you at insurers, brokers and InsurTech companies.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -163,48 +213,33 @@ export default function BusinessInsurance() {
         </div>
       </section>
 
-      {/* Why us */}
+      <FirstMinute
+        layout="columns"
+        title={"What do you say to a decision-maker at an insurer?"}
+        intro={"They have heard every kind of product pitch. Ask about their growth first."}
+        questions={[
+          ["“Which product do you most want to grow this year?”", "People like to talk about what they are building."],
+          ["“What stands in the way today: leads, partners or service?”", "They choose the problem, so you do not have to guess."],
+          ["“If that is not solved in time, what happens to this year's target?”", "Their answer tells you how urgent it is."],
+        ]}
+      />
+
+      {/* Proof - sustained delivery */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Why insurance teams work with us
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <p className="text-xl font-semibold text-accent mb-2">
-                Mobile-first
-              </p>
-              <p className="text-soft text-sm leading-relaxed">
-                Direct mobile numbers, not board lines. Insurance
-                decision-makers answer their phones, not their reception desk.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling insurers?</h2>
+          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
+
+          <div className="flex flex-wrap gap-4">
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">100%</p>
+              <p className="text-xs text-mute mt-1">
+                accuracy guarantee — every wrong number replaced free
               </p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <p className="text-xl font-semibold text-accent mb-2">
-                Verified by our team
-              </p>
-              <p className="text-soft text-sm leading-relaxed">
-                Built on our own research platform and checked by our team
-                before delivery. Not a database export.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <p className="text-xl font-semibold text-accent mb-2">
-                2,000 a day
-              </p>
-              <p className="text-soft text-sm leading-relaxed">
-                Every list is researched fresh for your order, up to 2,000 contacts
-                a day. 1,000 leads arrive within a day.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <p className="text-xl font-semibold text-accent mb-2">
-                100% guarantee
-              </p>
-              <p className="text-soft text-sm leading-relaxed">
-                Every wrong number is replaced free within 48 hours. In writing,
-                on every order.
-              </p>
+            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>
@@ -213,9 +248,7 @@ export default function BusinessInsurance() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Insurance contact data: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -245,9 +278,7 @@ export default function BusinessInsurance() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 insurance decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which insurer or broker do you want to reach first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
             </p>
