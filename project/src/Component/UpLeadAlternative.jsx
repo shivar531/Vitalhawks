@@ -6,7 +6,7 @@ const data = {
   path: "/uplead-alternative",
   title: "UpLead Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you UpLead alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you UpLead alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are you paying for a subscription when what you need is one good list? UpLead is a clean, self-serve tool with real-time email verification. If you'd rather get a finished verified list, a done-for-you service may fit better.",
   fairPlay:
@@ -19,9 +19,9 @@ const data = {
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no seats" },
     { label: "Free tier", them: "Free trial to test", us: "Free sample list before you order" },
     { label: "Accuracy guarantee", them: "See UpLead's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Real-time email verification at export", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Real-time email verification at export", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant export, then your team refines it", us: "Up to 2,000 fresh contacts delivered a day" },
-    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, human-verified" },
+    { label: "Direct mobiles", them: "Self-serve lookups; mobile coverage varies", us: "Direct mobile on every contact, verified by our team" },
   ],
   tableNote:
     "UpLead details reflect the vendor's publicly reported product and plans. Check their site for current figures, as plans change.",
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "How is your data different from UpLead's?",
-      a: "UpLead verifies emails in real time as you export. Our lists are researched per brief and human-verified, focused on the right decision-makers and direct mobile numbers, and delivered ready to use.",
+      a: "UpLead verifies emails in real time as you export. Our lists are researched per brief and verified by our team, focused on the right decision-makers and direct mobile numbers, and delivered ready to use.",
     },
     {
       q: "Do I need a subscription?",

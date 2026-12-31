@@ -1,8 +1,10 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
 import CountUp from "./CountUp";
+import SixLayers from "./SixLayers";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
 import hindustan from "./photos/hindustan-trim.webp";
@@ -65,7 +67,7 @@ const STEPS = [
   },
   {
     title: "We find them and check them",
-    text: "Our team researches each person fresh for your order. A human checks every number and email before you see it.",
+    text: "Our team researches each person fresh for your order. We verify every number and email before delivery.",
   },
   {
     title: "Your team starts calling",
@@ -86,11 +88,6 @@ const DELIVERED = [
 
 const STORIES = [
   {
-    title: "A B2B founder reached CFOs and CIOs in 24 hours",
-    text: "He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.",
-    facts: [["24 hours", "to deliver the list"], ["50%", "more responses"], ["30%", "more pipeline"]],
-  },
-  {
     title: "A CFO list that paid for itself 8.4 times over",
     text: "The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.",
     facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue increase"]],
@@ -107,7 +104,7 @@ const PROTECTION = [
 const HOME_FAQS = [
   {
     q: "What does VitalHawks provide?",
-    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, human-verified.",
+    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, verified by our team.",
   },
   {
     q: "Which markets do you cover?",
@@ -174,13 +171,14 @@ export default function Home() {
       {/* Top of the page */}
       <section className="on-plum bg-plum">
         <div className="wrap pt-32 sm:pt-36 pb-48 sm:pb-56">
+          <div><SixLayerTag /></div>
           <h1 className="max-w-[23ch] text-[2.6rem] sm:text-6xl lg:text-[5rem] !leading-[1.02]">
             What if your team only had to make the call?
           </h1>
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
             <p className="max-w-[34em] text-lg sm:text-xl leading-relaxed text-soft">
               Tell us who you sell to. We find those decision-makers and send you
-              their direct mobile numbers and work emails, each one checked by a person.
+              their direct mobile numbers and work emails, each one verified by our team.
             </p>
             <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
               <CallLink>Book a 15-minute call</CallLink>
@@ -262,6 +260,8 @@ export default function Home() {
         </div>
       </section>
 
+      <SixLayers section="on-plum bg-plum text-ink" wrap="wrap py-20 sm:py-28" />
+
       {/* Delivered */}
       <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-[2fr_3fr] lg:gap-20">
         <div>
@@ -328,9 +328,12 @@ export default function Home() {
       </section>
 
       {/* Stories */}
-      <section className="wrap py-20 sm:py-28">
-        <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
-        <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-16">
+      <section className="wrap py-20 sm:py-28 grid gap-12 md:grid-cols-2 md:gap-16">
+        <div>
+          <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
+          <Link to="/testimonials" className="btn-quiet mt-8">Read what clients say</Link>
+        </div>
+        <div className="grid gap-14">
           {STORIES.map((s) => (
             <article key={s.title} className="flex flex-col">
               <h3 className="text-2xl leading-snug">{s.title}</h3>
@@ -346,7 +349,6 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <Link to="/testimonials" className="btn-quiet mt-10">Read what clients say</Link>
       </section>
 
       {/* Data protection */}

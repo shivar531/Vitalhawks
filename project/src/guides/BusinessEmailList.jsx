@@ -58,7 +58,7 @@ export default function BusinessEmailList() {
       ]}
       faqs={[
         { q: "Can I buy emails without mobile numbers?", a: "Yes, tell us if you only need emails. The standard price includes both." },
-        { q: "Are the emails checked?", a: "Yes. A person checks each work email before delivery. People do change jobs, so use the list soon after you get it." },
+        { q: "Are the emails checked?", a: "Yes. Our team verifies each work email before delivery. People do change jobs, so use the list soon after you get it." },
         { q: "Does the free replacement cover emails?", a: "The free replacement on paid plans covers wrong mobile numbers. If you see a pattern of emails failing, tell us and we'll look into it." },
         PRICE_FAQ,
         SPEED_FAQ,

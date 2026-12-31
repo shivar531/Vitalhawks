@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -22,7 +23,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
+    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -53,6 +54,7 @@ export default function CMODatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           CMO & Marketing Head Contacts
         </p>
@@ -66,7 +68,7 @@ export default function CMODatabase() {
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Is your outreach to marketing leaders disappearing without a reply? Direct mobile numbers and verified work emails of CMOs, marketing directors, and marketing heads across the companies you target — filtered by industry, company size, and geography. Human-verified, with up to 2,000 fresh contacts delivered a day.
+          Is your outreach to marketing leaders disappearing without a reply? Direct mobile numbers and verified work emails of CMOs, marketing directors, and marketing heads across the companies you target — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
@@ -75,7 +77,7 @@ export default function CMODatabase() {
             VitalHawks builds custom lists of CMOs, marketing heads, VPs of Marketing and growth and brand leaders, led by their direct
             mobile numbers with work emails alongside, for sales teams selling
             into India, the US, UK and UAE. Every mobile number and work email is
-            human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
+            verified by our team and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
             against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
             leads built to your brief for free first.
           </p>
@@ -172,36 +174,18 @@ export default function CMODatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            Built for scale
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of CMOs or sustained delivery across an entire industry, the process is the same.
-          </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
               <p className="text-xs text-mute mt-1">accuracy guarantee — wrong numbers replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>

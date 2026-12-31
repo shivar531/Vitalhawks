@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 
@@ -85,6 +86,7 @@ export default function AlternativeLayout({ data }) {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           {data.competitor} Alternative
         </p>
@@ -93,7 +95,7 @@ export default function AlternativeLayout({ data }) {
           {data.competitor} alternative
           <br />
           <span className="">
-            with human-verified direct mobiles
+            with verified direct mobiles
           </span>
         </h1>
 
@@ -119,7 +121,7 @@ export default function AlternativeLayout({ data }) {
           </h2>
           <p className="text-soft text-lg leading-relaxed">
             {data.shortAnswer ||
-              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and human-verifies every contact, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
+              `If you use ${data.competitor} mainly to build prospect lists, VitalHawks is a done-for-you alternative: you send a brief (job titles, industry, company size, location), our team researches and verifies every contact, and you get a finished list built around the direct mobile numbers of the decision-makers, with work emails alongside. Wrong mobile numbers are replaced free, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no seats or credits, and you can test 10 free verified leads from your own segment first.`}
           </p>
         </div>
       </section>
@@ -157,7 +159,7 @@ export default function AlternativeLayout({ data }) {
             <p className="text-soft leading-relaxed mb-4">
               With VitalHawks there are no seats or credits: $0.40 per verified
               lead (down to $0.36 on 10,000 leads), with the direct mobile number and work email
-              included and human-verified.
+              included and verified by our team.
             </p>
             <p className="text-xs text-mute leading-relaxed">
               Checked on {data.competitor}'s own{" "}
@@ -209,7 +211,7 @@ export default function AlternativeLayout({ data }) {
               </p>
               <ul className="text-soft text-sm leading-relaxed space-y-3">
                 <li className="tick">You brief us once — roles, industry, geography</li>
-                <li className="tick">Our team builds and human-verifies the list</li>
+                <li className="tick">Our team builds and verifies the list</li>
                 <li className="tick">You pay per verified contact, not per subscription</li>
                 <li className="tick">Direct mobile numbers first, work emails alongside</li>
                 <li className="tick">Wrong mobile numbers replaced free; US mobiles checked against the Do Not Call list</li>
@@ -381,32 +383,18 @@ export default function AlternativeLayout({ data }) {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            What we can do
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            Proof it holds up at scale: a leading marketplace needed verified contacts
-            delivered continuously, at volume, without their team stopping to
-            clean data. We delivered 500–600 human-verified contacts every
-            working day for three consecutive weeks — no drop in accuracy from
-            day one to day twenty-one.
-          </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
               <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">No</p>

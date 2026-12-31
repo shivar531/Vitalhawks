@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import emailjs from "@emailjs/browser";
 import useSeo from "../utils/useSeo";
@@ -33,7 +34,7 @@ const PRICES = [
 
 const INCLUDED = [
   "Direct mobile and work email of each decision-maker",
-  "Human-verified and researched fresh for your order",
+  "Researched fresh for your order and verified by our team",
   "Every wrong number replaced free within 48 hours on paid plans",
   "Up to 2,000 contacts delivered a day",
   "A CRM-ready CSV your team can upload and start calling",
@@ -154,6 +155,7 @@ export default function BusinessInsuranceLeads() {
       {/* Hero with the list builder */}
       <section className="on-plum bg-plum">
         <div className={`${WRAP} pt-28 sm:pt-36 pb-14`}>
+          <div><SixLayerTag /></div>
           <p className="text-sm text-accent mb-4">Business insurance leads in India</p>
           <h1 className="text-4xl sm:text-5xl max-w-5xl">
             Who actually signs off on business insurance at the companies you want to sell to?

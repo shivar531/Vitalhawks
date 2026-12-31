@@ -87,7 +87,7 @@ export default function Testimonials() {
   useSeo({
     title: "Clients & Testimonials | VitalHawks",
     description:
-      "The B2B teams that use VitalHawks and what they say about the data: human-verified direct mobiles and work emails, built to their exact target.",
+      "The B2B teams that use VitalHawks and what they say about the data: verified direct mobiles and work emails, built to their exact target.",
     path: "/testimonials",
   });
 
@@ -115,7 +115,7 @@ export default function Testimonials() {
         </p>
 
         <p className="mt-4 text-soft max-w-2xl mx-auto text-base leading-relaxed">
-          Our clients buy custom, human-verified B2B lead lists with a direct
+          Our clients buy custom, verified B2B lead lists with a direct
           mobile number and work email for each decision-maker, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Most start with 10 free leads to check
           the data for themselves.
         </p>
@@ -264,7 +264,7 @@ export default function Testimonials() {
 
             <div className="rounded-2xl border border-line bg-surface p-6">
               <p className="text-xl font-semibold text-accent mb-2">
-                Human-verified
+                Verified by our team
               </p>
               <p className="text-soft text-sm leading-relaxed">
                 Built on our own research platform and checked by our team

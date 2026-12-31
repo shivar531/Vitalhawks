@@ -28,7 +28,7 @@ export default function DenaveAlternative() {
             rows: [
               ["What they do", "Data, telesales, field sales, marketing, training, retail services", "Contact lists first. Lead generation and creatives if you ask"],
               ["Database", "Its India page states 10 million+ companies and 33 million+ contacts", "Researched for each order, up to 2,000 contacts a day"],
-              ["How it's checked", "States bots, desk research, calls and human checks", "A person checks every number and email"],
+              ["How it's checked", "States bots, desk research, calls and human checks", "Our team verifies every number and email"],
               ["Accuracy stated", "90% on its India data page, 85% on its sales intelligence page", "100% guarantee: wrong mobiles replaced free on paid plans"],
               ["Price", "Not published. The enquiry form's lowest budget band is ₹1 to 2 lakh", "₹29,000 for 1,000 India leads"],
               ["To start", "Fill in an enquiry form", "Book a 15-minute call or ask for 10 free leads"],
