@@ -90,11 +90,10 @@ const serviceSchema = {
 };
 
 const included = [
-  ["Direct mobile number", "The CFO's own mobile, not a desk line or switchboard"],
-  ["Name and exact title", "CFO, Finance Director, VP Finance or Finance Head, as you asked for"],
-  ["Company", "Name, industry, size and city"],
-  ["LinkedIn profile", "So your team can see who they are calling"],
-  ["Work email", "Comes with every contact, for the follow-up after your call"],
+  ["Contact details", "The CFO's direct mobile number and work email address."],
+  ["Name and job title", "The person's full name and exact job title, such as CFO, Finance Director or Finance Head."],
+  ["Company", "The company's name, industry, size and city."],
+  ["LinkedIn profile", "A link to the person's LinkedIn profile."],
 ];
 
 const prices = [

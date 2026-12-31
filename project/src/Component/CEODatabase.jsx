@@ -90,11 +90,10 @@ const serviceSchema = {
 };
 
 const included = [
-  ["Direct mobile number", "Their own mobile, not the office line or an assistant"],
-  ["Name and exact title", "CEO, founder, co-founder, managing director or promoter"],
-  ["Company", "Name, industry, size and city"],
-  ["LinkedIn profile", "So your team can see who they are calling"],
-  ["Work email", "Comes with every contact, for the follow-up after your call"],
+  ["Contact details", "The CEO or founder's direct mobile number and work email address."],
+  ["Name and job title", "The person's full name and exact job title, such as CEO, Founder or Managing Director."],
+  ["Company", "The company's name, industry, size and city."],
+  ["LinkedIn profile", "A link to the person's LinkedIn profile."],
 ];
 
 const prices = [
@@ -161,7 +160,7 @@ export default function CEODatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What contact details you get
+              What you get with each contact
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">
