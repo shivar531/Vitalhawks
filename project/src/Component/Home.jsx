@@ -24,23 +24,38 @@ import adwebtech from "./photos/adwebtechlogo.webp";
 
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
-const LOGOS = [
-  { name: "Hindustan Times", img: hindustan },
-  { name: "Jio", img: jio, tall: true },
-  { name: "Moneyview", img: moneyview },
-  { name: "Anton Paar", img: anton },
-  { name: "Redington", img: redington },
-  { name: "Gallabox", img: gallabox },
-  { name: "Cordiso", img: cordiso },
-  { name: "Pre6", img: pre6 },
-  { name: "Prokraya", img: prokraya },
-  { name: "CloudCache Consulting", img: cloudcache, tall: true },
-  { name: "Finfinity", img: finfinity },
-  { name: "Dronacharya College", img: dronacharya },
-  { name: "Return of Idea", img: returnofidea, tall: true },
-  { name: "Trident Techlabs", img: trident, tall: true },
-  { name: "AuthBridge", img: authbridge },
-  { name: "AdwebTech", img: adwebtech, tall: true },
+// Two rows of eight on a computer, four rows of four on a tablet, pairs on a phone.
+// Narrow logos are spread out and both rows are about equally wide, so the rows fill
+// edge to edge. Adding a client? Keep each group at four, or rebalance the rows.
+const LOGO_ROWS = [
+  [
+    [
+      { name: "Hindustan Times", img: hindustan },
+      { name: "Jio", img: jio, tall: true },
+      { name: "Moneyview", img: moneyview },
+      { name: "Finfinity", img: finfinity },
+    ],
+    [
+      { name: "Redington", img: redington },
+      { name: "Anton Paar", img: anton },
+      { name: "Gallabox", img: gallabox },
+      { name: "Cordiso", img: cordiso },
+    ],
+  ],
+  [
+    [
+      { name: "Pre6", img: pre6 },
+      { name: "Trident Techlabs", img: trident, tall: true },
+      { name: "CloudCache Consulting", img: cloudcache, tall: true },
+      { name: "Prokraya", img: prokraya },
+    ],
+    [
+      { name: "AuthBridge", img: authbridge },
+      { name: "Return of Idea", img: returnofidea, tall: true },
+      { name: "Dronacharya College", img: dronacharya },
+      { name: "AdwebTech", img: adwebtech, tall: true },
+    ],
+  ],
 ];
 
 const STEPS = [
@@ -184,17 +199,21 @@ export default function Home() {
         <p className="text-soft">
           350+ sales and marketing teams have used our lists, including
         </p>
-        <ul className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-6 sm:gap-x-10 lg:gap-x-12">
-          {LOGOS.map((l) => (
-            <li key={l.name} className="flex h-14 items-center">
-              {l.img ? (
-                <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-[8.5rem] w-auto object-contain mix-blend-multiply`} />
-              ) : (
-                <span className="text-lg font-semibold leading-tight text-ink">{l.name}</span>
-              )}
-            </li>
+        <div role="list" className="mt-8 space-y-6 lg:space-y-8">
+          {LOGO_ROWS.map((row, i) => (
+            <div key={i} role="presentation" className="space-y-6 lg:space-y-0 lg:flex lg:items-center lg:justify-between">
+              {row.map((group, k) => (
+                <div key={k} role="presentation" className="grid grid-cols-2 justify-items-center gap-y-6 sm:flex sm:items-center sm:justify-between lg:contents">
+                  {group.map((l) => (
+                    <div key={l.name} role="listitem" className="flex h-14 items-center">
+                      <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-[8.5rem] lg:max-w-[7rem] xl:max-w-[8.5rem] w-auto object-contain mix-blend-multiply`} />
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
       {/* The problem */}

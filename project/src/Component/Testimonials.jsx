@@ -2,12 +2,12 @@ import React from "react";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 
-import logoFinfinity from "./photos/Finfinitylogo.webp";
-import logoDronacharya from "./photos/Dronacharyalogo.webp";
+import logoFinfinity from "./photos/finfinity-trim.webp";
+import logoDronacharya from "./photos/dronacharya-trim.webp";
 import logoRedington from "./photos/redingtonlogo.webp";
 import logoHindustan from "./photos/hindustan-trim.webp";
 import anton from "./photos/anton-clean.webp";
-import returnofidea from "./photos/returnofidea.webp";
+import returnofidea from "./photos/returnofidea-trim.webp";
 import jiffy from "./photos/jiffy.webp";
 import logoJio from "./photos/jiologo.webp";
 import logoMoneyview from "./photos/moneyviewlogo.webp";
@@ -141,11 +141,12 @@ export default function Testimonials() {
             and education: 7+ industries, all backed by our 100% accuracy guarantee.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+          {/* Tiles grow to fill the last row, so no empty space is left at any count. */}
+          <div className="flex flex-wrap gap-4">
             {clientLogos.map((c) => (
               <div
                 key={c.name}
-                className="flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white border border-line opacity-80 hover:opacity-100 transition duration-300"
+                className="grow basis-[45%] sm:basis-[30%] lg:basis-[15%] min-w-0 flex items-center justify-center h-20 rounded-xl px-4 py-3 bg-white border border-line opacity-80 hover:opacity-100 transition duration-300"
               >
                 {c.img ? (
                   <img
