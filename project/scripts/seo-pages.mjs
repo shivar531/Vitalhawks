@@ -227,10 +227,10 @@ export const pages = [
   },
   {
     path: '/cio-database',
-    lastmod: '2026-12-12',
-    title: 'CIO Database, Direct Mobiles of CIOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CIO Database India: IT Head Mobile Numbers | VitalHawks',
     description:
-      'Verified CIO, CTO and technology head contacts — direct mobile numbers and work emails. Over 80,000 CTO and CIO contacts delivered in the last 12 months.',
+      'CIO contact list for India: direct mobile numbers of CIOs, CTOs, CISOs and IT heads, verified by our team. US, UK and UAE too. From ₹24, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
