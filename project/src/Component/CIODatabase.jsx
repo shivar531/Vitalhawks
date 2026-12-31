@@ -202,6 +202,9 @@ export default function CIODatabase() {
           <p className="text-soft max-w-3xl text-lg leading-relaxed">
             They sign the contract, and your team waits for the next renewal. How many deals like that can your sales target take this year?
           </p>
+          <p className="mt-5 text-ink font-medium max-w-3xl text-lg leading-relaxed">
+            We help you reach the CIO before your competitor does. Our team provides buying-intent leads, so you know which companies to call first.
+          </p>
         </div>
       </section>
 
