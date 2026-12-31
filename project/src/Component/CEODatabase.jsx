@@ -90,11 +90,10 @@ const serviceSchema = {
 };
 
 const included = [
-  ["Direct mobile number", "Their own mobile, not the office line or an assistant"],
-  ["Name and exact title", "CEO, founder, co-founder, managing director or promoter"],
-  ["Company", "Name, industry, size and city"],
-  ["LinkedIn profile", "So your team can see who they are calling"],
-  ["Work email", "Comes with every contact, for the follow-up after your call"],
+  ["Contact details", "CEO and founder direct business contact: mobile number and work email address."],
+  ["Name and designation", "Full name and current designation, such as CEO, Founder or Managing Director."],
+  ["Company details", "Company name, industry, employee size and city."],
+  ["LinkedIn profile", "Link to the decision-maker's LinkedIn profile."],
 ];
 
 const prices = [
@@ -161,7 +160,7 @@ export default function CEODatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What contact details you get
+              CEO contact list: what is included
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">
@@ -178,7 +177,7 @@ export default function CEODatabase() {
           </div>
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What a CEO mobile number costs
+              CEO contact pricing
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">

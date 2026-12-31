@@ -90,11 +90,10 @@ const serviceSchema = {
 };
 
 const included = [
-  ["Direct mobile number", "The CFO's own mobile, not a desk line or switchboard"],
-  ["Name and exact title", "CFO, Finance Director, VP Finance or Finance Head, as you asked for"],
-  ["Company", "Name, industry, size and city"],
-  ["LinkedIn profile", "So your team can see who they are calling"],
-  ["Work email", "Comes with every contact, for the follow-up after your call"],
+  ["Contact details", "CFO direct business contact: mobile number and work email address."],
+  ["Name and designation", "Full name and current designation, such as CFO, Finance Director or Finance Head."],
+  ["Company details", "Company name, industry, employee size and city."],
+  ["LinkedIn profile", "Link to the decision-maker's LinkedIn profile."],
 ];
 
 const prices = [
@@ -154,7 +153,7 @@ export default function CFODatabase() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What is in your CFO contact list
+              CFO contact list: what is included
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">
@@ -171,7 +170,7 @@ export default function CFODatabase() {
           </div>
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
-              What a CFO mobile number costs
+              CFO contact pricing
             </h2>
             <div className="rounded-2xl border border-line overflow-hidden">
               <table className="w-full text-left text-sm">
@@ -205,35 +204,38 @@ export default function CFODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Why is a CFO so hard to get on the phone?
+            Is your team depending on cold email alone?
           </h2>
-          <p className="text-soft max-w-2xl mb-10">
-            It seems like every CFO you want sits behind an EA, a filter and a switchboard. Most lists hand you the switchboard.
+          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
+            Sending emails feels productive, and it is easy to believe that CFOs will respond. But CFOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
+          </p>
+          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
+            The best salespeople use every channel: email, cold calls and LinkedIn.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h3 className="font-semibold mb-2 text-accent">
-                Gatekept by design
+                Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                An EA protects the CFO's calendar, and the board line gets you a receptionist. Their own mobile is the number that reaches them.
+                Introduce your company and share the details in writing.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h3 className="font-semibold mb-2 text-accent">
-                Wrong person, wrong title
+                Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                CFO, Finance Head, VP Finance, Controller: the titles vary by company. Generic databases mix them up, and your team pitches the wrong person.
+                Speak to the CFO on their direct mobile number and understand their priorities.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
               <h3 className="font-semibold mb-2 text-accent">
-                They move often
+                LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Finance leaders change jobs. An old list has your team calling people who left, so we check that each CFO is still in the role before delivery.
+                Send a connection request, so the CFO knows your name and your company.
               </p>
             </div>
           </div>
