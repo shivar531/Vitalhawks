@@ -1,6 +1,7 @@
 import React from "react";
 import SixLayerTag from "./SixLayerTag";
 import SixLayers from "./SixLayers";
+import RegularDelivery from "./RegularDelivery";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -233,6 +234,8 @@ export default function CIODatabase() {
           </div>
         </div>
       </section>
+
+      <RegularDelivery who="CIOs and IT heads" />
 
       <SixLayers section="relative z-10 border-t border-line bg-surface" />
 
