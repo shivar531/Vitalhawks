@@ -124,6 +124,10 @@ export default function CFODatabase() {
           CFO database for India, with direct mobile numbers
         </h1>
 
+        <p className="mt-6 text-soft max-w-2xl mx-auto text-xl leading-relaxed">
+          Everyone emails the CFO. Be the one who calls.
+        </p>
+
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
@@ -206,7 +210,7 @@ export default function CFODatabase() {
             Sending emails feels productive, and it is easy to believe that CFOs will respond. But CFOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
           </p>
           <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use every channel: email, cold calls and LinkedIn.
+            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -215,7 +219,7 @@ export default function CFODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Introduce your company and share the details in writing.
+                Put the business case in writing, with numbers the CFO can check.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -223,7 +227,7 @@ export default function CFODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Speak to the CFO on their direct mobile number and understand their priorities.
+                Call the CFO on their direct mobile number and hear what matters to them this quarter.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -231,7 +235,7 @@ export default function CFODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Send a connection request, so the CFO knows your name and your company.
+                Let the CFO see your name and your company before your call.
               </p>
             </div>
           </div>
@@ -242,7 +246,7 @@ export default function CFODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
+            The people who approve the budget
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -326,10 +330,10 @@ export default function CFODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to call 10 CFOs from your own target list first?
+              Call 10 CFOs before you pay us a rupee.
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us who you sell to. We send 10 CFO mobile numbers for free, so your team can call them and judge for themselves before you pay anything.
+              Tell us which companies or which industry you sell to. We will send you 10 CFO mobile numbers, free. Call them yourself, then decide.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
