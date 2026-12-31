@@ -13,24 +13,16 @@ const faqs = [
     a: "Founders and directors, branch and agency heads, sales and distribution heads, underwriting and claims leaders, operations heads, and channel partners — across insurers, brokers, agencies, InsurTech platforms, and TPAs. You define the roles and geography; we build the list around them.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Insurance decision-makers spend much of the day in meetings and with partners, so a direct mobile number is the best way to reach them.",
+    q: "Can I get brokers and insurers as separate lists?",
+    a: "Yes, and we recommend it. A broker's director and an insurer's department head need different calls.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "I sell insurance to companies. Is this the right page?",
+    a: "No. For that you need the CFO, HR head or founder of the companies you want to insure. See our business insurance leads page.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Can you handle sustained, high-volume delivery?",
-    a: "Yes. We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Our team verifies every contact on 6 layers before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I order new insurance contacts every month?",
+    a: "Yes. We can deliver every week, every 2 weeks or every month, and we check each delivery against the earlier ones so no contact is repeated.",
   },
 ];
 
@@ -65,30 +57,18 @@ export default function BusinessInsurance() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          B2B contact data for
-          <br />
-          <span className="">
-            insurance sales teams in India, the US, UK & UAE.
-          </span>
-        </h1>
+            Insurance industry contact data: insurers and brokers in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of the insurance contacts you bought last year still reach the person who buys? Direct mobile numbers and verified work emails of decision-makers at
-          insurers, brokers, agencies, and InsurTech firms. Built to your ICP,
-          verified by our team, up to 2,000 fresh contacts delivered a day.
-        </p>
+            Selling to insurers is slow when you begin with the wrong department.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of insurance decision-makers (heads of sales, distribution, partnerships, underwriting and claims, and founders) at insurers, brokers, insurtechs and MGAs, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              VitalHawks gives you the direct mobile numbers and work emails of distribution, partnership, claims, underwriting and technology heads at insurers, brokers and InsurTech companies. Choose life, health, motor or general insurance. India contacts are ₹29, international ones ₹36, and 10 are free.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -224,27 +204,6 @@ export default function BusinessInsurance() {
         ]}
       />
 
-      {/* Proof - sustained delivery */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling insurers?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -271,6 +230,10 @@ export default function BusinessInsurance() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -280,8 +243,8 @@ export default function BusinessInsurance() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which insurer or broker do you want to reach first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us which insurance team you help. We will find 10 people who lead one, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

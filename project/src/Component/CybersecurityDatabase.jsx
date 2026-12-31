@@ -17,20 +17,16 @@ const faqs = [
     a: "Yes. If you sell to cybersecurity companies, we build lists of decision-makers at security vendors, MSSPs and product firms. If you sell security products, we build lists of CISOs and security-buying leaders across enterprises, BFSI, IT and regulated industries. Same process, different brief.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Security leaders are among the most gatekept and cold-outreach-wary buyers in B2B — a verified direct line is how you actually reach them.",
+    q: "Can I get CISOs of banks and finance companies only?",
+    a: "Yes. Choose the industry and company size, and we look for the CISO or the person who carries that responsibility.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "How do you find security heads who keep a low profile?",
+    a: "Our team researches each company for your order and verifies the person's job title, company and number before delivery. If we cannot verify someone, we do not send them.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get resellers and channel partners?",
+    a: "Yes. Ask for security resellers, system integrators or managed security companies, and we list the person who handles partnerships.",
   },
 ];
 
@@ -63,28 +59,18 @@ export default function CybersecurityDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Cybersecurity database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
-        </h1>
+            Cybersecurity database: CISOs and security companies in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, verified by our team, up to 2,000 fresh contacts delivered a day.
-        </p>
+            You cannot trick a security leader into a conversation. You can earn one with an honest call.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of decision-makers at cybersecurity companies (founders, CEOs, heads of sales, partnerships and product), led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              We provide two kinds of security contacts: CISOs and IT security heads inside companies, and founders and sales heads at security vendors. Tell our team which one you sell to. Mobile number and email come together, at ₹29 in India and ₹36 abroad, with 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -199,25 +185,6 @@ export default function CybersecurityDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling security leaders?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -244,6 +211,10 @@ export default function CybersecurityDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -253,8 +224,8 @@ export default function CybersecurityDatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which security leader would you call today?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us who you want: security buyers or security companies. We will find 10, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

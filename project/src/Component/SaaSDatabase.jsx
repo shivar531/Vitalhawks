@@ -8,14 +8,6 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "How much does a SaaS contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits to manage: you pay for the list built to your criteria and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. We build 10 verified leads to your exact SaaS criteria for free. Run them through your own email verifier, check a few on LinkedIn, and decide for yourself before you pay anything.",
-  },
-  {
     q: "Which SaaS roles can you reach?",
     a: "Founders and co-founders, CEOs, VPs and Heads of Sales, VPs and Heads of Marketing, Heads of Growth and Demand Gen, CTOs and VP Engineering, product and RevOps leaders. SaaS buying rarely sits with one person — you tell us the seniority and function, and we build to it.",
   },
@@ -24,20 +16,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — funding stage, headcount, revenue band, SaaS category (vertical, horizontal, fintech, martech, devtools, HR tech) and geography. We can deliver Series A fintech-SaaS founders in San Francisco, or marketing heads at 200+ employee SaaS firms nationwide, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. SaaS inboxes are the most saturated in B2B — a direct line is often the only way to actually start a conversation.",
+    q: "Can I get SaaS companies that raised funding?",
+    a: "Tell us the funding stage you sell to, and our team will confirm how many companies match before you order.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can I choose one category, such as HR software or fintech?",
+    a: "Yes. Name the category and we keep the list to companies that sell that kind of software.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Should I call the founder or the team lead?",
+    a: "In a company of under 50 people, call a founder. In a larger one, call the head of the team that will use your product.",
   },
 ];
 
@@ -74,22 +62,18 @@ export default function SaaSDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          SaaS company database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE.
-          </span>
-        </h1>
+            SaaS companies database: founders and growth heads in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and verified by our team, up to 2,000 contacts delivered a day.
-        </p>
+            SaaS teams try new tools quickly and drop them just as quickly. The first conversation decides which one you are.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-line bg-tint p-5">
           <p className="text-sm text-accent mb-2">Short answer</p>
           <p className="text-soft leading-relaxed">
-            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
-          </p>
+              A VitalHawks SaaS list gives you founders, heads of growth, sales heads, product heads and CTOs at software companies, with their mobile numbers and work emails. Tell us the category, size and country. Each contact is ₹29 in India or ₹36 abroad, and 10 are yours to test free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -174,25 +158,6 @@ export default function SaaSDatabase() {
         ]}
       />
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling SaaS companies?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -241,6 +206,10 @@ export default function SaaSDatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -265,8 +234,8 @@ export default function SaaSDatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which SaaS founder do you want to speak to?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Describe your best SaaS customer. We will find 10 more like them, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

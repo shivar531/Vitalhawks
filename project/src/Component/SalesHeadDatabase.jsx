@@ -9,14 +9,6 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "How much does a sales head contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no credits and no annual contract: you pay per verified lead and keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Send us your ICP and we build 10 verified sales-leader leads to it for free. Run them through your own email verifier, check a few on LinkedIn, and decide for yourself.",
-  },
-  {
     q: "Which sales roles can you reach?",
     a: "Sales heads, VPs of Sales, CROs, national and regional sales managers, sales and business-development directors, and founders who own the sales number. You define the seniority; we build to it.",
   },
@@ -25,20 +17,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — industry, company size, revenue band, and geography. We can deliver sales heads at 200+ employee IT firms in Dallas, or BD heads at manufacturers in Michigan, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Sales leaders screen cold email ruthlessly — a direct mobile is usually the only channel that gets through.",
+    q: "Can you find companies that are hiring salespeople?",
+    a: "Tell us the growth signals that matter to you, and our team will discuss what can be included for your market. Sales hiring is a good sign that a sales head has a target to meet.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "Who should I call in a company with several sales heads?",
+    a: "Call the one who owns the region or product you can help with. We can give you the national head and the regional heads as separate contacts.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every list comes with a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Is a sales head the right buyer for a CRM?",
+    a: "Usually with someone else. The sales head wants the result, and the sales operations or IT person checks how it will work.",
   },
 ];
 
@@ -82,22 +70,18 @@ export default function SalesHeadDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Sales head database for Indian, US, UK & UAE teams,
-          <br />
-          <span className="">
-            built to your ICP.
-          </span>
-        </h1>
+            Sales head database for India, the US, UK and UAE, with direct mobile numbers
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          What does a sales leader do with a generic cold email? The same thing your team does with one. Direct mobile numbers and verified work emails of sales heads, VPs of Sales, and CROs across the companies you target — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
-        </p>
+            Sales heads respect a good call because they ask their own team to make them every day.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm text-accent mb-2">Short answer</p>
           <p className="text-ink text-sm sm:text-base leading-relaxed">
-            VitalHawks builds custom lists of sales heads, VPs of Sales and CROs, led by their direct mobile numbers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is verified by our team, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Get 10 free verified leads built to your ICP first and judge them yourself.
-          </p>
+              This is a list of sales directors, VPs of Sales, CROs and business heads, made for companies that sell to sales teams. Each contact has a direct mobile number and a work email. The price is ₹29 in India and ₹36 abroad, with no subscription. Your first 10 contacts are free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -227,25 +211,6 @@ export default function SalesHeadDatabase() {
         ]}
       />
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling sales heads?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — wrong mobiles replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -265,6 +230,10 @@ export default function SalesHeadDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -293,8 +262,8 @@ export default function SalesHeadDatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which sales head would you call before this quarter ends?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us which sales teams you help. Call 10 of their leaders this week, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

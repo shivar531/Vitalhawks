@@ -20,28 +20,16 @@ const faqs = [
     a: "IT services and consulting firms, managed service providers (MSPs), system integrators and value-added resellers, cloud and infrastructure services firms, and technology staffing companies - from the big names to the mid-sized firms most tools overlook.",
   },
   {
-    q: "How much does an IT company list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits - you pay once and keep the file.",
+    q: "Can I get IT companies by the technology they work on?",
+    a: "Tell us the technology, such as SAP, Salesforce or cloud. We look for companies that offer it as a service and check them before delivery.",
   },
   {
-    q: "Can I test the data before paying?",
-    a: "Yes. We build 10 verified leads to your exact criteria for free. Call a few of the mobile numbers, run the emails through your own verifier and judge for yourself before you pay anything.",
+    q: "What is the difference between this and the CIO list?",
+    a: "This list is for companies whose business is IT. The CIO list is for the IT head inside any kind of company, such as a bank or a factory.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are full every morning.",
-  },
-  {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
-  },
-  {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get small IT firms with under 50 people?",
+    a: "Yes. Give us any employee range. In small firms the founder is usually the right person to call.",
   },
 ];
 
@@ -85,29 +73,20 @@ export default function ITCompanies() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          IT services company database
-          <br />
-          <span className="">
-            for Indian, US, UK & UAE sales teams.
-          </span>
-        </h1>
+            IT companies database: founders, CTOs and delivery heads in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many CTOs and delivery heads did your team actually reach last
-          month, and how many emails went unread?
-        </p>
+            IT companies get pitched by everyone who has a website. They still pick up for someone who understands their business.
+          </p>
 
         <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-line bg-surface p-5 sm:p-6 text-left">
           <p className="text-sm text-accent mb-2">
             Short answer
           </p>
           <p className="text-soft text-base sm:text-lg leading-relaxed">
-            VitalHawks builds custom lists of decision-makers at IT services
-            firms, MSPs, system integrators and IT consultancies in India, the US, UK
-            and UAE, led by their direct mobile numbers with verified work
-            emails alongside. Every contact is verified by our team, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
-            judge them yourself.
-          </p>
+              We make lists of IT services firms, system integrators, managed service providers and consultancies, with the founder, CTO, delivery head or sales head you want to speak to. Mobile number and email are included. ₹29 a contact in India, ₹36 outside India, 10 free first.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
@@ -247,27 +226,6 @@ export default function ITCompanies() {
         ]}
       />
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling IT companies?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -294,6 +252,10 @@ export default function ITCompanies() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -321,8 +283,8 @@ export default function ITCompanies() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which IT company is your next customer?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us what kind of IT company buys from you. We will find 10, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

@@ -8,14 +8,6 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "How much does a healthcare contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You pay per verified contact and keep the file — no seats, credits or annual contract.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. We build 10 verified leads to your exact healthcare criteria for free. Run them through your own email verifier and check them on LinkedIn before you spend anything.",
-  },
-  {
     q: "Which healthcare roles can you reach?",
     a: "Hospital directors and medical superintendents, CIOs and IT heads, procurement and materials heads, administration and operations heads, lab and diagnostics directors, and founders or promoters. We build to the roles you name — including administrators who rarely sit in generic databases.",
   },
@@ -24,20 +16,16 @@ const faqs = [
     a: "Multi-speciality and super-speciality hospitals, diagnostics and pathology chains, imaging centres, clinic networks, day-care and speciality centres, and healthcare technology platforms — in major cities and smaller markets alike.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Hospital administrators and IT heads move around the hospital all day, so a mobile number is the best way to reach them.",
+    q: "Can I choose hospitals by number of beds?",
+    a: "Tell us the size you want. We match hospitals by number of employees, and our team will let you know if bed count is available for your list.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can I get diagnostics labs without hospitals?",
+    a: "Yes. Labs, clinics, single hospitals and hospital chains can each be ordered on their own.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Do you provide patient or doctor data?",
+    a: "No. We only provide business contacts of the people who run and buy for healthcare companies.",
   },
 ];
 
@@ -71,30 +59,20 @@ export default function Healthcare() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Healthcare contact
-          <br />
-          <span className="">
-            database for India, US, UK & UAE.
-          </span>
-        </h1>
+            Hospital and healthcare database for India, the US, UK and UAE, with mobile numbers
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of the hospital numbers on your list belong to the person who approves the purchase? Direct mobile numbers and verified work emails of hospital
-          directors, CIOs, procurement and administration heads across
-          hospitals, diagnostics chains, and clinic networks. Researched fresh, verified by our team,
-          up to 2,000 contacts delivered a day.
-        </p>
+            A hospital has many departments, but only a few people can say yes to a new supplier.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint px-5 py-4 text-left">
           <p className="text-sm text-accent mb-2">
             Short answer
           </p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom healthcare contact lists for sales teams
-            selling into India, the US, UK and UAE: hospital directors, healthcare
-            CIOs, procurement and administration heads, chosen to your exact
-            criteria. Each lead comes with the person's direct mobile number and work email, verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free verified leads first.
-          </p>
+              We build lists of hospital directors, administrators, purchase heads, IT heads and lab heads at hospitals, clinics and diagnostics chains. Your team gets a mobile number and a work email for each person. A contact costs ₹29 in India and ₹36 abroad, and 10 come free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -304,6 +282,10 @@ export default function Healthcare() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -328,8 +310,8 @@ export default function Healthcare() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which hospital do you want to speak to first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us which department you sell to. We will find 10 people who run one, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

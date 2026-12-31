@@ -8,14 +8,6 @@ import { Link } from "react-router-dom";
 
 const faqs = [
   {
-    q: "How much does a logistics contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Tell us the logistics companies and roles you want to reach and we build 10 verified leads to that exact brief for free. Dial the mobiles, check the emails with your own verifier and on LinkedIn, then decide.",
-  },
-  {
     q: "Which logistics and supply chain roles can you reach?",
     a: "Founders and MDs, COOs and operations heads, supply chain heads, logistics and transport heads, warehouse and fulfilment heads, procurement heads, and branch or regional heads. You define the seniority; we build to it.",
   },
@@ -24,20 +16,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — sub-sector (3PL, freight forwarding, warehousing, last-mile, cold chain, e-commerce fulfilment), company size, revenue band and geography. We can deliver ops heads at 3PL firms in Chicago, or supply chain heads at cold-chain companies nationwide, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Logistics leaders run on the ground and on the phone, not in their inbox — a direct line is how you actually reach them.",
+    q: "Can I get fleet owners by number of trucks?",
+    a: "We match companies by type, location and number of employees. If fleet size matters to you, tell us, and our team will check whether it can be added for your list.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can you separate freight forwarders from transporters?",
+    a: "Yes. They run different businesses, so each one is a separate company type in our research.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and verified by our team, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "I sell to the companies that ship goods. Is this the right list?",
+    a: "Probably not. You need supply chain heads at manufacturers and retailers. Ask us for those companies instead, and we build that list.",
   },
 ];
 
@@ -80,30 +68,18 @@ export default function LogisticsDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Logistics &amp; supply chain database for India, US, UK &amp; UAE,
-          <br />
-          <span className="">
-            built to your ICP.
-          </span>
-        </h1>
+            Logistics companies database for India, the US, UK and UAE: owners and operations heads
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many logistics owners pick up a call from a number they don't know, and how many never see your email? Direct mobile numbers and verified work emails of founders, operations and supply chain leaders at logistics, 3PL, freight and warehousing companies — filtered by sub-sector, size and geography. Researched fresh and verified by our team, up to 2,000 contacts delivered a day.
-        </p>
+            In logistics, the person who can say yes is often the same person solving a delivery problem right now.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of logistics and supply chain
-            decision-makers (founders, COOs, operations, supply chain, transport
-            and warehouse heads) at 3PL, freight, warehousing and last-mile
-            companies, led by their direct mobile numbers, for sales teams
-            selling into India, the US, UK and UAE. Every mobile number and work email
-            is verified by our team, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              Our team finds the owners, operations heads, fleet managers, warehouse heads and branch heads of transport, 3PL, freight and warehousing companies. You receive their mobile numbers and work emails, for ₹29 each in India or ₹36 abroad. We give the first 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -235,25 +211,6 @@ export default function LogisticsDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">How soon can your team start calling logistics companies?</h2>
-          <p className="text-soft max-w-3xl mb-8 text-lg leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Every one is verified by our team first.</p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -278,6 +235,10 @@ export default function LogisticsDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -307,8 +268,8 @@ export default function LogisticsDatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which logistics company should your team call before the next peak?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us which part of logistics you serve. We will find 10 companies in it, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

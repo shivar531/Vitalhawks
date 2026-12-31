@@ -12,14 +12,6 @@ const faqs = [
     a: "Buying a bulk, unverified ecommerce file usually is: you don't know how old it is, many rows are generic inboxes like info@ or support@, and a high bounce rate can hurt your sending domain. A custom list built to your criteria and verified by our team is different, but you should still test it. Ask any seller for a free sample, run the emails through your own verifier, dial a few mobiles and spot-check the people on LinkedIn before you buy.",
   },
   {
-    q: "How much does an ecommerce contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Tell us the kind of online brands and the roles you want to reach and we build 10 verified leads to that exact brief for free. Dial the mobiles, check the emails with your own verifier and on LinkedIn, then decide.",
-  },
-  {
     q: "Who should I target at an ecommerce or D2C brand?",
     a: "It depends on brand size. At small D2C brands the founder or co-founder usually makes the buying decision, so a direct mobile to the founder is the shortest path. At larger online retailers, go to the head of ecommerce, growth or performance marketing, marketplace, operations and fulfilment, or the CMO, depending on what you sell.",
   },
@@ -28,12 +20,12 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP: product category (fashion, beauty, food and beverage, home, electronics and more), the platform the store runs on where it can be seen (for example Shopify, WooCommerce, Magento or BigCommerce), marketplace sellers versus own-site brands, company size and country (India, US, UK or UAE).",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Ecommerce founders and heads of growth get flooded with agency and app pitches by email; a direct line is often the only way to get a real conversation.",
+    q: "Can I get brands that sell on their own website, not only on marketplaces?",
+    a: "Yes. Tell us which you want. Brands with their own store and marketplace-only sellers need different things, so we list them separately.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and verified by our team, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    q: "Can I choose one product category?",
+    a: "Yes. Beauty, fashion, food, home, electronics and other categories can each be ordered alone.",
   },
 ];
 
@@ -108,31 +100,18 @@ export default function EcommerceDatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Ecommerce &amp; D2C brands database for India, US, UK &amp; UAE,
-          <br />
-          <span className="">
-            built to your ICP.
-          </span>
-        </h1>
+            Ecommerce and D2C database: brand founders in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Are you reaching the person who runs the store, or the support inbox? Direct mobile numbers and verified work emails of founders, heads of
-          ecommerce, growth and operations at online stores and D2C brands,
-          filtered by category, store platform, size and country. Verified by our team, not pulled from a bulk file.
-        </p>
+            Every online store has a contact form. Very few of those messages reach the founder.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of ecommerce and D2C decision-makers
-            (founders, heads of ecommerce, growth, marketplace and fulfilment,
-            and CMOs), led by their direct mobile numbers, for sales teams
-            selling into India, the US, UK and UAE. Every mobile number and work email
-            is verified by our team, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              Get the mobile numbers and work emails of founders, ecommerce heads, growth heads and operations heads at online stores and D2C brands. Choose the category, such as beauty, fashion or food, and the country. ₹29 per contact in India, ₹36 abroad, first 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -333,6 +312,10 @@ export default function EcommerceDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -362,8 +345,8 @@ export default function EcommerceDatabase() {
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which online brand do you want to sell to first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Name a product category. We will send 10 brand founders to call, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link
