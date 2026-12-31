@@ -151,44 +151,6 @@ export default function CFODatabase() {
         </p>
       </section>
 
-      {/* Their situation today */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            How does your team find a CFO's number today?
-          </h2>
-          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
-            It sounds like you hired good salespeople, and they are spending their mornings on LinkedIn, copying names into a sheet.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Where does the morning go?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                If your team starts at 10, what time do they have their first real conversation with a CFO?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Who are they speaking to?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Out of last week's calls, how many were with the person who signs?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                How long has it been like this?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                And what have you tried so far to change it?
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
