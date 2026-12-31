@@ -1,33 +1,31 @@
 import React from "react";
 import SixLayerTag from "./SixLayerTag";
+import SixLayers from "./SixLayers";
+import RegularDelivery from "./RegularDelivery";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
 
 const faqs = [
   {
-    q: "Which HR roles can you reach?",
-    a: "CHROs and HR heads, HR directors and VPs, talent acquisition and recruitment heads, L&D heads, compensation and benefits heads, and HR business partners. You define the seniority; we build to it.",
+    q: "How do I get the HR contact details of a company?",
+    a: "Tell us which companies you want to reach. VitalHawks finds the right HR contact at each one and sends you their name, designation, direct mobile number and work email. Our team verifies every contact before delivery.",
   },
   {
-    q: "Can you filter HR leaders by industry and company size?",
-    a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver HR heads at 500+ employee IT firms, or talent heads across manufacturing in a specific state, depending on your target.",
+    q: "Which HR person should I call?",
+    a: "It depends on what you sell. For recruitment or staffing, start with the talent acquisition head. For training, ask for the learning and development head. For HR software, insurance or payroll, the HR head or CHRO usually leads the decision. In smaller companies, the HR manager often decides with the founder.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. HR leaders receive more vendor email than almost anyone — a direct number is how you get an actual conversation.",
+    q: "Can I get HR managers as well as HR heads and CHROs?",
+    a: "Yes, you decide. We build the list with the job titles you choose: CHRO, HR director, HR head, HR manager, talent acquisition head or L&D head, and as many people per company as you want.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "How much does an HR contact cost?",
+    a: "1,000 HR contacts in India cost ₹29,000, which is ₹29 each. Larger orders go down to ₹24 each. The mobile number, email, designation and LinkedIn profile are all included.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get an HR list by city or industry?",
+    a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, HR heads of IT companies in Bengaluru, or HR managers at manufacturers in Pune.",
   },
 ];
 
@@ -41,11 +39,53 @@ const faqSchema = {
   })),
 };
 
+// Prices match the Pricing page. INR only, so Google reads one clear currency.
+const offer = (name, price) => ({
+  "@type": "Offer",
+  name,
+  price,
+  priceCurrency: "INR",
+  url: "https://www.vitalhawks.com/hr-director-database",
+});
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "HR direct mobile numbers",
+  serviceType: "B2B contact data",
+  description:
+    "Direct mobile numbers of HR heads, HR directors and CHROs, built to the buyer's industry, company size and location, and verified by our team before delivery.",
+  url: "https://www.vitalhawks.com/hr-director-database",
+  provider: { "@type": "Organization", name: "VitalHawks", url: "https://www.vitalhawks.com/" },
+  areaServed: ["India", "United States", "United Kingdom", "United Arab Emirates"],
+  offers: [
+    offer("India HR contact, 1,000 pack, price per contact", "29"),
+    offer("India HR contact, 5,000 pack, price per contact", "26"),
+    offer("India HR contact, 10,000 pack, price per contact", "24"),
+    offer("International HR contact, 1,000 pack, price per contact", "36"),
+    offer("International HR contact, 5,000 pack, price per contact", "34"),
+    offer("International HR contact, 10,000 pack, price per contact", "32"),
+  ],
+};
+
+const included = [
+  ["Contact details", "HR direct business contact: mobile number and work email address."],
+  ["Name and designation", "Full name and current designation, such as CHRO, HR Director or HR Head."],
+  ["Company details", "Company name, industry, employee size and city."],
+  ["LinkedIn profile", "Link to the decision-maker's LinkedIn profile."],
+];
+
+const prices = [
+  ["1,000 contacts", "₹29 each", "₹36 each (about $0.40)"],
+  ["5,000 contacts", "₹26 each", "₹34 each (about $0.38)"],
+  ["10,000 contacts", "₹24 each", "₹32 each (about $0.36)"],
+];
+
 export default function HRDatabase() {
   useSeo({
-    title: "HR Director Database | CHRO & HR Head Contacts | VitalHawks",
+    title: "HR Database India: HR Head Mobile Numbers | VitalHawks",
     description:
-      "Verified HR contact lists — direct mobile numbers and work emails of CHROs, HR directors and talent heads at the companies you target. 100% accuracy guarantee.",
+      "HR contact list for India: direct mobile numbers of HR heads, HR directors, CHROs and HR managers, verified by our team. US, UK and UAE too. From ₹24, 10 free.",
     path: "/hr-director-database",
   });
 
@@ -57,30 +97,21 @@ export default function HRDatabase() {
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
         <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
-          HR Leadership Contacts
+          HR mobile numbers
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          HR director database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
+          HR contact database with mobile numbers in India, the US, UK and UAE
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many of the HR leaders on your last list had already moved on? Direct mobile numbers and verified work emails of CHROs, HR directors, and talent acquisition heads — filtered by industry, company size, and geography. Verified by our team, with up to 2,000 fresh contacts delivered a day.
+          Tell us which HR heads you want to reach. We find them and send you their direct mobile numbers and work emails, each verified by our team.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
-          <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of CHROs, HR directors, HR heads and talent acquisition leaders, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
+          <p className="text-soft text-base leading-relaxed">
+            VitalHawks builds HR contact lists with the direct mobile numbers of HR heads, HR directors, CHROs and HR managers across India, the US, the UK and the UAE, for companies that sell to HR teams. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -89,47 +120,136 @@ export default function HRDatabase() {
             to="/SampleList"
             className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
           >
-            Get 10 free verified leads
+            Get 10 free HR mobile numbers
           </Link>
+        </div>
+        <p className="mt-6 text-soft text-sm">
+          <span className="font-semibold text-ink">50,000+</span> HR heads and CHROs delivered in the last 12 months
+        </p>
+      </section>
+
+      {/* Who to call */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">Which HR person should your team call?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">HR is not one buyer. The wrong person can only pass you on. The right person can say yes. Find what you sell below.</p>
+          <div className="rounded-2xl border border-line overflow-hidden bg-surface">
+            <table className="block sm:table w-full text-left">
+              <thead className="hidden sm:table-header-group bg-tint"><tr><th scope="col" className="p-4 font-semibold">What you sell</th><th scope="col" className="p-4 font-semibold">Call first</th><th scope="col" className="p-4 font-semibold">Bring in next</th></tr></thead>
+              <tbody className="block sm:table-row-group">
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Recruitment or staffing</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Talent acquisition head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Corporate training</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Learning and development head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>CHRO or HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">HR software or payroll</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR head or CHRO</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>IT head and finance head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Group health insurance</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Compensation and benefits head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>CFO or finance head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Background verification</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Talent acquisition head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR operations head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Employee engagement or gifting</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR manager</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Anything, to a small company</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR manager</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>Founder</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
-      {/* The gap */}
+      {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Why HR lists go stale fastest
-          </h2>
-          <p className="text-soft max-w-2xl mb-10">
-            It sounds like HR is the function most targeted by vendors, and the one where titles and people change most often.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Everyone is selling to them
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                HR leaders are pitched by every HRMS, payroll, insurance, training and staffing vendor in the market. Standing out starts with reaching the right person.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Title sprawl
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                CHRO, HR Head, VP People, Director of Talent, People Ops Lead — the same seniority under five names. Generic lists routinely target the wrong level.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                High rotation
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                HR leadership moves frequently. A database export from last year is full of people who have already left — which is why every contact of ours is verified before it ships.
-              </p>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
+              HR contact list: what is included
+            </h2>
+            <div className="rounded-2xl border border-line overflow-hidden">
+              <table className="w-full text-left text-sm">
+                <tbody>
+                  {included.map(([item, note], i) => (
+                    <tr key={item} className={i ? "border-t border-line" : "bg-tint"}>
+                      <th scope="row" className="p-4 font-semibold align-top w-2/5">{item}</th>
+                      <td className="p-4 text-soft">{note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-6">
+              HR contact pricing
+            </h2>
+            <div className="rounded-2xl border border-line overflow-hidden">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-tint">
+                  <tr>
+                    <th scope="col" className="p-4 font-semibold">Order size</th>
+                    <th scope="col" className="p-4 font-semibold">India</th>
+                    <th scope="col" className="p-4 font-semibold">Outside India</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {prices.map(([pack, india, intl]) => (
+                    <tr key={pack} className="border-t border-line text-soft">
+                      <th scope="row" className="p-4 font-medium text-ink">{pack}</th>
+                      <td className="p-4">{india}</td>
+                      <td className="p-4">{intl}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-soft text-sm leading-relaxed">
+              No seats, no credits, no annual contract. See the{" "}
+              <Link to="/Pricing" className="text-accent underline">full pricing</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Email alone */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-6 md:grid-cols-2 md:gap-16">
+          <h2 className="text-3xl sm:text-4xl font-semibold text-ink">Why do HR heads stop replying to emails?</h2>
+          <div className="text-soft text-lg leading-relaxed space-y-4">
+            <p>Job applicants, recruiters, trainers and software companies all write to HR. Now AI helps every one of them write more.</p>
+            <p className="text-ink font-medium">Your competitor is in the same inbox. What if your team called instead?</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Before you buy */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">What should you check before you buy an HR list?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Ask these four questions about any HR database, including ours.</p>
+          <dl className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Is it their own mobile number?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">A company line is shared by many people. A direct mobile reaches one.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Do they work in HR at that company?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">A recruiter at a staffing agency also has “HR” in the title, but does not buy for the company.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Are they still in that job?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">An old list keeps the people who have already left.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">What happens if a number is wrong?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">With us, a wrong number is replaced free within 48 hours on paid plans.</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
@@ -137,7 +257,7 @@ export default function HRDatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
+            HR roles and industries we cover
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -172,27 +292,20 @@ export default function HRDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
+      <RegularDelivery text="Companies hire, train and renew policies through the year. Our team can send you new HR contacts every week, every 2 weeks or every month, as per your requirements." />
 
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — wrong numbers replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="People change roles in HR, so our team verifies six points on every contact."
+        texts={[
+          "An HR head or CHRO, or the exact HR role you choose.",
+          "Companies with enough employees to need what you sell.",
+          "HR teams in one city, such as Bengaluru, or across India.",
+          "IT companies, factories, hospitals or staffing firms, as you need.",
+          "Companies you already serve are left out when you send us the list.",
+          "The number and email reach that HR person, not a careers inbox.",
+        ]}
+      />
 
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
@@ -218,9 +331,17 @@ export default function HRDatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
           />
         </div>
       </section>
@@ -230,10 +351,10 @@ export default function HRDatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 HR leaders from your own target list first?
+              Which HR head do you want to speak to first?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
+              Ask for 10 free HR mobile numbers built to your target, check them yourself, then decide.
             </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
@@ -241,7 +362,7 @@ export default function HRDatabase() {
               to="/SampleList"
               className="inline-block px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition"
             >
-              Get 10 free verified leads
+              Get 10 free HR mobile numbers
             </Link>
           </div>
         </div>

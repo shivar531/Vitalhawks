@@ -19,14 +19,6 @@ const faqs = [
     a: "₹29 per CFO for contacts in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
   },
   {
-    q: "How do you check that the number is really the CFO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What happens if a number is wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
-  },
-  {
     q: "Should I call the CFO or the finance head first?",
     a: "It depends on who feels the problem you solve. For a decision about funding, large contracts or company-wide risk, start with the CFO. For day-to-day work such as payments, reporting or tax, the finance head or controller often knows the problem better and can bring the CFO in. In smaller companies the founder or MD may decide.",
   },
@@ -37,18 +29,6 @@ const faqs = [
   {
     q: "Does the CFO list include emails as well as phone numbers?",
     a: "Yes. Each contact is built around the CFO's direct mobile number, and their verified work email comes with it at no extra cost. Your team can call first and email after.",
-  },
-  {
-    q: "Do you provide CFO numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get the numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -124,7 +104,7 @@ export default function CFODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CFO database for India, with direct mobile numbers
+          CFO database with direct mobile numbers in India, the US, UK and UAE
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -134,7 +114,7 @@ export default function CFODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads across India, and also in the US, UK and UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks builds CFO contact lists with the direct mobile numbers of CFOs, finance directors and finance heads across India, the US, the UK and the UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -151,40 +131,65 @@ export default function CFODatabase() {
         </p>
       </section>
 
-      {/* Their situation today */}
+      {/* Finance year */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            How does your team find a CFO's number today?
-          </h2>
-          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
-            It sounds like you hired good salespeople, and they are spending their mornings on LinkedIn, copying names into a sheet.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Where does the morning go?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                If your team starts at 10, what time do they have their first real conversation with a CFO?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Who are they speaking to?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Out of last week's calls, how many were with the person who signs?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                How long has it been like this?
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                And what have you tried so far to change it?
-              </p>
-            </div>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">When is the best time to call a CFO in India?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Most Indian companies run their books from April to March. The month you call decides what is on the CFO's desk, and what they want to talk about.</p>
+          <div className="rounded-2xl border border-line overflow-hidden bg-surface">
+            <table className="block sm:table w-full text-left">
+              <thead className="hidden sm:table-header-group bg-tint"><tr><th scope="col" className="p-4 font-semibold">When you call</th><th scope="col" className="p-4 font-semibold">What is on the CFO's desk</th><th scope="col" className="p-4 font-semibold">What your team can ask</th></tr></thead>
+              <tbody className="block sm:table-row-group">
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">January to March</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Closing the year and planning next year's budget.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“What has to go into next year's budget, and what can wait?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">April to June</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>A new budget, and the audit of last year's accounts.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“Which cost in this budget are you least comfortable with?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">July to September</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Audit, board approval and the annual general meeting.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“What took your team the most time in this audit?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">October to December</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Half the year is over. Actual spending is compared with the budget.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“Where are you spending more than you planned?”</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* First minute */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">What do you say in the first minute with a CFO?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Leave the product out of it. Three questions are enough to find out if there is a reason to meet.</p>
+          <ol className="divide-y divide-line border-y border-line">
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">1</span>
+              <p className="text-xl font-medium leading-snug">“How does your team handle this today?”</p>
+              <p className="text-soft leading-relaxed">Start with how they work now. It is an easy question to answer.</p>
+            </li>
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">2</span>
+              <p className="text-xl font-medium leading-snug">“What does that cost you every month, in time or in money?”</p>
+              <p className="text-soft leading-relaxed">A CFO thinks in numbers. Let them say the number themselves.</p>
+            </li>
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">3</span>
+              <p className="text-xl font-medium leading-snug">“What happens to that cost if nothing changes this year?”</p>
+              <p className="text-soft leading-relaxed">Now stop talking. Their answer is the reason for the next meeting.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Client result */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 md:items-center">
+          <p className="text-7xl sm:text-8xl font-semibold text-accent leading-none">8.4x</p>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-4">8.4 times revenue from one CFO list</h2>
+            <p className="text-soft max-w-2xl leading-relaxed">The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.</p>
           </div>
         </div>
       </section>
@@ -243,56 +248,6 @@ export default function CFODatabase() {
         </div>
       </section>
 
-      {/* The solution, wording from the homepage */}
-      <section className="relative z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            What if your team only had to make the call?
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 1</p>
-              <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 2</p>
-              <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our team researches each CFO fresh for your order. We verify every mobile number and email before delivery.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 3</p>
-              <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
-
-      {/* Client result, wording from the homepage */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
-          <blockquote>
-            <p className="text-2xl font-medium leading-snug">
-              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
-            </p>
-            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
-          </blockquote>
-          <div className="flex gap-12">
-            <div>
-              <p className="text-5xl font-semibold text-mute">60</p>
-              <p className="text-sm text-soft mt-2">demos before</p>
-            </div>
-            <div>
-              <p className="text-5xl font-semibold text-accent">104</p>
-              <p className="text-sm text-soft mt-2">demos after</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -344,6 +299,19 @@ export default function CFODatabase() {
           </div>
         </div>
       </section>
+
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Our team verifies every finance contact on six points before you receive the list."
+        texts={[
+          "A CFO, finance director or finance head, not an accounts executive.",
+          "Only companies of the size you sell to, such as 200 to 500 employees.",
+          "Finance heads based in the cities you choose, such as Mumbai or Pune.",
+          "Product companies, service companies or both, whichever you need.",
+          "Your existing customers are removed when you share the list with us.",
+          "The mobile number and work email belong to that CFO.",
+        ]}
+      />
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
@@ -408,6 +376,10 @@ export default function CFODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

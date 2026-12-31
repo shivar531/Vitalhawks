@@ -22,7 +22,8 @@ export function render(url, timeoutMs = 20000) {
         callback();
       },
     });
-    sink.on('finish', () => (renderError ? reject(renderError) : resolve(html)));
+    // React pads a full buffer with a NUL before a multi-byte character; drop it.
+    sink.on('finish', () => (renderError ? reject(renderError) : resolve(html.replaceAll('\0', ''))));
     sink.on('error', reject);
 
     const timer = setTimeout(() => {

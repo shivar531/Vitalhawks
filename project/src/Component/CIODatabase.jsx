@@ -21,35 +21,11 @@ const faqs = [
   },
   {
     q: "How much does a CIO's mobile number cost?",
-    a: "₹29 per contact in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. There are no seats, credits or annual contract.",
-  },
-  {
-    q: "How do you check that the number is really the CIO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What happens if a number is wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+    a: "IT leaders cost the same as every other role: ₹29 each in India for 1,000 contacts, ₹26 for 5,000 and ₹24 for 10,000. For the US, UK and UAE it starts at ₹36 (about $0.40).",
   },
   {
     q: "Can I get a CIO list made for exactly what I need?",
     a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, CIOs of manufacturers with 500 or more employees in Pune, or IT heads at hospitals in Delhi NCR.",
-  },
-  {
-    q: "Does the CIO list include emails as well as phone numbers?",
-    a: "Yes. Each contact is built around the direct mobile number, and the verified work email comes with it at no extra cost.",
-  },
-  {
-    q: "Do you provide CIO numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get the numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
   },
 ];
 
@@ -125,7 +101,7 @@ export default function CIODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CIO and IT head database for India, with direct mobile numbers
+          CIO and IT head database with mobile numbers in India, the US, UK and UAE
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -135,7 +111,7 @@ export default function CIODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks builds CIO contact lists with the direct mobile numbers of CIOs, CTOs, CISOs and IT heads across India, and also in the US, UK and UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks builds CIO contact lists with the direct mobile numbers of CIOs, CTOs, CISOs and IT heads across India, the US, the UK and the UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -152,43 +128,35 @@ export default function CIODatabase() {
         </p>
       </section>
 
-      {/* The gap */}
+      {/* Buying signals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
-          </h2>
-          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that CIOs will respond. But CIOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
-          </p>
-          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Email
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Send a short introduction about your company. Then call one hour later.
-              </p>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">Which companies should your team call first?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">A company rarely buys technology without a reason. These events tell you a new IT decision may be close.</p>
+          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A new CIO or CTO joins</h3>
+              <p className="mt-2 text-soft leading-relaxed">New leaders often review the vendors they inherit.</p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Cold calls
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Call the CIO's mobile. Ask one good question, then let them talk.
-              </p>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">Cloud or security hiring</h3>
+              <p className="mt-2 text-soft leading-relaxed">A company hires for work it has already decided to do.</p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                LinkedIn
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Connect before you call. Now you are a face, not an unknown number.
-              </p>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A new office or plant</h3>
+              <p className="mt-2 text-soft leading-relaxed">Every new site needs a network, devices and licences.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A merger or acquisition</h3>
+              <p className="mt-2 text-soft leading-relaxed">Two sets of systems have to work as one.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A contract near renewal</h3>
+              <p className="mt-2 text-soft leading-relaxed">This is when the IT team compares other options.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">New funding</h3>
+              <p className="mt-2 text-soft leading-relaxed">Bigger teams need more software, security and support.</p>
             </div>
           </div>
         </div>
@@ -219,47 +187,48 @@ export default function CIODatabase() {
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 1</p>
               <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
+              <p className="text-soft text-sm leading-relaxed">You name the industries, cities and company sizes, and whether you need the CIO, CTO, CISO or IT head.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 2</p>
               <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our team researches each CIO fresh for your order. We verify every mobile number and email before delivery.</p>
+              <p className="text-soft text-sm leading-relaxed">We research each technology leader fresh for your order and verify the mobile number and email.</p>
             </div>
             <div className="border-t-2 border-ink pt-5">
               <p className="text-sm text-soft mb-2">Step 3</p>
               <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
+              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours. Load the file in your CRM and start.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <RegularDelivery who="CIOs and IT heads" />
-
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
-
-      {/* Client result, wording from the homepage */}
+      {/* One CIO, three channels */}
       <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
-          <blockquote>
-            <p className="text-2xl font-medium leading-snug">
-              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
-            </p>
-            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
-          </blockquote>
-          <div className="flex gap-12">
-            <div>
-              <p className="text-5xl font-semibold text-mute">60</p>
-              <p className="text-sm text-soft mt-2">demos before</p>
-            </div>
-            <div>
-              <p className="text-5xl font-semibold text-accent">104</p>
-              <p className="text-sm text-soft mt-2">demos after</p>
-            </div>
-          </div>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">How many vendors emailed your CIO this morning?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Software, cloud and security companies all write to the same person, and AI has made it easy to send thousands more. The best salespeople use email, cold calls and LinkedIn together. Here is how that looks with one CIO.</p>
+          <ol className="grid gap-8 md:grid-cols-3 md:gap-0">
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">The day before</p>
+              <h3 className="mt-2 text-lg font-semibold">Connect on LinkedIn</h3>
+              <p className="mt-2 text-soft leading-relaxed">Your name is familiar before you say a word.</p>
+            </li>
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">10:00 am</p>
+              <h3 className="mt-2 text-lg font-semibold">Send a short email</h3>
+              <p className="mt-2 text-soft leading-relaxed">Name the one system you want to replace or improve.</p>
+            </li>
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">11:00 am</p>
+              <h3 className="mt-2 text-lg font-semibold">Call the CIO's mobile</h3>
+              <p className="mt-2 text-soft leading-relaxed">Mention the email, then ask what is on the IT plan this year.</p>
+            </li>
+          </ol>
         </div>
       </section>
+
+      <RegularDelivery text="New IT projects start all year. Our team can deliver new CIOs and IT heads every week, every 2 weeks or every month, as per your requirements." />
 
       {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
@@ -317,7 +286,7 @@ export default function CIODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The person who signs is where we go deepest
+            IT leaders and industries we cover
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -352,6 +321,19 @@ export default function CIODatabase() {
         </div>
       </section>
 
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Before a technology contact reaches your team, ours has verified six things."
+        texts={[
+          "A CIO, CTO, CISO or IT head, not a support engineer.",
+          "Enterprises, mid-size companies or both, by exact employee count.",
+          "IT leaders in the cities you want to cover.",
+          "Companies that buy technology or companies that sell it, as you ask.",
+          "Current clients and partners stay off the list when you share their names.",
+          "Both the mobile and the work email belong to that IT leader.",
+        ]}
+      />
+
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -376,6 +358,10 @@ export default function CIODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -392,7 +378,7 @@ export default function CIODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Who would you call first if you had their number?
+              Which IT head should hear from you this week?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Ask for 10 free CIO mobile numbers built to your target, check them yourself, then decide.

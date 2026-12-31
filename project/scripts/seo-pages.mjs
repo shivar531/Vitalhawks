@@ -236,10 +236,10 @@ export const pages = [
   },
   {
     path: '/hr-director-database',
-    lastmod: '2026-12-22',
-    title: 'HR Director Database, Direct Mobiles | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'HR Database India: HR Head Mobile Numbers | VitalHawks',
     description:
-      'Verified HR director and people leader contacts. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
+      'HR contact list for India: direct mobile numbers of HR heads, HR directors, CHROs and HR managers, verified by our team. US, UK and UAE too. From ₹24, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
