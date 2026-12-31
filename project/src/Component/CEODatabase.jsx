@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Can I get co-founders, directors and department heads at the same company?",
-    a: "Yes. Tell us which roles you want at each company: founder, co-founder, director, or the heads of sales, marketing, finance or HR. Each person comes with their own direct mobile number and is priced as one contact.",
+    a: "Yes, you decide. If you want one person per company, we build the list that way. If you want two, such as the founder and the co-founder, we do it that way.",
   },
   {
     q: "How do you check that the number is really the CEO's?",
@@ -33,8 +33,8 @@ const faqs = [
     a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
   },
   {
-    q: "Can I choose founders by industry, company size and city?",
-    a: "Yes. You tell us the industry, company size, location and titles, and we build the list to that. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
+    q: "Can I get a founder list made for exactly what I need?",
+    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
   },
   {
     q: "Do you provide CEO and founder numbers outside India too?",
@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "How fast can I get CEO and founder numbers?",
-    a: "1,000 contacts within a day, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
+    a: "2,000 contacts are ready in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
   },
   {
     q: "Is the data handled compliantly?",
@@ -289,48 +289,9 @@ export default function CEODatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            Built for scale
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold max-w-3xl">
+            2,000 contacts ready in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of founders or sustained delivery across an entire market, the process is the same.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">
-                a day for a marketplace, 3 weeks straight
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — wrong mobiles replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">
-                2,000
-              </p>
-              <p className="text-xs text-mute mt-1">
-                fresh contacts delivered a day
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
