@@ -209,10 +209,10 @@ export const pages = [
   // --- role / seniority pages ----------------------------------------------
   {
     path: '/cfo-database',
-    lastmod: '2026-12-22',
-    title: 'CFO Database, Direct Mobiles of CFOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CFO Direct Mobile Numbers, 10 Free to Test | VitalHawks',
     description:
-      'Verified CFO and finance head contacts — direct mobile numbers and work emails, 100% accuracy guarantee. From ₹24 a lead, with 10 free leads to test first.',
+      'Reach CFOs on their own mobile, not the switchboard. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
