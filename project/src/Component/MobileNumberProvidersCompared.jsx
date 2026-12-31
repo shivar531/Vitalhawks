@@ -58,7 +58,7 @@ export default function MobileNumberProvidersCompared() {
           table: {
             head: ["", "How you pay", "Phone numbers", "Who finds the person"],
             rows: [
-              ["Apollo", "Per-user plans with a shared credit pool", "8 credits for each phone number; an email uses 1", "Your team searches the database"],
+              ["Apollo", "Per-user plans with a shared credit pool", "9 credits for a phone number with email; an email alone uses 1", "Your team searches the database"],
               ["Cognism", "Quote from sales; packages list 5 seats included", "1 credit reveals 1 contact", "Your team searches the database"],
               ["Lusha", "Per user, from $37.45 a month billed yearly", "5 credits per phone reveal, 1 per email", "Your team searches the database"],
               ["Kaspr", "Per user, from $49 a month", "Capped at 100 phone credits a month on Starter, 200 on Business", "Your team looks people up"],

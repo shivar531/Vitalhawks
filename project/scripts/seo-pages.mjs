@@ -431,7 +431,7 @@ export const pages = [
     lastmod: '2026-12-31',
     title: 'Apollo.io Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'Apollo works well for email, but each mobile number uses 8 credits. VitalHawks delivers mobile numbers verified by our team at $0.40 a lead. Test 10 free.',
+      'Apollo works well for email, but a mobile number with email uses 9 credits. VitalHawks delivers both, verified by our team, at $0.40 a lead. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
