@@ -29,8 +29,8 @@ const faqs = [
     a: "It depends on who feels the problem you solve. For a decision about funding, large contracts or company-wide risk, start with the CFO. For day-to-day work such as payments, reporting or tax, the finance head or controller often knows the problem better and can bring the CFO in. In smaller companies the founder or MD may decide.",
   },
   {
-    q: "Can I choose CFOs by industry, company size and city?",
-    a: "Yes. You tell us the industry, company size, location and exact titles, and we build the list to that. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
+    q: "Can I get a CFO list made for exactly what I need?",
+    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, CFOs of manufacturers with 200 or more employees in Pune, finance heads at lenders in Mumbai, or CFOs of IT companies in Bengaluru.",
   },
   {
     q: "Does the CFO list include emails as well as phone numbers?",
