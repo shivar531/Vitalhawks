@@ -6,11 +6,11 @@ import { Link } from "react-router-dom";
 const faqs = [
   {
     q: "How can I find the contact number of a company owner, founder or director?",
-    a: "Company websites usually show one office number, and founder profiles rarely show a mobile. You can search name by name in a data tool, or send us the companies you want. We find the founder, co-founder or director at each one, along with their direct mobile number.",
+    a: "Send us the companies you want. We find the founder, co-founder or director at each one, along with their direct mobile number.",
   },
   {
     q: "How do I get a CEO's direct mobile number?",
-    a: "The office line usually ends with reception or an assistant, and many data tools label any work phone as 'direct'. VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and a person checks each one before you get it.",
+    a: "VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and a person checks each one before you get it.",
   },
   {
     q: "How much does a CEO or founder's mobile number cost?",
@@ -123,10 +123,6 @@ export default function CEODatabase() {
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
           CEO database for India, with founders' mobile numbers
         </h1>
-
-        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          When your reps call a founder, how often do they get the founder, and how often an assistant? One real conversation with the person who decides can save weeks of chasing. It starts with their own mobile number.
-        </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>

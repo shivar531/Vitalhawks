@@ -6,7 +6,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "How do I get a CFO's direct mobile number?",
-    a: "You can ask the switchboard, look it up in a data tool, or have a list built for you. The switchboard rarely gives it out, and many tools label any work phone as 'direct'. VitalHawks finds the direct mobile numbers of the CFOs at the companies you choose, and a person checks each one before you get it.",
+    a: "VitalHawks finds the direct mobile numbers of the CFOs at the companies you choose, and a person checks each one before you get it.",
   },
   {
     q: "How do I find the CFO of a company?",
@@ -123,10 +123,6 @@ export default function CFODatabase() {
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
           CFO database for India, with direct mobile numbers
         </h1>
-
-        <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many CFOs did your team actually speak to last month? When every call ends at the switchboard, the pitch never gets heard. Give your team the CFO's own mobile number instead.
-        </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
