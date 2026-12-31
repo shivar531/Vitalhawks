@@ -237,7 +237,7 @@ export default function CEODatabase() {
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
               <h3 className="text-xl font-semibold mb-3">
-                A CFO list that paid for itself 8.4 times over
+                8.4 times revenue from one CFO list
               </h3>
               <p className="text-soft text-sm leading-relaxed">
                 The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.
@@ -249,7 +249,7 @@ export default function CEODatabase() {
                 </div>
                 <div>
                   <p className="text-2xl font-semibold text-accent">8.4x</p>
-                  <p className="text-xs text-mute mt-1">revenue increase</p>
+                  <p className="text-xs text-mute mt-1">revenue</p>
                 </div>
               </div>
             </div>

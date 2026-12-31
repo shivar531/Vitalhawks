@@ -558,11 +558,11 @@ export default function Pricing() {
         </p>
       </div>
 
-      <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <div className="p-5 sm:p-5 sm:p-4 sm:p-6 lg:p-8 lg:p-10">
+      <div className="shrink-0 flex items-center">
+            <div>
               {/* BUTTON */}
 
-              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition">Book a call</a>
+              <a href="https://calendly.com/shiva-vitalhawks/15min" target="_blank" rel="noopener noreferrer" className="inline-block whitespace-nowrap px-6 py-3 rounded-lg bg-call hover:bg-call-deep text-white text-sm font-medium transition">Book a call</a>
 
               {/* MODAL */}
 
