@@ -151,44 +151,6 @@ export default function CIODatabase() {
         </p>
       </section>
 
-      {/* Their situation today */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            What does it take your team to reach one CIO today?
-          </h2>
-          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
-            It sounds like your team already knows which companies to sell to. The time goes into everything after that.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                First, find the right person
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Is it the CIO, the CTO or the IT head? How long does your team spend finding out?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Then, find the number
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                LinkedIn gives them the name. Where do they get the direct mobile number?
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Finally, have the conversation
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                After all that work, how many CIOs does your team speak to in a week?
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
