@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -51,7 +52,7 @@ export default function SaaSDatabase() {
   useSeo({
     title: "SaaS Company Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, human-verified with work emails. 100% accuracy guarantee. From ₹24 a lead.",
+      "Direct mobile numbers of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, verified by our team. 100% accuracy guarantee. From ₹24 a lead.",
     path: "/saas-companies-database",
   });
 
@@ -64,6 +65,7 @@ export default function SaaSDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           SaaS &amp; Software Company Contacts
         </p>
@@ -77,13 +79,13 @@ export default function SaaSDatabase() {
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
+          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and verified by our team, up to 2,000 contacts delivered a day.
         </p>
 
         <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-line bg-tint p-5">
           <p className="text-sm text-accent mb-2">Short answer</p>
           <p className="text-soft leading-relaxed">
-            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
+            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
           </p>
         </div>
 
@@ -169,34 +171,18 @@ export default function SaaSDatabase() {
       {/* Proof */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">Built for scale</p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
+            We usually deliver 2,000 contacts in 24 hours
           </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of SaaS founders or sustained delivery across an entire category, the process is the same.
-          </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
               <p className="text-2xl font-semibold text-accent">100%</p>
               <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification before delivery</p>
             </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { FiSliders, FiCheckCircle, FiArrowRight } from "react-icons/fi";
 import { FiShield, FiClock, FiBarChart2 } from "react-icons/fi";
@@ -34,7 +35,7 @@ const BROWSE_ROLES = [
 const FAQS = [
   {
     q: "What does VitalHawks deliver?",
-    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, human-verified.",
+    a: "A custom B2B contact list built to your target roles, industries and countries. Each contact comes with a direct mobile number and a verified work email, verified by our team.",
   },
   {
     q: "Which countries do you cover?",
@@ -68,7 +69,7 @@ export default function HowItWorks() {
   useSeo({
     title: "How VitalHawks Works | Verified B2B Contact Lists",
     description:
-      "See how VitalHawks builds verified B2B contact lists — human-researched, human-verified direct mobiles and work emails, up to 2,000 a day.",
+      "See how VitalHawks builds verified B2B contact lists — verified direct mobiles and work emails, up to 2,000 a day.",
     path: "/Industries",
   });
 
@@ -90,7 +91,8 @@ export default function HowItWorks() {
 
   {/* Top Badge */}
 
-  <div className="mb-6 text-sm text-soft">
+  <div><SixLayerTag /></div>
+        <div className="mb-6 text-sm text-soft">
 
     Built for sales, SDR & marketing teams
 
@@ -118,7 +120,7 @@ export default function HowItWorks() {
 
     Where does your team's week go: finding people, or talking to them?
 
-    No scraping. No databases. Every list is human-researched, human-verified,
+    No scraping. No databases. Every list is researched and verified by our team,
 
     with up to 2,000 fresh contacts delivered a day — so your team starts outreach immediately.
 
@@ -126,7 +128,7 @@ export default function HowItWorks() {
 
   <p className="mt-5 text-soft text-base leading-relaxed max-w-3xl mx-auto">
     Short answer: you tell us the roles, industries and countries you sell to
-    (India, US, UK or UAE). We build the list for you, human-verified, with a direct mobile number and
+    (India, US, UK or UAE). We build the list for you, verified by our team, with a direct mobile number and
     a verified work email for each decision-maker, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You can{" "}
     <Link to="/SampleList" className="text-accent underline underline-offset-4 hover:text-ink">
       test 10 free verified leads
@@ -254,7 +256,7 @@ export default function HowItWorks() {
 
       <p className="text-soft text-sm leading-relaxed mb-4">
 
-        Our team manually researches and human-verifies every mobile number and
+        Our team researches and verifies every mobile number and
 
         email address. No bots, no bulk scraping — every contact is
 
@@ -264,7 +266,7 @@ export default function HowItWorks() {
 
       <span className="text-xs px-3 py-1 rounded-full bg-tint border border-line text-accent">
 
-        Human-verified mobile + email
+        Verified mobile + email
 
       </span>
 
@@ -475,7 +477,7 @@ export default function HowItWorks() {
 
             <p className="text-soft text-base sm:text-lg max-w-xl">
 
-              We build highly targeted, human-verified lead lists tailored to your exact ICP —
+              We build highly targeted, verified lead lists tailored to your exact ICP —
 
               so your outreach lands better and converts faster.
 
@@ -509,7 +511,7 @@ export default function HowItWorks() {
 
                 <p className="text-xs text-mute mt-5">
 
-                  Up to 2,000 fresh contacts a day • 100% human-verified
+                  Up to 2,000 fresh contacts a day • Every contact verified by our team
 
                 </p>
 
@@ -638,15 +640,13 @@ export default function HowItWorks() {
 
             <h3 className="text-lg font-semibold mb-2">
 
-              Human-verified, not scraped
+              Verified by our team, not scraped
 
             </h3>
 
             <p className="text-soft text-sm mb-4 leading-relaxed">
 
-              Every mobile number and email address is manually checked by our
-
-              team before it reaches you. No bots, no outdated data, no numbers
+              Every mobile number and email address is verified by our team before delivery. No bots, no outdated data, no numbers
 
               that ring nowhere.
 
@@ -662,7 +662,7 @@ export default function HowItWorks() {
 
               <span className="px-3 py-1 text-xs rounded-full bg-tint border border-line text-ok">
 
-                ● 100% human-verified
+                ● Every contact verified by our team
 
               </span>
 

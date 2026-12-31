@@ -6,7 +6,7 @@ const data = {
   path: "/hunter-alternative",
   title: "Hunter Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Hunter alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "How often does a best-guess email from a domain reach the person who actually decides? Hunter is a fast, clean way to find email patterns. If you need named decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
@@ -19,8 +19,8 @@ const data = {
     { label: "What you get per contact", them: "A work email (pattern-based)", us: "Verified work email + direct mobile number" },
     { label: "Finding the right person", them: "You still decide who to target", us: "We identify the right decision-makers for you" },
     { label: "Accuracy guarantee", them: "See Hunter's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Automated email verification", us: "Human-verified before every delivery" },
-    { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, human-verified" },
+    { label: "Verification", them: "Automated email verification", us: "Verified by our team before every delivery" },
+    { label: "Direct mobiles", them: "Email-only; no direct mobile numbers", us: "Direct mobile on every contact, verified by our team" },
     { label: "Best suited to", them: "Self-serve email finding at known companies", us: "Multi-channel lists with mobiles, done for you" },
   ],
   tableNote:

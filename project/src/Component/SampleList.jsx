@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import emailjs from "@emailjs/browser";
 
@@ -140,6 +141,7 @@ export default function SampleList() {
 
       <div className="max-w-3xl mx-auto w-full">
         {/* HEADER */}
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-6">
           Free sample: 10 verified leads
         </p>
@@ -151,14 +153,14 @@ export default function SampleList() {
         {/* ANSWER-FIRST PARAGRAPH */}
         <p className="text-soft text-lg leading-relaxed mb-6">
           Not sure a list from us would work for your market? Tell us who you sell to and we will build 10 real decision-makers that
-          match, each with a human-verified direct mobile number and work email.
+          match, each with a verified direct mobile number and work email.
           It costs nothing and there is no contract. Call a few of the numbers
           yourself, then decide if a full list is worth it.
         </p>
 
         <ul className="text-soft space-y-2 mb-12 list-disc pl-5">
           <li>Built from scratch to your role, industry and location</li>
-          <li>Direct mobile numbers first, work emails alongside, all human-verified</li>
+          <li>Direct mobile numbers first, work emails alongside, all verified by our team</li>
           <li>US mobile numbers checked against the National Do Not Call Registry</li>
           <li>Full lists from ₹24 a lead, with a 100% accuracy guarantee: every wrong number replaced free</li>
         </ul>

@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -25,7 +26,7 @@ const faqs = [
   },
   {
     q: "How are the mobile numbers verified?",
-    a: "Every direct mobile number and work email is human-verified before delivery, and every list carries a 100% accuracy guarantee: on paid plans, any mobile number that turns out to be wrong is replaced free within 48 hours.",
+    a: "Every direct mobile number and work email is verified by our team before delivery, and every list carries a 100% accuracy guarantee: on paid plans, any mobile number that turns out to be wrong is replaced free within 48 hours.",
   },
   {
     q: "Is it legal to cold call B2B mobile numbers?",
@@ -94,7 +95,7 @@ const options = [
   {
     option: "Custom mobile list (VitalHawks)",
     pay: "₹29 per lead (India) or ₹36, about $0.40 (international); no seats or contract",
-    check: "Every direct mobile and work email human-verified before delivery",
+    check: "Every direct mobile and work email verified by our team before delivery",
     fits: "One market done well, ready for your reps to dial",
   },
 ];
@@ -124,9 +125,9 @@ const scorecard = [
 
 export default function B2BMobileNumberList() {
   useSeo({
-    title: "Buy a B2B Mobile Number List | Human-Verified Direct Mobiles From ₹24",
+    title: "Buy a B2B Mobile Number List | Verified Direct Mobiles From ₹24",
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, human-verified, with work emails. From ₹24 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B list built around decision-makers' direct mobile numbers, verified by our team. From ₹24 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
     path: "/b2b-mobile-number-list",
   });
 
@@ -139,6 +140,7 @@ export default function B2BMobileNumberList() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           B2B mobile number lists
         </p>
@@ -158,7 +160,7 @@ export default function B2BMobileNumberList() {
             phone credits), as a bulk phone list, or as a custom list built for
             you. VitalHawks builds custom lists for India, the US, UK and UAE around
             each decision-maker's <strong>direct mobile number</strong>, with
-            their work email alongside, all human-verified. It costs 
+            their work email alongside, all verified by our team. It costs 
             <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong>, with a 100% accuracy guarantee: every wrong
             number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call
             Registry. Start with 10 free verified leads and dial them yourself.
@@ -350,7 +352,7 @@ export default function B2BMobileNumberList() {
           What each VitalHawks lead includes
         </h2>
         <ul className="space-y-3 text-soft">
-          <li>• The decision-maker's direct mobile number, human-verified</li>
+          <li>• The decision-maker's direct mobile number, verified by our team</li>
           <li>• Their verified work email alongside</li>
           <li>• Their name, job title and company</li>
           <li>• Built to your industry, company size, country and job titles, for India, the US, UK or UAE</li>

@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
@@ -41,7 +42,7 @@ export default function Healthcare() {
   useSeo({
     title: "Healthcare Contact Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, human-verified with work emails. From ₹24 a lead, 10 free leads.",
+      "Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, verified by our team. From ₹24 a lead, 10 free leads.",
     path: "/healthcare-database",
   });
 
@@ -61,6 +62,7 @@ export default function Healthcare() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Healthcare
         </p>
@@ -76,7 +78,7 @@ export default function Healthcare() {
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
           How many hospital calls last week ended at the front desk? Direct mobile numbers and verified work emails of hospital
           directors, CIOs, procurement and administration heads across
-          hospitals, diagnostics chains, and clinic networks. Researched fresh, human-verified,
+          hospitals, diagnostics chains, and clinic networks. Researched fresh, verified by our team,
           up to 2,000 contacts delivered a day.
         </p>
 
@@ -88,7 +90,7 @@ export default function Healthcare() {
             VitalHawks builds custom healthcare contact lists for sales teams
             selling into India, the US, UK and UAE: hospital directors, healthcare
             CIOs, procurement and administration heads, chosen to your exact
-            criteria. Each lead comes with the person's direct mobile number and work email, human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free verified leads first.
+            criteria. Each lead comes with the person's direct mobile number and work email, verified by our team, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Pricing is ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free verified leads first.
           </p>
         </div>
 
@@ -234,10 +236,8 @@ export default function Healthcare() {
               </p>
             </div>
             <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
+              <p className="text-2xl font-semibold text-accent">6 layers</p>
+              <p className="text-xs text-mute mt-1">of verification</p>
             </div>
           </div>
         </div>

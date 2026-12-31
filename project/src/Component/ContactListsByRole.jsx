@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "What does each contact include?",
-    a: "The decision-maker's direct mobile number and a verified work email, with their name, job title and company, human-verified before delivery.",
+    a: "The decision-maker's direct mobile number and a verified work email, with their name, job title and company, verified by our team before delivery.",
   },
   {
     q: "Which countries can I target?",
@@ -51,7 +51,7 @@ export default function ContactListsByRole() {
       eyebrow="Contact lists by role"
       h1="B2B contact lists by job title,"
       h1Accent="with direct mobile numbers"
-      shortAnswer="Pick the job titles that sign off on what you sell, and VitalHawks builds a list of those decision-makers at companies that match your target, each with a direct mobile number and a verified work email, human-verified. Below are the roles buyers ask for most; any other title can be built to order."
+      shortAnswer="Pick the job titles that sign off on what you sell, and VitalHawks builds a list of those decision-makers at companies that match your target, each with a direct mobile number and a verified work email, verified by our team. Below are the roles buyers ask for most; any other title can be built to order."
       sections={[
         {
           h2: "Does this sound familiar?",

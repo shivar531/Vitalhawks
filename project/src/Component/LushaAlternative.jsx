@@ -6,7 +6,7 @@ const data = {
   path: "/lusha-alternative",
   title: "Lusha Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Lusha alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Lusha alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "What happens to your credit balance when you need a few thousand mobile numbers instead of a handful? Lusha's extension is excellent for quick lookups one profile at a time. At list scale, credit-based lookups stop being the efficient path.",
   fairPlay:
@@ -19,7 +19,7 @@ const data = {
     { label: "Pricing model", them: "Subscription with credits; phone reveals consume more credits than emails", us: "Per verified contact - no credits, no seats" },
     { label: "Primary workflow", them: "Chrome extension on professional profiles", us: "You send a brief; we send a file" },
     { label: "Accuracy guarantee", them: "See Lusha's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Platform-verified at database scale", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Platform-verified at database scale", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant per lookup", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Fast, low-volume lookups on profiles", us: "Bulk lists including contacts with no profile" },
   ],
@@ -57,7 +57,7 @@ const data = {
     },
     {
       q: "Can you handle large volumes?",
-      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Before that, we delivered 500–600 human-verified contacts every working day for three consecutive weeks for a leading marketplace.",
+      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

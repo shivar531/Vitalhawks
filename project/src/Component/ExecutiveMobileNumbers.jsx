@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How much do executive mobile numbers cost?",
-    a: "In self-serve tools you usually pay with credits, and phone reveals often cost more credits than emails. List sellers price per record. VitalHawks charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and each lead has the decision-maker's human-verified direct mobile number plus a verified work email.",
+    a: "In self-serve tools you usually pay with credits, and phone reveals often cost more credits than emails. List sellers price per record. VitalHawks charges ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and each lead has the decision-maker's direct mobile number, verified by our team, plus a verified work email.",
   },
   {
     q: "Can I get CEO and CFO mobile numbers in the US, UK and UAE?",
@@ -45,7 +45,7 @@ export default function ExecutiveMobileNumbers() {
       eyebrow="Reaching the C-suite by phone"
       h1="How to find executive phone numbers:"
       h1Accent="CEO, CFO and C-suite direct mobiles"
-      shortAnswer="To reach a CEO, CFO or other executive by phone, you need their direct mobile number, not the switchboard or an old desk line. You can reveal numbers one by one in a data tool, buy a list, or get a custom list where each mobile is human-verified. Whichever you choose, call a small sample yourself before paying for hundreds of numbers."
+      shortAnswer="To reach a CEO, CFO or other executive by phone, you need their direct mobile number, not the switchboard or an old desk line. You can reveal numbers one by one in a data tool, buy a list, or get a custom list where our team verifies each mobile. Whichever you choose, call a small sample yourself before paying for hundreds of numbers."
       sections={[
         {
           h2: "Does this sound familiar?",
@@ -57,7 +57,7 @@ export default function ExecutiveMobileNumbers() {
         {
           h2: "Four ways to get executive phone numbers",
           table: {
-            head: ["", "Data tool credits", "List seller", "Custom human-verified list", "Warm introduction"],
+            head: ["", "Data tool credits", "List seller", "Custom team-verified list", "Warm introduction"],
             rows: [
               ["How it works", "Search a person, spend a credit to reveal the number", "Buy a file of records by role or industry", "A team researches your target executives and checks each mobile", "Someone who knows the executive connects you"],
               ["What you usually get", "Mix of mobiles, direct dials and HQ numbers", "Often HQ or desk numbers, age of data varies", "Direct mobile plus verified work email per lead", "A conversation, not a number"],
@@ -97,7 +97,7 @@ export default function ExecutiveMobileNumbers() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks is a mobile-number focused company. We build custom lists of decision-makers, including founders, CEOs, CFOs, COOs, CIOs and CMOs, around their direct mobile numbers, with a verified work email alongside, for teams selling into the US, UK and UAE. Every mobile is human-verified and backed by a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours.",
+            "VitalHawks is a mobile-number focused company. We build custom lists of decision-makers, including founders, CEOs, CFOs, COOs, CIOs and CMOs, around their direct mobile numbers, with a verified work email alongside, for teams selling into the US, UK and UAE. Every mobile is verified by our team and backed by a 100% accuracy guarantee: on paid plans, every wrong direct mobile number is replaced free within 48 hours.",
             "It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, with no seats or credits. If you are not sure, ask for 10 free verified leads for the executives you want to reach and call them yourself.",
           ],
           links: [

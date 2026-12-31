@@ -6,9 +6,9 @@ const data = {
   path: "/snov-io-alternative",
   title: "Snov.io Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Snov.io alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Snov.io alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
-    "Would you rather run searches and sequences yourself, or start with a list that is already checked? Snov.io bundles email finding and cold-email automation in one affordable platform. If you want direct mobile numbers human-verified, a done-for-you list may fit better.",
+    "Would you rather run searches and sequences yourself, or start with a list that is already checked? Snov.io bundles email finding and cold-email automation in one affordable platform. If you want direct mobile numbers verified by our team, a done-for-you list may fit better.",
   fairPlay:
     "Snov.io is a capable all-in-one for email-led outbound — an email finder, a verifier, drip-campaign automation and a light CRM, all at an accessible price point with a credit-based model. For a small team that wants to find emails and run sequences from a single, affordable tool, it's a sensible pick.",
   stayIf:
@@ -19,8 +19,8 @@ const data = {
     { label: "Pricing model", them: "Subscription with credit allowances", us: "Per verified contact - no subscription, no credits" },
     { label: "What you get per contact", them: "Work email (mobile coverage limited)", us: "Verified work email + direct mobile number" },
     { label: "Accuracy guarantee", them: "See Snov.io's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Automated email verification", us: "Human-verified before every delivery" },
-    { label: "Direct mobiles", them: "Global database; direct mobiles thinner", us: "Direct mobile on every contact, human-verified" },
+    { label: "Verification", them: "Automated email verification", us: "Verified by our team before every delivery" },
+    { label: "Direct mobiles", them: "Global database; direct mobiles thinner", us: "Direct mobile on every contact, verified by our team" },
     { label: "Best suited to", them: "Self-run email sequencing on a budget", us: "Verified lists with direct mobiles, done for you" },
   ],
   tableNote:
@@ -41,7 +41,7 @@ const data = {
   faqs: [
     {
       q: "Does Snov.io include phone numbers?",
-      a: "Snov.io charges for phone numbers separately from its credits, using enrichment tokens, starting at 10 tokens a number on its pricing page when we checked on 12 December 2026. With VitalHawks the direct mobile number is part of every lead, human-verified, at $0.40 a lead (down to $0.36 on 10,000 leads).",
+      a: "Snov.io charges for phone numbers separately from its credits, using enrichment tokens, starting at 10 tokens a number on its pricing page when we checked on 12 December 2026. With VitalHawks the direct mobile number is part of every lead, verified by our team, at $0.40 a lead (down to $0.36 on 10,000 leads).",
     },
     {
       q: "Is VitalHawks a replacement for Snov.io?",

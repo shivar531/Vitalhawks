@@ -28,7 +28,7 @@ const backendWork = [
   },
   {
     diy: "Check which mobile numbers and emails actually work",
-    us: "Every mobile number and email is human-verified before delivery",
+    us: "Every mobile number and email is verified by our team before delivery",
   },
   {
     diy: "Remove duplicates, wrong roles and people who have left",

@@ -87,7 +87,7 @@ export default function HowToBuildProspectList() {
             rows: [
               ["Who does the work", "You or your reps", "Your reps search and export", "Built for you to your brief"],
               ["How you pay", "Your team's time", "Seats or credits, often yearly", "Per lead"],
-              ["Who checks the data", "You", "You, usually with a verifier", "Human-verified before delivery"],
+              ["Who checks the data", "You", "You, usually with a verifier", "Verified by our team before delivery"],
               ["Best for", "Tiny, very specific targets", "Large teams in many markets", "Small teams and new-market tests"],
             ],
           },

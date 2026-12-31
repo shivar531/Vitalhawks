@@ -6,7 +6,7 @@ const data = {
   path: "/signalhire-alternative",
   title: "SignalHire Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you SignalHire alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you SignalHire alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Are your reps finding people one at a time when they need a whole list? SignalHire is quick and recruiter-friendly, with unlimited seats. It isn't built to hand your sales team a finished, verified list, and that is what we do.",
   fairPlay:
@@ -19,7 +19,7 @@ const data = {
     { label: "Pricing model", them: "Credit plans; unlimited seats sharing one credit pool", us: "Per verified contact - no credits, no seats" },
     { label: "Seats", them: "Unlimited users on paid plans", us: "Not applicable - you're buying a list, not logins" },
     { label: "Accuracy guarantee", them: "See SignalHire's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Verified at the point of reveal", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Verified at the point of reveal", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant per reveal", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Recruiters and teams sourcing profile-by-profile", us: "Bulk lists including contacts with no profile" },
   ],
@@ -29,7 +29,7 @@ const data = {
   faqs: [
     {
       q: "Why would a sales team look elsewhere?",
-      a: "Single-source databases can only return what they hold. In manufacturing, healthcare and regional business, many decision-makers have no active professional profile to reveal — so we research and human-verify them instead.",
+      a: "Single-source databases can only return what they hold. In manufacturing, healthcare and regional business, many decision-makers have no active professional profile to reveal — so we research and verify them instead.",
     },
     {
       q: "How does the pricing model differ?",
@@ -45,7 +45,7 @@ const data = {
     },
     {
       q: "Can you handle sustained volume?",
-      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Before that, we delivered 500–600 human-verified contacts every working day for three consecutive weeks for a leading marketplace.",
+      a: "Yes. We now deliver up to 2,000 fresh contacts a day, researched for each order: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
     },
   ],
 };

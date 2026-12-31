@@ -2,6 +2,7 @@
 
 
 import React, { useState } from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { FiShield, FiCheck, FiX, FiPlus, FiMinus, FiVideo, FiZap, FiDatabase, FiUpload, FiRefreshCw, FiPhoneOff, FiLock, FiGlobe, FiFileText, FiCreditCard, FiTrendingUp, FiTarget, FiUsers } from "react-icons/fi";
 import Plan from "./Plan";
@@ -32,7 +33,7 @@ export default function Pricing() {
   const faqs = [
     {
       q: "What is your accuracy guarantee?",
-      a: "100% accuracy guarantee: every number on your list is human-verified before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
+      a: "100% accuracy guarantee: every number on your list is verified by our team before delivery, and if any number turns out to be wrong, we replace it free — no questions asked. You only pay for numbers that work."
     },
     {
       q: "How do I claim a replacement?",
@@ -102,7 +103,8 @@ export default function Pricing() {
 
   {/* Badge */}
 
-  <div className="mb-6 text-sm text-soft">
+  <div><SixLayerTag /></div>
+        <div className="mb-6 text-sm text-soft">
 
     Transparent pricing · No hidden fees
 
@@ -282,7 +284,7 @@ export default function Pricing() {
           </h2>
 
           <p className="text-soft text-base max-w-lg">
-            Every number is human-verified before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
+            Every number is verified by our team before delivery. Find a wrong number? We replace it free — every single one. You only pay for numbers that work.
           </p>
         </div>
 
