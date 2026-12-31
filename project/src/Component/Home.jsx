@@ -183,11 +183,11 @@ export default function Home() {
         <p className="text-soft">
           350+ sales and marketing teams have used our lists, including
         </p>
-        <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 items-center gap-x-8 gap-y-6">
+        <ul className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-6 sm:gap-x-10 lg:gap-x-12">
           {LOGOS.map((l) => (
             <li key={l.name} className="flex h-14 items-center">
               {l.img ? (
-                <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
+                <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-[8.5rem] w-auto object-contain mix-blend-multiply`} />
               ) : (
                 <span className="text-lg font-semibold leading-tight text-ink">{l.name}</span>
               )}
