@@ -218,10 +218,10 @@ export const pages = [
   },
   {
     path: '/ceo-database',
-    lastmod: '2026-12-22',
-    title: 'CEO Database, Direct Mobiles of CEOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CEO Direct Mobile Numbers, 10 Free to Test | VitalHawks',
     description:
-      'Direct mobile numbers of CEOs and founders in India, the US, UK and UAE, human-verified with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
+      'Reach CEOs and founders on their own mobile, not the office line. Every number checked by a person, wrong numbers replaced free. From ₹24 a contact, 10 free.',
     priority: '1.0',
     changefreq: 'monthly',
   },

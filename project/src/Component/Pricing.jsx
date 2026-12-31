@@ -586,6 +586,7 @@ export default function Pricing() {
           { name: "Buy a custom B2B lead list", path: "/buy-b2b-lead-list" },
           { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
           { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
+          { name: "CEO direct mobile numbers", path: "/ceo-database" },
           { name: "CFO direct mobile numbers", path: "/cfo-database" },
           { name: "Lead generation & appointment setting", path: "/lead-generation" },
         ]}
