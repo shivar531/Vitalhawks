@@ -273,7 +273,7 @@ export default function CEODatabase() {
                 Email
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Introduce your company and share the details in writing.
+                Keep it to three lines. Say why you picked their company.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -281,7 +281,7 @@ export default function CEODatabase() {
                 Cold calls
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Speak to the founder on their direct mobile number and understand their priorities.
+                Call the founder's mobile. Ask one good question, then let them talk.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -289,7 +289,7 @@ export default function CEODatabase() {
                 LinkedIn
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Send a connection request, so the founder knows your name and your company.
+                Connect before you call. Now you are a face, not an unknown number.
               </p>
             </div>
           </div>

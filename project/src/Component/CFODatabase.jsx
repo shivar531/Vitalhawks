@@ -148,6 +148,146 @@ export default function CFODatabase() {
         </p>
       </section>
 
+      {/* Their situation today */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
+            How does your team find a CFO's number today?
+          </h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
+            It sounds like you hired good salespeople, and they are spending their mornings on LinkedIn, copying names into a sheet.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                Where does the morning go?
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                If your team starts at 10, what time do they have their first real conversation with a CFO?
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                Who are they speaking to?
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                Out of last week's calls, how many were with the person who signs?
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                How long has it been like this?
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                And what have you tried so far to change it?
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* The gap */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
+            Is your team depending on cold email alone?
+          </h2>
+          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
+            Sending emails feels productive, and it is easy to believe that CFOs will respond. But CFOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
+          </p>
+          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
+            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                Email
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                Keep it to three lines. Say why you picked their company.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                Cold calls
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                Call the CFO's mobile. Ask one good question, then let them talk.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <h3 className="font-semibold mb-2 text-accent">
+                LinkedIn
+              </h3>
+              <p className="text-soft text-sm leading-relaxed">
+                Connect before you call. Now you are a face, not an unknown number.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* The cost of doing nothing */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold text-ink mb-4 max-w-3xl">
+            What happens if nothing changes for the next six months?
+          </h2>
+          <p className="text-soft max-w-3xl text-lg leading-relaxed">
+            Your team keeps searching. Your competitor keeps calling. By then, how many of the CFOs you want will already be speaking to them? What would that mean for your sales target?
+          </p>
+        </div>
+      </section>
+
+      {/* The solution, wording from the homepage */}
+      <section className="relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
+            What if your team only had to make the call?
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="border-t-2 border-ink pt-5">
+              <p className="text-sm text-soft mb-2">Step 1</p>
+              <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
+              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
+            </div>
+            <div className="border-t-2 border-ink pt-5">
+              <p className="text-sm text-soft mb-2">Step 2</p>
+              <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
+              <p className="text-soft text-sm leading-relaxed">Our team researches each CFO fresh for your order. A person checks every mobile number and email before you see it.</p>
+            </div>
+            <div className="border-t-2 border-ink pt-5">
+              <p className="text-sm text-soft mb-2">Step 3</p>
+              <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
+              <p className="text-soft text-sm leading-relaxed">2,000 contacts are ready in 24 hours, in a file that opens straight in your CRM.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Client result, wording from the homepage */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
+          <blockquote>
+            <p className="text-2xl font-medium leading-snug">
+              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
+            </p>
+            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
+          </blockquote>
+          <div className="flex gap-12">
+            <div>
+              <p className="text-5xl font-semibold text-mute">60</p>
+              <p className="text-sm text-soft mt-2">demos before</p>
+            </div>
+            <div>
+              <p className="text-5xl font-semibold text-accent">104</p>
+              <p className="text-sm text-soft mt-2">demos after</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -200,99 +340,6 @@ export default function CFODatabase() {
         </div>
       </section>
 
-      {/* Client results, same wording as the homepage */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            They had a good offer and the wrong list
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
-              <h3 className="text-xl font-semibold mb-3">
-                A CFO list that paid for itself 8.4 times over
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-8">
-                <div>
-                  <p className="text-2xl font-semibold text-accent">48 hours</p>
-                  <p className="text-xs text-mute mt-1">to deliver the list</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">8.4x</p>
-                  <p className="text-xs text-mute mt-1">revenue increase</p>
-                </div>
-              </div>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
-              <h3 className="text-xl font-semibold mb-3">
-                A B2B founder reached CFOs and CIOs in 24 hours
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-8">
-                <div>
-                  <p className="text-2xl font-semibold text-accent">24 hours</p>
-                  <p className="text-xs text-mute mt-1">to deliver the list</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">50%</p>
-                  <p className="text-xs text-mute mt-1">more responses</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">30%</p>
-                  <p className="text-xs text-mute mt-1">more pipeline</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* The gap */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
-          </h2>
-          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that CFOs will respond. But CFOs receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
-          </p>
-          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Email
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Introduce your company and share the details in writing.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Cold calls
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Speak to the CFO on their direct mobile number and understand their priorities.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                LinkedIn
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Send a connection request, so the CFO knows your name and your company.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -329,15 +376,6 @@ export default function CFODatabase() {
               </ul>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold max-w-3xl">
-            2,000 contacts ready in 24 hours
-          </h2>
         </div>
       </section>
 
