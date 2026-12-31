@@ -131,6 +131,69 @@ export default function CFODatabase() {
         </p>
       </section>
 
+      {/* Finance year */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">When is the best time to call a CFO in India?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Most Indian companies run their books from April to March. The month you call decides what is on the CFO's desk, and what they want to talk about.</p>
+          <div className="rounded-2xl border border-line overflow-hidden bg-surface">
+            <table className="block sm:table w-full text-left">
+              <thead className="hidden sm:table-header-group bg-tint"><tr><th scope="col" className="p-4 font-semibold">When you call</th><th scope="col" className="p-4 font-semibold">What is on the CFO's desk</th><th scope="col" className="p-4 font-semibold">What your team can ask</th></tr></thead>
+              <tbody className="block sm:table-row-group">
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">January to March</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Closing the year and planning next year's budget.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“What has to go into next year's budget, and what can wait?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">April to June</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>A new budget, and the audit of last year's accounts.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“Which cost in this budget are you least comfortable with?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">July to September</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Audit, board approval and the annual general meeting.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“What took your team the most time in this audit?”</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">October to December</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What is on the CFO's desk: </span>Half the year is over. Actual spending is compared with the budget.</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">What your team can ask: </span>“Where are you spending more than you planned?”</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* First minute */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">What do you say in the first minute with a CFO?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Leave the product out of it. Three questions are enough to find out if there is a reason to meet.</p>
+          <ol className="divide-y divide-line border-y border-line">
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">1</span>
+              <p className="text-xl font-medium leading-snug">“How does your team handle this today?”</p>
+              <p className="text-soft leading-relaxed">Start with how they work now. It is an easy question to answer.</p>
+            </li>
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">2</span>
+              <p className="text-xl font-medium leading-snug">“What does that cost you every month, in time or in money?”</p>
+              <p className="text-soft leading-relaxed">A CFO thinks in numbers. Let them say the number themselves.</p>
+            </li>
+            <li className="grid gap-3 md:grid-cols-[3rem_1fr_1fr] md:gap-8 py-6">
+              <span className="text-3xl font-semibold text-accent">3</span>
+              <p className="text-xl font-medium leading-snug">“What happens to that cost if nothing changes this year?”</p>
+              <p className="text-soft leading-relaxed">Now stop talking. Their answer is the reason for the next meeting.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Client result */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 md:items-center">
+          <p className="text-7xl sm:text-8xl font-semibold text-accent leading-none">8.4x</p>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-4">8.4 times revenue from one CFO list</h2>
+            <p className="text-soft max-w-2xl leading-relaxed">The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.</p>
+          </div>
+        </div>
+      </section>
+
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -185,67 +248,6 @@ export default function CFODatabase() {
         </div>
       </section>
 
-      {/* The solution, wording from the homepage */}
-      <section className="relative z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            What if your team only had to make the call?
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 1</p>
-              <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">The job titles, the industry, the company size, the cities and how many people you want per company.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 2</p>
-              <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our team researches each CFO fresh for your order. We verify every mobile number and email before delivery.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 3</p>
-              <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">We usually deliver 2,000 contacts in 24 hours, in a file that opens straight in your CRM.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SixLayers
-        section="relative z-10 border-t border-line bg-surface"
-        intro="Our team verifies every finance contact on six points before you receive the list."
-        texts={[
-          "A CFO, finance director or finance head, not an accounts executive.",
-          "Only companies of the size you sell to, such as 200 to 500 employees.",
-          "Finance heads based in the cities you choose, such as Mumbai or Pune.",
-          "Product companies, service companies or both, whichever you need.",
-          "Your existing customers are removed when you share the list with us.",
-          "The mobile number and work email belong to that CFO.",
-        ]}
-      />
-
-      {/* Client result, wording from the homepage */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
-          <blockquote>
-            <p className="text-2xl font-medium leading-snug">
-              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
-            </p>
-            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
-          </blockquote>
-          <div className="flex gap-12">
-            <div>
-              <p className="text-5xl font-semibold text-mute">60</p>
-              <p className="text-sm text-soft mt-2">demos before</p>
-            </div>
-            <div>
-              <p className="text-5xl font-semibold text-accent">104</p>
-              <p className="text-sm text-soft mt-2">demos after</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -297,6 +299,19 @@ export default function CFODatabase() {
           </div>
         </div>
       </section>
+
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Our team verifies every finance contact on six points before you receive the list."
+        texts={[
+          "A CFO, finance director or finance head, not an accounts executive.",
+          "Only companies of the size you sell to, such as 200 to 500 employees.",
+          "Finance heads based in the cities you choose, such as Mumbai or Pune.",
+          "Product companies, service companies or both, whichever you need.",
+          "Your existing customers are removed when you share the list with us.",
+          "The mobile number and work email belong to that CFO.",
+        ]}
+      />
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">

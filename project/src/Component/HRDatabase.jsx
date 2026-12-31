@@ -128,122 +128,38 @@ export default function HRDatabase() {
         </p>
       </section>
 
-      {/* The gap */}
+      {/* Who to call */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Why do HR heads stop replying to emails?
-          </h2>
-          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Everyone writes to HR: job applicants, recruiters, trainers and software companies. AI helps all of them write more. Your email is waiting in the same inbox.
-          </p>
-          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Email
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Say which HR problem you solve in the first line. Then call one hour later.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Cold calls
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Call the HR head's mobile. Ask what their team is working on this quarter.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                LinkedIn
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                HR heads are already on LinkedIn to hire. Connect there first.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* The cost of doing nothing */}
-      <section className="on-plum bg-plum relative z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold text-ink mb-4 max-w-3xl">
-            What happens if your competitor calls the HR head first?
-          </h2>
-          <p className="text-soft max-w-3xl text-lg leading-relaxed">
-            They choose one vendor for hiring, training or insurance, and the budget is gone for the year. How long can your sales target wait for the next one?
-          </p>
-          <p className="mt-5 text-ink font-medium max-w-3xl text-lg leading-relaxed">
-            Reach the HR head first. With our buying-intent leads, your team knows which companies to call today.
-          </p>
-        </div>
-      </section>
-
-      {/* The solution, wording from the homepage */}
-      <section className="relative z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            What if your team only had to make the call?
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 1</p>
-              <h3 className="text-xl font-semibold mb-2">You tell us who you sell to</h3>
-              <p className="text-soft text-sm leading-relaxed">Choose the role: CHRO, HR head, HR manager, talent acquisition or training. Add the city, industry and employee size.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 2</p>
-              <h3 className="text-xl font-semibold mb-2">We find them and check them</h3>
-              <p className="text-soft text-sm leading-relaxed">Our researchers find the right HR person at each company, and we verify the contact before you get it.</p>
-            </div>
-            <div className="border-t-2 border-ink pt-5">
-              <p className="text-sm text-soft mb-2">Step 3</p>
-              <h3 className="text-xl font-semibold mb-2">Your team starts calling</h3>
-              <p className="text-soft text-sm leading-relaxed">Your callers receive a CRM-ready file. We usually deliver 2,000 contacts in 24 hours.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <RegularDelivery text="Companies hire, train and renew policies through the year. Our team can send you new HR contacts every week, every 2 weeks or every month, as per your requirements." />
-
-      <SixLayers
-        section="relative z-10 border-t border-line bg-surface"
-        intro="People change roles in HR, so our team verifies six points on every contact."
-        texts={[
-          "An HR head or CHRO, or the exact HR role you choose.",
-          "Companies with enough employees to need what you sell.",
-          "HR teams in one city, such as Bengaluru, or across India.",
-          "IT companies, factories, hospitals or staffing firms, as you need.",
-          "Companies you already serve are left out when you send us the list.",
-          "The number and email reach that HR person, not a careers inbox.",
-        ]}
-      />
-
-      {/* Client result, wording from the homepage */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
-          <blockquote>
-            <p className="text-2xl font-medium leading-snug">
-              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
-            </p>
-            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
-          </blockquote>
-          <div className="flex gap-12">
-            <div>
-              <p className="text-5xl font-semibold text-mute">60</p>
-              <p className="text-sm text-soft mt-2">demos before</p>
-            </div>
-            <div>
-              <p className="text-5xl font-semibold text-accent">104</p>
-              <p className="text-sm text-soft mt-2">demos after</p>
-            </div>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">Which HR person should your team call?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">HR is not one buyer. The wrong person can only pass you on. The right person can say yes. Find what you sell below.</p>
+          <div className="rounded-2xl border border-line overflow-hidden bg-surface">
+            <table className="block sm:table w-full text-left">
+              <thead className="hidden sm:table-header-group bg-tint"><tr><th scope="col" className="p-4 font-semibold">What you sell</th><th scope="col" className="p-4 font-semibold">Call first</th><th scope="col" className="p-4 font-semibold">Bring in next</th></tr></thead>
+              <tbody className="block sm:table-row-group">
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Recruitment or staffing</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Talent acquisition head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Corporate training</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Learning and development head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>CHRO or HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">HR software or payroll</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR head or CHRO</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>IT head and finance head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Group health insurance</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Compensation and benefits head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>CFO or finance head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Background verification</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>Talent acquisition head</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR operations head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Employee engagement or gifting</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR manager</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>HR head</td>
+                </tr>
+                <tr className="block sm:table-row border-t border-line">
+                  <th scope="row" className="block sm:table-cell p-4 font-semibold align-top sm:w-1/4">Anything, to a small company</th><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Call first: </span>HR manager</td><td className="block sm:table-cell px-4 pb-3 sm:p-4 text-soft align-top"><span className="sm:hidden font-medium text-ink">Bring in next: </span>Founder</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -300,11 +216,48 @@ export default function HRDatabase() {
         </div>
       </section>
 
+      {/* Email alone */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-6 md:grid-cols-2 md:gap-16">
+          <h2 className="text-3xl sm:text-4xl font-semibold text-ink">Why do HR heads stop replying to emails?</h2>
+          <div className="text-soft text-lg leading-relaxed space-y-4">
+            <p>Job applicants, recruiters, trainers and software companies all write to HR. Now AI helps every one of them write more.</p>
+            <p className="text-ink font-medium">Your competitor is in the same inbox. What if your team called instead?</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Before you buy */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">What should you check before you buy an HR list?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Ask these four questions about any HR database, including ours.</p>
+          <dl className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Is it their own mobile number?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">A company line is shared by many people. A direct mobile reaches one.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Do they work in HR at that company?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">A recruiter at a staffing agency also has “HR” in the title, but does not buy for the company.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">Are they still in that job?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">An old list keeps the people who have already left.</dd>
+            </div>
+            <div className="border-b border-line pb-6">
+              <dt className="text-xl font-semibold">What happens if a number is wrong?</dt>
+              <dd className="mt-2 text-soft leading-relaxed">With us, a wrong number is replaced free within 48 hours on paid plans.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The person who signs is where we go deepest
+            HR roles and industries we cover
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -338,6 +291,21 @@ export default function HRDatabase() {
           </div>
         </div>
       </section>
+
+      <RegularDelivery text="Companies hire, train and renew policies through the year. Our team can send you new HR contacts every week, every 2 weeks or every month, as per your requirements." />
+
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="People change roles in HR, so our team verifies six points on every contact."
+        texts={[
+          "An HR head or CHRO, or the exact HR role you choose.",
+          "Companies with enough employees to need what you sell.",
+          "HR teams in one city, such as Bengaluru, or across India.",
+          "IT companies, factories, hospitals or staffing firms, as you need.",
+          "Companies you already serve are left out when you send us the list.",
+          "The number and email reach that HR person, not a careers inbox.",
+        ]}
+      />
 
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
@@ -383,7 +351,7 @@ export default function HRDatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Who would you call first if you had their number?
+              Which HR head do you want to speak to first?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Ask for 10 free HR mobile numbers built to your target, check them yourself, then decide.

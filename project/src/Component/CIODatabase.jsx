@@ -128,43 +128,35 @@ export default function CIODatabase() {
         </p>
       </section>
 
-      {/* The gap */}
+      {/* Buying signals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            How many vendors emailed your CIO this morning?
-          </h2>
-          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Software, cloud and security companies all write to the same person. AI has made it easy to send thousands more. If your team only sends email, it becomes one more message in that list.
-          </p>
-          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Email
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Name the system you want to replace or improve. Then call one hour later.
-              </p>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">Which companies should your team call first?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">A company rarely buys technology without a reason. These events tell you a new IT decision may be close.</p>
+          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A new CIO or CTO joins</h3>
+              <p className="mt-2 text-soft leading-relaxed">New leaders often review the vendors they inherit.</p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Cold calls
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Call the CIO's mobile. Ask what is on the IT plan this year.
-              </p>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">Cloud or security hiring</h3>
+              <p className="mt-2 text-soft leading-relaxed">A company hires for work it has already decided to do.</p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                LinkedIn
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Connect before you call, so your name is already familiar.
-              </p>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A new office or plant</h3>
+              <p className="mt-2 text-soft leading-relaxed">Every new site needs a network, devices and licences.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A merger or acquisition</h3>
+              <p className="mt-2 text-soft leading-relaxed">Two sets of systems have to work as one.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">A contract near renewal</h3>
+              <p className="mt-2 text-soft leading-relaxed">This is when the IT team compares other options.</p>
+            </div>
+            <div className="rounded-2xl bg-tint p-6">
+              <h3 className="text-lg font-semibold">New funding</h3>
+              <p className="mt-2 text-soft leading-relaxed">Bigger teams need more software, security and support.</p>
             </div>
           </div>
         </div>
@@ -211,42 +203,32 @@ export default function CIODatabase() {
         </div>
       </section>
 
-      <RegularDelivery text="New IT projects start all year. Our team can deliver new CIOs and IT heads every week, every 2 weeks or every month, as per your requirements." />
-
-      <SixLayers
-        section="relative z-10 border-t border-line bg-surface"
-        intro="Before a technology contact reaches your team, ours has verified six things."
-        texts={[
-          "A CIO, CTO, CISO or IT head, not a support engineer.",
-          "Enterprises, mid-size companies or both, by exact employee count.",
-          "IT leaders in the cities you want to cover.",
-          "Companies that buy technology or companies that sell it, as you ask.",
-          "Current clients and partners stay off the list when you share their names.",
-          "Both the mobile and the work email belong to that IT leader.",
-        ]}
-      />
-
-      {/* Client result, wording from the homepage */}
+      {/* One CIO, three channels */}
       <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 gap-10 md:items-center">
-          <blockquote>
-            <p className="text-2xl font-medium leading-snug">
-              “Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”
-            </p>
-            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
-          </blockquote>
-          <div className="flex gap-12">
-            <div>
-              <p className="text-5xl font-semibold text-mute">60</p>
-              <p className="text-sm text-soft mt-2">demos before</p>
-            </div>
-            <div>
-              <p className="text-5xl font-semibold text-accent">104</p>
-              <p className="text-sm text-soft mt-2">demos after</p>
-            </div>
-          </div>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">How many vendors emailed your CIO this morning?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Software, cloud and security companies all write to the same person, and AI has made it easy to send thousands more. The best salespeople use email, cold calls and LinkedIn together. Here is how that looks with one CIO.</p>
+          <ol className="grid gap-8 md:grid-cols-3 md:gap-0">
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">The day before</p>
+              <h3 className="mt-2 text-lg font-semibold">Connect on LinkedIn</h3>
+              <p className="mt-2 text-soft leading-relaxed">Your name is familiar before you say a word.</p>
+            </li>
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">10:00 am</p>
+              <h3 className="mt-2 text-lg font-semibold">Send a short email</h3>
+              <p className="mt-2 text-soft leading-relaxed">Name the one system you want to replace or improve.</p>
+            </li>
+            <li className="border-l-2 md:border-l-0 md:border-t-2 border-accent pl-6 md:pl-0 md:pt-6 md:pr-8">
+              <p className="text-2xl font-semibold text-accent">11:00 am</p>
+              <h3 className="mt-2 text-lg font-semibold">Call the CIO's mobile</h3>
+              <p className="mt-2 text-soft leading-relaxed">Mention the email, then ask what is on the IT plan this year.</p>
+            </li>
+          </ol>
         </div>
       </section>
+
+      <RegularDelivery text="New IT projects start all year. Our team can deliver new CIOs and IT heads every week, every 2 weeks or every month, as per your requirements." />
 
       {/* What you get + price */}
       <section className="relative z-10 border-t border-line">
@@ -304,7 +286,7 @@ export default function CIODatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The person who signs is where we go deepest
+            IT leaders and industries we cover
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -338,6 +320,19 @@ export default function CIODatabase() {
           </div>
         </div>
       </section>
+
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Before a technology contact reaches your team, ours has verified six things."
+        texts={[
+          "A CIO, CTO, CISO or IT head, not a support engineer.",
+          "Enterprises, mid-size companies or both, by exact employee count.",
+          "IT leaders in the cities you want to cover.",
+          "Companies that buy technology or companies that sell it, as you ask.",
+          "Current clients and partners stay off the list when you share their names.",
+          "Both the mobile and the work email belong to that IT leader.",
+        ]}
+      />
 
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
@@ -383,7 +378,7 @@ export default function CIODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Who would you call first if you had their number?
+              Which IT head should hear from you this week?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Ask for 10 free CIO mobile numbers built to your target, check them yourself, then decide.
