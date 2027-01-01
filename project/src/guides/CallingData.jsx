@@ -19,7 +19,7 @@ export default function CallingData() {
         {
           h2: "How many of yesterday's calls reached the right person?",
           paras: [
-            "Say a caller makes 80 calls a day. If half the numbers are switched off, wrong or go to an office line, that caller has really made 40. You pay for all 80.",
+            "Say a caller makes 80 calls a day. If half the numbers are switched off, wrong or belong to someone else, that caller has really made 40. You pay for all 80.",
             "It sounds like a small thing until you count it over a month and a team of five. And the callers feel it first. Bad data is one of the quickest ways to make a good caller give up.",
           ],
         },
@@ -28,7 +28,7 @@ export default function CallingData() {
           table: {
             head: ["Check", "Data that wastes the day", "Data worth calling"],
             rows: [
-              ["Number", "Office line or call centre number", "The person's direct mobile"],
+              ["Number", "A wrong number, or a number for the whole company", "The person's direct mobile"],
               ["Person", "Name with no job title", "Name, title and company"],
               ["Age", "Nobody knows", "Researched for this order"],
               ["Repeats", "Same contact in every batch", "Checked against what you already received"],

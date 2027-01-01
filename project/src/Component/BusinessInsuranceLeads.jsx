@@ -214,7 +214,7 @@ export default function BusinessInsuranceLeads() {
       <section className={`${WRAP} py-14 lg:py-20 grid md:grid-cols-2 gap-6 md:gap-16`}>
         <h2 className="text-3xl sm:text-4xl">How much of your team's day goes into finding the right person?</h2>
         <div className="text-soft text-lg leading-relaxed space-y-4">
-          <p>How many calls this week ended at reception? And when somebody did pick up, how often could they actually say yes?</p>
+          <p>How many calls this week went to a wrong number? And when somebody did pick up, how often could they actually say yes?</p>
           <p>It seems like selling the policy isn't the hard part. Getting to the person who can buy it is.</p>
         </div>
       </section>
