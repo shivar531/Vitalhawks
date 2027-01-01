@@ -418,10 +418,10 @@ export const pages = [
   },
   {
     path: '/b2b-mobile-number-list',
-    lastmod: '2026-12-22',
-    title: 'Buy a B2B Mobile Number List, from ₹24 a Lead | VitalHawks',
+    lastmod: '2027-01-01',
+    title: 'Business Contact Number List: B2B Mobiles | VitalHawks',
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, verified by our team. From ₹24 a lead, wrong mobiles replaced free. 10 free.",
+      'Direct business contact numbers of decision-makers in India, the US, UK and UAE. ₹29 per contact with work email, verified by our team. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
