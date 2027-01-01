@@ -84,7 +84,7 @@ export default function WaterfallVsHandVerified() {
             "Divide what you paid by the contacts that passed, not by the rows you got.",
           ],
           links: [
-            { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+            { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
             { name: "What our 100% accuracy guarantee means", path: "/verified-email-accuracy" },
           ],
         },

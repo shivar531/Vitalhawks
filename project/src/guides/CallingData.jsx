@@ -73,7 +73,7 @@ export default function CallingData() {
       ctaText="Tell us who you sell to. We build 10 verified leads with direct mobiles, free. Give them to your best caller and see."
       related={[
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
-        { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
       ]}
     />

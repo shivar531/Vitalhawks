@@ -396,7 +396,7 @@ export default function CEODatabase() {
           { name: "HR director database", path: "/hr-director-database" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
           { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
-          { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+          { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
           { name: "Pricing", path: "/Pricing" },
         ]}
       />
