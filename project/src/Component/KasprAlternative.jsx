@@ -11,6 +11,8 @@ const data = {
     "How many hours a week does your team spend revealing contacts one LinkedIn profile at a time? Kaspr is handy for that. If you need a whole verified list of decision-makers without the manual work, a done-for-you service may fit better.",
   fairPlay:
     "Kaspr is a well-liked LinkedIn prospecting tool, offering a browser extension that reveals phone numbers and emails as you browse, plus a freemium plan to start for free. For individual reps and small teams doing hands-on, one-by-one prospecting on LinkedIn, it's a quick and convenient option.",
+  readNext:
+    "Is your target list already saved in LinkedIn? You can [turn Sales Navigator filters into a finished list with mobile numbers](/sales-navigator-email-list), without opening one profile at a time.",
   stayIf:
     "you prospect one contact at a time on LinkedIn, you want a freemium browser extension for quick reveals, and manual per-profile sourcing suits how your team works.",
   table: [

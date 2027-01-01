@@ -173,7 +173,8 @@ export default function DoneForYouLists() {
                 What you send us
               </h3>
               <ul className="text-soft text-sm leading-relaxed space-y-2">
-                <li className="tick">The roles you want to reach</li>
+                <li className="tick">The roles you want to reach (see{" "}
+                  <Link to="/b2b-contact-lists-by-role" className="text-accent underline underline-offset-4">contact lists by role</Link>)</li>
                 <li className="tick">The industries and company profile</li>
                 <li className="tick">The geography — a city, a state, or nationwide</li>
                 <li className="tick">How many contacts, and how often</li>

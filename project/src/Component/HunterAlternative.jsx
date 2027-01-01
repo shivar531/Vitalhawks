@@ -11,6 +11,8 @@ const data = {
     "How often does a best-guess email from a domain reach the person who actually decides? Hunter is a fast, clean way to find email patterns. If you need named decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
     "Hunter.io does one thing very well: given a company domain, it finds and verifies likely email addresses, and it does so quickly with a generous free tier and a simple interface. For a lightweight, self-serve way to find and check work emails at known companies, it's an excellent tool.",
+  readNext:
+    "Do you want named people instead of likely addresses? Here is [what a good business email list should contain](/business-email-list).",
   stayIf:
     "you already know exactly which companies you're targeting, email is your only channel, and a verified best-guess work email is all you need from each account.",
   table: [

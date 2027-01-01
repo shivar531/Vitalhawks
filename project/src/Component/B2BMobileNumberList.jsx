@@ -220,7 +220,7 @@ export default function B2BMobileNumberList() {
           <dl className="grid gap-x-12 gap-y-8 md:grid-cols-2">
             <div>
               <dt className="text-xl font-semibold">India</dt>
-              <dd className="mt-2 text-soft leading-relaxed">Promotional calls go out from 140-series numbers through a registered sender, and Do Not Disturb choices apply to business calls too. Ask your telecom operator what your calls need.</dd>
+              <dd className="mt-2 text-soft leading-relaxed">Promotional calls go out from 140-series numbers through a registered sender, and Do Not Disturb choices apply to business calls too. Ask your telecom operator what your calls need. Our team checks Indian numbers against the DND list. See our <Link to="/b2b-calling-data" className={a}>B2B calling data</Link>.</dd>
             </div>
             <div>
               <dt className="text-xl font-semibold">United States</dt>

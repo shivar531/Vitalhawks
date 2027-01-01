@@ -206,7 +206,7 @@ export default function SalesHeadDatabase() {
         cases={[
           ["CRM or sales software", "Call the sales head and the sales operations manager", "One wants the result. The other has to make it work every day."],
           ["Sales training", "Call the sales head, then the learning head", "The need comes from sales. The budget may sit with HR.", "/hr-director-database", "See our HR database"],
-          ["Leads, data or appointments", "Call the sales head or the head of business development", "They feel a slow month first."],
+          ["Leads, data or appointments", "Call the sales head or the head of business development", "They feel a slow month first.", "/b2b-calling-data", "See our B2B calling data"],
           ["A company with no sales head", "Call the founder", "The founder is still the best salesperson there, and usually the busiest.", "/ceo-database", "See our CEO and founder database"],
         ]}
       />

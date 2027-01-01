@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
+import LinkedText from "./LinkedText";
 
 /**
  * Shared layout for "alternative to X" pages.
@@ -133,6 +134,9 @@ export default function AlternativeLayout({ data }) {
             First, what {data.competitor} does well
           </h2>
           <p className="text-soft leading-relaxed mb-4">{data.fairPlay}</p>
+          {data.readNext && (
+            <p className="text-soft leading-relaxed mb-4"><LinkedText>{data.readNext}</LinkedText></p>
+          )}
           <p className="text-mute text-sm leading-relaxed">
             It isn't a bad product, and you may be right to keep it. The real
             question is whether a self-serve database is the right shape for
@@ -291,6 +295,10 @@ export default function AlternativeLayout({ data }) {
             ,{" "}
             <Link to="/custom-lead-list-vs-database" className="text-accent underline">
               custom list vs B2B database
+            </Link>
+            ,{" "}
+            <Link to="/mobile-number-providers-compared" className="text-accent underline">
+              mobile number providers compared
             </Link>{" "}
             and{" "}
             <Link to="/b2b-lead-list-pricing" className="text-accent underline">

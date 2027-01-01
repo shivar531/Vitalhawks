@@ -69,6 +69,7 @@ export default function ContactListsByRole() {
         },
         {
           h2: "Choosing the right titles",
+          paras: ["If you run campaigns for clients, repeat this for each one. That is [how we build lead lists for agencies](/lead-lists-for-agencies): one brief and one file per client."],
           list: [
             { title: "Start with who signs.", text: "The person who approves the budget, not only the person who uses the product." },
             { title: "Add the person who feels the problem.", text: "For finance software that might be the financial controller as well as the CFO." },
@@ -78,7 +79,7 @@ export default function ContactListsByRole() {
         },
         {
           h2: "By industry instead?",
-          paras: ["If you start from the market rather than the title, browse by industry."],
+          paras: ["If you start from the market rather than the title, browse by industry. Selling insurance to companies? Start with [business insurance leads](/business-insurance-leads), because the policy decides who to call."],
           links: [
             { name: "Financial services", path: "/financial-services" },
             { name: "SaaS companies", path: "/saas-companies-database" },

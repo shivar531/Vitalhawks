@@ -129,7 +129,8 @@ export default function BuyB2BLeadList() {
               <h3 className="font-semibold mb-2 text-accent">1. Send your criteria</h3>
               <p className="text-soft text-sm leading-relaxed">
                 Industry, company size, country or city, and the job titles you
-                sell to. A few lines is enough.
+                sell to. A few lines is enough. Not sure which titles to ask for? Start with our{" "}
+                <Link to="/b2b-contact-lists-by-role" className="text-accent underline underline-offset-4">B2B contact lists by role</Link>.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -187,7 +188,8 @@ export default function BuyB2BLeadList() {
             and{" "}
             <Link to="/uplead-alternative" className="text-accent underline">UpLead</Link>{" "}
             comparisons, or{" "}
-            <Link to="/done-for-you-lead-lists" className="text-accent underline">how done-for-you lists work</Link>.
+            <Link to="/done-for-you-lead-lists" className="text-accent underline">how done-for-you lists work</Link>. You can also see{" "}
+            <Link to="/mobile-number-providers-compared" className="text-accent underline underline-offset-4">mobile number providers compared side by side</Link>.
           </p>
         </div>
       </section>

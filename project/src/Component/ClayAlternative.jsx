@@ -15,6 +15,8 @@ const data = {
     "If you use Clay mainly to build and verify a prospect list, VitalHawks is a done-for-you alternative: you send the same criteria you would put in a Clay table (job titles, industry, company size, country), our team builds the list around each decision-maker's direct mobile number, verifies every mobile and work email, and you get a finished file with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), with no tables, actions or data credits to manage, and you can test 10 free verified leads from your own segment first. If you need custom enrichment, AI research or CRM automation, Clay is still the better tool.",
   fairPlay:
     "Clay is genuinely impressive. It pulls data from a large marketplace of providers into one table, runs waterfall enrichment so a missing email from one source can be found in another, lets you add AI research columns, and pushes results into your CRM and sequencing tools. For a RevOps or growth team that wants to design its own data workflows, it is one of the most flexible tools available, and it has a free plan to start.",
+  readNext:
+    "Is waterfall enrichment new to you? See [how it compares with a list our team verifies](/waterfall-enrichment-vs-hand-verified) before you choose either one.",
   stayIf:
     "you have someone who enjoys building tables and workflows, you need custom enrichment (tech stack, hiring signals, AI-written research per account) on top of contact data, or you want lists to refresh automatically inside your CRM.",
   table: [

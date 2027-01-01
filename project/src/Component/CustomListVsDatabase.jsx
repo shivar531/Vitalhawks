@@ -250,7 +250,12 @@ export default function CustomListVsDatabase() {
             I started VitalHawks after years around B2B contact data, watching
             good sales teams send to emails marked "verified" that still
             bounced. A burned domain costs far more than a clean list. Whichever
-            route you pick, test the data before you commit.
+            route you pick, test the data before you commit. Read more{" "}
+            <Link to="/about" className="text-accent underline underline-offset-4">about VitalHawks</Link>.
+          </p>
+          <p className="text-soft mt-4 leading-relaxed max-w-3xl">
+            Buying for clients and not for yourself? See{" "}
+            <Link to="/lead-lists-for-agencies" className="text-accent underline underline-offset-4">lead lists for agencies</Link>, with one file for each client.
           </p>
         </div>
       </section>

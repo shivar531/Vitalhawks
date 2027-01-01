@@ -3,6 +3,7 @@ import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import useSeo from "../utils/useSeo";
 import RelatedGuides from "./RelatedGuides";
+import LinkedText from "./LinkedText";
 
 // Shared layout for answer-first buyer guides. Each guide passes plain data:
 // a short answer, sections (paragraphs, bullet lists, a table, links) and FAQs.
@@ -23,7 +24,7 @@ function Section({ s }) {
         <h2 className="text-2xl sm:text-3xl font-semibold mb-6">{s.h2}</h2>
         {(s.paras || []).map((p) => (
           <p key={p} className="text-soft leading-relaxed mb-4 max-w-3xl">
-            {p}
+            <LinkedText>{p}</LinkedText>
           </p>
         ))}
         {s.list && (

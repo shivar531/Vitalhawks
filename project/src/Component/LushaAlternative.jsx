@@ -11,6 +11,8 @@ const data = {
     "What happens to your credit balance when you need a few thousand mobile numbers instead of a handful? Lusha's extension is excellent for quick lookups one profile at a time. At list scale, credit-based lookups stop being the efficient path.",
   fairPlay:
     "Lusha is the simplest contact-lookup experience in the category. Its Chrome extension is fast, the interface is clean, and for a rep enriching profiles one at a time on LinkedIn it's genuinely hard to beat. For small teams doing focused, low-volume prospecting, it does its job well.",
+  readNext:
+    "If your team works from saved LinkedIn searches, send us the filters instead. See [how we turn a Sales Navigator search into direct mobile numbers](/sales-navigator-email-list).",
   stayIf:
     "your reps work profile-by-profile on LinkedIn, your volumes are modest, and a browser extension fits your workflow better than a delivered file.",
   table: [

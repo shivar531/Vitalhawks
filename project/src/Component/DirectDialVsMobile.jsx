@@ -184,7 +184,8 @@ export default function DirectDialVsMobile() {
       <section className="relative z-10 border-t border-line">
         <div className={wrap}>
           <h2 className={h2}>How can you tell if a number is a landline or a mobile?</h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">In India, the UK and the UAE, the first digits tell you. In the US they do not.</p>
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">In India, the UK and the UAE, the first digits tell you. In the US they do not. Once you have the right number, check{" "}
+            <Link to="/b2b-cold-calling-mobile-rules" className={a}>when your team can call in each country</Link>.</p>
           <dl className="divide-y divide-line border-y border-line">
             {formats.map(([country, mobile, land]) => (
               <div key={country} className="grid gap-2 md:grid-cols-[1fr_1.5fr_1.5fr] md:gap-10 py-6">

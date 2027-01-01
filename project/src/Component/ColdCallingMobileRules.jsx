@@ -195,7 +195,8 @@ export default function ColdCallingMobileRules() {
               A correct business contact does not replace the rules. It means fewer strangers pick up, and fewer strangers complain.
             </p>
             <p className="mt-4 text-soft leading-relaxed">
-              See <Link to="/b2b-mobile-number-list" className={a}>why business contact numbers go wrong</Link>.
+              See <Link to="/b2b-mobile-number-list" className={a}>why business contact numbers go wrong</Link>, or how we prepare{" "}
+              <Link to="/b2b-calling-data" className={a}>B2B calling data checked against the DND list</Link>.
             </p>
           </div>
         </div>
