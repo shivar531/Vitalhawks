@@ -19,7 +19,7 @@ export function callStatus(place, date) {
   const now = Number(p.hour) * 60 + Number(p.minute);
   const weekend = p.weekday === "Sat" || p.weekday === "Sun";
   const open = now >= place.from && now < place.to;
-  const time = `${p.weekday} ${clock(now)}`;
+  const time = clock(now);
   if (open && weekend) return { time, open: false, text: "Weekend, wait for Monday" };
   if (open) return { time, open, text: `Yes, until ${clock(place.to)}` };
   return { time, open, text: now < place.from ? `Not yet, from ${clock(place.from)}` : "Closed for today" };
