@@ -354,6 +354,15 @@ export const pages = [
     changefreq: 'monthly',
   },
   {
+    path: '/executive-mobile-numbers',
+    lastmod: '2026-12-18',
+    title: "Executive Phone Numbers: CEO & CFO Mobiles | VitalHawks",
+    description:
+      "Find CEO, CFO and C-suite direct mobile numbers: tool credits vs list sellers vs team-verified lists, and how to test first. From ₹24 a lead, 10 free.",
+    priority: '0.7',
+    changefreq: 'monthly',
+  },
+  {
     path: '/how-to-build-a-prospect-list',
     lastmod: '2026-12-31',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",

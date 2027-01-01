@@ -397,6 +397,7 @@ export default function CEODatabase() {
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
           { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
           { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
+          { name: "How to find executive phone numbers", path: "/executive-mobile-numbers" },
           { name: "Pricing", path: "/Pricing" },
         ]}
       />
