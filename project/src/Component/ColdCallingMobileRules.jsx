@@ -1,131 +1,316 @@
 import React from "react";
-import GuidePage from "./GuidePage";
+import { Link } from "react-router-dom";
+import SixLayerTag from "./SixLayerTag";
+import CallNow from "./CallNow";
+import useSeo from "../utils/useSeo";
 
-// Route: /b2b-cold-calling-mobile-rules
-// Query targets: "is it legal to cold call cell phones B2B", "TCPA B2B cold
-// calling mobile numbers", "TCPA changes November 2026".
-// Guide approved by Shiva on 12 Dec 2026. General information, not legal advice.
-// Sources checked 12 Dec 2026: FTC Q&A on the Do Not Call provisions of the TSR;
-// FCC revocation-of-consent order published in the Federal Register on
-// 26 Oct 2026, effective 25 Nov 2026.
-// Copy follows Shiva's NEPQ / Chris Voss style.
+// "Is cold calling legal in India / the US / UK / UAE", business calls only.
+// General information, not legal advice. Sources read on 1 January 2027; each
+// one is linked in the section that uses it. Recheck before changing a rule.
 
-const FTC_URL = "https://www.ftc.gov/business-guidance/resources/qa-telemarketers-sellers-about-dnc-provisions-tsr-0";
-const FR_URL = "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls";
+const SRC = {
+  trai140: "https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf",
+  pib2025: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102413",
+  pib2026: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2311989",
+  tcccpr: "https://www.trai.gov.in/sites/default/files/2024-09/RegulationUcc19072018.pdf",
+  ftc: "https://www.ftc.gov/business-guidance/resources/qa-telemarketers-sellers-about-dnc-provisions-tsr-0",
+  fcc: "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
+  ico: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  uae: "https://uaelegislation.gov.ae/en/legislations/2519/download",
+};
 
 const faqs = [
   {
-    q: "Is it legal to cold call a business decision-maker's cell phone in the US?",
-    a: "In general, a live call that a person dials manually to sell to a business is allowed. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice, and on texts sent that way, which need the person's prior consent. Many decision-makers use one mobile for work and personal life, so treat a mobile on the National Do Not Call Registry as personal. This is general information, not legal advice.",
+    q: "Is cold calling legal in India?",
+    a: "Yes, when the company is registered as a sender with a telecom operator, calls from a 140-series number and respects each person's Do Not Disturb choice. TRAI does not allow sales calls from a normal 10-digit number.",
   },
   {
-    q: "Does the National Do Not Call Registry apply to B2B calls?",
-    a: "The FTC says most calls to a business made to sell to that business are exempt from its Do Not Call rules. The catch is that a mobile number can belong to a person as much as to their job. If a mobile is on the Registry, the safe course is to treat it as personal and not call it for sales.",
+    q: "Do TRAI rules apply to B2B calls?",
+    a: "Treat them as if they do. TRAI says the 140 series is for promotional calls by companies in any sector, and we found no exemption for business-to-business calls in its published rules.",
   },
   {
-    q: "Can I use an AI voice or a voicemail drop on a mobile number?",
-    a: "Treat both as an artificial or prerecorded voice. Under the TCPA, calls to cell phones that use one need the person's prior consent, and for marketing that means prior express written consent. A live call dialed by a person does not fall into this group.",
+    q: "Can I make sales calls from my own mobile number in India?",
+    a: "No. Since February 2025, TRAI does not allow normal 10-digit numbers to be used for telemarketing. For a first violation, an unregistered sender's outgoing calls are stopped for 15 days. For a repeat, all its numbers are disconnected for one year.",
   },
   {
-    q: "What changed in the TCPA rules in November 2026?",
-    a: "New FCC rules on revoking consent took effect on 25 November 2026. Callers can now name one or more exclusive ways to opt out, such as a key-press opt-out on calls or standard reply words on texts (stop, quit, end, revoke, opt-out, cancel and unsubscribe), if they disclose them clearly. An opt-out from marketing still covers all future marketing from that caller, and opt-outs must be honored within 10 business days.",
+    q: "What time can I make sales calls in India?",
+    a: "Between 10 am and 9 pm. TRAI switches off promotional calls outside these hours for everyone, unless the person has chosen to receive them. People can also block more hours.",
   },
   {
-    q: "What if a prospect asks me not to call again?",
-    a: "Stop calling them and add the number to your own company do-not-call list. Keeping that list, and honoring it, is part of the safe harbor rules for telemarketing.",
+    q: "Can I call someone who sent us an enquiry?",
+    a: "In India, a written or digital enquiry lets you contact that person about it for seven days. Keep the enquiry, because you may have to show it.",
   },
   {
-    q: "Do state laws add more rules?",
-    a: "Yes. Some states have their own telemarketing laws that are stricter on automated dialing, calling hours and how often you call the same person. Check the rules for the states your prospects are in.",
+    q: "Is it legal to cold call a business mobile number in the UK?",
+    a: "Yes, if the number is not on the TPS or CTPS register and the person has not asked you to stop. Check both registers, because a business contact can be on either one.",
   },
   {
-    q: "Are VitalHawks US mobile numbers checked against the Do Not Call Registry?",
-    a: "Yes. US mobile numbers on our lists are scrubbed against the National Do Not Call Registry before delivery. The Registry changes, so scrub again if you call from the list much later.",
+    q: "Is cold calling legal in the UAE?",
+    a: "Yes, for companies that are licensed in the UAE and have approval for telemarketing. Calls are allowed from 9 am to 6 pm, from a local number registered to the company, and never to a number on the Do Not Call register.",
+  },
+  {
+    q: "Is a business contact list legal to buy?",
+    a: "Buying a list and calling it are two different questions. Ask the seller where the contacts come from and which registers were checked. Then follow the calling rules of the country you call, because that duty stays with the company that makes the call.",
   },
 ];
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
+const indiaSteps = [
+  ["Register your company as a sender", "Any telecom operator can do this for you. Airtel, Jio, Vi and BSNL all have a registration portal."],
+  ["Get a 140-series number", "This is the number your sales calls go out from. TRAI has made it the rule for companies in every sector."],
+  ["Let the operator check Do Not Disturb", "A person can block sales calls from some sectors or from all of them. Calls through the 140 series are checked against that choice."],
+  ["Call between 10 am and 9 pm", "Outside these hours, sales calls are switched off for everyone who has not asked for them."],
+  ["Tell the operator first if a machine makes the call", "Autodialers, recorded messages and AI voices have to be declared before you use them. Undeclared ones count as spam."],
+];
+
+const usRows = [
+  ["A person dials and talks live", "No prior consent needed under the federal TCPA. Leave out mobiles on the Do Not Call Registry, because a mobile is often personal too."],
+  ["An autodialer makes the call", "Prior consent. For a sales call, it has to be in writing."],
+  ["AI voice or a recorded message", "Prior consent. For a sales call, it has to be in writing."],
+];
+
+const wrap = "max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14";
+const h2 = "text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl";
+const a = "text-accent underline underline-offset-4";
+
+const Source = ({ items }) => (
+  <p className="mt-6 text-sm text-soft">
+    Official source{items.length > 1 ? "s" : ""}:{" "}
+    {items.map(([name, url], i) => (
+      <React.Fragment key={url}>
+        {i > 0 && ", "}
+        <a href={url} target="_blank" rel="noopener noreferrer" className={a}>{name}</a>
+      </React.Fragment>
+    ))}
+  </p>
+);
+
 export default function ColdCallingMobileRules() {
+  useSeo({
+    title: "Is B2B Cold Calling Legal? India, US, UK, UAE | VitalHawks",
+    description:
+      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and a live clock for who to call now.",
+    path: "/b2b-cold-calling-mobile-rules",
+  });
+
   return (
-    <GuidePage
-      path="/b2b-cold-calling-mobile-rules"
-      eyebrow="US calling rules"
-      h1="Can you cold call a decision-maker's mobile in the US?"
-      h1Accent="The B2B rules in plain words, updated for November 2026"
-      shortAnswer="In general, yes, if a person dials the call manually and talks live. The TCPA's tightest limits are on calls to cell phones made with an autodialer or an artificial or prerecorded voice (AI voices and voicemail drops included) and on texts sent that way: those need the person's prior consent. Most sales calls to businesses are exempt from the National Do Not Call rules, but a mobile is often personal too, so skip mobiles on the Registry and honor every request to stop. This is general information, not legal advice."
-      offerLine="General information, not legal advice. Checked on 12 December 2026."
-      sections={[
-        {
-          h2: "Are you worried one call could cost more than the whole list?",
-          paras: [
-            "It seems like every few months someone posts about a TCPA lawsuit, and suddenly your team is nervous about dialing mobiles at all. Under the TCPA, a person can claim $500 for each violating call or text, and up to $1,500 if a court finds it was willful. That is why it pays to know which calls the rules really target.",
-            "The short version: the law goes after automation, not after a rep picking up the phone. Most risk sits in how you dial, what you play, and whether you honor people who say no.",
-          ],
-        },
-        {
-          h2: "What the rules cover, call by call",
-          table: {
-            head: ["Type of contact to a mobile", "What you need", "Notes"],
-            rows: [
-              ["Live call, dialed by a person", "No prior consent under the TCPA", "Skip numbers on the Do Not Call Registry and honor stop requests"],
-              ["Call using an autodialer", "Prior consent; written consent for marketing", "Check what your dialer does before you use it on mobiles"],
-              ["AI voice or prerecorded message", "Prior consent; written consent for marketing", "Voicemail drops count as prerecorded"],
-              ["Marketing text message", "Prior express written consent if sent with an autodialer", "Honor stop, quit, end, revoke, opt-out, cancel and unsubscribe"],
-              ["Email to a work address", "Not covered by the TCPA", "CAN-SPAM applies: a working opt-out and an honest subject line"],
-            ],
-          },
-        },
-        {
-          h2: "Does the Do Not Call Registry apply to B2B calls?",
-          paras: [
-            "Mostly not. The FTC says most calls to a business made to sell to that business are exempt from its Do Not Call rules. The trouble is that many decision-makers use one mobile for work and for their personal life. If that mobile is on the National Do Not Call Registry, a court could treat it as a personal number.",
-            "The safe habit is simple: do not make sales calls to mobiles on the Registry, keep your own company do-not-call list, and stop calling anyone who asks you to. Call between 8 a.m. and 9 p.m. in the person's own time zone.",
-          ],
-          links: [
-            { name: "FTC: Q&A on the Do Not Call rules", path: FTC_URL },
-          ],
-        },
-        {
-          h2: "What changed on 25 November 2026?",
-          list: [
-            { title: "Exclusive opt-out methods.", text: "You can name one or more ways for people to opt out, such as a key-press opt-out on calls, standard reply words on texts, or a set website or phone number, if you disclose them clearly." },
-            { title: "Standard reply words for texts.", text: "Stop, quit, end, revoke, opt-out, cancel and unsubscribe." },
-            { title: "Marketing opt-outs still cover all marketing.", text: "If someone opts out of your sales calls or texts, that applies to all your future marketing to them." },
-            { title: "Ten business days.", text: "Opt-outs must be honored within a reasonable time, and no later than 10 business days." },
-          ],
-          links: [
-            { name: "Federal Register: the FCC's revocation-of-consent rules", path: FR_URL },
-          ],
-        },
-        {
-          h2: "Questions to ask any seller of mobile numbers",
-          list: [
-            "Are US mobiles scrubbed against the National Do Not Call Registry, and when was it done?",
-            "Is each number the person's own direct mobile, and how was that checked?",
-            "What happens if a number turns out to be wrong?",
-            "Will you build a sample to my own target so I can test it first?",
-          ],
-        },
-        {
-          h2: "Where VitalHawks fits",
-          paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in India, the US, UK and UAE, with work emails alongside, verified by our team. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
-          ],
-          links: [
-            { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
-            { name: "UK B2B lead lists and TPS checks", path: "/b2b-data-uk" },
-          ],
-        },
-      ]}
-      faqs={faqs}
-      ctaHeading="Would it be a bad idea to call 10 of them first?"
-      ctaText="Tell us who you sell to. We build 10 verified leads to that brief for free, each with a direct mobile number and a work email, with US mobiles scrubbed against the Do Not Call Registry."
-      related={[
-        { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
-        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
-        { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
-        { name: "Verified email accuracy", path: "/verified-email-accuracy" },
-        { name: "Privacy policy", path: "/Privacy" },
-      ]}
-    />
+    <div className="relative bg-page text-ink overflow-hidden">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+
+      {/* Hero */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 pb-16">
+          <SixLayerTag />
+          <h1 className="text-4xl sm:text-5xl font-semibold leading-tight text-ink max-w-4xl">
+            Is B2B cold calling legal in India, the US, UK and UAE?
+          </h1>
+          <p className="mt-6 text-lg sm:text-xl text-ink leading-relaxed max-w-3xl">
+            Yes, in all four, when your team follows the rules of the country it is calling.
+          </p>
+          <p className="mt-4 text-soft text-lg leading-relaxed max-w-3xl">
+            Has your team ever checked those rules, or does everyone assume somebody else did? Here is what each country expects, in plain words.
+          </p>
+          <p className="mt-8 text-sm text-soft">General information, not legal advice. Official sources checked on 1 January 2027.</p>
+        </div>
+      </section>
+
+      {/* Live clock */}
+      <section className="relative z-10 bg-tint">
+        <div className={wrap}>
+          <h2 className={h2}>Can your team call right now?</h2>
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">The local time of the person you are calling. Select a country to read its rules.</p>
+          <CallNow />
+        </div>
+      </section>
+
+      {/* India */}
+      <section id="india" className="relative z-10 scroll-mt-20">
+        <div className={wrap}>
+          <h2 className={h2}>Is cold calling legal in India?</h2>
+          <p className="text-lg leading-relaxed max-w-3xl">
+            Yes. But a sales call from a normal 10-digit number is not. If your team is using normal SIM cards today, what would you do if they stopped working in the middle of a campaign? TRAI, the telecom regulator, asks for five things.
+          </p>
+          <ol className="mt-10 grid md:grid-cols-[auto_1fr_1.6fr]">
+            {indiaSteps.map(([t, d], i) => (
+              <li key={t} className="contents">
+                <span aria-hidden="true" className="hidden md:block text-3xl font-semibold text-accent border-t border-line py-6 pr-10">{i + 1}</span>
+                <h3 className="text-xl font-semibold md:border-t border-t border-line pt-6 md:pb-6 md:pr-12"><span className="md:hidden text-accent mr-2">{i + 1}.</span>{t}</h3>
+                <p className="text-soft leading-relaxed md:border-t border-line pt-2 pb-6 md:pt-6">{d}</p>
+              </li>
+            ))}
+          </ol>
+          <Source items={[["TRAI on the 140 series, July 2026", SRC.trai140], ["Government release, February 2025", SRC.pib2025], ["Government release, September 2026", SRC.pib2026], ["TRAI regulations, 2018", SRC.tcccpr]]} />
+        </div>
+      </section>
+
+      {/* What happens */}
+      <section className="relative z-10 border-t border-line bg-surface">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-2 lg:gap-16`}>
+          <div>
+            <h2 className="text-3xl font-semibold mb-4">What happens if you ignore the rules in India?</h2>
+            <dl className="divide-y divide-line border-y border-line">
+              <div className="py-5">
+                <dt className="font-semibold">First violation</dt>
+                <dd className="mt-1 text-soft">All outgoing calls from an unregistered sender are stopped for 15 days.</dd>
+              </div>
+              <div className="py-5">
+                <dt className="font-semibold">Repeat violation</dt>
+                <dd className="mt-1 text-soft">Every number is disconnected for one year, with every operator, and the sender is blacklisted.</dd>
+              </div>
+              <div className="py-5">
+                <dt className="font-semibold">How many complaints does it take?</dt>
+                <dd className="mt-1 text-soft">Three people in ten days can be enough, if the operator's system has also marked the number as likely spam.</dd>
+              </div>
+            </dl>
+          </div>
+          <div>
+            <h2 className="text-3xl font-semibold mb-4">What does this have to do with your contact list?</h2>
+            <p className="text-lg leading-relaxed">
+              Who is more likely to complain: a CFO you had a good reason to call, or a stranger who left that company two years ago and is tired of hearing its name?
+            </p>
+            <p className="mt-4 text-lg leading-relaxed">
+              A correct business contact does not replace the rules. It means fewer strangers pick up, and fewer strangers complain.
+            </p>
+            <p className="mt-4 text-soft leading-relaxed">
+              See <Link to="/b2b-mobile-number-list" className={a}>why business contact numbers go wrong</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Write first */}
+      <section className="relative z-10 border-t border-line">
+        <div className={wrap}>
+          <h2 className={h2}>What if they asked you to call?</h2>
+          <p className="text-lg leading-relaxed max-w-3xl">
+            In India, a written or digital enquiry gives you seven days to contact that person about it. So let your first email or LinkedIn message do the work of a cold call: one problem they will recognise, and one question worth answering.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed max-w-3xl">
+            When they write back and ask for details, call them the same day. Save the reply, because it is your proof.
+          </p>
+        </div>
+      </section>
+
+      {/* US */}
+      <section id="us" className="relative z-10 border-t border-line scroll-mt-20">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16`}>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-semibold mb-4">Is it legal to cold call a business mobile in the US?</h2>
+            <p className="leading-relaxed">
+              In general, yes, when a person dials and talks. Most sales calls to a business are exempt from the national Do Not Call rules. The strict limits are on machines.
+            </p>
+            <p className="mt-4 text-soft leading-relaxed">
+              States can add their own rules, so check the states you call. A person can claim $500 for each call that breaks the TCPA, and up to $1,500 if it was done knowingly.
+            </p>
+          </div>
+          <div>
+            <dl className="divide-y divide-line border-y border-line">
+              {usRows.map(([t, d]) => (
+                <div key={t} className="py-5">
+                  <dt className="font-semibold">{t}</dt>
+                  <dd className="mt-1 text-soft leading-relaxed">{d}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 leading-relaxed">
+              <strong>If somebody opts out:</strong> it covers all your future marketing to them, and you have 10 business days at most to stop. The rules on how people can opt out changed on 25 November 2026.
+            </p>
+            <Source items={[["FTC on Do Not Call", SRC.ftc], ["FCC opt-out rules", SRC.fcc]]} />
+          </div>
+        </div>
+      </section>
+
+      {/* UK and UAE */}
+      <section className="relative z-10 border-t border-line bg-surface">
+        <div className={`${wrap} grid gap-14 md:grid-cols-2 md:gap-16`}>
+          <div id="uk" className="scroll-mt-24">
+            <h2 className="text-3xl font-semibold mb-4">Is B2B cold calling legal in the UK?</h2>
+            <p className="leading-relaxed">
+              Yes. You do not need consent for a live business call. You do need to check two registers first: <strong>TPS</strong> for people and <strong>CTPS</strong> for companies.
+            </p>
+            <p className="mt-4 text-soft leading-relaxed">
+              If a number is on either one, or the person has told you to stop, do not call. A new registration can take 28 days to become active, so check again if your list is a month old.
+            </p>
+            <p className="mt-4"><Link to="/b2b-data-uk" className={a}>Business contacts in the UK</Link></p>
+            <Source items={[["ICO on business-to-business marketing", SRC.ico]]} />
+          </div>
+          <div id="uae" className="scroll-mt-24">
+            <h2 className="text-3xl font-semibold mb-4">Is cold calling legal in the UAE?</h2>
+            <p className="leading-relaxed">
+              Yes, for companies licensed in the UAE that have approval for telemarketing. Calls go out from a local number registered to the company, <strong>from 9 am to 6 pm</strong>, and never to a number on the Do Not Call register.
+            </p>
+            <p className="mt-4 text-soft leading-relaxed">
+              If the person says no, do not call again. If nobody answers, try once a day at most, and twice a week. The law speaks about calls to a person and does not mention business calls, so ask your licensing authority how it applies to you.
+            </p>
+            <p className="mt-4"><Link to="/b2b-data-uae" className={a}>Business contacts in the UAE</Link></p>
+            <Source items={[["UAE Cabinet Resolution 56 of 2024", SRC.uae]]} />
+          </div>
+        </div>
+      </section>
+
+      {/* Ours and yours */}
+      <section className="relative z-10 border-t border-line">
+        <div className={wrap}>
+          <h2 className={h2}>What we check, and what stays with your team</h2>
+          <div className="mt-8 grid gap-10 md:grid-cols-2 md:gap-16">
+            <div>
+              <h3 className="text-xl font-semibold text-accent">Before we deliver</h3>
+              <ul className="mt-4 space-y-3 leading-relaxed">
+                <li className="tick">Every business contact goes through 6 layers of verification</li>
+                <li className="tick">US mobile numbers are checked against the National Do Not Call Registry</li>
+                <li className="tick">UK mobile numbers are checked against TPS and CTPS</li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="text-xl font-semibold">Before you call</h3>
+              <ul className="mt-4 space-y-3 leading-relaxed">
+                <li className="tick">Register as a sender and get a 140-series number for India</li>
+                <li className="tick">Get telemarketing approval for the UAE</li>
+                <li className="tick">Check the registers again if your list is more than a month old</li>
+                <li className="tick">Keep one list of everybody who asked you to stop, and share it with the whole team</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8">Questions sales teams ask before they call</h2>
+          <div className="divide-y divide-line border-y border-line">
+            {faqs.map((f) => (
+              <details key={f.q} className="group py-5">
+                <summary className="cursor-pointer list-none flex justify-between gap-6 text-lg font-medium">
+                  {f.q}
+                  <span aria-hidden="true" className="text-accent group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <p className="mt-3 text-soft leading-relaxed max-w-3xl">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className={`${wrap} text-center`}>
+          <h2 className="text-3xl sm:text-4xl font-semibold text-ink">You know how to call. Now, who should you call?</h2>
+          <p className="mt-4 mb-8 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
+            Tell us the country, the industry and the job title. Our team sends 10 direct business contacts free, built as per your requirements.
+          </p>
+          <Link to="/SampleList" className="inline-block px-8 py-4 rounded-lg bg-call hover:bg-call-deep font-medium">Get 10 business contacts free</Link>
+        </div>
+      </section>
+    </div>
   );
 }

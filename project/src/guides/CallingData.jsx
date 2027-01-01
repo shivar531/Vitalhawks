@@ -55,7 +55,7 @@ export default function CallingData() {
           links: [
             { name: "TRAI's 2025 changes, official release", path: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102413" },
             { name: "TRAI's July 2026 note on 140 and 1600 numbers, reported by MediaNama", path: "https://www.medianama.com/2026/07/223-trai-releases-clarification-designated-promotional-transactional-number-series/" },
-            { name: "US rules for calling mobiles", path: "/b2b-cold-calling-mobile-rules" },
+            { name: "Cold calling rules by country", path: "/b2b-cold-calling-mobile-rules" },
           ],
         },
       ]}

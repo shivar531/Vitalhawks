@@ -73,7 +73,7 @@ const seoSections = [
       { name: "UK B2B lead lists", path: "/b2b-data-uk" },
       { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
       { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
-      { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
+      { name: "Cold calling rules by country", path: "/b2b-cold-calling-mobile-rules" },
       { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
       { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
