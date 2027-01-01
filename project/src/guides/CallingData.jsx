@@ -21,7 +21,7 @@ export default function CallingData() {
           paras: [
             "First call, switched off. Second call, \"wrong number\". Third call, someone who left that company two years ago and is tired of saying so. By the tenth call, your caller has stopped selling and started hoping nobody picks up.",
             "In the evening, the report says 80 calls made. It does not say how many of those 80 were the person you wanted. When did you last ask?",
-            "Most managers change the script. Some change the caller. What if the problem was the list you gave them?",
+            "You could change the script. You could change the caller. But what if the problem is the list you gave them?",
           ],
         },
         {
