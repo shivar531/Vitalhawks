@@ -98,7 +98,7 @@ export default function ColdCallingMobileRules() {
   useSeo({
     title: "Is B2B Cold Calling Legal? India, US, UK, UAE | VitalHawks",
     description:
-      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and a live clock for who to call now.",
+      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and who you can call right now.",
     path: "/b2b-cold-calling-mobile-rules",
   });
 

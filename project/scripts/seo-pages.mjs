@@ -313,7 +313,7 @@ export const pages = [
     lastmod: '2027-01-01',
     title: "Is B2B Cold Calling Legal? India, US, UK, UAE | VitalHawks",
     description:
-      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and a live clock for who to call now.",
+      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and who you can call right now.",
     priority: '0.7',
     changefreq: 'monthly',
   },
