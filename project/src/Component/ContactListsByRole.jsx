@@ -39,6 +39,7 @@ const roles = [
   { name: "CIOs and CTOs", path: "/cio-database", note: "IT, cloud, data and security buying" },
   { name: "CMOs and marketing heads", path: "/cmo-database", note: "agencies, martech, media" },
   { name: "COOs and operations heads", path: "/coo-database", note: "operations, logistics, process tools" },
+  { name: "CISOs and security heads", path: "/ciso-database", note: "security software, MSSP, audit and compliance" },
   { name: "HR directors", path: "/hr-director-database", note: "HR tech, benefits, recruitment" },
   { name: "Procurement heads", path: "/procurement-head-database", note: "supplier and sourcing decisions" },
   { name: "Sales heads", path: "/sales-head-database", note: "sales tools, data and training" },
