@@ -48,6 +48,9 @@ export default function CompanyDatabaseIndia() {
         },
         {
           h2: "How you can narrow the list",
+          paras: [
+            "Not sure which title to ask for? Our [B2B contact lists by role](/b2b-contact-lists-by-role) explain who decides on what. Working one city at a time? See [Bangalore](/database-provider-bangalore), [Mumbai](/database-provider-mumbai) and [Delhi NCR](/database-provider-delhi-ncr).",
+          ],
           list: [
             { title: "Industry.", text: "For example auto parts makers, private lenders, IT services firms or D2C brands." },
             { title: "Size.", text: "By number of employees or revenue range." },

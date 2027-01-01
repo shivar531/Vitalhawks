@@ -151,6 +151,11 @@ export default function B2BDataUAE() {
             person looks for each decision-maker and checks the direct mobile
             and work email before the list reaches you.
           </p>
+          <p className="text-soft leading-relaxed mt-4">
+            Selling across the Gulf? Company types and job titles change when you cross the border, so our team builds{" "}
+            <Link to="/b2b-data-saudi-arabia" className="text-accent underline underline-offset-4">contact lists for Saudi Arabia</Link>{" "}
+            separately.
+          </p>
         </div>
       </section>
 
@@ -234,6 +239,10 @@ export default function B2BDataUAE() {
             <li className="tick">Check a few people on LinkedIn: are they still in that role, at that company, in the UAE?</li>
             <li className="tick">Confirm you own the file, with no seat or renewal attached.</li>
           </ul>
+          <p className="text-soft leading-relaxed mt-6">
+            Before the first call, read{" "}
+            <Link to="/b2b-cold-calling-mobile-rules" className="text-accent underline underline-offset-4">the UAE calling hours and telemarketing rules</Link>.
+          </p>
         </div>
       </section>
 

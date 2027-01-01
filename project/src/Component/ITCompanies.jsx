@@ -208,7 +208,8 @@ export default function ITCompanies() {
                 Selling to SaaS or security companies? See the{" "}
                 <Link to="/saas-companies-database" className="text-accent underline">SaaS company database</Link>{" "}
                 and{" "}
-                <Link to="/cybersecurity-companies-database" className="text-accent underline">cybersecurity company database</Link>.
+                <Link to="/cybersecurity-companies-database" className="text-accent underline">cybersecurity company database</Link>. Need one city only? See{" "}
+                <Link to="/database-provider-bangalore" className="text-accent underline underline-offset-4">IT and startup contacts in Bangalore</Link>.
               </p>
             </div>
           </div>

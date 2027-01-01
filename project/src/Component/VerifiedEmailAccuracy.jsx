@@ -201,7 +201,8 @@ export default function VerifiedEmailAccuracy() {
           <p className="text-soft mb-8 max-w-3xl">
             Most tools mark an email &quot;verified&quot; when a server says the
             mailbox exists, and a mobile &quot;valid&quot; when the number format checks out. That is useful, but it cannot tell you whether the
-            person still works there or answers that phone.
+            person still works there or answers that phone. The same gap appears when a tool fills one row from several sources, as we show in{" "}
+            <Link to="/waterfall-enrichment-vs-hand-verified" className="text-accent underline underline-offset-4">waterfall enrichment vs a verified list</Link>.
           </p>
           <div className="overflow-x-auto rounded-2xl border border-line">
             <table className="w-full text-sm text-left">
@@ -233,6 +234,8 @@ export default function VerifiedEmailAccuracy() {
             marked &quot;verified&quot; that still bounced. Their reps and domains
             paid the price, not the data vendor. That is why every mobile number
             and email on our lists is verified by our team before it reaches you.
+            Read more{" "}
+            <Link to="/about" className="text-accent underline underline-offset-4">about VitalHawks and our team</Link>.
           </p>
         </div>
       </section>
@@ -256,7 +259,9 @@ export default function VerifiedEmailAccuracy() {
             </a>
             ). Use it as a yardstick when you test any provider&apos;s sample,
             ours included. We don&apos;t promise a bounce-rate number; we ask
-            you to measure it on your own sends.
+            you to measure it on your own sends. If email is your first step,
+            see{" "}
+            <Link to="/business-email-list" className="text-accent underline underline-offset-4">which business emails are worth having</Link>.
           </p>
 
           <h3 className="text-xl font-semibold mt-10 mb-3 text-ink">

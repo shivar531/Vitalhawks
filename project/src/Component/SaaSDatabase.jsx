@@ -162,6 +162,10 @@ export default function SaaSDatabase() {
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">SaaS roles and categories we cover</h2>
+          <p className="text-soft mb-8 max-w-3xl leading-relaxed">
+            Looking for software companies in one city? See{" "}
+            <Link to="/database-provider-bangalore" className="text-accent underline underline-offset-4">which Bangalore areas have which companies</Link>.
+          </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">

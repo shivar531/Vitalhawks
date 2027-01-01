@@ -274,7 +274,8 @@ export default function B2BLeadListPricing() {
         <p className="text-soft leading-relaxed mb-6">
           Every lead is a direct mobile number plus a verified work email. You
           pay one price per lead, set by where the contacts are and how many you
-          order.
+          order. Running campaigns for several clients? See{" "}
+          <Link to="/lead-lists-for-agencies" className="text-accent underline underline-offset-4">how lead lists for agencies work</Link>.
         </p>
         <div className="overflow-x-auto rounded-2xl border border-line">
           <table className="w-full text-left text-sm">
@@ -297,8 +298,9 @@ export default function B2BLeadListPricing() {
           </table>
         </div>
         <p className="text-soft text-sm mt-4">
-          International means the US, UK, UAE, Saudi Arabia and anywhere outside
-          India. Dollar figures use ₹90 = $1.
+          International means the US, UK, UAE,{" "}
+          <Link to="/b2b-data-saudi-arabia" className="text-accent underline underline-offset-4">Saudi Arabia</Link>{" "}
+          and anywhere outside India. Dollar figures use ₹90 = $1.
         </p>
       </section>
 

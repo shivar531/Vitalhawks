@@ -99,7 +99,7 @@ export default function MobileNumberProvidersCompared() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into India, the US, UK and UAE. Each mobile is verified by our team before delivery, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into India, the US, UK and UAE. Each mobile is verified by our team before delivery, and wrong mobiles are replaced free on paid plans. New to us? Read [who we are and how our team works](/about).",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },

@@ -55,6 +55,7 @@ export default function HowToBuildProspectList() {
         },
         {
           h2: "Step by step",
+          paras: ["If your search already lives in LinkedIn, you can skip some of these steps and [turn your Sales Navigator filters into a list with mobile numbers](/sales-navigator-email-list)."],
           steps: [
             { title: "Write your ideal customer profile.", text: "Industry, company size, country, and the job titles that sign off on what you sell. The narrower it is, the better the list." },
             { title: "List the companies that fit.", text: "Use directories, LinkedIn company search, industry associations, event exhibitor lists and your own closed-won customers as a pattern." },
@@ -82,6 +83,7 @@ export default function HowToBuildProspectList() {
         },
         {
           h2: "Three ways to get it done",
+          paras: ["Some teams also fill missing numbers with an enrichment tool. Before you try that, see [waterfall enrichment vs a list our team verifies](/waterfall-enrichment-vs-hand-verified)."],
           table: {
             head: ["", "Custom list (done for you)", "Build it yourself", "Database subscription"],
             rows: [

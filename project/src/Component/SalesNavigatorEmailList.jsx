@@ -249,7 +249,8 @@ export default function SalesNavigatorEmailList() {
           <p className="mt-4 text-mute text-sm">
             Sales Navigator is still the better choice for day-to-day account
             research, InMail and job-change alerts. Many teams keep it for that
-            and use a custom list for the outbound file.
+            and use a custom list for the outbound file. Planning to write before you call? Read{" "}
+            <Link to="/business-email-list" className="text-accent underline underline-offset-4">what to check in a business email list</Link>.
           </p>
         </div>
       </section>

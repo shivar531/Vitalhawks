@@ -178,7 +178,7 @@ export const pages = [
   },
   {
     path: '/it-company-database',
-    lastmod: '2026-12-31',
+    lastmod: '2027-01-01',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
       'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
@@ -198,7 +198,7 @@ export const pages = [
   // --- service / value pages -----------------------------------------------
   {
     path: '/done-for-you-lead-lists',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Done-for-You B2B Lead Lists from ₹24 | VitalHawks',
     description:
       'Done-for-you B2B lists built around verified direct mobiles of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. From ₹24.',
@@ -263,7 +263,7 @@ export const pages = [
   },
   {
     path: '/sales-head-database',
-    lastmod: '2026-12-31',
+    lastmod: '2027-01-01',
     title: 'Sales Head Database, VP Sales & CRO Mobiles | VitalHawks',
     description:
       'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, verified by our team. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
@@ -283,7 +283,7 @@ export const pages = [
   // --- answer pages (buyer questions) --------------------------------------
   {
     path: '/buy-b2b-lead-list',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Buy a Custom B2B Lead List, Mobiles from ₹24 | VitalHawks',
     description:
       "Buy a B2B lead list built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
@@ -292,7 +292,7 @@ export const pages = [
   },
   {
     path: '/b2b-data-uae',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "Dubai & Abu Dhabi B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
       'B2B lists for Dubai, Abu Dhabi and the wider UAE, built around verified direct mobiles of decision-makers, with work emails. $0.40 a lead, 10 free leads.',
@@ -319,7 +319,7 @@ export const pages = [
   },
   {
     path: '/b2b-data-uk',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "UK B2B Lead Lists, TPS/CTPS-Checked Mobiles | VitalHawks",
     description:
       'Custom UK B2B lists built around verified direct mobiles of decision-makers, checked against TPS and CTPS, with work emails. $0.40 a lead, 10 free leads.',
@@ -328,7 +328,7 @@ export const pages = [
   },
   {
     path: '/b2b-lead-list-pricing',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "B2B Lead List Pricing: Cost per Mobile | VitalHawks",
     description:
       'What does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: ₹29 a lead for India, ₹36 international, mobile + email. 10 free.',
@@ -337,7 +337,7 @@ export const pages = [
   },
   {
     path: '/mobile-number-providers-compared',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "Mobile Number Data Providers Compared | VitalHawks",
     description:
       'Where to buy direct mobile numbers: how Apollo, Cognism, Lusha, Kaspr, UpLead and RocketReach charge for phones vs a verified list at $0.40 a lead.',
@@ -355,7 +355,7 @@ export const pages = [
   },
   {
     path: '/how-to-build-a-prospect-list',
-    lastmod: '2026-12-31',
+    lastmod: '2027-01-01',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
       "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
@@ -364,7 +364,7 @@ export const pages = [
   },
   {
     path: '/b2b-contact-lists-by-role',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "B2B Contact Lists by Job Title, with Mobiles | VitalHawks",
     description:
       'Contact lists of CEOs, CFOs, CIOs, CMOs, COOs, HR, procurement and sales heads, each with a direct mobile and work email. From ₹24 a lead, 10 free to test.',
@@ -391,7 +391,7 @@ export const pages = [
   },
   {
     path: '/custom-lead-list-vs-database',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "Custom Lead List vs B2B Database: Which Fits? | VitalHawks",
     description:
       'Database subscription or a custom list built around verified direct mobiles? Pricing, seats, who checks the numbers and what you own. Custom lists at $0.40.',
@@ -400,7 +400,7 @@ export const pages = [
   },
   {
     path: '/sales-navigator-email-list',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: "Sales Navigator Leads with Direct Mobiles | VitalHawks",
     description:
       'Sales Navigator shows no mobile numbers or work emails and has no export. Send us the same filters and get verified mobiles and emails from ₹24 a lead.',
@@ -409,7 +409,7 @@ export const pages = [
   },
   {
     path: '/verified-email-accuracy',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Our 100% Accuracy Guarantee: Mobiles & Emails | VitalHawks',
     description:
       "What 'verified' means for direct mobiles and work emails, how our 100% accuracy guarantee replaces every wrong number free, and a 5-step test for any list.",
@@ -437,7 +437,7 @@ export const pages = [
   },
   {
     path: '/lusha-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Lusha Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
       'A done-for-you Lusha alternative — verified direct mobile numbers and work emails of decision-makers, no seat fees, up to 2,000 fresh contacts a day.',
@@ -502,7 +502,7 @@ export const pages = [
   },
   {
     path: '/kaspr-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Kaspr Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
       'A done-for-you Kaspr alternative for B2B sales teams — a full verified list of decision-maker mobiles and emails, no per-profile LinkedIn reveals or credits.',
@@ -522,7 +522,7 @@ export const pages = [
   // --- industry pages (batch 2) --------------------------------------------
   {
     path: '/saas-companies-database',
-    lastmod: '2026-12-31',
+    lastmod: '2027-01-01',
     title: 'SaaS Company Database, Direct Mobiles | VitalHawks',
     description:
       'Direct mobiles of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, verified by our team. Wrong mobiles replaced free. From ₹24.',
@@ -569,7 +569,7 @@ export const pages = [
   },
   {
     path: '/hunter-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Hunter.io Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
       'A done-for-you Hunter.io alternative — verified work emails and direct mobiles of the right decision-makers, not email guesses. 100% accuracy guarantee.',
@@ -596,7 +596,7 @@ export const pages = [
   },
   {
     path: '/clay-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Clay Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
       'Used Clay just to build a prospect list? VitalHawks builds it around verified direct mobiles and work emails. Wrong mobiles replaced free. $0.40 a lead.',
@@ -614,7 +614,7 @@ export const pages = [
   },
   {
     path: '/company-database-india',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'Company Database India with Decision-Makers | VitalHawks',
     description:
       'Indian companies by industry, size and city, with the decision-maker at each one. Direct mobile and work email included. ₹29 a lead, 10 free to test.',
@@ -632,7 +632,7 @@ export const pages = [
   },
   {
     path: '/b2b-calling-data',
-    lastmod: '2026-12-22',
+    lastmod: '2027-01-01',
     title: 'B2B Calling Data with Direct Mobiles, India | VitalHawks',
     description:
       'B2B calling data for sales teams: decision-makers with direct mobile numbers, from ₹24 each. Checked against the DND list. Wrong numbers replaced free.',

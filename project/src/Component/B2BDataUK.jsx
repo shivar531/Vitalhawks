@@ -243,6 +243,10 @@ export default function B2BDataUK() {
             and CTPS before delivery. If you call from the list weeks later,
             screen it again first, because both registers change.
           </p>
+          <p className="text-soft leading-relaxed mb-4">
+            Does your team call other countries too? Compare the{" "}
+            <Link to="/b2b-cold-calling-mobile-rules" className="text-accent underline underline-offset-4">cold calling rules in India, the US, UK and UAE</Link>.
+          </p>
           <p className="text-mute text-sm">
             General information, not legal advice. See the{" "}
             <a
@@ -297,7 +301,9 @@ export default function B2BDataUK() {
           </div>
           <p className="text-mute text-sm mt-6">
             Selling into the Gulf too? See{" "}
-            <Link to="/b2b-data-uae" className="underline">custom B2B lead lists for the UAE</Link>.
+            <Link to="/b2b-data-uae" className="underline">custom B2B lead lists for the UAE</Link>{" "}
+            and{" "}
+            <Link to="/b2b-data-saudi-arabia" className="underline">business contacts in Saudi Arabia</Link>.
           </p>
         </div>
       </section>

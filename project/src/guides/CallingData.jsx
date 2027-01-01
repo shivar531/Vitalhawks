@@ -26,6 +26,9 @@ export default function CallingData() {
         },
         {
           h2: "Calling data that works, and calling data that doesn't",
+          paras: [
+            "Put this table next to the list you use now. Then see [how the main mobile number providers compare](/mobile-number-providers-compared). If you sell insurance to companies, we have a separate page for [business insurance leads](/business-insurance-leads).",
+          ],
           table: {
             head: ["Check", "Data that wastes the day", "Data worth calling"],
             rows: [
