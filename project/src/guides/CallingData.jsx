@@ -17,10 +17,11 @@ export default function CallingData() {
       offerLine="Not sure it would work for your market?"
       sections={[
         {
-          h2: "How many of yesterday's calls reached the right person?",
+          h2: "By 11 am, your caller already knows what kind of day it will be",
           paras: [
-            "Say a caller makes 80 calls a day. If half the numbers are switched off, wrong or belong to someone else, that caller has really made 40. You pay for all 80.",
-            "It sounds like a small thing until you count it over a month and a team of five. And the callers feel it first. Bad data is one of the quickest ways to make a good caller give up.",
+            "First call, switched off. Second call, \"wrong number\". Third call, someone who left that company two years ago and is tired of saying so. By the tenth call, your caller has stopped selling and started hoping nobody picks up.",
+            "In the evening, the report says 80 calls made. It does not say how many of those 80 were the person you wanted. When did you last ask?",
+            "Most managers change the script. Some change the caller. What if the problem was the list you gave them?",
           ],
         },
         {
