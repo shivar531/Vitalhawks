@@ -124,7 +124,7 @@ export const pages = [
   // --- industry pages ------------------------------------------------------
   {
     path: '/financial-services',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Financial Services Contacts, Direct Mobiles | VitalHawks',
     description:
       'Direct mobiles of CFOs, founders and finance leaders at lenders, fintechs and insurers in India, the US, UK and UAE, verified by our team. From ₹24 a lead.',
@@ -133,7 +133,7 @@ export const pages = [
   },
   {
     path: '/insurance-contact-data',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Insurance Contact Data, Direct Mobiles | VitalHawks',
     description:
       'Verified contact data for insurers, brokers and insurtech decision-makers. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 delivered a day.',
@@ -151,7 +151,7 @@ export const pages = [
   },
   {
     path: '/manufacturing-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Manufacturing Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobile numbers of plant, operations and quality heads at Indian, US, UK and UAE manufacturers, verified by our team. 10 free leads, then from ₹24.',
@@ -160,7 +160,7 @@ export const pages = [
   },
   {
     path: '/pharmaceutical-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Pharma Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobiles of R&D, QA/QC, regulatory and plant heads at Indian, US, UK and UAE pharma companies, verified by our team. 10 free leads, then from ₹24.',
@@ -169,7 +169,7 @@ export const pages = [
   },
   {
     path: '/healthcare-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Healthcare Contacts, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobile numbers of hospital directors, healthcare CIOs and procurement heads in India, the US, UK and UAE, verified by our team. From ₹24 a lead.',
@@ -178,7 +178,7 @@ export const pages = [
   },
   {
     path: '/it-company-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
       'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
@@ -187,7 +187,7 @@ export const pages = [
   },
   {
     path: '/real-estate-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Real Estate Database, Direct Mobiles | VitalHawks',
     description:
       'Verified contacts of developers, builders and real estate decision-makers. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 delivered a day.',
@@ -227,25 +227,25 @@ export const pages = [
   },
   {
     path: '/cio-database',
-    lastmod: '2026-12-12',
-    title: 'CIO Database, Direct Mobiles of CIOs | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'CIO Database India: IT Head Mobile Numbers | VitalHawks',
     description:
-      'Verified CIO, CTO and technology head contacts — direct mobile numbers and work emails. Over 80,000 CTO and CIO contacts delivered in the last 12 months.',
+      'CIO contact list for India: direct mobile numbers of CIOs, CTOs, CISOs and IT heads, verified by our team. US, UK and UAE too. From ₹24, 10 free to test.',
     priority: '1.0',
     changefreq: 'monthly',
   },
   {
     path: '/hr-director-database',
-    lastmod: '2026-12-22',
-    title: 'HR Director Database, Direct Mobiles | VitalHawks',
+    lastmod: '2026-12-31',
+    title: 'HR Database India: HR Head Mobile Numbers | VitalHawks',
     description:
-      'Verified HR director and people leader contacts. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
+      'HR contact list for India: direct mobile numbers of HR heads, HR directors, CHROs and HR managers, verified by our team. US, UK and UAE too. From ₹24, 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
   {
     path: '/procurement-head-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Procurement Head Database, Mobiles | VitalHawks',
     description:
       'Verified procurement head and purchase decision-maker contacts across enterprises. Direct mobiles and work emails, 100% accuracy guarantee, up to 2,000 a day.',
@@ -254,7 +254,7 @@ export const pages = [
   },
   {
     path: '/cmo-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'CMO Database, Direct Mobiles of CMOs | VitalHawks',
     description:
       'Verified CMO and marketing head contacts — direct mobile numbers and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
@@ -263,7 +263,7 @@ export const pages = [
   },
   {
     path: '/sales-head-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Sales Head Database, VP Sales & CRO Mobiles | VitalHawks',
     description:
       'Direct mobiles of sales heads, VPs of Sales and CROs in India, the US, UK and UAE, verified by our team. US mobiles DNC-checked. From ₹24 a lead, 10 free.',
@@ -272,7 +272,7 @@ export const pages = [
   },
   {
     path: '/coo-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'COO Database, Direct Mobiles of COOs | VitalHawks',
     description:
       'Verified COO and operations head contacts — direct mobile numbers and work emails, 100% accuracy guarantee, up to 2,000 fresh contacts delivered a day.',
@@ -301,7 +301,7 @@ export const pages = [
   },
   {
     path: '/b2b-data-saudi-arabia',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: "Saudi Arabia B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
       'Custom B2B lists for Riyadh, Jeddah and the rest of Saudi Arabia, built around verified direct mobiles of decision-makers, with work emails. $0.40 a lead.',
@@ -346,10 +346,10 @@ export const pages = [
   },
   {
     path: '/direct-dial-vs-mobile',
-    lastmod: '2026-12-12',
-    title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
+    lastmod: '2027-01-01',
+    title: "Business Contact Number vs Landline Number | VitalHawks",
     description:
-      "What a direct dial, a direct mobile and a switchboard number each reach, which one gets you the decision-maker, and how to check a phone list before you buy.",
+      "A direct business contact rings the person. A landline rings a desk. See the difference, and check free how many landline numbers are on your list.",
     priority: '0.7',
     changefreq: 'monthly',
   },
@@ -364,7 +364,7 @@ export const pages = [
   },
   {
     path: '/how-to-build-a-prospect-list',
-    lastmod: '2026-12-12',
+    lastmod: '2026-12-31',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
       "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
@@ -427,20 +427,20 @@ export const pages = [
   },
   {
     path: '/b2b-mobile-number-list',
-    lastmod: '2026-12-22',
-    title: 'Buy a B2B Mobile Number List, from ₹24 a Lead | VitalHawks',
+    lastmod: '2027-01-01',
+    title: 'Business Contact Number List: B2B Mobiles | VitalHawks',
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, verified by our team. From ₹24 a lead, wrong mobiles replaced free. 10 free.",
+      'Direct business contact numbers of decision-makers in India, the US, UK and UAE. ₹29 per contact with work email, verified by our team. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
   // --- competitor comparison pages -----------------------------------------
   {
     path: '/apollo-alternative',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Apollo.io Alternative: Direct Mobiles at $0.40 | VitalHawks',
     description:
-      'Apollo limits mobile reveals and leaves cleanup to you. VitalHawks delivers verified mobiles and work emails at $0.40 a lead, 100% accuracy guarantee.',
+      'Apollo works well for email, but a mobile number with email uses 9 credits. VitalHawks delivers both, verified by our team, at $0.40 a lead. Test 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -531,7 +531,7 @@ export const pages = [
   // --- industry pages (batch 2) --------------------------------------------
   {
     path: '/saas-companies-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'SaaS Company Database, Direct Mobiles | VitalHawks',
     description:
       'Direct mobiles of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, verified by our team. Wrong mobiles replaced free. From ₹24.',
@@ -540,7 +540,7 @@ export const pages = [
   },
   {
     path: '/cybersecurity-companies-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Cybersecurity Company Database, Mobiles | VitalHawks',
     description:
       'Verified direct mobiles and work emails of CISOs, security heads and decision-makers at security vendors and enterprises. 100% accuracy guarantee, 2,000 a day.',
@@ -549,7 +549,7 @@ export const pages = [
   },
   {
     path: '/logistics-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Logistics Database, Direct Mobiles from ₹24 | VitalHawks',
     description:
       'Direct mobiles of operations, supply chain and warehouse heads at Indian, US, UK and UAE logistics, 3PL and freight firms, verified by our team. From ₹24.',
@@ -558,7 +558,7 @@ export const pages = [
   },
   {
     path: '/ecommerce-database',
-    lastmod: '2026-12-22',
+    lastmod: '2026-12-31',
     title: 'Ecommerce & D2C Brands Database, Mobiles | VitalHawks',
     description:
       'Direct mobiles of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, verified by our team. From ₹24 a lead, 10 free.',

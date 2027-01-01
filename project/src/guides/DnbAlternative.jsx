@@ -26,15 +26,15 @@ export default function DnbAlternative() {
         {
           h2: "D&B Hoovers and VitalHawks, side by side",
           table: {
-            head: ["", "D&B Hoovers", "VitalHawks"],
+            head: ["", "VitalHawks", "D&B Hoovers"],
             rows: [
-              ["What it is", "Software to search companies and contacts", "A finished list built for you"],
-              ["Known for", "Company data, corporate family trees, D-U-N-S", "Direct mobile numbers of decision-makers"],
-              ["Size", "D&B India's site states 206 million companies and 178 million professional profiles", "No fixed database. Up to 2,000 contacts a day researched for your order"],
-              ["Who builds the list", "Your team, using filters", "Our team, from your brief"],
-              ["Price", "US Essentials plan is reported at $49 a month for 150 company and 150 contact credits. The full product is by quote", "₹29 per India lead, down to ₹24 on 10,000"],
-              ["To try it", "First month of the US Essentials plan is reported as free", "10 leads built to your brief, free"],
-              ["Wrong number", "Ask D&B for their current terms", "Replaced free within 48 hours on paid plans"],
+              ["What it is", "A finished list built for you", "Software to search companies and contacts"],
+              ["Known for", "Direct mobile numbers of decision-makers", "Company data, corporate family trees, D-U-N-S"],
+              ["Size", "No fixed database. Up to 2,000 contacts a day researched for your order", "D&B India's site states 206 million companies and 178 million professional profiles"],
+              ["Who builds the list", "Our team, from your brief", "Your team, using filters"],
+              ["Price", "₹29 per India lead, down to ₹24 on 10,000", "US Essentials plan is reported at $49 a month for 150 company and 150 contact credits. The full product is by quote"],
+              ["To try it", "10 leads built to your brief, free", "First month of the US Essentials plan is reported as free"],
+              ["Wrong number", "Replaced free within 48 hours on paid plans", "Ask D&B for their current terms"],
             ],
           },
           paras: [

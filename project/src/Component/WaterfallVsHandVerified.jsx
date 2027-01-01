@@ -64,14 +64,14 @@ export default function WaterfallVsHandVerified() {
         {
           h2: "Side by side",
           table: {
-            head: ["", "Waterfall enrichment", "Verified list"],
+            head: ["", "Verified list", "Waterfall enrichment"],
             rows: [
-              ["Main goal", "Fill in as many rows as possible", "Get each row right"],
-              ["Who checks", "Automated, if at all", "Our team, before delivery"],
-              ["Speed", "Fast, runs in minutes", "Slower, built to your brief"],
-              ["You supply", "Your own list of people", "Just your target: roles, industry, country"],
-              ["How you pay", "Usually credits per lookup", "Per lead delivered"],
-              ["Best for", "Filling gaps in an existing CRM", "Calling campaigns and new markets"],
+              ["Main goal", "Get each row right", "Fill in as many rows as possible"],
+              ["Who checks", "Our team, before delivery", "Automated, if at all"],
+              ["Speed", "Slower, built to your brief", "Fast, runs in minutes"],
+              ["You supply", "Just your target: roles, industry, country", "Your own list of people"],
+              ["How you pay", "Per lead delivered", "Usually credits per lookup"],
+              ["Best for", "Calling campaigns and new markets", "Filling gaps in an existing CRM"],
             ],
           },
         },
@@ -84,7 +84,7 @@ export default function WaterfallVsHandVerified() {
             "Divide what you paid by the contacts that passed, not by the rows you got.",
           ],
           links: [
-            { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+            { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
             { name: "What our 100% accuracy guarantee means", path: "/verified-email-accuracy" },
           ],
         },

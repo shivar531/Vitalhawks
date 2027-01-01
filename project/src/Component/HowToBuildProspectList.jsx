@@ -49,7 +49,7 @@ export default function HowToBuildProspectList() {
         {
           h2: "Does this sound familiar?",
           paras: [
-            "Your best rep spends Monday building a list, Tuesday cleaning it, and starts calling on Wednesday. By Friday, half the numbers turned out to be switchboards. How much selling time did that list cost?",
+            "Your best rep spends Monday building a list, Tuesday cleaning it, and starts calling on Wednesday. By Friday, half the numbers turned out to be wrong. How much selling time did that list cost?",
             "It seems like list-building is the work nobody budgets for. Here is how to do it well yourself, and how to tell when it is worth handing off.",
           ],
         },
@@ -59,7 +59,7 @@ export default function HowToBuildProspectList() {
             { title: "Write your ideal customer profile.", text: "Industry, company size, country, and the job titles that sign off on what you sell. The narrower it is, the better the list." },
             { title: "List the companies that fit.", text: "Use directories, LinkedIn company search, industry associations, event exhibitor lists and your own closed-won customers as a pattern." },
             { title: "Find the right person at each company.", text: "Usually one to three titles per account, for example the CFO and the financial controller. Check they are still in the role." },
-            { title: "Get their direct mobile number and work email.", text: "A direct mobile reaches the person; a switchboard reaches reception. A work email lets you follow up in writing." },
+            { title: "Get their direct mobile number and work email.", text: "A direct mobile number reaches the person, wherever they are working. A work email lets you follow up in writing." },
             { title: "Verify everything before it goes live.", text: "Run emails through a verifier, call a sample of mobiles, and spot-check names on LinkedIn. Fix or drop what fails." },
             { title: "Clean and load it.", text: "One row per person, consistent job titles, no duplicates, and a source and date column so you know how fresh each row is." },
             { title: "Refresh it.", text: "People change jobs, so contact data decays. Re-check older rows before each new campaign." },
@@ -83,12 +83,12 @@ export default function HowToBuildProspectList() {
         {
           h2: "Three ways to get it done",
           table: {
-            head: ["", "Build it yourself", "Database subscription", "Custom list (done for you)"],
+            head: ["", "Custom list (done for you)", "Build it yourself", "Database subscription"],
             rows: [
-              ["Who does the work", "You or your reps", "Your reps search and export", "Built for you to your brief"],
-              ["How you pay", "Your team's time", "Seats or credits, often yearly", "Per lead"],
-              ["Who checks the data", "You", "You, usually with a verifier", "Verified by our team before delivery"],
-              ["Best for", "Tiny, very specific targets", "Large teams in many markets", "Small teams and new-market tests"],
+              ["Who does the work", "Built for you to your brief", "You or your reps", "Your reps search and export"],
+              ["How you pay", "Per lead", "Your team's time", "Seats or credits, often yearly"],
+              ["Who checks the data", "Verified by our team before delivery", "You", "You, usually with a verifier"],
+              ["Best for", "Small teams and new-market tests", "Tiny, very specific targets", "Large teams in many markets"],
             ],
           },
           links: [
@@ -102,7 +102,7 @@ export default function HowToBuildProspectList() {
           list: [
             "Buying a big generic list and filtering later, so most rows never fit.",
             "Trusting a 'verified' label without testing a sample yourself.",
-            "Calling switchboard numbers and calling it a phone list.",
+            "Counting phone numbers without checking who they belong to.",
             "Sending to unchecked emails and hurting your domain's reputation.",
             "Never re-checking the list, so it slowly goes stale.",
           ],
@@ -111,7 +111,7 @@ export default function HowToBuildProspectList() {
       faqs={faqs}
       ctaHeading="Would it be a bad idea to skip the building and test 10 leads first?"
       related={[
-        { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
         { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },

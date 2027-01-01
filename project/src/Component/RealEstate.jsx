@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -14,20 +17,16 @@ const faqs = [
     a: "Residential, commercial and retail developers, EPC and infrastructure contractors, industrial and warehousing developers, township projects, and facility management companies. We deliberately exclude brokers, listing portals, and consultants unless you ask for them.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. In real estate, a mobile number is the only reliable way to reach a promoter or project head — sales gallery lines never get there.",
+    q: "Can I get only residential or only commercial developers?",
+    a: "Yes. Choose residential, commercial, industrial or township developers, and we check each company's work before adding it.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can you include interior firms and architects?",
+    a: "Yes, if you want them. They are a separate company type, so tell us and we add them as their own group.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and verified by our team before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get builders in one city only?",
+    a: "Yes. You can order one city first and add another whenever your team is ready.",
   },
 ];
 
@@ -61,31 +60,18 @@ export default function RealEstate() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Real estate company
-          <br />
-          <span className="">
-            database for India, US, UK & UAE.
-          </span>
-        </h1>
+            Real estate database: builders and developers in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How much of your last real estate list was brokers and portals instead of builders? Direct mobile numbers and verified work emails of builders,
-          developers, project heads, and procurement leaders — real developers
-          and EPC contractors, not brokers and portals. Researched fresh, verified by our team,
-          up to 2,000 contacts delivered a day.
-        </p>
+            Search for real estate companies and you get brokers. Your product needs the people who build.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of real estate decision-makers (founders, MDs, heads of sales, marketing and projects) at developers, builders and brokerages, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            verified by our team, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              This list covers promoters, directors, project heads, purchase heads and sales heads at builders, developers and EPC contractors. Brokers are left out unless you ask for them. Direct mobile and work email with every name, at ₹29 in India and ₹36 abroad. Start with 10 free contacts.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -114,8 +100,7 @@ export default function RealEstate() {
                 Brokers drown out builders
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Generic real estate lists are 80% brokers, portals, and
-                consultants. We filter for companies that actually develop and
+                Most ready-made real estate lists are full of brokers, portals and consultants. We filter for companies that actually develop and
                 build.
               </p>
             </div>
@@ -142,12 +127,46 @@ export default function RealEstate() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"When should you call a builder in India?"}
+        intro={"Rain and festivals set the pace of construction. A builder's needs in August are not the same as in December."}
+        heads={["When you call", "What is happening on site", "What your team can ask"]}
+        rows={[
+          ["October to December", "The rain is over. Work speeds up, and new projects are launched around the festivals.", "“Which project has to move fastest now?”"],
+          ["January to March", "Sites are at full speed, and the financial year is closing.", "“Which material or contractor is holding up a site?”"],
+          ["April to June", "Teams finish as much as they can before the rain.", "“What must be done before the monsoon starts?”"],
+          ["July to September", "Rain slows the sites. There is time to plan and to buy.", "“What do you need in place before the next launch?”"],
+        ]}
+      />
+
+      <FirstMinute
+        layout="band"
+        title={"How do you start a call with a builder?"}
+        intro={"Builders think project by project. Ask about one site, not the whole company."}
+        questions={[
+          ["“Which project has the nearest handover date?”", "A date makes the conversation real."],
+          ["“What could still delay it?”", "Material, labour, approvals or a contractor. One of these may be where you can help."],
+          ["“What does each month of delay cost you?”", "Interest, penalties and unhappy buyers. Let them make the list."],
+        ]}
+      />
+
+      <WhoDecides
+        layout="bars"
+        title={"Who decides at a real estate company?"}
+        intro={"The sales office will answer you. The decision is usually made somewhere else."}
+        cases={[
+          ["Family-run builder", "Call the promoter or the director", "Large purchases often come to the family.", "/ceo-database", "See our CEO and founder database"],
+          ["Large developer", "Call the project head and the purchase head", "The project head sets the requirement. Purchase runs the comparison.", "/procurement-head-database", "See our procurement head database"],
+          ["EPC contractor", "Call the project manager or the procurement head", "They buy against a deadline, project by project."],
+          ["Design or interior products", "Call the architect and the design head", "If your product is in the drawing, it is hard to replace."],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Builders, developers and roles we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -181,34 +200,10 @@ export default function RealEstate() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Real estate database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -231,6 +226,10 @@ export default function RealEstate() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -238,12 +237,10 @@ export default function RealEstate() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 builders and project heads from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which builder's next project do you want to be part of?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Name a city. We will send 10 builders from it for your team to call, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

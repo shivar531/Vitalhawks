@@ -1,4 +1,7 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
 import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
@@ -17,28 +20,16 @@ const faqs = [
     a: "IT services and consulting firms, managed service providers (MSPs), system integrators and value-added resellers, cloud and infrastructure services firms, and technology staffing companies - from the big names to the mid-sized firms most tools overlook.",
   },
   {
-    q: "How much does an IT company list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits - you pay once and keep the file.",
+    q: "Can I get IT companies by the technology they work on?",
+    a: "Tell us the technology, such as SAP, Salesforce or cloud. We look for companies that offer it as a service and check them before delivery.",
   },
   {
-    q: "Can I test the data before paying?",
-    a: "Yes. We build 10 verified leads to your exact criteria for free. Call a few of the mobile numbers, run the emails through your own verifier and judge for yourself before you pay anything.",
+    q: "What is the difference between this and the CIO list?",
+    a: "This list is for companies whose business is IT. The CIO list is for the IT head inside any kind of company, such as a bank or a factory.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. VitalHawks is built around direct mobile numbers of decision-makers, with verified work emails alongside - which matters most with technology buyers, whose inboxes are saturated and whose gatekeepers are efficient.",
-  },
-  {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
-  },
-  {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get small IT firms with under 50 people?",
+    a: "Yes. Give us any employee range. In small firms the founder is usually the right person to call.",
   },
 ];
 
@@ -82,29 +73,20 @@ export default function ITCompanies() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          IT services company database
-          <br />
-          <span className="">
-            for Indian, US, UK & UAE sales teams.
-          </span>
-        </h1>
+            IT companies database: founders, CTOs and delivery heads in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many CTOs and delivery heads did your team actually reach last
-          month, and how many emails went unread?
-        </p>
+            IT companies get pitched by everyone who has a website. They still pick up for someone who understands their business.
+          </p>
 
         <div className="mt-8 max-w-3xl mx-auto rounded-2xl border border-line bg-surface p-5 sm:p-6 text-left">
           <p className="text-sm text-accent mb-2">
             Short answer
           </p>
           <p className="text-soft text-base sm:text-lg leading-relaxed">
-            VitalHawks builds custom lists of decision-makers at IT services
-            firms, MSPs, system integrators and IT consultancies in India, the US, UK
-            and UAE, led by their direct mobile numbers with verified work
-            emails alongside. Every contact is verified by our team, with a 100% accuracy guarantee, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. Start with 10 free verified leads built to your criteria and
-            judge them yourself.
-          </p>
+              We make lists of IT services firms, system integrators, managed service providers and consultancies, with the founder, CTO, delivery head or sales head you want to speak to. Mobile number and email are included. ₹29 a contact in India, ₹36 outside India, 10 free first.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
@@ -122,6 +104,19 @@ export default function ITCompanies() {
           </Link>
         </div>
       </section>
+
+      <WhenToCall
+        layout="cards"
+        title={"When does an IT services company start buying?"}
+        intro={"IT services firms spend when projects arrive, and when they stop arriving. Both are good times to call."}
+        heads={["What just happened", "What it puts pressure on", "What your team can ask"]}
+        rows={[
+          ["They won a large project", "People and tools are needed quickly.", "“Which skill is the hardest to find for this project?”"],
+          ["A client asked for lower rates", "Margin.", "“Where does margin get lost between the quote and the delivery?”"],
+          ["They opened an office in a new country", "Nobody there knows them yet.", "“Who is opening doors for you there today?”"],
+          ["Engineers are waiting for their next project", "Salaries continue while billing has stopped.", "“How many people are between projects this month?”"],
+        ]}
+      />
 
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
@@ -167,12 +162,22 @@ export default function ITCompanies() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="rows"
+        title={"Who decides in an IT services company?"}
+        intro={"What you sell decides whether the answer is delivery, sales, HR or the founder."}
+        cases={[
+          ["Small IT firm", "Call the founder or CEO", "The founder still sells, delivers and approves.", "/ceo-database", "See our CEO and founder database"],
+          ["Staffing and contract engineers", "Call the delivery head, then the talent acquisition head", "Delivery knows the skill needed. Talent acquisition signs up the supplier.", "/hr-director-database", "See our HR database"],
+          ["Cloud, tools and licences", "Call the CTO or the practice head", "They choose what the engineers will work on.", "/cio-database", "See our CIO and IT head database"],
+          ["Leads and partnerships", "Call the sales head or the alliances head", "They are responsible for next quarter's projects.", "/sales-head-database", "See our sales head database"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Roles and IT companies we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -210,34 +215,21 @@ export default function ITCompanies() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-8 max-w-3xl">
-            We usually deliver 2,000 contacts in 24 hours
-          </h2>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — every wrong number replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">6 layers</p>
-              <p className="text-xs text-mute mt-1">of verification before delivery</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <FirstMinute
+        layout="columns"
+        title={"How do you open a call with an IT services firm?"}
+        intro={"They sell to businesses too, so they recognise a script. Ask about their own clients."}
+        questions={[
+          ["“Where do most of your new projects come from today?”", "The answer is often referrals or existing clients."],
+          ["“What happens in the months when those slow down?”", "This is the question behind every quiet quarter."],
+          ["“How long can the team wait for the next project?”", "Now you are talking about time, and time is what they bill."],
+        ]}
+      />
 
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">IT company database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -260,6 +252,10 @@ export default function ITCompanies() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -285,12 +281,10 @@ export default function ITCompanies() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 IT services decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which IT company is your next customer?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us what kind of IT company buys from you. We will find 10, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

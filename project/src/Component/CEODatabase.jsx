@@ -11,14 +11,6 @@ const faqs = [
     a: "Send us the companies you want. We find the founder, co-founder or director at each one, along with their direct mobile number.",
   },
   {
-    q: "How do I get a CEO's direct mobile number?",
-    a: "VitalHawks finds the direct mobile numbers of the CEOs and founders at the companies you choose, and our team verifies each one before delivery.",
-  },
-  {
-    q: "How much does a CEO or founder's mobile number cost?",
-    a: "₹29 per contact in India, ₹26 at 5,000 contacts and ₹24 at 10,000. Outside India it is ₹36 (about $0.40). That covers the direct mobile number, name, title, company, LinkedIn profile and work email. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
     q: "Should I call the CEO or the founder?",
     a: "In a company run by its owner, the founder or managing director usually decides, whatever the title says. In a larger company with a hired CEO, the CEO sets direction and a department head often runs the purchase. Tell us the company size you sell to and we match the title to it.",
   },
@@ -27,28 +19,12 @@ const faqs = [
     a: "Yes, you decide. If you want one person per company, we build the list that way. If you want two, such as the founder and the co-founder, we do it that way.",
   },
   {
-    q: "How do you check that the number is really the CEO's?",
-    a: "Our team verifies every contact on 6 layers before delivery: job title, employee size, location, company type, your exclusions, and the right email and business contact. US mobile numbers are also checked against the National Do Not Call Registry.",
-  },
-  {
-    q: "What if a founder's number turns out to be wrong?",
-    a: "Tell us which one. On paid plans, every wrong mobile number is replaced free within 48 hours.",
+    q: "How much does a CEO or founder's mobile number cost?",
+    a: "A founder or CEO contact in India is ₹29. The price drops to ₹26 at 5,000 contacts and ₹24 at 10,000. You buy the file once and keep it, with no subscription.",
   },
   {
     q: "Can I get a founder list made for exactly what I need?",
-    a: "Yes. Every list is made to your need: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
-  },
-  {
-    q: "Do you provide CEO and founder numbers outside India too?",
-    a: "Yes. We build lists for the US, UK and UAE as well as India, with the same direct mobile numbers, verified by our team. Contacts outside India cost ₹36 each (about $0.40), ₹34 at 5,000 and ₹32 at 10,000. For another country, tell us which one and we will confirm before you order.",
-  },
-  {
-    q: "How fast can I get CEO and founder numbers?",
-    a: "We usually deliver 2,000 contacts in 24 hours, 5,000 in about 3 days and 10,000 in about 5 days. Each one is researched fresh for your order, not pulled from an old database.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "Our Privacy Policy explains how we handle personal data under India's DPDP Act, GDPR, UK GDPR and CCPA. We honor opt-out and deletion requests, and US mobile numbers are scrubbed against the National Do Not Call Registry.",
+    a: "Yes. Every list is built as per your requirements: location, job title, industry, company size and how many people you want per company. For example, founders of 50 to 200 employee manufacturers in Ahmedabad, or SaaS CEOs in Bengaluru.",
   },
 ];
 
@@ -124,7 +100,7 @@ export default function CEODatabase() {
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          CEO database for India, with founders' mobile numbers
+          CEO and founder database with mobile numbers in India, the US, UK and UAE
         </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
@@ -134,7 +110,7 @@ export default function CEODatabase() {
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-base leading-relaxed">
-            VitalHawks provides the direct contact numbers of CEOs, founders, co-founders and company directors across India, and also in the US, UK and UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
+            VitalHawks provides the direct contact numbers of CEOs, founders, co-founders and company directors across India, the US, the UK and the UAE. Each number is verified by our team before delivery, and wrong numbers are replaced free within 48 hours on paid plans. It costs ₹29 per contact in India and ₹36 (about $0.40) elsewhere, and the first 10 are free.
           </p>
         </div>
 
@@ -156,6 +132,36 @@ export default function CEODatabase() {
           <span className="font-semibold text-ink">100,000+</span> CEOs and managing directors and{" "}
           <span className="font-semibold text-ink">85,000+</span> founders and co-founders delivered in the last 12 months
         </p>
+      </section>
+
+      {/* Who decides */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">Who really decides in the company you are calling?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">A title does not tell you who decides. The type of company usually does.</p>
+          <div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
+            <div className="border-l-4 border-accent pl-6">
+              <h3 className="text-xl font-semibold">Founder-led company</h3>
+              <p className="mt-2 font-medium text-accent">Call the founder</p>
+              <p className="mt-2 text-soft leading-relaxed">One person often sees the problem, owns the money and makes the decision.</p>
+            </div>
+            <div className="border-l-4 border-accent pl-6">
+              <h3 className="text-xl font-semibold">Family business</h3>
+              <p className="mt-2 font-medium text-accent">Call the managing director</p>
+              <p className="mt-2 text-soft leading-relaxed">Another director in the family may share the decision. Ask who else should hear this.</p>
+            </div>
+            <div className="border-l-4 border-accent pl-6">
+              <h3 className="text-xl font-semibold">Funded startup</h3>
+              <p className="mt-2 font-medium text-accent">Call the co-founder who owns the problem</p>
+              <p className="mt-2 text-soft leading-relaxed">Co-founders usually divide the work: one runs product, another runs sales or operations.</p>
+            </div>
+            <div className="border-l-4 border-accent pl-6">
+              <h3 className="text-xl font-semibold">Large company with an appointed CEO</h3>
+              <p className="mt-2 font-medium text-accent">Call the CEO and the department head</p>
+              <p className="mt-2 text-soft leading-relaxed">The CEO sets the priority. The department head usually chooses the supplier.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* What you get + price */}
@@ -210,102 +216,59 @@ export default function CEODatabase() {
         </div>
       </section>
 
-      {/* Client results, same wording as the homepage */}
+      {/* Objections */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            They had a good offer and the wrong list
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
-              <h3 className="text-xl font-semibold mb-3">
-                Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                “Moving prospect research off our SDR team is one of the best things we've done.” Sales head, IT company
-              </p>
-              <div className="mt-6 flex flex-wrap gap-8">
-                <div>
-                  <p className="text-2xl font-semibold text-accent">60</p>
-                  <p className="text-xs text-mute mt-1">demos before</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">104</p>
-                  <p className="text-xs text-mute mt-1">demos after</p>
-                </div>
-              </div>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl">What do you say when a founder wants to end the call?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">Most calls end at the first objection. One calm question can keep the conversation going.</p>
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-sm text-soft">The founder says</p>
+              <p className="mt-1 text-lg font-semibold">“Send me an email.”</p>
+              <p className="mt-5 text-sm text-soft">Your team asks</p>
+              <p className="mt-1 text-lg text-accent">“I will. What should it cover to be worth your time?”</p>
             </div>
-            <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
-              <h3 className="text-xl font-semibold mb-3">
-                A CFO list that paid for itself 8.4 times over
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-8">
-                <div>
-                  <p className="text-2xl font-semibold text-accent">48 hours</p>
-                  <p className="text-xs text-mute mt-1">to deliver the list</p>
-                </div>
-                <div>
-                  <p className="text-2xl font-semibold text-accent">8.4x</p>
-                  <p className="text-xs text-mute mt-1">revenue increase</p>
-                </div>
-              </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-sm text-soft">The founder says</p>
+              <p className="mt-1 text-lg font-semibold">“We already have a vendor.”</p>
+              <p className="mt-5 text-sm text-soft">Your team asks</p>
+              <p className="mt-1 text-lg text-accent">“That makes sense. If you could change one thing about it, what would it be?”</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-sm text-soft">The founder says</p>
+              <p className="mt-1 text-lg font-semibold">“Call me next month.”</p>
+              <p className="mt-5 text-sm text-soft">Your team asks</p>
+              <p className="mt-1 text-lg text-accent">“Of course. What will be different next month?”</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-surface p-6">
+              <p className="text-sm text-soft">The founder says</p>
+              <p className="mt-1 text-lg font-semibold">“How much does it cost?”</p>
+              <p className="mt-5 text-sm text-soft">Your team asks</p>
+              <p className="mt-1 text-lg text-accent">“I will tell you. First, what would it need to do for you to be worth paying for?”</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* The gap */}
+      {/* Client result */}
       <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-3">
-            Is your team depending on cold email alone?
-          </h2>
-          <p className="text-soft max-w-3xl mb-4 leading-relaxed">
-            Sending emails feels productive, and it is easy to believe that founders will respond. But founders receive cold emails every day, and AI is increasing the number. Many sales teams get trapped in this passive approach: they send more emails and wait.
-          </p>
-          <p className="text-ink font-medium max-w-3xl mb-10 leading-relaxed">
-            The best salespeople use all 3 channels: email, cold calls and LinkedIn.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Email
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Send a short introduction about your company. Then call one hour later.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                Cold calls
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Call the founder's mobile. Ask one good question, then let them talk.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">
-                LinkedIn
-              </h3>
-              <p className="text-soft text-sm leading-relaxed">
-                Connect before you call. Now you are a face, not an unknown number.
-              </p>
-            </div>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 md:grid-cols-2 md:items-center">
+          <blockquote>
+            <p className="text-2xl font-medium leading-snug">“Moving prospect research off our SDR team is one of the best things we've done. Our team of 6 to 7 SDRs used to book 60 demos. Now they book 104.”</p>
+            <footer className="mt-4 text-soft text-sm">Sales head, IT company</footer>
+          </blockquote>
+          <div className="flex gap-12">
+            <div><p className="text-5xl font-semibold text-mute">60</p><p className="text-sm text-soft mt-2">demos before</p></div>
+            <div><p className="text-5xl font-semibold text-accent">104</p><p className="text-sm text-soft mt-2">demos after</p></div>
           </div>
         </div>
       </section>
-
-      <SixLayers section="relative z-10 border-t border-line bg-surface" />
 
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            The person who signs is where we go deepest
+            Founders, CEOs and directors we cover
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -349,6 +312,19 @@ export default function CEODatabase() {
         </div>
       </section>
 
+      <SixLayers
+        section="relative z-10 border-t border-line bg-surface"
+        intro="Six points are verified by our team for every founder and CEO on your list."
+        texts={[
+          "A founder, CEO or managing director, not a department head.",
+          "Founder-led companies of the size you want, such as 50 to 200 employees.",
+          "Founders in the city, state or country you sell to.",
+          "Manufacturers, service firms or software companies, whichever you ask for.",
+          "Companies you already work with are left out when you tell us their names.",
+          "The direct mobile number and email reach the founder, not a general company line.",
+        ]}
+      />
+
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -373,6 +349,10 @@ export default function CEODatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-6 text-soft text-sm">
+            Delivery time, replacements and payment are on the{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -389,7 +369,7 @@ export default function CEODatabase() {
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
             <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Who would you call first if you had their number?
+              Which founder has your team been trying to reach?
             </h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
               Ask for 10 free CEO or founder mobile numbers built to your target, check them yourself, then decide.
@@ -416,7 +396,7 @@ export default function CEODatabase() {
           { name: "HR director database", path: "/hr-director-database" },
           { name: "Done-for-you lead lists", path: "/done-for-you-lead-lists" },
           { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
-          { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+          { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
           { name: "How to find executive phone numbers", path: "/executive-mobile-numbers" },
           { name: "Pricing", path: "/Pricing" },
         ]}
