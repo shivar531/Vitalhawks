@@ -1,38 +1,83 @@
+@import "@fontsource-variable/mona-sans/wdth.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@keyframes rotateBorder {
-    0% {
-      transform: rotate(0deg);
-    }
-    100% {
-      transform: rotate(360deg);
-    }
+
+:root {
+  --page: 255 255 255;
+  --surface: 246 244 248;
+  --ink: 31 17 38;
+  --soft: 86 74 94;
+  --mute: 112 100 120;
+  --line: 224 217 229;
+  --accent: 98 45 124;
+  --tint: 240 233 245;
+  --ok: 11 127 71;
+  --bad: 180 35 40;
+}
+
+.on-plum {
+  --page: 43 20 54;
+  --surface: 57 32 70;
+  --ink: 255 255 255;
+  --soft: 211 200 219;
+  --mute: 178 163 188;
+  --line: 86 60 100;
+  --accent: 222 200 236;
+  --tint: 66 39 80;
+  --ok: 134 222 178;
+  --bad: 255 170 170;
+  color: rgb(var(--ink));
+}
+
+@layer base {
+  html { scroll-padding-top: 88px; }
+  body { @apply bg-page text-ink font-sans antialiased; }
+  h1, h2 { font-weight: 600; font-stretch: 112%; letter-spacing: -0.025em; line-height: 1.08; text-wrap: balance; }
+  h3 { font-weight: 600; letter-spacing: -0.01em; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 4px; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center min-h-[48px] px-6 rounded-lg bg-call text-white text-base font-semibold transition-colors hover:bg-call-deep; }
+  .btn-quiet { @apply inline-flex items-center min-h-[48px] text-base font-medium text-ink underline decoration-line decoration-2 underline-offset-[6px] transition-colors hover:decoration-current; }
+  .wrap { @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8; }
+
+  /* Full-width plum band behind the top section of every inner page */
+  .hero-band {
+    @apply bg-plum text-left;
+    box-shadow: 0 0 0 100vmax #2b1436;
+    clip-path: inset(0 -100vmax);
   }
-  
-  .animated-border-wrapper {
-    position: relative;
-    border-radius: 1rem;
-    overflow: hidden;
+  .hero-band, .hero-band .text-center { text-align: left !important; }
+  .hero-band .mx-auto { margin-inline: 0 !important; }
+  .hero-band .justify-center { justify-content: flex-start !important; }
+
+  input, textarea, select:not(.list-choice) { background-color: rgb(var(--page)) !important; }
+
+  .tick { position: relative; padding-left: 1.6em; }
+  .tick::before {
+    content: ""; position: absolute; left: 0.2em; top: 0.38em;
+    width: 0.38em; height: 0.7em;
+    border: solid rgb(var(--ok)); border-width: 0 2px 2px 0; transform: rotate(42deg);
   }
-  
-  .animated-border-wrapper::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    padding: 1px; /* border thickness */
-    border-radius: inherit;
-    background: conic-gradient(
-      #8b5cf6,
-      #6366f1,
-      #8b5cf6
-    );
-    animation: rotateBorder 4s linear infinite;
-  
-    /* 🔥 THIS IS THE MAGIC (creates border only) */
-    -webkit-mask: 
-      linear-gradient(#000 0 0) content-box, 
-      linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Words inside the homepage example that visitors can change */
+.list-choice {
+  @apply font-semibold text-accent bg-tint rounded-lg cursor-pointer;
+  appearance: none;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0 1.9em 0 0.55em;
+  field-sizing: content;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23622d7c' stroke-width='2'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65em center;
+  background-size: 0.6em;
+}

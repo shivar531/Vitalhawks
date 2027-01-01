@@ -63,7 +63,7 @@ export default function FiverrVsDataProvider() {
               ["Who builds the list", "One seller, by hand or with tools", "You, by searching and exporting", "A research team, to your brief"],
               ["Where the data comes from", "Varies; ask each seller", "The tool's own database", "Researched for your target and checked by hand"],
               ["Phone numbers", "Sometimes, type often not stated", "Depends on plan and credits", "Direct mobile of each decision-maker, on every lead"],
-              ["Verification", "Depends on the seller", "Automated, at the tool's level", "Each mobile and work email checked by hand"],
+              ["Verification", "Depends on the seller", "Automated, at the tool's level", "Each mobile and work email verified by our team"],
               ["Wrong contacts", "Depends on the seller", "Usually your loss", "Wrong mobiles replaced free on paid plans"],
               ["Price model", "Per gig or per batch", "Seats, subscription or credits", "₹29 per lead (India), ₹36 / about $0.40 (international)"],
               ["Fits best when", "Small one-off email list", "You have time to search and clean data yourself", "You call decision-makers or need lists every month"],
@@ -97,7 +97,7 @@ export default function FiverrVsDataProvider() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom B2B lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each lead has name, title, company, direct mobile and work email, every mobile and email is checked by hand, and wrong mobiles are replaced free on paid plans.",
+            "VitalHawks builds custom B2B lists around the direct mobile numbers of decision-makers, with verified work emails alongside, for teams selling into the US, UK and UAE. Each lead has name, title, company, direct mobile and work email, every mobile and email is verified by our team, and wrong mobiles are replaced free on paid plans.",
             "If you are weighing a gig against a provider, the simplest test is to run both on the same brief. Ask us for 10 free verified leads and compare them with the freelancer's sample row by row.",
           ],
           links: [
@@ -111,7 +111,7 @@ export default function FiverrVsDataProvider() {
       ctaHeading="Would it be a bad idea to compare 10 free leads with the gig's sample?"
       related={[
         { name: "Custom list vs B2B database", path: "/custom-lead-list-vs-database" },
-        { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "What a 100% accuracy guarantee means", path: "/verified-email-accuracy" },
         { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       ]}

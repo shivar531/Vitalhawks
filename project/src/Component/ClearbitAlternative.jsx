@@ -6,7 +6,7 @@ const data = {
   path: "/clearbit-alternative",
   title: "Clearbit Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you Clearbit alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you Clearbit alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Do you need to enrich the records you already have, or find new decision-makers you don't have yet? Clearbit is excellent at the first. If you need net-new decision-makers with direct mobile numbers, a done-for-you list may fit better.",
   fairPlay:
@@ -19,8 +19,8 @@ const data = {
     { label: "Pricing model", them: "Platform subscription, often enterprise-tier", us: "Per verified contact - no subscription, no seats" },
     { label: "Net-new contacts", them: "Best when you already have records to enrich", us: "We source net-new decision-makers from scratch" },
     { label: "Accuracy guarantee", them: "See Clearbit/HubSpot current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Automated enrichment at scale", us: "Human-verified before every delivery" },
-    { label: "Direct mobiles", them: "Strong firmographics; direct mobiles thinner", us: "Direct mobile on every contact, human-verified" },
+    { label: "Verification", them: "Automated enrichment at scale", us: "Verified by our team before every delivery" },
+    { label: "Direct mobiles", them: "Strong firmographics; direct mobiles thinner", us: "Direct mobile on every contact, verified by our team" },
     { label: "Best suited to", them: "Enriching and routing inbound at scale, in-house", us: "Verified lists with direct mobiles, done for you" },
   ],
   tableNote:
@@ -33,7 +33,7 @@ const data = {
     },
     {
       q: "How is your data different from Clearbit's?",
-      a: "Clearbit enriches records at scale through automation, mostly to power workflows on data you already have. Our lists are researched on our own platform and human-verified for each brief, focused on net-new decision-makers and direct mobile numbers. Different model, different strengths.",
+      a: "Clearbit enriches records at scale through automation, mostly to power workflows on data you already have. Our lists are researched on our own platform and verified by our team for each brief, focused on net-new decision-makers and direct mobile numbers. Different model, different strengths.",
     },
     {
       q: "Do I need a subscription?",

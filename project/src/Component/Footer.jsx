@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "./photos/finalewhite_1.png";
+import logo from "./photos/finalewhite_1.webp";
 
 // Route strings must match seo-pages.mjs EXACTLY, including capitalisation.
 const mainLinks = [
@@ -18,10 +18,24 @@ const mainLinks = [
 
 const seoSections = [
   {
+    heading: "Data in India",
+    links: [
+      { name: "B2B database provider in India", path: "/b2b-database-provider-india" },
+      { name: "Company database India", path: "/company-database-india" },
+      { name: "CXO database India", path: "/cxo-database-india" },
+      { name: "B2B calling data", path: "/b2b-calling-data" },
+      { name: "Business email list", path: "/business-email-list" },
+      { name: "Database provider Bangalore", path: "/database-provider-bangalore" },
+      { name: "Database provider Delhi NCR", path: "/database-provider-delhi-ncr" },
+      { name: "Database provider Mumbai", path: "/database-provider-mumbai" },
+    ],
+  },
+  {
     heading: "By industry",
     links: [
       { name: "Financial services", path: "/financial-services" },
       { name: "Insurance", path: "/insurance-contact-data" },
+      { name: "Business insurance leads", path: "/business-insurance-leads" },
       { name: "Manufacturing", path: "/manufacturing-database" },
       { name: "Pharmaceutical", path: "/pharmaceutical-database" },
       { name: "Healthcare", path: "/healthcare-database" },
@@ -60,18 +74,20 @@ const seoSections = [
       { name: "UAE B2B lead lists", path: "/b2b-data-uae" },
       { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
       { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
-      { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+      { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
       { name: "Fiverr lead list vs data provider", path: "/fiverr-lead-list-vs-data-provider" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
-      { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+      { name: "Waterfall enrichment vs team-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
       { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },
     ],
   },
   {
     heading: "Compare",
     links: [
+      { name: "Dun & Bradstreet alternative", path: "/dun-and-bradstreet-alternative" },
+      { name: "Denave alternative", path: "/denave-alternative" },
       { name: "Apollo.io alternative", path: "/apollo-alternative" },
       { name: "Lusha alternative", path: "/lusha-alternative" },
       { name: "ZoomInfo alternative", path: "/zoominfo-alternative" },
@@ -92,22 +108,22 @@ const seoSections = [
 ];
 
 const linkClass =
-  "text-gray-400 hover:text-white focus-visible:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-sm transition";
+  "text-soft hover:text-ink focus-visible:text-ink focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-line rounded-sm transition";
 
 const headingClass =
-  "text-[11px] tracking-[0.15em] uppercase text-gray-500 mb-4";
+  "text-base text-ink mb-4 !tracking-normal ![font-stretch:100%]";
 
 export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#050507] text-white px-4 sm:px-6 lg:px-8 py-12 border-t border-white/10">
-      <div className="max-w-7xl mx-auto">
+    <footer className="on-plum bg-plum px-4 sm:px-6 lg:px-8 py-12 border-t border-line">
+      <div className="max-w-[1136px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
-          <div className="md:col-span-4 flex flex-col items-center md:items-start gap-3 text-center md:text-left">
+          <div className="md:col-span-4 flex flex-col items-start gap-3 ">
             <Link
               to="/"
-              className="focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-sm"
+              className="focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-line rounded-sm"
             >
               <img
                 src={logo}
@@ -115,13 +131,13 @@ export default function Footer() {
                 className="h-12 w-auto object-contain opacity-90"
               />
             </Link>
-            <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
+            <p className="text-sm text-mute leading-relaxed max-w-xs">
               Verified decision-maker contact data — direct mobiles and work
               emails, up to 2,000 fresh contacts delivered a day.
             </p>
           </div>
 
-          <div className="md:col-span-4 text-center md:text-left">
+          <div className="md:col-span-4 ">
             <h2 className={headingClass}>Company</h2>
             <nav aria-label="Footer navigation">
               <ul className="flex flex-col gap-2.5 text-sm">
@@ -136,7 +152,7 @@ export default function Footer() {
             </nav>
           </div>
 
-          <div className="md:col-span-4 text-center md:text-left">
+          <div className="md:col-span-4 ">
             <h2 className={headingClass}>Get in touch</h2>
             <ul className="flex flex-col gap-2.5 text-sm">
               <li>
@@ -158,9 +174,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-8 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="mt-10 pt-8 border-t border-line grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
           {seoSections.map((section) => (
-            <div key={section.heading} className="text-center sm:text-left">
+            <div key={section.heading} className="">
               <h2 className={headingClass}>{section.heading}</h2>
               <ul className="flex flex-col gap-2.5 text-sm">
                 {section.links.map((item) => (
@@ -175,10 +191,10 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="border-t border-white/10 mt-10 pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
+        <div className="border-t border-line mt-10 pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-mute">
           <p>© 2025–{year} VitalHawks. All rights reserved.</p>
           <p className="text-center sm:text-right">
-            DNC-scrubbed mobiles · CCPA opt-outs honored · GDPR aligned · DPA on request.
+            US mobiles checked for Do Not Call. CCPA opt-outs honored. GDPR aligned.
           </p>
         </div>
       </div>

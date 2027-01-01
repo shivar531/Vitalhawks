@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "Which markets do you cover?",
-    a: "Decision-makers in the US, the UK and the UAE.",
+    a: "Decision-makers in India, the US, the UK and the UAE.",
   },
   {
     q: "Can we test the data on one client first?",
@@ -46,13 +46,13 @@ export default function LeadListsForAgencies() {
       eyebrow="For agencies"
       h1="White-label lead lists for agencies,"
       h1Accent="built per client, paid per lead"
-      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Ask for white-label delivery and the file carries no VitalHawks branding. Test it on one client first with 10 free leads."
+      shortAnswer="If you run outbound for clients, you need a clean list for each client's target, not more seats in a shared database. VitalHawks builds a separate list for each client brief, with direct mobile numbers and verified work emails for decision-makers in India, the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Ask for white-label delivery and the file carries no VitalHawks branding. Test it on one client first with 10 free leads."
       sections={[
         {
           h2: "Does this sound like your agency?",
           paras: [
             "A new client signs. The campaign has to go live next week. Someone on your team spends three days pulling contacts out of a shared database, then another day checking them, and the first send still bounces more than you would like. Has that happened more than once?",
-            "It seems like the list is the part of the retainer nobody gets paid for. Your client judges you on meetings booked, not on how many hours went into the data. What would it change if every client's list arrived built to their target, human-verified, and ready to load?",
+            "It seems like the list is the part of the retainer nobody gets paid for. Your client judges you on meetings booked, not on how many hours went into the data. What would it change if every client's list arrived built to their target, verified by our team, and ready to load?",
           ],
         },
         {
@@ -74,7 +74,7 @@ export default function LeadListsForAgencies() {
           h2: "How it works with an agency",
           steps: [
             { title: "Send the client's target.", text: "Roles, industry, company size and country. One brief per client." },
-            { title: "We build and check the list.", text: "Each decision-maker comes with a direct mobile number and a work email, human-verified." },
+            { title: "We build and check the list.", text: "Each decision-maker comes with a direct mobile number and a work email, verified by our team." },
             { title: "You get one file per client.", text: "Excel or CSV, white-label if you ask, ready to load into your outreach tool or CRM." },
             { title: "Flag any wrong mobiles.", text: "On paid plans they are replaced free." },
           ],
@@ -82,14 +82,14 @@ export default function LeadListsForAgencies() {
         {
           h2: "Seat-based tool vs bulk list vs custom list",
           table: {
-            head: ["", "Seat-based database", "Bulk prebuilt list", "Custom list (VitalHawks)"],
+            head: ["", "Custom list (VitalHawks)", "Seat-based database", "Bulk prebuilt list"],
             rows: [
-              ["Built to each client's target", "Your team filters it", "No, one list for everyone", "Yes"],
-              ["Who checks the data", "Your team", "Usually nobody", "Human-verified before delivery"],
-              ["How you pay", "Per seat or credit", "Per file", "Per lead"],
-              ["Mobile numbers", "Often limited by credits", "Rarely checked", "Built around direct mobiles"],
-              ["White-label delivery", "No", "Rarely", "Yes, on request"],
-              ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
+              ["Built to each client's target", "Yes", "Your team filters it", "No, one list for everyone"],
+              ["Who checks the data", "Verified by our team before delivery", "Your team", "Usually nobody"],
+              ["How you pay", "Per lead", "Per seat or credit", "Per file"],
+              ["Mobile numbers", "Built around direct mobiles", "Often limited by credits", "Rarely checked"],
+              ["White-label delivery", "Yes, on request", "No", "Rarely"],
+              ["Test first", "10 free leads to your brief", "Trial, if offered", "Rarely"],
             ],
           },
         },

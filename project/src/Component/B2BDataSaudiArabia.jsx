@@ -11,7 +11,7 @@ import GuidePage from "./GuidePage";
 const faqs = [
   {
     q: "Can you build a B2B lead list for Saudi Arabia?",
-    a: "Yes. Tell us the industry, company size, city and job titles you want to reach in Saudi Arabia, and we build the list from scratch around each decision-maker's direct mobile number, with their work email alongside, human-verified before delivery.",
+    a: "Yes. Tell us the industry, company size, city and job titles you want to reach in Saudi Arabia, and we build the list from scratch around each decision-maker's direct mobile number, with their work email alongside, verified by our team before delivery.",
   },
   {
     q: "Do your Saudi lists include direct mobile numbers?",
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every direct mobile number and work email is human-verified before it reaches you, and every list comes with a 100% accuracy guarantee: on paid plans, every wrong mobile number is replaced free within 48 hours.",
+    a: "Every direct mobile number and work email is verified by our team before it reaches you, and every list comes with a 100% accuracy guarantee: on paid plans, every wrong mobile number is replaced free within 48 hours.",
   },
   {
     q: "Is a ready-made Saudi email list cheaper?",
@@ -46,21 +46,21 @@ export default function B2BDataSaudiArabia() {
       eyebrow="Saudi Arabia B2B data"
       h1="Custom B2B lead lists for Saudi Arabia,"
       h1Accent="built around direct mobile numbers"
-      shortAnswer="VitalHawks builds B2B prospect lists for teams selling into Saudi Arabia. You tell us the industry, company size, city and job titles; we build the list from scratch around each decision-maker's direct mobile number, with a work email alongside, and human-verify every contact, backed by a 100% accuracy guarantee: every wrong number is replaced free. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first."
+      shortAnswer="VitalHawks builds B2B prospect lists for teams selling into Saudi Arabia. You tell us the industry, company size, city and job titles; we build the list from scratch around each decision-maker's direct mobile number, with a work email alongside, and verify every contact, backed by a 100% accuracy guarantee: every wrong number is replaced free. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first."
       offerLine="$0.40 per verified lead · down to $0.36 on 10,000 · 10 free leads to test first"
       sections={[
         {
           h2: "Does this sound familiar?",
           paras: [
-            "You bought a Saudi contact list. Half the numbers were switchboards, a good share of the emails bounced, and the people who did answer had left the company a year ago. Was it the market, or was it the list?",
-            "It seems like most Saudi data on sale is built for volume, not for reaching the person who signs. What would it change for your pipeline if every number on the list was the decision-maker's own mobile, human-verified before you got it?",
+            "You bought a Saudi contact list. Half the numbers were wrong, a good share of the emails bounced, and the people who did answer had left the company a year ago. Was it the market, or was it the list?",
+            "It seems like most Saudi data on sale is built for volume, not for reaching the person who signs. What would it change for your pipeline if every number on the list was the decision-maker's own mobile, verified by our team before you got it?",
           ],
         },
         {
           h2: "Why Saudi decision-makers are hard to reach",
           list: [
             { title: "Business moves by phone and WhatsApp.", text: "A work email alone often goes unread. The direct mobile is what gets a reply." },
-            { title: "Company websites rarely list people.", text: "Many Saudi firms publish a general inbox and a switchboard, not the names of their heads of department." },
+            { title: "Company websites rarely list people.", text: "Many Saudi firms publish one general inbox, not the names of their heads of department." },
             { title: "Bulk lists go stale fast.", text: "A file built once and resold many times keeps people who moved on long ago." },
             { title: "Titles vary.", text: "The same job can be called a general manager, a director or a head of department, so a keyword search misses people a researcher would find." },
           ],
@@ -68,13 +68,13 @@ export default function B2BDataSaudiArabia() {
         {
           h2: "Database, bulk Saudi list or a custom list?",
           table: {
-            head: ["", "B2B database", "Ready-made bulk Saudi list", "Custom list (VitalHawks)"],
+            head: ["", "Custom list (VitalHawks)", "B2B database", "Ready-made bulk Saudi list"],
             rows: [
-              ["How you get it", "Search and export yourself", "One file sold to many buyers", "Built to your brief"],
-              ["Direct mobile numbers", "Extra credits per number", "Rarely checked", "On every lead, human-verified"],
-              ["Who checks the data", "Automated checks", "Usually nobody", "A person, before delivery"],
-              ["How you pay", "Seats or credits, often yearly", "Per file", "$0.40 per lead, down to $0.36 on 10,000"],
-              ["Test first", "Trial, if offered", "Rarely", "10 free leads to your brief"],
+              ["How you get it", "Built to your brief", "Search and export yourself", "One file sold to many buyers"],
+              ["Direct mobile numbers", "On every lead, verified by our team", "Extra credits per number", "Rarely checked"],
+              ["Who checks the data", "A person, before delivery", "Automated checks", "Usually nobody"],
+              ["How you pay", "$0.40 per lead, down to $0.36 on 10,000", "Seats or credits, often yearly", "Per file"],
+              ["Test first", "10 free leads to your brief", "Trial, if offered", "Rarely"],
             ],
           },
         },
@@ -89,7 +89,7 @@ export default function B2BDataSaudiArabia() {
         {
           h2: "Questions to ask before you buy any Saudi list",
           list: [
-            "Is each number the person's own mobile, or a company switchboard?",
+            "Is each number the person's own mobile, and who verified it?",
             "When was each contact last checked, and by whom?",
             "Will you build a sample to my own target, not a ready-made demo file?",
             "What happens if a mobile number turns out to be wrong?",
