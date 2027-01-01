@@ -3,14 +3,14 @@ import { useLocation } from "react-router-dom";
 
 // Pages about India or an Indian city: the line adds the other countries.
 const INDIA_PAGES = [
-  "b2b-database-provider-india", "company-database-india", "cxo-database-india", "dun-and-bradstreet-alternative",
-  "database-provider-bangalore", "database-provider-delhi-ncr", "database-provider-mumbai",
+  "company-database-india", "cxo-database-india", "dun-and-bradstreet-alternative",
+  "database-provider-bangalore", "database-provider-delhi-ncr",
   "business-insurance-leads",
 ];
 
 // Other pages whose opening text does not name the countries we cover.
 const ALL_COUNTRIES_PAGES = [
-  "samplelist", "b2b-calling-data", "business-email-list",
+  "samplelist", "b2b-database-provider-india", "database-provider-mumbai", "b2b-calling-data", "business-email-list",
   "adapt-io-alternative", "ampliz-alternative", "apollo-alternative", "clay-alternative",
   "clearbit-alternative", "cognism-alternative", "denave-alternative", "hunter-alternative",
   "kaspr-alternative", "lusha-alternative", "rocketreach-alternative", "seamless-ai-alternative",
