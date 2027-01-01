@@ -346,10 +346,10 @@ export const pages = [
   },
   {
     path: '/direct-dial-vs-mobile',
-    lastmod: '2026-12-12',
-    title: "Direct Dial vs Mobile Number vs Switchboard | VitalHawks",
+    lastmod: '2027-01-01',
+    title: "Business Contact Number vs Landline Number | VitalHawks",
     description:
-      "What a direct dial, a direct mobile and a switchboard number each reach, which one gets you the decision-maker, and how to check a phone list before you buy.",
+      "A direct business contact rings the person. A landline rings a desk. See the difference, and check free how many landline numbers are on your list.",
     priority: '0.7',
     changefreq: 'monthly',
   },

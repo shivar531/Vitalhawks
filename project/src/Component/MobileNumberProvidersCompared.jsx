@@ -103,7 +103,7 @@ export default function MobileNumberProvidersCompared() {
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
-            { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+            { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
             { name: "Pricing", path: "/Pricing" },
           ],
         },
@@ -113,7 +113,7 @@ export default function MobileNumberProvidersCompared() {
       ctaText="Tell us who you sell to. We'll build 10 verified leads with direct mobiles for free, so you can call them yourself before you decide anything."
       related={[
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
-        { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "Waterfall enrichment vs team-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
       ]}

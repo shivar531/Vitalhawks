@@ -111,7 +111,7 @@ export default function HowToBuildProspectList() {
       faqs={faqs}
       ctaHeading="Would it be a bad idea to skip the building and test 10 leads first?"
       related={[
-        { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
         { name: "B2B lead list pricing", path: "/b2b-lead-list-pricing" },
         { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },

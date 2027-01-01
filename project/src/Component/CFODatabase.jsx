@@ -421,7 +421,7 @@ export default function CFODatabase() {
           { name: "COO database", path: "/coo-database" },
           { name: "Insurance contact data", path: "/insurance-contact-data" },
           { name: "Business insurance leads", path: "/business-insurance-leads" },
-          { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+          { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
           { name: "Pricing", path: "/Pricing" },
         ]}
       />
