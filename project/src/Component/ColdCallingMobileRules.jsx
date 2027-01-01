@@ -72,7 +72,7 @@ const indiaSteps = [
 ];
 
 const hours = [
-  ["India", "#india", "10 am to 9 pm", "Some people choose fewer hours on the DND list"],
+  ["India", "#india", "10 am to 9 pm", "For companies registered with a telecom operator"],
   ["US", "#us", "8 am to 9 pm", "In the time zone of the person you call"],
   ["UK", "#uk", "9 am to 5:30 pm", "Our suggestion, not a law"],
   ["UAE", "#uae", "9 am to 6 pm", "For companies approved for telemarketing"],
