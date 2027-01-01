@@ -27,6 +27,17 @@ if (!existsSync(templatePath)) {
 
 const template = readFileSync(templatePath, 'utf8')
 
+// Google shows roughly 155-160 characters of a meta description. Longer ones
+// get cut off, usually right where the price and the free-sample offer sit.
+const DESCRIPTION_MAX = 160
+for (const page of pages) {
+  if (page.description && page.description.length > DESCRIPTION_MAX) {
+    console.warn(
+      `[seo] description for ${page.path} is ${page.description.length} characters (over ${DESCRIPTION_MAX}); Google will cut it off`,
+    )
+  }
+}
+
 // Full page render (built by `vite build --ssr src/entry-server.jsx`). If it is
 // missing or fails, each page falls back to the basic body below, so the build
 // never breaks because of it.

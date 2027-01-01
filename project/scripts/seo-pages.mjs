@@ -145,7 +145,7 @@ export const pages = [
     lastmod: '2026-12-23',
     title: 'Business Insurance Leads India, CFO & HR Mobiles | VitalHawks',
     description:
-      'Selling group health, cyber or liability cover? Get direct mobiles and emails of the CFOs, HR heads and founders who decide. First 10 free, then from ₹24 a lead.',
+      'Selling group health, cyber or liability cover? Get direct mobiles and emails of the CFOs, HR heads and founders who decide. 10 free, then from ₹24 a lead.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -181,7 +181,7 @@ export const pages = [
     lastmod: '2026-12-31',
     title: 'IT Services Company Database, Mobiles | VitalHawks',
     description:
-      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and system integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
+      'Direct mobiles and verified work emails of decision-makers at IT services firms, MSPs and integrators in India, the US, UK and UAE. From ₹24 a lead. 10 free.',
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -286,7 +286,7 @@ export const pages = [
     lastmod: '2026-12-22',
     title: 'Buy a Custom B2B Lead List, Mobiles from ₹24 | VitalHawks',
     description:
-      "Buy a B2B lead list built around verified direct mobile numbers of decision-makers, with work emails. Wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Buy a B2B lead list built around verified direct mobiles of decision-makers, with work emails. Wrong mobiles replaced free. Try 10 free leads.",
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -358,7 +358,7 @@ export const pages = [
     lastmod: '2026-12-31',
     title: "How to Build a B2B Prospect List, Step by Step | VitalHawks",
     description:
-      "Build a B2B prospect list that reaches decision-makers: define your target, find the right people, get direct mobiles and work emails, and verify before you call.",
+      "Build a B2B prospect list that reaches decision-makers: define the target, find the right people, get direct mobiles and work emails, verify before you call.",
     priority: '0.7',
     changefreq: 'monthly',
   },
