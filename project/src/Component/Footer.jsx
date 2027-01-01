@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "./photos/finalewhite_1.png";
+import logo from "./photos/finalewhite_1.webp";
 
 // Route strings must match seo-pages.mjs EXACTLY, including capitalisation.
 const mainLinks = [
@@ -28,7 +28,6 @@ const seoSections = [
       { name: "Database provider Bangalore", path: "/database-provider-bangalore" },
       { name: "Database provider Delhi NCR", path: "/database-provider-delhi-ncr" },
       { name: "Database provider Mumbai", path: "/database-provider-mumbai" },
-      { name: "DPDP Act and B2B data", path: "/dpdp-act-b2b-data" },
     ],
   },
   {
@@ -36,6 +35,7 @@ const seoSections = [
     links: [
       { name: "Financial services", path: "/financial-services" },
       { name: "Insurance", path: "/insurance-contact-data" },
+      { name: "Business insurance leads", path: "/business-insurance-leads" },
       { name: "Manufacturing", path: "/manufacturing-database" },
       { name: "Pharmaceutical", path: "/pharmaceutical-database" },
       { name: "Healthcare", path: "/healthcare-database" },
@@ -75,11 +75,11 @@ const seoSections = [
       { name: "Saudi Arabia B2B lead lists", path: "/b2b-data-saudi-arabia" },
       { name: "US cold-calling rules for mobiles", path: "/b2b-cold-calling-mobile-rules" },
       { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
-      { name: "Direct dial vs mobile number", path: "/direct-dial-vs-mobile" },
+      { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
       { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
       { name: "How to build a prospect list", path: "/how-to-build-a-prospect-list" },
       { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
-      { name: "Waterfall enrichment vs human-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
+      { name: "Waterfall enrichment vs team-verified data", path: "/waterfall-enrichment-vs-hand-verified" },
       { name: "Lead lists for agencies", path: "/lead-lists-for-agencies" },
     ],
   },

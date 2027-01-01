@@ -1,4 +1,9 @@
 import React from "react";
+import Objections from "./Objections";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -13,20 +18,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — industry, company size, and geography. We can deliver purchase heads at pharma plants in New Jersey, or hospital procurement heads across a region, depending on your target.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Procurement heads sit behind plant switchboards and shared purchase inboxes — a direct mobile is the only way through.",
+    q: "Can I get the purchase head for one category, such as packaging?",
+    a: "Large companies often divide purchasing by category. Tell us yours, and where the company has a separate buyer for it, we look for that person first.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we deliver up to 2,000 fresh contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days. Every contact is researched fresh for your order, not pulled from an old database.",
+    q: "Can you find purchase heads at one factory, not head office?",
+    a: "Yes. Give us the plant location and we search for the person buying for that site.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. Every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Does the list cover government buyers?",
+    a: "No. We do not provide contact numbers for government bodies. We cover private companies, large groups and family businesses.",
   },
 ];
 
@@ -54,32 +55,24 @@ export default function ProcurementDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Procurement Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Procurement head database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
-        </h1>
+            Procurement head database: purchase managers in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          How many deals have you lost because you never reached the person in procurement? Direct mobile numbers and verified work emails of procurement heads, purchase managers, and supply chain leaders — across manufacturing, healthcare, infrastructure, and enterprise. Human-verified, with up to 2,000 fresh contacts delivered a day.
-        </p>
+            If procurement hears your name for the first time in a price comparison, you are already just a number in a column.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of procurement heads, purchase managers, sourcing and supply chain leaders, led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            human-verified and backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              We provide the direct mobile numbers and work emails of procurement heads, purchase managers, sourcing heads and supply chain heads. Tell our team what you supply, and we look for the people who buy it. Each contact costs ₹29 in India or ₹36 abroad. Try 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -91,6 +84,42 @@ export default function ProcurementDatabase() {
           </Link>
         </div>
       </section>
+
+      <WhenToCall
+        layout="timeline"
+        title={"At what stage should your team call procurement?"}
+        intro={"By the time a request for quotation reaches you, someone else may have helped to write it. The earlier you call, the less the talk is about price."}
+        heads={["Stage of the purchase", "What procurement is doing", "What your team can ask"]}
+        rows={[
+          ["Before the requirement is written", "Finding out what the plant or department needs.", "“What would you change about what you buy today?”"],
+          ["While quotes are being compared", "Putting price, delivery and terms side by side.", "“Apart from price, what will decide this?”"],
+          ["When a contract is up for renewal", "Choosing between the known supplier and a better one.", "“What would make you look at someone new this time?”"],
+          ["January to March in India", "Settling rate contracts for the new financial year.", "“Which rate contracts are you reviewing for April?”"],
+        ]}
+      />
+
+      <FirstMinute
+        layout="columns"
+        title={"What do you say to a procurement head who only asks for your price?"}
+        intro={"Give the price when it is time. First, find out what the current supplier is really costing them."}
+        questions={[
+          ["“What made you choose the supplier you have now?”", "It shows what they value besides price."],
+          ["“Where have they let you down since then?”", "Late deliveries and rejected lots never appear in a quote."],
+          ["“What does one late delivery cost your company?”", "Compare your price with that number, not with another quote."],
+        ]}
+      />
+
+      <WhoDecides
+        layout="rows"
+        title={"Does procurement choose, or only negotiate?"}
+        intro={"It depends on what you sell. Find out first, or you may discuss price with someone who cannot choose you."}
+        cases={[
+          ["Raw material and components", "Call the purchase head and the quality head", "Purchase agrees the price. Quality can stop the order."],
+          ["Machines and equipment", "Call the plant head first", "The plant writes the requirement. Procurement joins to negotiate.", "/coo-database", "See our COO database"],
+          ["Services and contracts", "Call the department that uses the service", "Procurement checks the terms once the department has chosen."],
+          ["Office supplies and travel", "Call the admin or purchase manager", "One person often looks after the whole category."],
+        ]}
+      />
 
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
@@ -116,7 +145,7 @@ export default function ProcurementDatabase() {
                 Buried in the org chart
               </h3>
               <p className="text-soft text-sm leading-relaxed">
-                Purchase heads rarely have a public profile or a listed number. They sit behind plant switchboards and generic purchase inboxes.
+                Purchase heads rarely have a public profile or a listed number. Most lists give a shared purchase inbox instead of a person.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -131,12 +160,22 @@ export default function ProcurementDatabase() {
         </div>
       </section>
 
+      <Objections
+        title={"How do you reply to “someone else is cheaper”?"}
+        intro={"Procurement will always ask about price. A good reply makes the comparison fair."}
+        who="Procurement"
+        pairs={[
+          ["“Someone else is cheaper.”", "“Is everything else the same, including delivery and rejections?”"],
+          ["“Send your best price.”", "“I will. What else are we being compared on?”"],
+          ["“You are not on our vendor list.”", "“What does a new vendor have to show to be added?”"],
+          ["“We have just signed a contract.”", "“Good to know. What would make you review it before it ends?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Who we help you reach
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Purchase leaders and industries we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -170,60 +209,10 @@ export default function ProcurementDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">
-            Built for scale
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
-          </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of purchase heads or sustained delivery across an entire vertical, the process is the same.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">
-                a day for a marketplace, 3 weeks straight
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">
-                accuracy guarantee — wrong numbers replaced free
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">
-                2,000
-              </p>
-              <p className="text-xs text-mute mt-1">
-                fresh contacts delivered a day
-              </p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">
-                verified, every batch
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">
-            Common questions
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Procurement database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -246,6 +235,10 @@ export default function ProcurementDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -253,12 +246,10 @@ export default function ProcurementDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 procurement heads from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Whose vendor list do you want to be on?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us what you supply. We will find 10 people who buy it, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

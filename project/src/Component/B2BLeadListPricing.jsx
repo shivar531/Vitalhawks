@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -10,7 +11,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, verified by our team, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -18,7 +19,7 @@ const faqs = [
   },
   {
     q: "How much does a B2B lead list cost?",
-    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom human-verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on 10,000 India leads.",
+    a: "It depends on the pricing model. Bulk lists and freelancer gigs can cost a few cents per contact, data platforms charge per seat or per credit (often on an annual contract), and custom verified lists cost more per contact but come ready to send. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, down to ₹24 a lead on 10,000 India leads.",
   },
   {
     q: "Why is a verified lead more expensive than a bulk list contact?",
@@ -34,7 +35,7 @@ const faqs = [
   },
   {
     q: "What does VitalHawks charge?",
-    a: "India contacts: ₹29 per lead for 1,000 leads, ₹26 for 5,000 and ₹24 for 10,000. International contacts (US, UK, UAE, Saudi and anywhere outside India): ₹36 per lead (about $0.40), ₹34 (about $0.38) for 5,000 and ₹32 (about $0.36) for 10,000. Each list is built to your criteria (industry, company size, country, job titles), every direct mobile number and work email is human-verified, and it comes with a 100% accuracy guarantee: every wrong number replaced free. No seats and no annual contract.",
+    a: "India contacts: ₹29 per lead for 1,000 leads, ₹26 for 5,000 and ₹24 for 10,000. International contacts (US, UK, UAE, Saudi and anywhere outside India): ₹36 per lead (about $0.40), ₹34 (about $0.38) for 5,000 and ₹32 (about $0.36) for 10,000. Each list is built to your criteria (industry, company size, country, job titles), every direct mobile number and work email is verified by our team, and it comes with a 100% accuracy guarantee: every wrong number replaced free. No seats and no annual contract.",
   },
   {
     q: "Can I test the data before paying?",
@@ -53,6 +54,13 @@ const faqSchema = {
 };
 
 const models = [
+  {
+    model: "Custom verified list (VitalHawks)",
+    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
+    verify: "Every direct mobile and work email verified by our team before delivery",
+    own: "The file, no seats or contract",
+    fits: "One market done well, ready to send",
+  },
   {
     model: "Per-seat data platform",
     pay: "A licence per user, often billed yearly",
@@ -80,13 +88,6 @@ const models = [
     verify: "Depends on the seller",
     own: "The file",
     fits: "Small one-off lists",
-  },
-  {
-    model: "Custom human-verified list (VitalHawks)",
-    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); from ₹24 on bigger packs",
-    verify: "Every direct mobile and work email human-verified before delivery",
-    own: "The file, no seats or contract",
-    fits: "One market done well, ready to send",
   },
 ];
 
@@ -121,7 +122,7 @@ export default function B2BLeadListPricing() {
   useSeo({
     title: "B2B Lead List Pricing: What a Verified Direct Mobile Costs | VitalHawks",
     description:
-      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: from ₹24 a lead with a human-verified direct mobile and work email. 10 free.",
+      "How much does a B2B lead list cost? Seat, credit, bulk and custom pricing compared. VitalHawks: from ₹24 a lead with a verified direct mobile and work email. 10 free.",
     path: "/b2b-lead-list-pricing",
   });
 
@@ -134,6 +135,7 @@ export default function B2BLeadListPricing() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           B2B lead list pricing
         </p>
@@ -153,7 +155,7 @@ export default function B2BLeadListPricing() {
             bulk download to several dollars per contact once you add seats,
             credits and clean-up. What matters is the cost per contact you can
             actually send to. At VitalHawks, a custom list built to your criteria
-            costs <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong> such as the US, UK or UAE, down to ₹24 a lead on bigger packs. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all human-verified, with a 100% accuracy guarantee: every wrong number replaced free. Up to 2,000 fresh contacts are delivered a day, and US mobiles are checked against the National Do Not Call Registry.
+            costs <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong> such as the US, UK or UAE, down to ₹24 a lead on bigger packs. Each lead is built around the decision-maker's direct mobile number, with their work email alongside, all verified by our team, with a 100% accuracy guarantee: every wrong number replaced free. Up to 2,000 fresh contacts are delivered a day, and US mobiles are checked against the National Do Not Call Registry.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <Link
@@ -308,7 +310,7 @@ export default function B2BLeadListPricing() {
         <ul className="space-y-3 text-soft">
           <li>• A list built from scratch to your industry, company size, country and job titles</li>
           <li>• Buyers in India, the US, UK or UAE</li>
-          <li>• Every direct mobile and work email human-verified before delivery, with a 100% accuracy guarantee: every wrong number replaced free</li>
+          <li>• Every direct mobile and work email verified by our team before delivery, with a 100% accuracy guarantee: every wrong number replaced free</li>
           <li>• No seats, no credits, no annual contract; you keep the file</li>
           <li>• Up to 2,000 fresh contacts delivered a day, researched for your order, not pulled from an old database</li>
           <li>• 10 free verified leads first so you can judge the data</li>

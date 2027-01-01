@@ -108,7 +108,7 @@ export default function ColdCallingMobileRules() {
         {
           h2: "Where VitalHawks fits",
           paras: [
-            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in India, the US, UK and UAE, with work emails alongside, human-verified. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
+            "VitalHawks builds custom lists around the direct mobile numbers of decision-makers in India, the US, UK and UAE, with work emails alongside, verified by our team. US mobile numbers are scrubbed against the National Do Not Call Registry before delivery, and UK mobiles are checked against TPS and CTPS. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can test 10 free leads first.",
           ],
           links: [
             { name: "Buy a B2B mobile number list", path: "/b2b-mobile-number-list" },
@@ -121,7 +121,7 @@ export default function ColdCallingMobileRules() {
       ctaText="Tell us who you sell to. We build 10 verified leads to that brief for free, each with a direct mobile number and a work email, with US mobiles scrubbed against the Do Not Call Registry."
       related={[
         { name: "B2B telemarketing data", path: "/b2b-telemarketing-data" },
-        { name: "Direct dial vs mobile numbers", path: "/direct-dial-vs-mobile" },
+        { name: "Business contact vs landline number", path: "/direct-dial-vs-mobile" },
         { name: "Mobile number providers compared", path: "/mobile-number-providers-compared" },
         { name: "Verified email accuracy", path: "/verified-email-accuracy" },
         { name: "Privacy policy", path: "/Privacy" },

@@ -6,7 +6,7 @@ const data = {
   path: "/rocketreach-alternative",
   title: "RocketReach Alternative | Verified Direct Mobiles at $0.40 a Lead",
   description:
-    "A done-for-you RocketReach alternative: direct mobile numbers of decision-makers, human-verified, with work emails. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
+    "A done-for-you RocketReach alternative: direct mobile numbers of decision-makers, verified by our team. Wrong mobiles replaced free; US mobiles DNC-checked. Test 10 free leads.",
   heroSub:
     "Is a big profile count helping if the number doesn't ring through to the decision-maker? RocketReach is a solid lookup tool with transparent pricing and broad coverage. Reaching decision-makers on a mobile that connects is a different job.",
   fairPlay:
@@ -19,7 +19,7 @@ const data = {
     { label: "Pricing model", them: "Published self-serve tiers with lookup allowances; phone access on higher plans", us: "Per verified contact - no allowances, no seats" },
     { label: "Pricing transparency", them: "Published openly - no sales call needed", us: "Flat per-contact rate, quoted upfront" },
     { label: "Accuracy guarantee", them: "See RocketReach's current terms", us: "100% accuracy guarantee - every wrong number replaced free" },
-    { label: "Verification", them: "Platform-verified at database scale", us: "Human-verified before every delivery" },
+    { label: "Verification", them: "Platform-verified at database scale", us: "Verified by our team before every delivery" },
     { label: "Turnaround", them: "Instant per lookup", us: "Up to 2,000 fresh contacts delivered a day" },
     { label: "Best suited to", them: "Broad profile lookups, self-serve", us: "Verified lists with direct mobiles, done for you" },
   ],
@@ -41,11 +41,11 @@ const data = {
   faqs: [
     {
       q: "Why consider an alternative for direct mobiles?",
-      a: "Lookup tools are built for breadth of profiles, and independent tests consistently find phone data is their weakest part. If direct dials drive your outreach, that gap costs you conversations — so we human-verify every mobile.",
+      a: "Lookup tools are built for breadth of profiles, and independent tests consistently find phone data is their weakest part. If direct dials drive your outreach, that gap costs you conversations — so we verify every mobile.",
     },
     {
       q: "How is your model different?",
-      a: "RocketReach sells lookup allowances you spend yourself. We deliver a finished, human-verified list built to your brief. You do no searching, no filtering, no cleaning.",
+      a: "RocketReach sells lookup allowances you spend yourself. We deliver a finished, verified list built to your brief. You do no searching, no filtering, no cleaning.",
     },
     {
       q: "Do phone numbers cost extra?",

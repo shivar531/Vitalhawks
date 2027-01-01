@@ -1,16 +1,12 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
-  {
-    q: "How much does a SaaS contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. No seats, no subscription and no credits to manage: you pay for the list built to your criteria and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. We build 10 verified leads to your exact SaaS criteria for free. Run them through your own email verifier, check a few on LinkedIn, and decide for yourself before you pay anything.",
-  },
   {
     q: "Which SaaS roles can you reach?",
     a: "Founders and co-founders, CEOs, VPs and Heads of Sales, VPs and Heads of Marketing, Heads of Growth and Demand Gen, CTOs and VP Engineering, product and RevOps leaders. SaaS buying rarely sits with one person — you tell us the seniority and function, and we build to it.",
@@ -20,20 +16,16 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP — funding stage, headcount, revenue band, SaaS category (vertical, horizontal, fintech, martech, devtools, HR tech) and geography. We can deliver Series A fintech-SaaS founders in San Francisco, or marketing heads at 200+ employee SaaS firms nationwide, or whatever your target is.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. SaaS inboxes are the most saturated in B2B — a direct line is often the only way to actually start a conversation.",
+    q: "Can I get SaaS companies that raised funding?",
+    a: "Tell us the funding stage you sell to, and our team will confirm how many companies match before you order.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "Can I choose one category, such as HR software or fintech?",
+    a: "Yes. Name the category and we keep the list to companies that sell that kind of software.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Should I call the founder or the team lead?",
+    a: "In a company of under 50 people, call a founder. In a larger one, call the head of the team that will use your product.",
   },
 ];
 
@@ -51,7 +43,7 @@ export default function SaaSDatabase() {
   useSeo({
     title: "SaaS Company Database | Verified Direct Mobiles",
     description:
-      "Direct mobile numbers of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, human-verified with work emails. 100% accuracy guarantee. From ₹24 a lead.",
+      "Direct mobile numbers of SaaS founders, sales and marketing leaders in India, the US, UK and UAE, verified by our team. 100% accuracy guarantee. From ₹24 a lead.",
     path: "/saas-companies-database",
   });
 
@@ -64,27 +56,24 @@ export default function SaaSDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           SaaS &amp; Software Company Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          SaaS company database,
-          <br />
-          <span className="">
-            built to your ICP.
-          </span>
-        </h1>
+            SaaS companies database: founders and growth heads in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Do you know who signs at the SaaS companies you sell to, or only who evaluates? Direct mobile numbers and verified work emails of founders, sales, marketing and growth leaders at SaaS and software companies — filtered by funding stage, category, size and geography. Researched fresh and human-verified, up to 2,000 contacts delivered a day.
-        </p>
+            SaaS teams try new tools quickly and drop them just as quickly. The first conversation decides which one you are.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto text-left rounded-2xl border border-line bg-tint p-5">
           <p className="text-sm text-accent mb-2">Short answer</p>
           <p className="text-soft leading-relaxed">
-            VitalHawks builds custom lists of SaaS decision-makers, led by their direct mobile numbers, for sales teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, with a 100% accuracy guarantee: every wrong number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified leads to your criteria free before you pay anything.
-          </p>
+              A VitalHawks SaaS list gives you founders, heads of growth, sales heads, product heads and CTOs at software companies, with their mobile numbers and work emails. Tell us the category, size and country. Each contact is ₹29 in India or ₹36 abroad, and 10 are yours to test free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -133,10 +122,46 @@ export default function SaaSDatabase() {
         </div>
       </section>
 
+      <WhenToCall
+        layout="timeline"
+        title={"What stage is the SaaS company at when you call?"}
+        intro={"Two SaaS companies of the same size can need opposite things. The stage tells you which conversation to have."}
+        heads={["Stage", "What the team is trying to prove", "What your team can ask"]}
+        rows={[
+          ["Just raised funding", "That the money turns into growth.", "“Which number has to move first?”"],
+          ["Hiring the first sales team", "That someone other than the founder can sell it.", "“What does a new salesperson need in the first month?”"],
+          ["Renewals are slipping", "That customers use the product and stay.", "“What do customers say when they cancel?”"],
+          ["Entering a new market", "That buyers there want it too.", "“What do you not know about that market yet?”"],
+        ]}
+      />
+
+      <WhoDecides
+        layout="rows"
+        title={"Who buys inside a SaaS company?"}
+        intro={"Teams in SaaS companies often choose their own tools. Call the team that has the problem."}
+        cases={[
+          ["Under 50 people", "Call a founder", "Founders approve most new spending at this size.", "/ceo-database", "See our CEO and founder database"],
+          ["Sales and marketing tools", "Call the head of growth or the revenue head", "They have a target, a budget and little patience.", "/cmo-database", "See our CMO database"],
+          ["Developer tools and cloud", "Call the CTO or the VP of engineering", "Engineers try it first. The CTO agrees the contract.", "/cio-database", "See our CIO and IT head database"],
+          ["Customer support and onboarding", "Call the head of customer success", "They see the cancellations before anyone else does."],
+        ]}
+      />
+
+      <FirstMinute
+        layout="band"
+        title={"What do you ask a SaaS founder first?"}
+        intro={"Talk about their customers before you talk about software."}
+        questions={[
+          ["“Who is your best customer, and how did you find them?”", "They will tell you who they really want to sell to."],
+          ["“Why are there not ten more like them yet?”", "The honest answer is the problem to solve."],
+          ["“How many months do you have to work that out?”", "Ask it gently. They ask themselves the same question."],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">SaaS roles and categories we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -166,46 +191,10 @@ export default function SaaSDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">Built for scale</p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
-          </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of SaaS founders or sustained delivery across an entire category, the process is the same.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">SaaS database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details key={f.q} className="group rounded-xl border border-line bg-surface">
@@ -217,6 +206,10 @@ export default function SaaSDatabase() {
               </details>
             ))}
           </div>
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -239,12 +232,10 @@ export default function SaaSDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 SaaS decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which SaaS founder do you want to speak to?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Describe your best SaaS customer. We will find 10 more like them, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

@@ -1,4 +1,8 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -13,20 +17,16 @@ const faqs = [
     a: "Yes. If you sell to cybersecurity companies, we build lists of decision-makers at security vendors, MSSPs and product firms. If you sell security products, we build lists of CISOs and security-buying leaders across enterprises, BFSI, IT and regulated industries. Same process, different brief.",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Security leaders are among the most gatekept and cold-outreach-wary buyers in B2B — a verified direct line is how you actually reach them.",
+    q: "Can I get CISOs of banks and finance companies only?",
+    a: "Yes. Choose the industry and company size, and we look for the CISO or the person who carries that responsibility.",
   },
   {
-    q: "How fast can we get a list?",
-    a: "Send us your brief and we research your list fresh for your order, not pulled from an old database. We deliver up to 2,000 contacts a day: 1,000 leads within a day, 5,000 in about 3 days and 10,000 in about 5 days.",
+    q: "How do you find security heads who keep a low profile?",
+    a: "Our team researches each company for your order and verifies the person's job title, company and number before delivery. If we cannot verify someone, we do not send them.",
   },
   {
-    q: "How accurate is the data?",
-    a: "Every contact is built on our own research platform and human-verified before it reaches you — not exported from a stale database. We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours.",
-  },
-  {
-    q: "Is the data handled compliantly?",
-    a: "US mobile numbers are scrubbed against the National Do Not Call Registry, we honor CCPA opt-out and deletion requests, and our practices are aligned with GDPR. See our Privacy Policy for full details.",
+    q: "Can I get resellers and channel partners?",
+    a: "Yes. Ask for security resellers, system integrators or managed security companies, and we list the person who handles partnerships.",
   },
 ];
 
@@ -53,33 +53,24 @@ export default function CybersecurityDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Cybersecurity &amp; InfoSec Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Cybersecurity database,
-          <br />
-          <span className="">
-            for India, US, UK & UAE, built to your ICP.
-          </span>
-        </h1>
+            Cybersecurity database: CISOs and security companies in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          What happens when your cold email reaches someone whose job is spotting suspicious messages? Direct mobile numbers and verified work emails of CISOs, security heads and decision-makers — at security vendors and at the enterprises that buy security. Filtered by role, industry and geography, human-verified, up to 2,000 fresh contacts delivered a day.
-        </p>
+            You cannot trick a security leader into a conversation. You can earn one with an honest call.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of decision-makers at cybersecurity companies (founders, CEOs, heads of sales, partnerships and product), led by their direct
-            mobile numbers with work emails alongside, for sales teams selling
-            into India, the US, UK and UAE. Every mobile number and work email is
-            human-verified, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              We provide two kinds of security contacts: CISOs and IT security heads inside companies, and founders and sales heads at security vendors. Tell our team which one you sell to. Mobile number and email come together, at ₹29 in India and ₹36 abroad, with 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex items-center justify-center">
@@ -91,6 +82,18 @@ export default function CybersecurityDatabase() {
           </Link>
         </div>
       </section>
+
+      <WhoDecides
+        layout="rows"
+        title={"Who has the final word on security?"}
+        intro={"The CISO recommends. Others often have to agree. It helps to know them before the first meeting."}
+        cases={[
+          ["Bank or listed company", "Call the CISO", "Risk and audit teams will review what the CISO selects.", "/cio-database", "See our CIO and IT head database"],
+          ["Mid-sized company without a CISO", "Call the CIO or IT head", "Security is one of many things on their list, so make it simple."],
+          ["Software company", "Call the CTO", "Their customers ask for security proof before they sign."],
+          ["You sell to security vendors", "Call the founder, sales head or channel head", "They look for partners, customers and trained people.", "/sales-head-database", "See our sales head database"],
+        ]}
+      />
 
       {/* The gap */}
       <section className="relative z-10 border-t border-line">
@@ -104,9 +107,9 @@ export default function CybersecurityDatabase() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6">
-              <h3 className="font-semibold mb-2 text-accent">Gatekept by design</h3>
+              <h3 className="font-semibold mb-2 text-accent">Private by habit</h3>
               <p className="text-soft text-sm leading-relaxed">
-                Security leaders guard their contact details more carefully than anyone. Scraped emails are often role aliases or dead ends — a verified direct line is worth ten guesses.
+                Security leaders guard their contact details more carefully than anyone. An email found online often goes to a shared inbox. A verified direct mobile number goes to one person.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -125,10 +128,34 @@ export default function CybersecurityDatabase() {
         </div>
       </section>
 
+      <FirstMinute
+        layout="list"
+        title={"How do you speak to someone trained to be suspicious?"}
+        intro={"Say who you are and why you are calling. Then ask, and leave the scare stories out."}
+        questions={[
+          ["“What would hurt your company the most to lose?”", "It starts with their business, not with your product."],
+          ["“Where do you still depend on a person noticing something?”", "This is often the gap that worries them."],
+          ["“If that person misses it, how long before you would know?”", "Let the silence do the work."],
+        ]}
+      />
+
+      <WhenToCall
+        layout="table"
+        title={"When will a CISO take your call?"}
+        intro={"Security budgets move after an event. Know which one, and you have a reason to call that is not fear."}
+        heads={["What is happening", "What the security team needs", "What your team can ask"]}
+        rows={[
+          ["A company in their industry was attacked", "An answer for the board.", "“Has your board asked if the same could happen to you?”"],
+          ["A certification or audit is due", "Proof that the controls work.", "“Which control is the hardest to show proof for?”"],
+          ["A new CISO has joined", "A clear view of what they have inherited.", "“What surprised you most in your first 90 days?”"],
+          ["A security tool is up for renewal", "A reason to keep it or replace it.", "“What does this tool still not catch?”"],
+        ]}
+      />
+
       {/* Roles + sub-verticals */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Who we help you reach</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Security roles and companies we cover</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-line bg-surface p-6 lg:p-8">
@@ -158,46 +185,10 @@ export default function CybersecurityDatabase() {
         </div>
       </section>
 
-      {/* Proof */}
-      <section className="relative z-10 border-t border-line">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <p className="text-sm text-accent mb-4">Built for scale</p>
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-6 max-w-3xl">
-            Built for volume: up to 2,000 fresh contacts a day.
-          </h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">
-            When a leading marketplace needed verified contacts delivered
-            continuously, at volume, we delivered 500–600 human-verified contacts
-            every working day for three consecutive weeks — with no drop in
-            accuracy from day one to day twenty-one. Whether you need one
-            targeted list of CISOs or sustained delivery across the security market, the process is the same.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">500–600</p>
-              <p className="text-xs text-mute mt-1">a day for a marketplace, 3 weeks straight</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">100%</p>
-              <p className="text-xs text-mute mt-1">accuracy guarantee — every wrong number replaced free</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Up to 2,000</p>
-              <p className="text-xs text-mute mt-1">fresh contacts delivered a day</p>
-            </div>
-            <div className="px-6 py-4 rounded-xl bg-surface border border-line">
-              <p className="text-2xl font-semibold text-accent">Human</p>
-              <p className="text-xs text-mute mt-1">verified, every batch</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Cybersecurity database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -220,6 +211,10 @@ export default function CybersecurityDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -227,12 +222,10 @@ export default function CybersecurityDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 security decision-makers from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which security leader would you call today?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Tell us who you want: security buyers or security companies. We will find 10, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

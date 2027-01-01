@@ -12,7 +12,7 @@ export default function CXODatabaseIndia() {
       path="/cxo-database-india"
       eyebrow="CXO database India"
       h1="CXO database India: reach the person who signs"
-      shortAnswer="A CXO database lists the top decision-makers at companies: CEOs, managing directors, founders, CFOs, CTOs, CIOs, CMOs, CHROs and COOs. VitalHawks builds yours to order, with each person's direct mobile number and work email checked by a person before you get it. India contacts cost ₹29 per lead, down to ₹24 on 10,000 leads, and you can call 10 of them free before you pay."
+      shortAnswer="VitalHawks provides direct mobile numbers and work emails of CXOs across India, including CEOs, managing directors, founders, CFOs, CTOs, CMOs and CHROs. You choose the role, industry and city, and our team verifies every contact before delivery. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads. You can try 10 leads free."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -29,12 +29,12 @@ export default function CXODatabaseIndia() {
             rows: [
               ["CEO and MD", "CEO, Managing Director, Director, President", "New partners, big spends, direction", "100,000+"],
               ["CMO", "CMO, Marketing Head, VP Marketing", "Agencies, campaigns, marketing tools", "80,000+"],
-              ["Founder", "Founder, Co-founder", "Almost everything in a small company", "50,102"],
+              ["Founder", "Founder, Co-founder", "Almost everything in a small company", "85,000+"],
               ["CHRO", "CHRO, HR Head, VP HR", "Hiring, training, HR software, benefits", "50,000+"],
               ["CRO", "Sales Head, VP Sales, CRO", "Sales tools, training, lead generation", "45,000+"],
-              ["CFO", "CFO, Finance Head, VP Finance", "Budgets, lending, audit, finance software", "31,123"],
+              ["CFO", "CFO, Finance Head, VP Finance", "Budgets, lending, audit, finance software", "82,000+"],
               ["COO", "COO, Operations Head, Plant Head", "Vendors, logistics, equipment", "30,000+"],
-              ["CTO and CIO", "CTO, CIO, IT Head", "Software, cloud, security", "22,345"],
+              ["CTO and CIO", "CTO, CIO, IT Head", "Software, cloud, security", "80,000+"],
             ],
           },
           paras: ["The last column is what we delivered to clients across all markets, not only India."],
@@ -79,7 +79,6 @@ export default function CXODatabaseIndia() {
         { name: "Company database India", path: "/company-database-india" },
         { name: "B2B contact lists by role", path: "/b2b-contact-lists-by-role" },
         { name: "Business email list", path: "/business-email-list" },
-        { name: "India's data law and B2B contacts", path: "/dpdp-act-b2b-data" },
       ]}
     />
   );

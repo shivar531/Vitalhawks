@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -10,7 +11,7 @@ import RelatedGuides from "./RelatedGuides";
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, verified by our team, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -18,7 +19,7 @@ const faqs = [
   },
   {
     q: "Where can I buy a verified B2B contact list for the UAE?",
-    a: "You can buy a database subscription and search it yourself, hire a freelancer, or have a list built to your criteria. VitalHawks builds custom UAE lists: you tell us the industry, company size, emirate and job titles, we build the list from scratch and human-verify every direct mobile number and work email before delivery.",
+    a: "You can buy a database subscription and search it yourself, hire a freelancer, or have a list built to your criteria. VitalHawks builds custom UAE lists: you tell us the industry, company size, emirate and job titles, we build the list from scratch and verify every direct mobile number and work email before delivery.",
   },
   {
     q: "How much does a UAE B2B lead list cost?",
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     q: "How accurate is the data?",
-    a: "Every direct mobile number and work email is human-verified before it reaches you, and every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Emails decay over time as people change jobs, so we recommend using a list soon after delivery.",
+    a: "Every direct mobile number and work email is verified by our team before it reaches you, and every list comes with a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Emails decay over time as people change jobs, so we recommend using a list soon after delivery.",
   },
   {
     q: "Can I target a single emirate or free zone?",
@@ -55,8 +56,8 @@ const faqSchema = {
 const rows = [
   ["How you get the list", "Search and export it yourself", "Download a file someone built earlier", "Built for you to your criteria"],
   ["Pricing model", "Seats or credits, often annual", "One price for the whole file", "$0.40 per verified lead (down to $0.36 on 10,000 leads)"],
-  ["Direct mobile numbers", "Extra credits per phone reveal, patchy UAE coverage", "Varies, and how they were checked is often not stated", "On every lead, human-verified"],
-  ["Who checks the data", "Automated checks", "The seller's own checks, often with no date", "Every direct mobile and work email human-verified"],
+  ["Direct mobile numbers", "Extra credits per phone reveal, patchy UAE coverage", "Varies, and how they were checked is often not stated", "On every lead, verified by our team"],
+  ["Who checks the data", "Automated checks", "The seller's own checks, often with no date", "Every direct mobile and work email verified by our team"],
   ["UAE focus", "UAE is one region inside a global database", "All of the UAE, filtered after you buy", "Built only for the UAE market you name"],
   ["Test before paying", "Limited trial credits", "Usually a demo file, not your criteria", "10 free verified leads to your criteria"],
   ["What you keep", "Access ends when the subscription ends", "The same file other buyers get", "The file is yours"],
@@ -66,7 +67,7 @@ export default function B2BDataUAE() {
   useSeo({
     title: "Dubai & Abu Dhabi B2B Lead Lists, Direct Mobiles | VitalHawks",
     description:
-      "B2B lists for Dubai, Abu Dhabi and the wider UAE, built around human-verified direct mobile numbers of decision-makers, with work emails. $0.40 a lead, 10 free leads.",
+      "B2B lists for Dubai, Abu Dhabi and the wider UAE, built around verified direct mobile numbers of decision-makers, with work emails. $0.40 a lead, 10 free leads.",
     path: "/b2b-data-uae",
   });
 
@@ -79,6 +80,7 @@ export default function B2BDataUAE() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           UAE B2B data
         </p>
@@ -95,7 +97,7 @@ export default function B2BDataUAE() {
           </p>
           <p className="text-ink text-lg leading-relaxed">
             VitalHawks builds B2B prospect lists for teams selling into the UAE.
-            You tell us the industry, company size, emirate and job titles; we build the list from scratch around each decision-maker's direct mobile number and human-verify every mobile and work email, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first.
+            You tell us the industry, company size, emirate and job titles; we build the list from scratch around each decision-maker's direct mobile number and verify every mobile and work email, backed by a 100% accuracy guarantee: every wrong mobile number is replaced free within 48 hours on paid plans. It costs $0.40 per verified lead (down to $0.36 on 10,000 leads), and you can test 10 free verified leads first.
           </p>
         </div>
 
@@ -131,7 +133,7 @@ export default function B2BDataUAE() {
           </p>
           <p className="text-soft leading-relaxed">
             Teams also move often in the UAE, so a mobile number or email that was right last year may be wrong now. That is why we build each list fresh for your
-            brief and human-verify every direct mobile number and work email before you get it.
+            brief and verify every direct mobile number and work email before you get it.
           </p>
           <h3 className="text-xl font-semibold mt-8 mb-3 text-accent">
             Why free-zone and SME contacts are hard to find
@@ -192,18 +194,18 @@ export default function B2BDataUAE() {
               <thead className="bg-surface">
                 <tr>
                   <th className="p-3"> </th>
+                  <th className="p-3 text-accent">VitalHawks custom list</th>
                   <th className="p-3">Typical database subscription</th>
                   <th className="p-3">Ready-made bulk UAE list</th>
-                  <th className="p-3 text-accent">VitalHawks custom list</th>
                 </tr>
               </thead>
               <tbody>
                 {rows.map(([label, db, bulk, vh]) => (
                   <tr key={label} className="border-t border-line">
                     <th className="p-3 font-medium text-ink">{label}</th>
+                    <td className="p-3 text-ink">{vh}</td>
                     <td className="p-3 text-soft">{db}</td>
                     <td className="p-3 text-soft">{bulk}</td>
-                    <td className="p-3 text-ink">{vh}</td>
                   </tr>
                 ))}
               </tbody>

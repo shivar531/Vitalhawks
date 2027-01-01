@@ -1,43 +1,36 @@
 import React from "react";
-import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
+import SixLayerTag from "./SixLayerTag";
+import WrongNumberCost from "./WrongNumberCost";
+import useSeo from "../utils/useSeo";
 
-// Answer-first page for "buy B2B mobile number list" / "purchasing leads with
-// phone numbers" / "business cell phone list" / "verified direct dials".
-// Platforms that own these queries (Apollo, Cognism, Unify, Lusha) all end in
-// "use our platform"; this page answers as a seller of a custom list priced
-// per lead. Facts used only from the confirmed offer. No connect rate is
-// claimed for VitalHawks (none confirmed). FAQ answers are always in the HTML
-// and the FAQPage JSON-LD is rendered inline so it is in the prerendered page.
+// Page for "business contact number list" and "how much does one B2B mobile
+// number cost". Every price and count here also appears on Pricing or Home.
 
 const faqs = [
   {
-    q: "Can I buy a list of B2B mobile numbers?",
-    a: "Yes. You can buy access to a data platform and export mobile numbers with credits, buy a bulk phone list, or have a custom list built to your criteria. VitalHawks builds custom lists around decision-makers' direct mobile numbers, with their work emails alongside, for buyers in India, the US, UK and UAE.",
+    q: "How much does one B2B mobile number cost?",
+    a: "At VitalHawks, one business contact in India costs ₹29, and one outside India costs ₹36 (about $0.40). Each contact includes the person's direct mobile number and work email. The price comes down to ₹24 in India and ₹32 abroad when you order 10,000.",
   },
   {
-    q: "What is the difference between a direct mobile, a direct dial and a switchboard number?",
-    a: "A direct mobile is the person's own cell phone, so the person you want usually answers. A direct dial is a desk line that rings at their desk, often going to voicemail when they are away. A switchboard or main line reaches a receptionist or gatekeeper first. Many lists sell all three as 'phone numbers', so ask which type you are getting.",
+    q: "Can I get a business contact number list for one industry or city?",
+    a: "Yes. Every list is built as per your requirements: industry, city, company size, job title and the number of people you want in each company. Manufacturing companies in Punjab or finance companies in Mumbai, for example.",
   },
   {
-    q: "How much does a B2B mobile number list cost?",
-    a: "Platforms usually charge extra credits for each phone reveal on top of seat fees, and bulk phone lists are cheap per row but rarely checked. At VitalHawks a custom list costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and each lead includes the decision-maker's direct mobile number and work email.",
+    q: "Is this the company's number or the person's number?",
+    a: "The person's. You receive the direct business contact of the decision-maker you asked for: their own mobile number, with their work email next to it.",
   },
   {
-    q: "How are the mobile numbers verified?",
-    a: "Every direct mobile number and work email is human-verified before delivery, and every list carries a 100% accuracy guarantee: on paid plans, any mobile number that turns out to be wrong is replaced free within 48 hours.",
+    q: "Do you sell a ready-made PDF or Excel file of business numbers?",
+    a: "No. A file that is already made was made for someone else, and it gets older every month. Our team researches your list after you order and delivers it in a sheet that your team or CRM can use.",
   },
   {
-    q: "Is it legal to cold call B2B mobile numbers?",
-    a: "Rules depend on the country, so check the ones that apply to you. In the US, numbers should be checked against the National Do Not Call Registry before calling; VitalHawks checks US mobile numbers against it before delivery. In the UK, screen any list against TPS and CTPS before calling. This is general information, not legal advice.",
+    q: "Can I get new business contacts every month?",
+    a: "Yes. Our team can deliver every week, every two weeks or every month. Each delivery is checked against the earlier ones, so you do not pay for the same person twice.",
   },
   {
-    q: "How do I test a mobile number list before buying?",
-    a: "Ask for a free sample built to your own criteria, then dial every number. Count how many reach the named person, how many reach the wrong person or a switchboard, and how many are dead. Divide the sample's cost by the number of right-person conversations to compare vendors fairly.",
-  },
-  {
-    q: "Can I test VitalHawks first?",
-    a: "Yes. We build 10 verified leads to your criteria for free, each with a direct mobile number and work email. Dial them alongside any other provider you are testing and keep whichever works for you.",
+    q: "What happens if a business contact number is wrong?",
+    a: "On paid plans, tell us which number is wrong and our team replaces it free within 48 hours.",
   },
 ];
 
@@ -51,161 +44,117 @@ const faqSchema = {
   })),
 };
 
-const numberTypes = [
-  {
-    type: "Direct mobile",
-    reaches: "The person, on their own phone",
-    gatekeeper: "No",
-    note: "Best for cold calling decision-makers; changes when people change phones",
-  },
-  {
-    type: "Direct dial (desk line)",
-    reaches: "The person's desk phone",
-    gatekeeper: "Sometimes (voicemail, assistant)",
-    note: "Goes stale when they move desk or company",
-  },
-  {
-    type: "Switchboard / main line",
-    reaches: "Reception or a phone menu",
-    gatekeeper: "Yes",
-    note: "Often sold as a 'phone number' in bulk lists",
-  },
+const prices = [
+  ["1,000 contacts", "₹29", "₹36"],
+  ["5,000 contacts", "₹26", "₹34"],
+  ["10,000 contacts", "₹24", "₹32"],
 ];
 
-const options = [
-  {
-    option: "Seat-based data platform",
-    pay: "A licence per user plus credits for each phone reveal, often on an annual contract",
-    check: "You test the numbers as you dial",
-    fits: "Several reps searching for new contacts every day",
-  },
-  {
-    option: "Lookup extension",
-    pay: "Credits per profile, phones usually cost more than emails",
-    check: "You",
-    fits: "One-off lookups while on a LinkedIn profile",
-  },
-  {
-    option: "Bulk phone list",
-    pay: "One price for thousands of rows",
-    check: "Usually nobody; mixes mobiles, desk lines and switchboards",
-    fits: "Cheap tests, if you can absorb wasted dials",
-  },
-  {
-    option: "Custom mobile list (VitalHawks)",
-    pay: "₹29 per lead (India) or ₹36, about $0.40 (international); no seats or contract",
-    check: "Every direct mobile and work email human-verified before delivery",
-    fits: "One market done well, ready for your reps to dial",
-  },
+const delivered = [
+  ["CEOs and managing directors", "100,000+", "/ceo-database"],
+  ["Founders and co-founders", "85,000+", "/ceo-database"],
+  ["CFOs and finance heads", "82,000+", "/cfo-database"],
+  ["CTOs, CIOs and IT heads", "80,000+", "/cio-database"],
+  ["Marketing heads", "80,000+", "/cmo-database"],
+  ["HR heads", "50,000+", "/hr-director-database"],
+  ["Sales heads", "45,000+", "/sales-head-database"],
+  ["COOs and operations heads", "30,000+", "/coo-database"],
 ];
 
-const scorecard = [
-  {
-    metric: "Right-person rate",
-    how: "Calls answered by the named person ÷ calls answered",
-    why: "Shows whether the number really belongs to the contact",
-  },
-  {
-    metric: "Dead or wrong numbers",
-    how: "Disconnected, wrong person or switchboard ÷ numbers dialled",
-    why: "These are the dials you pay your reps to waste",
-  },
-  {
-    metric: "Number type",
-    how: "Count mobiles vs desk lines vs main lines in the sample",
-    why: "A 'phone list' full of main lines is a gatekeeper list",
-  },
-  {
-    metric: "Cost per right-person conversation",
-    how: "Sample or list cost ÷ conversations with the named person",
-    why: "The fairest way to compare a cheap list with a verified one",
-  },
+const reasons = [
+  ["The person has changed jobs", "The list still shows the old company and the old title.", "Our team checks the current job title and company before delivery."],
+  ["It belongs to someone with the same name", "There can be many people called Amit Sharma in one city.", "We match the person with the company, the location and the role."],
+  ["It is the company's number", "It looks like a personal contact on the sheet. It is the same number on ten rows.", "We deliver the direct business contact of the person, not one number for the whole company."],
+  ["Nobody checked it", "The seller bought the file and sold it again.", "Every contact goes through 6 layers of verification. If one is still wrong on a paid plan, we replace it free within 48 hours."],
 ];
+
+const example = [
+  ["Name", "Full name of the person"],
+  ["Job title", "Chief Financial Officer"],
+  ["Company", "Auto parts manufacturer, 450 employees"],
+  ["Location", "Pune, Maharashtra"],
+  ["Direct mobile number", "+91 98••• •••10"],
+  ["Work email", "name@company.com"],
+];
+
+const wrap = "max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14";
+const h2 = "text-3xl sm:text-4xl font-semibold mb-4 max-w-3xl";
+const a = "text-accent underline underline-offset-4";
 
 export default function B2BMobileNumberList() {
   useSeo({
-    title: "Buy a B2B Mobile Number List | Human-Verified Direct Mobiles From ₹24",
+    title: "Business Contact Number List: B2B Mobiles | VitalHawks",
     description:
-      "Buy a B2B list built around decision-makers' direct mobile numbers, human-verified, with work emails. From ₹24 a lead, wrong mobiles replaced free, US mobiles DNC-checked. 10 free leads.",
+      "Direct business contact numbers of decision-makers in India, the US, UK and UAE. ₹29 per contact with work email, verified by our team. Test 10 free.",
     path: "/b2b-mobile-number-list",
   });
 
   return (
     <div className="relative bg-page text-ink overflow-hidden">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      {/* Hero + short answer */}
-      <section className="on-plum hero-band relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
-        <p className="text-sm text-accent mb-4 text-center">
-          B2B mobile number lists
-        </p>
-        <h1 className="text-3xl sm:text-5xl font-semibold leading-tight text-center">
-          Buy a B2B mobile number list of decision-makers
-        </h1>
-        <p className="mt-6 text-soft max-w-3xl mx-auto text-lg leading-relaxed text-center">
-          How many of the &quot;mobile numbers&quot; on your last list rang through to a switchboard or a dead line?
-        </p>
-
-        <div className="mt-8 rounded-2xl border border-line bg-surface p-6 sm:p-8">
-          <p className="text-sm text-accent mb-3">
-            Short answer
-          </p>
-          <p className="text-lg text-ink leading-relaxed">
-            You can buy B2B mobile numbers from a data platform (seats plus
-            phone credits), as a bulk phone list, or as a custom list built for
-            you. VitalHawks builds custom lists for India, the US, UK and UAE around
-            each decision-maker's <strong>direct mobile number</strong>, with
-            their work email alongside, all human-verified. It costs 
-            <strong>₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts</strong>, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked against the National Do Not Call
-            Registry. Start with 10 free verified leads and dial them yourself.
-          </p>
-          <div className="mt-6 flex flex-col sm:flex-row gap-3">
-            <Link
-              to="/SampleList"
-              className="inline-block text-center px-6 py-3 rounded-full bg-call hover:bg-call-deep font-medium"
-            >
-              Get 10 free verified leads
-            </Link>
-            <Link
-              to="/Pricing"
-              className="inline-block text-center px-6 py-3 rounded-full border border-line text-ink"
-            >
-              See full pricing
-            </Link>
+      {/* Hero */}
+      <section className="on-plum bg-plum relative z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 pb-16 grid gap-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+          <div>
+            <SixLayerTag />
+            <h1 className="text-4xl sm:text-5xl font-semibold leading-tight text-ink">
+              B2B mobile number list: direct business contacts of the people who decide
+            </h1>
+            <p className="mt-6 text-soft text-lg leading-relaxed max-w-2xl">
+              Your team does not need more numbers. It needs the right person to say hello. Our team finds and verifies direct business contacts in India, the US, UK and UAE, as per your requirements.
+            </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <Link to="/SampleList" className="inline-block text-center px-6 py-3 rounded-lg bg-call hover:bg-call-deep font-medium">
+                Get 10 business contacts free
+              </Link>
+              <Link to="/Pricing" className="inline-block text-center px-6 py-3 rounded-lg border border-line text-ink">
+                See pricing
+              </Link>
+            </div>
+          </div>
+          <div className="rounded-2xl border border-line p-6">
+            <p className="text-sm text-soft">One business contact</p>
+            <dl className="mt-4 divide-y divide-line">
+              {example.map(([k, val]) => (
+                <div key={k} className="py-3">
+                  <dt className="text-sm text-soft">{k}</dt>
+                  <dd className="text-ink font-medium">{val}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-4 text-sm text-soft">An example, not a real person.</p>
           </div>
         </div>
       </section>
 
-      {/* Number types */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
-          Direct mobile vs direct dial vs switchboard
-        </h2>
-        <p className="text-soft mb-8 max-w-3xl">
-          Most lists call every number a "phone number". For cold calling, the
-          type of number decides who picks up.
-        </p>
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full text-left text-sm">
-            <thead className="bg-surface text-soft">
-              <tr>
-                <th className="p-4">Number type</th>
-                <th className="p-4">Who you reach</th>
-                <th className="p-4">Gatekeeper?</th>
-                <th className="p-4">Worth knowing</th>
+      {/* Cost */}
+      <section className="relative z-10">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:gap-16`}>
+          <div>
+            <h2 className={h2}>How much does one B2B mobile number cost?</h2>
+            <p className="text-lg leading-relaxed">
+              One direct business contact costs <strong>₹29 in India</strong> and <strong>₹36 (about $0.40) abroad</strong>. That includes the mobile number and the work email. You pay per contact, with no software to buy.
+            </p>
+            <p className="mt-4 text-soft leading-relaxed">
+              Comparing other companies? See{" "}
+              <Link to="/mobile-number-providers-compared" className={a}>mobile number providers compared</Link>.
+            </p>
+          </div>
+          <table className="w-full text-left self-start">
+            <thead>
+              <tr className="border-b border-line text-soft">
+                <th scope="col" className="py-4 pr-4 font-medium">Order size</th>
+                <th scope="col" className="py-4 pr-4 font-medium">India, per contact</th>
+                <th scope="col" className="py-4 font-medium">US, UK, UAE, per contact</th>
               </tr>
             </thead>
             <tbody>
-              {numberTypes.map((n) => (
-                <tr key={n.type} className="border-t border-line text-soft">
-                  <td className="p-4 font-medium text-ink">{n.type}</td>
-                  <td className="p-4">{n.reaches}</td>
-                  <td className="p-4">{n.gatekeeper}</td>
-                  <td className="p-4">{n.note}</td>
+              {prices.map(([size, india, abroad]) => (
+                <tr key={size} className="border-b border-line">
+                  <th scope="row" className="py-5 pr-4 font-semibold">{size}</th>
+                  <td className="py-5 pr-4 text-2xl font-semibold text-accent">{india}</td>
+                  <td className="py-5 text-2xl font-semibold text-accent">{abroad}</td>
                 </tr>
               ))}
             </tbody>
@@ -213,200 +162,111 @@ export default function B2BMobileNumberList() {
         </div>
       </section>
 
-      {/* Ways to buy */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
-          Four ways to buy leads with mobile numbers
-        </h2>
-        <p className="text-soft mb-8 max-w-3xl">
-          Each option fits a different team. Compare them on who checks the
-          numbers and what you pay for each mobile you can actually dial.
-        </p>
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full text-left text-sm">
-            <thead className="bg-surface text-soft">
-              <tr>
-                <th className="p-4">Option</th>
-                <th className="p-4">What you pay for</th>
-                <th className="p-4">Who checks the numbers</th>
-                <th className="p-4">Fits when</th>
-              </tr>
-            </thead>
-            <tbody>
-              {options.map((o) => (
-                <tr key={o.option} className="border-t border-line text-soft">
-                  <td className="p-4 font-medium text-ink">{o.option}</td>
-                  <td className="p-4">{o.pay}</td>
-                  <td className="p-4">{o.check}</td>
-                  <td className="p-4">{o.fits}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      {/* Calculator */}
+      <section className="relative z-10 border-t border-line bg-tint">
+        <div className={wrap}>
+          <h2 className={h2}>What are wrong numbers costing your business?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
+            A cheap list has a second price: your team's time. These figures are only a starting example. Change them to match your team.
+          </p>
+          <WrongNumberCost />
         </div>
-        <p className="text-soft mt-6">
-          Comparing a specific tool? See our{" "}
-          <Link to="/cognism-alternative" className="text-accent underline">
-            Cognism
-          </Link>
-          ,{" "}
-          <Link to="/lusha-alternative" className="text-accent underline">
-            Lusha
-          </Link>
-          ,{" "}
-          <Link to="/kaspr-alternative" className="text-accent underline">
-            Kaspr
-          </Link>{" "}
-          and{" "}
-          <Link to="/zoominfo-alternative" className="text-accent underline">
-            ZoomInfo
-          </Link>{" "}
-          alternative pages, or read{" "}
-          <Link to="/custom-lead-list-vs-database" className="text-accent underline">
-            custom list vs database
-          </Link>
-          .
-        </p>
       </section>
 
-      {/* Dial-test scorecard */}
-      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-3">
-          Test any mobile list with a dial-test scorecard
-        </h2>
-        <p className="text-soft mb-8 max-w-3xl">
-          Do not judge a phone list by its database size. Get a small sample
-          built to your own criteria, dial every number, and fill in these four
-          lines for each vendor you are testing.
-        </p>
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full text-left text-sm">
-            <thead className="bg-surface text-soft">
-              <tr>
-                <th className="p-4">What to measure</th>
-                <th className="p-4">How to work it out</th>
-                <th className="p-4">Why it matters</th>
-              </tr>
-            </thead>
-            <tbody>
-              {scorecard.map((s) => (
-                <tr key={s.metric} className="border-t border-line text-soft">
-                  <td className="p-4 font-medium text-ink">{s.metric}</td>
-                  <td className="p-4">{s.how}</td>
-                  <td className="p-4">{s.why}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      {/* Why numbers go wrong */}
+      <section className="relative z-10 border-t border-line">
+        <div className={wrap}>
+          <h2 className={h2}>Why do business contact numbers go wrong?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
+            A wrong number looks exactly like a right one until somebody calls it. These are the four usual reasons.
+          </p>
+          <div className="divide-y divide-line border-y border-line">
+            {reasons.map(([why, what, fix]) => (
+              <div key={why} className="grid gap-3 md:grid-cols-[1fr_1.2fr_1.4fr] md:gap-10 py-7">
+                <h3 className="text-xl font-semibold">{why}</h3>
+                <p className="text-soft leading-relaxed">{what}</p>
+                <p className="leading-relaxed"><span className="text-accent font-medium">What we do: </span>{fix}</p>
+              </div>
+            ))}
+          </div>
         </div>
-        <p className="text-soft leading-relaxed mt-6">
-          Our 10 free leads are made for exactly this test: run them through
-          the scorecard next to any other provider and keep whichever does
-          better on your own numbers. More on what "verified" should mean is in{" "}
-          <Link to="/verified-email-accuracy" className="text-accent underline">
-            what a 100% accuracy guarantee means
-          </Link>
-          .
-        </p>
+      </section>
+
+      {/* Delivered */}
+      <section className="relative z-10 border-t border-line">
+        <div className={wrap}>
+          <h2 className={h2}>Whose business contacts do companies ask us for?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
+            Our team has delivered more than 550,000 verified contacts in the last 12 months. These are the roles companies order most.
+          </p>
+          <ul className="grid gap-x-12 sm:grid-cols-2">
+            {delivered.map(([role, count, to]) => (
+              <li key={role} className="flex items-baseline justify-between gap-6 border-b border-line py-4">
+                <Link to={to} className="text-lg underline decoration-line underline-offset-4 hover:text-accent">{role}</Link>
+                <span className="text-2xl font-semibold text-accent">{count}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* Calling rules */}
-      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          Check the calling rules for each country
-        </h2>
-        <ul className="space-y-3 text-soft">
-          <li>
-            • <strong className="text-ink">US:</strong> check numbers against
-            the National Do Not Call Registry before calling. VitalHawks checks
-            US mobile numbers against it before delivery.
-          </li>
-          <li>
-            • <strong className="text-ink">UK:</strong> screen any list
-            against TPS (individuals, sole traders and some partnerships) and
-            CTPS (companies) before calling. See the{" "}
-            <Link to="/b2b-data-uk" className="text-accent underline">
-              UK B2B lead lists
-            </Link>{" "}
-            page.
-          </li>
-          <li>
-            • <strong className="text-ink">UAE:</strong> check the rules that
-            apply to your business before calling. See the{" "}
-            <Link to="/b2b-data-uae" className="text-accent underline">
-              UAE B2B lead lists
-            </Link>{" "}
-            page.
-          </li>
-        </ul>
-        <p className="text-mute text-sm mt-4">
-          General information, not legal advice.
-        </p>
+      <section className="relative z-10 border-t border-line bg-surface">
+        <div className={wrap}>
+          <h2 className={h2}>What should your team know before calling business contacts?</h2>
+          <p className="text-soft max-w-3xl mb-10 leading-relaxed">
+            The rules are different in each country. This is general information, not legal advice.
+          </p>
+          <dl className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+            <div>
+              <dt className="text-xl font-semibold">India</dt>
+              <dd className="mt-2 text-soft leading-relaxed">Promotional calls go out from 140-series numbers through a registered sender, and Do Not Disturb choices apply to business calls too. Ask your telecom operator what your calls need.</dd>
+            </div>
+            <div>
+              <dt className="text-xl font-semibold">United States</dt>
+              <dd className="mt-2 text-soft leading-relaxed">Numbers should be checked against the National Do Not Call Registry. Our team does this for US mobile numbers before delivery. Read the <Link to="/b2b-cold-calling-mobile-rules" className={a}>US cold calling rules</Link>.</dd>
+            </div>
+            <div>
+              <dt className="text-xl font-semibold">United Kingdom</dt>
+              <dd className="mt-2 text-soft leading-relaxed">Check your list against TPS and CTPS before calling. See <Link to="/b2b-data-uk" className={a}>UK business contacts</Link>.</dd>
+            </div>
+            <div>
+              <dt className="text-xl font-semibold">United Arab Emirates</dt>
+              <dd className="mt-2 text-soft leading-relaxed">Telemarketing has its own rules, so check what applies to your company first. See <Link to="/b2b-data-uae" className={a}>UAE business contacts</Link>.</dd>
+            </div>
+          </dl>
+        </div>
       </section>
 
-      {/* What you get */}
-      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          What each VitalHawks lead includes
-        </h2>
-        <ul className="space-y-3 text-soft">
-          <li>• The decision-maker's direct mobile number, human-verified</li>
-          <li>• Their verified work email alongside</li>
-          <li>• Their name, job title and company</li>
-          <li>• Built to your industry, company size, country and job titles, for India, the US, UK or UAE</li>
-          <li>• 100% accuracy guarantee; every wrong number replaced free on paid plans</li>
-          <li>• Up to 2,000 fresh contacts delivered a day, researched for your order</li>
-          <li>• ₹29 per lead for India contacts, ₹36 (about $0.40) for international, down to ₹24 on bigger packs; no seats, no annual contract, you keep the file</li>
-        </ul>
-        <p className="text-soft mt-6">
-          See how this compares with other pricing models in{" "}
-          <Link to="/b2b-lead-list-pricing" className="text-accent underline">
-            B2B lead list pricing
-          </Link>{" "}
-          or read{" "}
-          <Link to="/buy-b2b-lead-list" className="text-accent underline">
-            how to buy a custom B2B lead list
-          </Link>
-          .
-        </p>
-      </section>
-
-      {/* FAQ - answers always in the HTML */}
-      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-6">
-          B2B mobile number lists: FAQ
-        </h2>
-        <div className="space-y-3">
-          {faqs.map((f) => (
-            <details
-              key={f.q}
-              className="group rounded-xl border border-line bg-surface p-5"
-            >
-              <summary className="cursor-pointer font-medium text-ink list-none">
-                {f.q}
-              </summary>
-              <p className="mt-3 text-soft leading-relaxed">{f.a}</p>
-            </details>
-          ))}
+      {/* FAQ */}
+      <section className="relative z-10 border-t border-line">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-8">Questions about business contact number lists</h2>
+          <div className="divide-y divide-line border-y border-line">
+            {faqs.map((f) => (
+              <details key={f.q} className="group py-5">
+                <summary className="cursor-pointer list-none flex justify-between gap-6 text-lg font-medium">
+                  {f.q}
+                  <span aria-hidden="true" className="text-accent group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <p className="mt-3 text-soft leading-relaxed max-w-3xl">{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-24 text-center">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-4">
-          Would it be a bad idea to dial 10 free leads before you pay anything?
-        </h2>
-        <p className="text-soft mb-8 max-w-2xl mx-auto">
-          Tell us who you sell to. We build 10 verified leads to your criteria
-          for free, each with a direct mobile number and work email. Dial them
-          and decide for yourself.
-        </p>
-        <Link
-          to="/SampleList"
-          className="inline-block px-8 py-4 rounded-full bg-call hover:bg-call-deep font-medium"
-        >
-          Get 10 free verified leads
-        </Link>
+      <section className="on-plum bg-plum relative z-10">
+        <div className={`${wrap} text-center`}>
+          <h2 className="text-3xl sm:text-4xl font-semibold text-ink">Call 10 of our business contacts before you decide</h2>
+          <p className="mt-4 mb-8 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
+            Tell us the industry, city and job title. Our team sends 10 direct business contacts free, and your own calls will tell you the rest.
+          </p>
+          <Link to="/SampleList" className="inline-block px-8 py-4 rounded-lg bg-call hover:bg-call-deep font-medium">
+            Get 10 business contacts free
+          </Link>
+        </div>
       </section>
     </div>
   );

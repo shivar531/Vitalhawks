@@ -11,7 +11,7 @@ export default function CompanyDatabaseIndia() {
       path="/company-database-india"
       eyebrow="Company database India"
       h1="Company database India, with the person who decides"
-      shortAnswer="A company database gives you facts about businesses: name, industry, size and city. That helps you choose who to target, but it does not tell you who to call. VitalHawks builds a list of Indian companies that match your brief and adds the decision-maker at each one, with a direct mobile number and work email checked by a person. India contacts cost ₹29 per lead, down to ₹24 on 10,000 leads."
+      shortAnswer="VitalHawks provides a database of Indian companies that match your requirements, along with the right decision-maker at each one. You get the company's name, industry, size and city, plus that person's verified mobile number and work email. Prices start at ₹29 per lead and go down to ₹24 on 10,000 leads."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -26,11 +26,11 @@ export default function CompanyDatabaseIndia() {
           table: {
             head: ["Source", "Good for", "What is missing"],
             rows: [
+              ["A custom list from VitalHawks", "The right companies with the right person in each", "Not a source for credit reports or filings"],
               ["Ministry of Corporate Affairs records", "Checking that a company is registered, and who its directors are", "Direct numbers for sales, marketing, HR or IT heads"],
               ["Company research sites such as Tofler", "Financials and filings", "People to call below director level"],
               ["Business directories", "Local shops and small firms", "Usually the general number, not a person"],
               ["Ready-made Excel files", "Many names at a low price", "Often unclear when it was last checked"],
-              ["A custom list from VitalHawks", "The right companies with the right person in each", "Not a source for credit reports or filings"],
             ],
           },
         },

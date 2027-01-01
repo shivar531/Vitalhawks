@@ -1,39 +1,63 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import { Link } from "react-router-dom";
 import ListPreview from "./ListPreview";
 import CurrencyToggle from "./CurrencyToggle";
+import CountUp from "./CountUp";
+import SixLayers from "./SixLayers";
 import { PACKS, formatPrice, useCurrency } from "../utils/pricing";
 
-import hindustan from "./photos/hindustan-trim.png";
-import jio from "./photos/jiologo.png";
-import moneyview from "./photos/moneyviewlogo.png";
-import redington from "./photos/redingtonlogo.png";
-import anton from "./photos/anton-clean.png";
-import gallabox from "./photos/gallaboxlogo.png";
-import cordiso from "./photos/cordisologo.png";
-import pre6 from "./photos/pre6logo.png";
-import prokraya from "./photos/prokrayalogo.png";
-import cloudcache from "./photos/cloudcachelogo.png";
-import finfinity from "./photos/finfinity-trim.png";
-import dronacharya from "./photos/dronacharya-trim.png";
-import returnofidea from "./photos/returnofidea-trim.png";
+import hindustan from "./photos/hindustan-trim.webp";
+import jio from "./photos/jiologo.webp";
+import moneyview from "./photos/moneyviewlogo.webp";
+import redington from "./photos/redingtonlogo.webp";
+import anton from "./photos/anton-clean.webp";
+import gallabox from "./photos/gallaboxlogo.webp";
+import cordiso from "./photos/cordisologo.webp";
+import pre6 from "./photos/pre6logo.webp";
+import prokraya from "./photos/prokrayalogo.webp";
+import cloudcache from "./photos/cloudcachelogo.webp";
+import finfinity from "./photos/finfinity-trim.webp";
+import dronacharya from "./photos/dronacharya-trim.webp";
+import returnofidea from "./photos/returnofidea-trim.webp";
+import trident from "./photos/tridentlogo.webp";
+import authbridge from "./photos/authbridgelogo.webp";
+import adwebtech from "./photos/adwebtechlogo.webp";
 
 const CALL_URL = "https://calendly.com/shiva-vitalhawks/15min";
 
-const LOGOS = [
-  { name: "Hindustan Times", img: hindustan },
-  { name: "Jio", img: jio, tall: true },
-  { name: "Moneyview", img: moneyview },
-  { name: "Anton Paar", img: anton },
-  { name: "Redington", img: redington },
-  { name: "Gallabox", img: gallabox },
-  { name: "Cordiso", img: cordiso },
-  { name: "Pre6", img: pre6 },
-  { name: "Prokraya", img: prokraya },
-  { name: "CloudCache Consulting", img: cloudcache, tall: true },
-  { name: "Finfinity", img: finfinity },
-  { name: "Dronacharya College", img: dronacharya },
-  { name: "Return of Idea", img: returnofidea, tall: true },
+// Two rows of eight on a computer, four rows of four on a tablet, pairs on a phone.
+// Narrow logos are spread out and both rows are about equally wide, so the rows fill
+// edge to edge. Adding a client? Keep each group at four, or rebalance the rows.
+const LOGO_ROWS = [
+  [
+    [
+      { name: "Hindustan Times", img: hindustan },
+      { name: "Jio", img: jio, tall: true },
+      { name: "Moneyview", img: moneyview },
+      { name: "Finfinity", img: finfinity },
+    ],
+    [
+      { name: "Redington", img: redington },
+      { name: "Anton Paar", img: anton },
+      { name: "Gallabox", img: gallabox },
+      { name: "Cordiso", img: cordiso },
+    ],
+  ],
+  [
+    [
+      { name: "Pre6", img: pre6 },
+      { name: "Trident Techlabs", img: trident, tall: true },
+      { name: "CloudCache Consulting", img: cloudcache, tall: true },
+      { name: "Prokraya", img: prokraya },
+    ],
+    [
+      { name: "AuthBridge", img: authbridge },
+      { name: "Return of Idea", img: returnofidea, tall: true },
+      { name: "Dronacharya College", img: dronacharya },
+      { name: "AdwebTech", img: adwebtech, tall: true },
+    ],
+  ],
 ];
 
 const STEPS = [
@@ -43,35 +67,30 @@ const STEPS = [
   },
   {
     title: "We find them and check them",
-    text: "Our team researches each person fresh for your order. A human checks every number and email before you see it.",
+    text: "Our team researches each person fresh for your order. We verify every number and email before delivery.",
   },
   {
     title: "Your team starts calling",
-    text: "The list arrives in batches, in a file that opens straight in your CRM. On bigger orders we deliver up to 2,000 new contacts a day.",
+    text: "The list arrives in a file that opens straight in your CRM. We usually deliver 2,000 contacts in 24 hours.",
   },
 ];
 
 const DELIVERED = [
-  { role: "CEOs and managing directors", n: 100000, label: "100,000+" },
-  { role: "Marketing heads and CMOs", n: 80000, label: "80,000+" },
-  { role: "Founders and co-founders", n: 50102, label: "50,102" },
-  { role: "HR heads and CHROs", n: 50000, label: "50,000+" },
-  { role: "Sales heads and VPs of sales", n: 45000, label: "45,000+" },
-  { role: "CFOs and finance heads", n: 31123, label: "31,123" },
-  { role: "COOs and operations heads", n: 30000, label: "30,000+" },
-  { role: "CTOs and tech leaders", n: 22345, label: "22,345" },
+  { role: "CEOs and managing directors", n: 100000 },
+  { role: "Founders and co-founders", n: 85000 },
+  { role: "CFOs and finance heads", n: 82000 },
+  { role: "CTOs, CIOs and tech leaders", n: 80000 },
+  { role: "Marketing heads and CMOs", n: 80000 },
+  { role: "HR heads and CHROs", n: 50000 },
+  { role: "Sales heads and VPs of sales", n: 45000 },
+  { role: "COOs and operations heads", n: 30000 },
 ];
 
 const STORIES = [
   {
-    title: "A B2B founder reached CFOs and CIOs in 24 hours",
-    text: "He was spending his time on outreach that never got to a decision-maker. We built him a list of CFOs, CIOs and HR leads, and he had it the next day.",
-    facts: [["24 hours", "to deliver the list"], ["50%", "more responses"], ["30%", "more pipeline"]],
-  },
-  {
-    title: "A CFO list that paid for itself 8.4 times over",
+    title: "8.4 times revenue from one CFO list",
     text: "The head of marketing at a financial services company needed CFOs and co-founders for one important campaign. We delivered the list within two days.",
-    facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue increase"]],
+    facts: [["48 hours", "to deliver the list"], ["8.4x", "revenue"]],
   },
 ];
 
@@ -84,8 +103,8 @@ const PROTECTION = [
 
 const HOME_FAQS = [
   {
-    q: "What does VitalHawks sell?",
-    a: "Custom B2B lead lists built around the people you sell to. Each lead has a direct mobile number and a verified work email, human-verified.",
+    q: "What does VitalHawks provide?",
+    a: "Verified contact details of the decision-makers you want to reach. Each lead includes a direct mobile number and a work email, verified by our team.",
   },
   {
     q: "Which markets do you cover?",
@@ -152,13 +171,14 @@ export default function Home() {
       {/* Top of the page */}
       <section className="on-plum bg-plum">
         <div className="wrap pt-32 sm:pt-36 pb-48 sm:pb-56">
+          <div><SixLayerTag /></div>
           <h1 className="max-w-[23ch] text-[2.6rem] sm:text-6xl lg:text-[5rem] !leading-[1.02]">
             What if your team only had to make the call?
           </h1>
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
             <p className="max-w-[34em] text-lg sm:text-xl leading-relaxed text-soft">
               Tell us who you sell to. We find those decision-makers and send you
-              their direct mobile numbers and work emails, each one checked by a person.
+              their direct mobile numbers and work emails, each one verified by our team.
             </p>
             <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
               <CallLink>Book a 15-minute call</CallLink>
@@ -177,13 +197,21 @@ export default function Home() {
         <p className="text-soft">
           350+ sales and marketing teams have used our lists, including
         </p>
-        <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 items-center gap-x-8 gap-y-6">
-          {LOGOS.map((l) => (
-            <li key={l.name} className="flex h-14 items-center">
-              <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-full w-auto object-contain mix-blend-multiply`} />
-            </li>
+        <div role="list" className="mt-8 space-y-6 lg:space-y-8">
+          {LOGO_ROWS.map((row, i) => (
+            <div key={i} role="presentation" className="space-y-6 lg:space-y-0 lg:flex lg:items-center lg:justify-between">
+              {row.map((group, k) => (
+                <div key={k} role="presentation" className="grid grid-cols-2 justify-items-center gap-y-6 sm:flex sm:items-center sm:justify-between lg:contents">
+                  {group.map((l) => (
+                    <div key={l.name} role="listitem" className="flex h-14 items-center">
+                      <img src={l.img} alt={l.name} loading="lazy" className={`${l.tall ? "max-h-14" : "max-h-9"} max-w-[8.5rem] lg:max-w-[7rem] xl:max-w-[8.5rem] w-auto object-contain mix-blend-multiply`} />
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
       {/* The problem */}
@@ -192,8 +220,7 @@ export default function Home() {
           <h2 className="text-3xl sm:text-5xl">How much of your team's week goes into finding who to call?</h2>
           <p className="mt-6 text-lg leading-relaxed text-soft max-w-[34em]">
             It sounds like you hired good salespeople, and they are spending their
-            mornings on LinkedIn, copying names into a sheet and dialling numbers
-            that reach reception. What would they do with those hours back?
+            mornings on LinkedIn, copying names into a sheet. What would they do with those hours back?
           </p>
         </div>
         <figure className="lg:pt-2">
@@ -232,10 +259,12 @@ export default function Home() {
         </div>
       </section>
 
+      <SixLayers section="on-plum bg-plum text-ink" wrap="wrap py-20 sm:py-28" />
+
       {/* Delivered */}
       <section className="wrap py-20 sm:py-28 grid gap-12 lg:grid-cols-[2fr_3fr] lg:gap-20">
         <div>
-          <h2 className="text-3xl sm:text-5xl">400,000+ verified contacts in the last 12 months</h2>
+          <h2 className="text-3xl sm:text-5xl">550,000+ verified contacts in the last 12 months</h2>
           <p className="mt-6 text-lg leading-relaxed text-soft">
             Most clients ask for the person who signs, so that is where we go
             deepest. Need a role that isn't here? Ask us, and we'll tell you
@@ -248,7 +277,7 @@ export default function Home() {
             <li key={d.role}>
               <div className="flex justify-between gap-4">
                 <span>{d.role}</span>
-                <span className="font-semibold">{d.label}</span>
+                <span className="font-semibold"><CountUp to={d.n} suffix="+" /></span>
               </div>
               <div className="mt-2 h-2 bg-tint rounded-sm">
                 <div className="h-2 bg-accent rounded-sm" style={{ width: `${d.n / 1000}%` }} />
@@ -298,9 +327,12 @@ export default function Home() {
       </section>
 
       {/* Stories */}
-      <section className="wrap py-20 sm:py-28">
-        <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
-        <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-16">
+      <section className="wrap py-20 sm:py-28 grid gap-12 md:grid-cols-2 md:gap-16">
+        <div>
+          <h2 className="text-3xl sm:text-5xl max-w-[18ch]">They had a good offer and the wrong list</h2>
+          <Link to="/testimonials" className="btn-quiet mt-8">Read what clients say</Link>
+        </div>
+        <div className="grid gap-14">
           {STORIES.map((s) => (
             <article key={s.title} className="flex flex-col">
               <h3 className="text-2xl leading-snug">{s.title}</h3>
@@ -316,7 +348,6 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <Link to="/testimonials" className="btn-quiet mt-10">Read what clients say</Link>
       </section>
 
       {/* Data protection */}

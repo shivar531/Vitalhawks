@@ -150,7 +150,7 @@ export default function ContactPage() {
             </p>
 
             <p className="text-soft text-base mb-6 lg:mb-10 max-w-md">
-              VitalHawks builds custom, human-verified B2B lead lists for teams
+              VitalHawks builds custom, verified B2B lead lists for teams
               selling into India, the US, UK and UAE, at ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. Not ready to order? Start with{" "}
               <Link to="/SampleList" className="text-accent underline underline-offset-4 hover:text-ink">
                 10 free verified leads

@@ -11,7 +11,7 @@ export default function BusinessEmailList() {
       path="/business-email-list"
       eyebrow="Business email list"
       h1="Business email list, with a mobile number beside every name"
-      shortAnswer="A business email list has the work email addresses of people at companies you want to reach. VitalHawks builds one around your buyers: named people, not info@ addresses, with a work email checked by a person and a direct mobile number next to it. India contacts cost ₹29 per lead, down to ₹24 on 10,000, with both the email and the mobile included."
+      shortAnswer="VitalHawks provides business email lists of named decision-makers, not general info@ addresses. Every contact comes with a verified work email and a direct mobile number, so your team can write first and then call. Prices start at ₹29 per lead for contacts in India and go down to ₹24 on 10,000 leads."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -58,9 +58,8 @@ export default function BusinessEmailList() {
       ]}
       faqs={[
         { q: "Can I buy emails without mobile numbers?", a: "Yes, tell us if you only need emails. The standard price includes both." },
-        { q: "Are the emails checked?", a: "Yes. A person checks each work email before delivery. People do change jobs, so use the list soon after you get it." },
+        { q: "Are the emails checked?", a: "Yes. Our team verifies each work email before delivery. People do change jobs, so use the list soon after you get it." },
         { q: "Does the free replacement cover emails?", a: "The free replacement on paid plans covers wrong mobile numbers. If you see a pattern of emails failing, tell us and we'll look into it." },
-        { q: "Is it legal to email business contacts in India?", a: "India's data protection law covers business contacts too, and its main duties start in May 2027. Our plain-language guide explains what that means and what to ask any provider." },
         PRICE_FAQ,
         SPEED_FAQ,
         SAMPLE_FAQ,
@@ -68,7 +67,6 @@ export default function BusinessEmailList() {
       ctaHeading="Would it help to see 10 real ones first?"
       ctaText="Tell us who you want to write to. We build 10 leads, free, each with a work email and a direct mobile, so you can test both."
       related={[
-        { name: "India's data law and B2B contacts", path: "/dpdp-act-b2b-data" },
         { name: "Our 100% accuracy guarantee", path: "/verified-email-accuracy" },
         { name: "Company database India", path: "/company-database-india" },
         { name: "Sales Navigator leads with mobiles", path: "/sales-navigator-email-list" },

@@ -1,19 +1,15 @@
 import React from "react";
+import WhoDecides from "./WhoDecides";
+import WhenToCall from "./WhenToCall";
+import FirstMinute from "./FirstMinute";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 
 const faqs = [
   {
     q: "Is buying an ecommerce email list a bad idea?",
-    a: "Buying a bulk, unverified ecommerce file usually is: you don't know how old it is, many rows are generic inboxes like info@ or support@, and a high bounce rate can hurt your sending domain. A custom list built to your criteria and human-verified is different, but you should still test it. Ask any seller for a free sample, run the emails through your own verifier, dial a few mobiles and spot-check the people on LinkedIn before you buy.",
-  },
-  {
-    q: "How much does an ecommerce contact list cost?",
-    a: "₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. It is a one-off purchase: no seats, no subscription, and you keep the file.",
-  },
-  {
-    q: "Can I test the data before paying?",
-    a: "Yes. Tell us the kind of online brands and the roles you want to reach and we build 10 verified leads to that exact brief for free. Dial the mobiles, check the emails with your own verifier and on LinkedIn, then decide.",
+    a: "Buying a bulk, unverified ecommerce file usually is: you don't know how old it is, many rows are generic inboxes like info@ or support@, and a high bounce rate can hurt your sending domain. A custom list built to your criteria and verified by our team is different, but you should still test it. Ask any seller for a free sample, run the emails through your own verifier, dial a few mobiles and spot-check the people on LinkedIn before you buy.",
   },
   {
     q: "Who should I target at an ecommerce or D2C brand?",
@@ -24,12 +20,12 @@ const faqs = [
     a: "Yes. Every list is custom-built around your ICP: product category (fashion, beauty, food and beverage, home, electronics and more), the platform the store runs on where it can be seen (for example Shopify, WooCommerce, Magento or BigCommerce), marketplace sellers versus own-site brands, company size and country (India, US, UK or UAE).",
   },
   {
-    q: "Do you provide direct mobile numbers?",
-    a: "Yes. Direct mobile numbers plus verified work emails on every contact. Ecommerce founders and heads of growth get flooded with agency and app pitches by email; a direct line is often the only way to get a real conversation.",
+    q: "Can I get brands that sell on their own website, not only on marketplaces?",
+    a: "Yes. Tell us which you want. Brands with their own store and marketplace-only sellers need different things, so we list them separately.",
   },
   {
-    q: "How accurate is the data?",
-    a: "We give a 100% accuracy guarantee: every wrong number is replaced free within 48 hours. Every contact is researched and human-verified, not exported from a stale database. The free replacement covers every direct mobile number on paid plans. US mobile numbers are also checked against the National Do Not Call Registry before delivery.",
+    q: "Can I choose one product category?",
+    a: "Yes. Beauty, fashion, food, home, electronics and other categories can each be ordered alone.",
   },
 ];
 
@@ -52,7 +48,7 @@ const compareRows = [
   {
     label: "Who checks it",
     bulk: "Usually nobody after export; age of the data is often unknown",
-    custom: "Every mobile and work email human-verified before delivery",
+    custom: "Every mobile and work email verified by our team before delivery",
   },
   {
     label: "Filters",
@@ -89,7 +85,7 @@ export default function EcommerceDatabase() {
   useSeo({
     title: "Ecommerce & D2C Brands Database | Direct Mobiles of Founders",
     description:
-      "Direct mobile numbers of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, human-verified with work emails. 10 free leads, then from ₹24 a lead.",
+      "Direct mobile numbers of founders and heads of ecommerce and growth at Indian, US, UK and UAE online and D2C brands, verified by our team. 10 free leads, then from ₹24 a lead.",
     path: "/ecommerce-database",
   });
 
@@ -98,36 +94,24 @@ export default function EcommerceDatabase() {
 
       {/* Hero */}
       <section className="on-plum hero-band relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-14 text-center">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 ">
           Ecommerce &amp; D2C Brand Contacts
         </p>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
-          Ecommerce &amp; D2C brands database for India, US, UK &amp; UAE,
-          <br />
-          <span className="">
-            built to your ICP.
-          </span>
-        </h1>
+            Ecommerce and D2C database: brand founders in India, the US, UK and UAE
+          </h1>
 
         <p className="mt-6 text-soft max-w-2xl mx-auto text-lg leading-relaxed">
-          Are you reaching the person who runs the store, or the support inbox? Direct mobile numbers and verified work emails of founders, heads of
-          ecommerce, growth and operations at online stores and D2C brands,
-          filtered by category, store platform, size and country. Human-verified, not pulled from a bulk file.
-        </p>
+            Every online store has a contact form. Very few of those messages reach the founder.
+          </p>
 
         <div className="mt-8 max-w-2xl mx-auto rounded-xl border border-line bg-tint p-5 text-left">
           <p className="text-sm font-semibold text-accent mb-1">Short answer</p>
           <p className="text-soft text-sm leading-relaxed">
-            VitalHawks builds custom lists of ecommerce and D2C decision-makers
-            (founders, heads of ecommerce, growth, marketplace and fulfilment,
-            and CMOs), led by their direct mobile numbers, for sales teams
-            selling into India, the US, UK and UAE. Every mobile number and work email
-            is human-verified, with a 100% accuracy guarantee: every wrong
-            number is replaced free on paid plans, and US mobiles are checked
-            against the National Do Not Call Registry. It costs ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts, and you can get 10 verified
-            leads built to your brief for free first.
-          </p>
+              Get the mobile numbers and work emails of founders, ecommerce heads, growth heads and operations heads at online stores and D2C brands. Choose the category, such as beauty, fashion or food, and the country. ₹29 per contact in India, ₹36 abroad, first 10 free.
+            </p>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -145,6 +129,19 @@ export default function EcommerceDatabase() {
           </Link>
         </div>
       </section>
+
+      <WhenToCall
+        layout="cards"
+        title={"When is an online brand in India ready to talk?"}
+        intro={"Online sellers live from one sale season to the next. Call while there is still time to change something."}
+        heads={["When you call", "What the brand is busy with", "What your team can ask"]}
+        rows={[
+          ["January to March", "Clearing old stock and looking at the year's numbers.", "“What are you still paying to store?”"],
+          ["April to June", "Choosing products and suppliers for the festive season.", "“What sold out too early last season?”"],
+          ["July to September", "Stock, adverts and the website all have to be ready.", "“What would happen to your site if orders doubled in an hour?”"],
+          ["October to December", "Festive sales, deliveries and returns.", "“How many first-time buyers came back for a second order?”"],
+        ]}
+      />
 
       {/* Who to target */}
       <section className="relative z-10 border-t border-line">
@@ -228,6 +225,29 @@ export default function EcommerceDatabase() {
         </div>
       </section>
 
+      <WhoDecides
+        layout="bars"
+        title={"Who runs the store you want to sell to?"}
+        intro={"Behind a website there may be two people or two hundred. The size tells you who to call."}
+        cases={[
+          ["New D2C brand", "Call the founder", "The founder chooses everything, from the packaging to the payment gateway.", "/ceo-database", "See our CEO and founder database"],
+          ["Growing online brand", "Call the head of growth or the ecommerce head", "They are measured on orders and on the cost of each one.", "/cmo-database", "See our CMO database"],
+          ["Retail chain that also sells online", "Call the ecommerce head and the IT head", "The website has to work with the stores and the stock system.", "/cio-database", "See our CIO and IT head database"],
+          ["Marketplace seller", "Call the owner or the marketplace manager", "They think in margins, ratings and returns."],
+        ]}
+      />
+
+      <FirstMinute
+        layout="columns"
+        title={"What do you ask a D2C founder in the first minute?"}
+        intro={"Online sellers know their numbers. Start with one of them."}
+        questions={[
+          ["“What does it cost you to win one new customer today?”", "They check this number often, so it is easy to say."],
+          ["“Was it lower a year ago?”", "If it was, they have just told you the problem."],
+          ["“At what cost does that first order stop making money?”", "Now you both know how much room is left."],
+        ]}
+      />
+
       {/* Bulk vs custom */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -243,16 +263,16 @@ export default function EcommerceDatabase() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="px-4 py-3 font-medium"></th>
-                  <th className="px-4 py-3 font-medium">Bulk ecommerce list</th>
                   <th className="px-4 py-3 font-medium text-accent">VitalHawks custom list</th>
+                  <th className="px-4 py-3 font-medium">Bulk ecommerce list</th>
                 </tr>
               </thead>
               <tbody>
                 {compareRows.map((r) => (
                   <tr key={r.label} className="border-t border-line align-top">
                     <td className="px-4 py-3 font-medium text-ink">{r.label}</td>
-                    <td className="px-4 py-3 text-soft">{r.bulk}</td>
                     <td className="px-4 py-3 text-soft">{r.custom}</td>
+                    <td className="px-4 py-3 text-soft">{r.bulk}</td>
                   </tr>
                 ))}
               </tbody>
@@ -271,7 +291,7 @@ export default function EcommerceDatabase() {
       {/* FAQ */}
       <section className="relative z-10 border-t border-line">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Common questions</h2>
+          <h2 className="text-3xl sm:text-4xl font-semibold mb-10">Ecommerce database: your questions answered</h2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <details
@@ -292,6 +312,10 @@ export default function EcommerceDatabase() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
           />
+          <p className="mt-8 text-soft">
+            Price, delivery time, free replacement and payment are on our{" "}
+            <Link to="/Pricing" className="text-accent underline">Pricing page</Link>.
+          </p>
         </div>
       </section>
 
@@ -319,12 +343,10 @@ export default function EcommerceDatabase() {
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="relative rounded-2xl border border-line on-plum bg-plum p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 overflow-hidden">
           <div className="relative z-10 max-w-xl">
-            <h2 className="text-2xl md:text-4xl text-ink leading-tight">
-              Would it be a bad idea to see 10 ecommerce founders from your own target first?
-            </h2>
+            <h2 className="text-2xl md:text-4xl text-ink leading-tight">Which online brand do you want to sell to first?</h2>
             <p className="mt-2 text-soft text-base leading-relaxed">
-              Tell us your target. We build 10 verified leads to it for free, so your team can call them and judge the data before you pay anything.
-            </p>
+                Name a product category. We will send 10 brand founders to call, free.
+              </p>
           </div>
           <div className="relative z-10 mt-2 md:mt-0 shrink-0">
             <Link

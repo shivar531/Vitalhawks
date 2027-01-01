@@ -1,4 +1,5 @@
 import React from "react";
+import SixLayerTag from "./SixLayerTag";
 import useSeo from "../utils/useSeo";
 import { Link } from "react-router-dom";
 import RelatedGuides from "./RelatedGuides";
@@ -7,7 +8,7 @@ import RelatedGuides from "./RelatedGuides";
 // Query targets: "custom lead list vs database", "B2B data subscription vs buying a list",
 // "do I need ZoomInfo or a lead list", "one-time B2B lead list".
 // Facts used only from the confirmed offer: custom lists built to criteria, work emails
-// human-verified, 100% accuracy guarantee (every wrong number replaced free), ₹29 per lead India /
+// verified by our team, 100% accuracy guarantee (every wrong number replaced free), ₹29 per lead India /
 // ₹36 (about $0.40) international (updated 22 Dec 2026), 10 free verified leads first. No mobile, delivery-time or compliance claims.
 
 const TITLE =
@@ -18,7 +19,7 @@ const DESCRIPTION =
 const faqs = [
   {
     q: "Do your lists include direct mobile numbers?",
-    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, human-verified, with their work email alongside.",
+    a: "Yes. VitalHawks is a mobile-number focused company: every lead is built around the decision-maker's direct mobile number, verified by our team, with their work email alongside.",
   },
   {
     q: "What happens if a mobile number is wrong?",
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     q: "What is the difference between a custom lead list and a B2B database?",
-    a: "A B2B database (such as ZoomInfo, Apollo, Lusha or Cognism) is software you subscribe to: your team searches it, exports contacts and checks them. A custom lead list is built for you to your exact criteria - industry, company size, country, job titles - and handed over as a finished file. With VitalHawks every work email on that file is human-verified before delivery.",
+    a: "A B2B database (such as ZoomInfo, Apollo, Lusha or Cognism) is software you subscribe to: your team searches it, exports contacts and checks them. A custom lead list is built for you to your exact criteria - industry, company size, country, job titles - and handed over as a finished file. With VitalHawks every work email on that file is verified by our team before delivery.",
   },
   {
     q: "When is a database subscription the better choice?",
@@ -74,7 +75,7 @@ const rows = [
   {
     label: "Who checks the mobiles and emails",
     db: "Your team, usually with a separate verifier",
-    list: "Every direct mobile and work email human-verified before delivery",
+    list: "Every direct mobile and work email verified by our team before delivery",
   },
   {
     label: "Accuracy you can test",
@@ -133,6 +134,7 @@ export default function CustomListVsDatabase() {
 
       {/* Hero + short answer */}
       <section className="on-plum hero-band relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 lg:pt-40 pb-12">
+        <div><SixLayerTag /></div>
         <p className="text-sm text-accent mb-4 text-center">
           Buying guide
         </p>
@@ -158,7 +160,7 @@ export default function CustomListVsDatabase() {
             checked file without seats or an annual contract.
           </p>
           <p className="text-soft mt-4 leading-relaxed">
-            VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is human-verified, every list carries a 100% accuracy guarantee with wrong mobiles replaced free on paid plans, US mobiles are checked against the National Do Not Call Registry, and the price is
+            VitalHawks builds custom B2B lead lists around the direct mobile numbers of decision-makers, for teams selling into India, the US, UK and UAE. Every mobile number and work email is verified by our team, every list carries a 100% accuracy guarantee with wrong mobiles replaced free on paid plans, US mobiles are checked against the National Do Not Call Registry, and the price is
             ₹29 per lead for India contacts and ₹36 (about $0.40) for international contacts. You can get 10 verified leads built to your
             criteria for free and judge them yourself.
           </p>
@@ -194,10 +196,10 @@ export default function CustomListVsDatabase() {
               <thead className="bg-surface text-soft">
                 <tr>
                   <th className="p-4 font-medium"> </th>
-                  <th className="p-4 font-medium">Database subscription</th>
                   <th className="p-4 font-medium text-accent">
                     Custom list (VitalHawks)
                   </th>
+                  <th className="p-4 font-medium">Database subscription</th>
                 </tr>
               </thead>
               <tbody>
@@ -206,8 +208,8 @@ export default function CustomListVsDatabase() {
                     <th scope="row" className="p-4 font-medium text-ink">
                       {r.label}
                     </th>
-                    <td className="p-4 text-soft">{r.db}</td>
                     <td className="p-4 text-ink">{r.list}</td>
+                    <td className="p-4 text-soft">{r.db}</td>
                   </tr>
                 ))}
               </tbody>

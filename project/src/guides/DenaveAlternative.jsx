@@ -12,7 +12,7 @@ export default function DenaveAlternative() {
       path="/denave-alternative"
       eyebrow="Denave alternative"
       h1="Denave alternative for B2B contact data"
-      shortAnswer="Denave is a large sales services company from Noida. It offers B2B data along with telesales, field sales, marketing and training. If you want one partner to run all of that, Denave may fit. If you only need a contact list your own team can call, VitalHawks is a simpler option: direct mobile numbers and work emails for your brief, checked by a person, at a price you can see, from ₹24 to ₹29 per India lead."
+      shortAnswer="Denave provides B2B data along with telesales, field sales, marketing and training. It can be a good fit if you want one partner to manage all of these. If your own team makes the calls and only needs reliable contacts, VitalHawks provides verified mobile numbers and work emails at a clear price, starting at ₹29 per lead for India."
       offerLine="Not sure it would work for your market?"
       sections={[
         {
@@ -24,14 +24,14 @@ export default function DenaveAlternative() {
         {
           h2: "Denave and VitalHawks, side by side",
           table: {
-            head: ["", "Denave", "VitalHawks"],
+            head: ["", "VitalHawks", "Denave"],
             rows: [
-              ["What they do", "Data, telesales, field sales, marketing, training, retail services", "Contact lists first. Lead generation and creatives if you ask"],
-              ["Database", "Its India page states 10 million+ companies and 33 million+ contacts", "Researched for each order, up to 2,000 contacts a day"],
-              ["How it's checked", "States bots, desk research, calls and human checks", "A person checks every number and email"],
-              ["Accuracy stated", "90% on its India data page, 85% on its sales intelligence page", "100% guarantee: wrong mobiles replaced free on paid plans"],
-              ["Price", "Not published. The enquiry form's lowest budget band is ₹1 to 2 lakh", "₹29,000 for 1,000 India leads"],
-              ["To start", "Fill in an enquiry form", "Book a 15-minute call or ask for 10 free leads"],
+              ["What they do", "Contact lists first. Lead generation and creatives if you ask", "Data, telesales, field sales, marketing, training, retail services"],
+              ["Database", "Researched for each order, up to 2,000 contacts a day", "Its India page states 10 million+ companies and 33 million+ contacts"],
+              ["How it's checked", "Our team verifies every number and email", "States bots, desk research, calls and human checks"],
+              ["Accuracy stated", "100% guarantee: wrong mobiles replaced free on paid plans", "90% on its India data page, 85% on its sales intelligence page"],
+              ["Price", "₹29,000 for 1,000 India leads", "Not published. The enquiry form's lowest budget band is ₹1 to 2 lakh"],
+              ["To start", "Book a 15-minute call or ask for 10 free leads", "Fill in an enquiry form"],
             ],
           },
           paras: ["Denave's details come from its own website, checked on 22 December 2026. They may have changed, so confirm with Denave."],
