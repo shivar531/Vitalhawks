@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import SixLayerTag from "./SixLayerTag";
-import CallNow from "./CallNow";
 import useSeo from "../utils/useSeo";
 
 // "Is cold calling legal in India / the US / UK / UAE", business calls only.
@@ -72,6 +71,13 @@ const indiaSteps = [
   ["Tell the operator first if a machine makes the call", "Autodialers, recorded messages and AI voices have to be declared before you use them. Undeclared ones count as spam."],
 ];
 
+const hours = [
+  ["India", "#india", "10 am to 9 pm", "For companies registered with a telecom operator"],
+  ["US", "#us", "8 am to 9 pm", "In the time zone of the person you call"],
+  ["UK", "#uk", "9 am to 5:30 pm", "Our suggestion, not a law"],
+  ["UAE", "#uae", "9 am to 6 pm", "For companies approved for telemarketing"],
+];
+
 const usRows = [
   ["A person dials and talks live", "No prior consent needed under the federal TCPA. Leave out mobiles on the Do Not Call Registry, because a mobile is often personal too."],
   ["An autodialer makes the call", "Prior consent. For a sales call, it has to be in writing."],
@@ -98,7 +104,7 @@ export default function ColdCallingMobileRules() {
   useSeo({
     title: "Is B2B Cold Calling Legal? India, US, UK, UAE | VitalHawks",
     description:
-      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and who you can call right now.",
+      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and the calling hours in each.",
     path: "/b2b-cold-calling-mobile-rules",
   });
 
@@ -123,12 +129,20 @@ export default function ColdCallingMobileRules() {
         </div>
       </section>
 
-      {/* Live clock */}
+      {/* Calling hours */}
       <section className="relative z-10 bg-tint">
         <div className={wrap}>
-          <h2 className={h2}>Can your team call right now?</h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">The answer follows the local time of the person you are calling. Select a country to read its rules.</p>
-          <CallNow />
+          <h2 className={h2}>What time can your team call?</h2>
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">These are local hours in each country. Select a country to read its rules.</p>
+          <ul className="divide-y divide-line border-y border-line">
+            {hours.map(([name, href, time, note]) => (
+              <li key={name} className="grid gap-x-6 gap-y-1 py-5 md:grid-cols-[1fr_1fr_1.8fr] md:items-center">
+                <a href={href} className="text-xl font-semibold underline decoration-line underline-offset-4 hover:text-accent">{name}</a>
+                <span className="text-lg font-semibold text-ok">{time}</span>
+                <span className="text-soft">{note}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
