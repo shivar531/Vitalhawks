@@ -266,6 +266,7 @@ export default function ColdCallingMobileRules() {
               <h3 className="text-xl font-semibold text-accent">Before we deliver</h3>
               <ul className="mt-4 space-y-3 leading-relaxed">
                 <li className="tick">Every business contact goes through 6 layers of verification</li>
+                <li className="tick">Indian mobile numbers are checked against the Do Not Disturb (DND) list</li>
                 <li className="tick">US mobile numbers are checked against the National Do Not Call Registry</li>
                 <li className="tick">UK mobile numbers are checked against TPS and CTPS</li>
               </ul>

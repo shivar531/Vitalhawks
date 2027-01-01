@@ -17,10 +17,11 @@ export default function CallingData() {
       offerLine="Not sure it would work for your market?"
       sections={[
         {
-          h2: "How many of yesterday's calls reached the right person?",
+          h2: "By 11 am, your caller already knows what kind of day it will be",
           paras: [
-            "Say a caller makes 80 calls a day. If half the numbers are switched off, wrong or go to an office line, that caller has really made 40. You pay for all 80.",
-            "It sounds like a small thing until you count it over a month and a team of five. And the callers feel it first. Bad data is one of the quickest ways to make a good caller give up.",
+            "First call, switched off. Second call, \"wrong number\". Third call, someone who left that company two years ago and is tired of saying so. By the tenth call, your caller has stopped selling and started hoping nobody picks up.",
+            "In the evening, the report says 80 calls made. It does not say how many of those 80 were the person you wanted. When did you last ask?",
+            "You could change the script. You could change the caller. But what if the problem is the list you gave them?",
           ],
         },
         {
@@ -28,9 +29,9 @@ export default function CallingData() {
           table: {
             head: ["Check", "Data that wastes the day", "Data worth calling"],
             rows: [
-              ["Number", "Office line or call centre number", "The person's direct mobile"],
+              ["Number", "A wrong number, or a number for the whole company", "The person's direct mobile"],
               ["Person", "Name with no job title", "Name, title and company"],
-              ["Age", "Nobody knows", "Researched for this order"],
+              ["Last checked", "The seller cannot tell you", "Checked for your order, before delivery"],
               ["Repeats", "Same contact in every batch", "Checked against what you already received"],
               ["DND list", "Nobody checked", "Checked before delivery"],
               ["Wrong numbers", "Your problem", "Replaced free on paid plans"],
