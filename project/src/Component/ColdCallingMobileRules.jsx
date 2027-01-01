@@ -127,7 +127,7 @@ export default function ColdCallingMobileRules() {
       <section className="relative z-10 bg-tint">
         <div className={wrap}>
           <h2 className={h2}>Can your team call right now?</h2>
-          <p className="text-soft max-w-3xl mb-8 leading-relaxed">The local time of the person you are calling. Select a country to read its rules.</p>
+          <p className="text-soft max-w-3xl mb-8 leading-relaxed">The answer follows the local time of the person you are calling. Select a country to read its rules.</p>
           <CallNow />
         </div>
       </section>
