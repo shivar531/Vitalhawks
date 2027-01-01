@@ -310,10 +310,10 @@ export const pages = [
   },
   {
     path: '/b2b-cold-calling-mobile-rules',
-    lastmod: '2026-12-12',
-    title: "Can You Cold Call Cell Phones B2B? US Rules for 2026 | VitalHawks",
+    lastmod: '2027-01-01',
+    title: "Is B2B Cold Calling Legal? India, US, UK, UAE | VitalHawks",
     description:
-      "When a B2B cold call to a US mobile is allowed, what the TCPA and Do Not Call rules cover, and what changed on 25 November 2026. Plain words, not legal advice.",
+      "Yes, if you follow each country's rules. India's 140-series and DND rules in plain words, plus the US, UK and UAE, and a live clock for who to call now.",
     priority: '0.7',
     changefreq: 'monthly',
   },
