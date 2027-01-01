@@ -146,7 +146,7 @@ export function DatabaseProviderMumbai() {
         {
           h2: "In Mumbai, the name on the door is rarely the one who decides",
           paras: [
-            "Mumbai has more head offices than almost anywhere in India. That is good news if you know who runs the budget. It's slow going if all you have is a switchboard in BKC and a job title that five people share.",
+            "Mumbai has more head offices than almost anywhere in India. That is good news if you know who runs the budget. It's slow going if all you have is a wrong number in BKC and a job title that five people share.",
             "How many of your Mumbai calls end with 'please send an email'? It often means you reached someone who can't say yes.",
           ],
         },

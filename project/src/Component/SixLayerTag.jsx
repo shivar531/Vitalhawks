@@ -1,16 +1,11 @@
 import React from "react";
 import { useLocation } from "react-router-dom";
 
-// Pages about India or an Indian city: the line adds the other countries.
-const INDIA_PAGES = [
-  "company-database-india", "cxo-database-india", "dun-and-bradstreet-alternative",
-  "database-provider-bangalore", "database-provider-delhi-ncr",
-  "business-insurance-leads",
-];
-
-// Other pages whose opening text does not name the countries we cover.
+// Pages whose opening text does not name the countries we cover.
 const ALL_COUNTRIES_PAGES = [
-  "samplelist", "b2b-database-provider-india", "database-provider-mumbai", "b2b-calling-data", "business-email-list",
+  "b2b-database-provider-india", "company-database-india", "cxo-database-india", "dun-and-bradstreet-alternative",
+  "database-provider-bangalore", "database-provider-delhi-ncr", "database-provider-mumbai",
+  "business-insurance-leads", "samplelist", "b2b-calling-data", "business-email-list",
   "adapt-io-alternative", "ampliz-alternative", "apollo-alternative", "clay-alternative",
   "clearbit-alternative", "cognism-alternative", "denave-alternative", "hunter-alternative",
   "kaspr-alternative", "lusha-alternative", "rocketreach-alternative", "seamless-ai-alternative",
@@ -20,11 +15,7 @@ const ALL_COUNTRIES_PAGES = [
 // The line shown above the main heading on every database page.
 export default function SixLayerTag() {
   const page = useLocation().pathname.replace(/^\/|\/$/g, "").toLowerCase();
-  const countries = INDIA_PAGES.includes(page)
-    ? "We also provide contacts in the US, UK and UAE"
-    : ALL_COUNTRIES_PAGES.includes(page)
-      ? "Contacts in India, the US, UK and UAE"
-      : "";
+  const countries = ALL_COUNTRIES_PAGES.includes(page) ? "Contacts in India, the US, UK and UAE" : "";
   return (
     <>
     <p className="mb-5 inline-flex items-center gap-2.5 rounded-full border border-line bg-tint px-4 py-2 text-sm font-medium text-ink">
