@@ -31,7 +31,7 @@ export default function CallingData() {
             rows: [
               ["Number", "A wrong number, or a number for the whole company", "The person's direct mobile"],
               ["Person", "Name with no job title", "Name, title and company"],
-              ["Age", "Nobody knows", "Researched for this order"],
+              ["Last checked", "The seller cannot tell you", "Checked for your order, before delivery"],
               ["Repeats", "Same contact in every batch", "Checked against what you already received"],
               ["DND list", "Nobody checked", "Checked before delivery"],
               ["Wrong numbers", "Your problem", "Replaced free on paid plans"],
